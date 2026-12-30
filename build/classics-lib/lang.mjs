@@ -67,7 +67,10 @@ function classifyLatin(sample, latinCount) {
       if (PALI_WORDS.has(tok)) paliHits++;
       if (SANS_WORDS.has(tok)) sansHits++;
     }
-    return paliHits >= 5 && paliHits > sansHits ? "pi" : "sa";
+    if (paliHits >= 5 && paliHits > sansHits) return "pi";
+    if (sansHits >= 5) return "sa";
+    // 特征词不足时，只有转写足够密集才判 sa；否则落回停用词打分
+    if (iastMarks / latinCount >= 0.08) return "sa";
   }
 
   const wordCount = tokens.length;
