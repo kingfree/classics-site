@@ -1,0 +1,74 @@
+# 经典文本站 classics-site
+
+[classics-texts](https://github.com/kingfree/classics-texts) 的检索与阅读站点：
+8 个脉络、394 部书、1025 种文本，纯静态页面 + 一个本地 Node 服务（全文检索）。
+
+## 快速开始
+
+```bash
+node serve.mjs            # http://127.0.0.1:8787
+PORT=9000 node serve.mjs  # 换端口
+```
+
+要求 Node ≥ 20，**无第三方 npm 依赖**（bun 亦可直接运行）。数据已随仓库提交，无需先构建。
+
+## 页面
+
+| 路由 | 内容 |
+|---|---|
+| `#/` | 首页：大搜索框（`/` 聚焦、`Esc` 清空，输入即在目录里筛选书名/作者/版本/来源，回车跳全文检索）、脉络/语种/许可类别快捷筛选、全库统计、最近阅读 |
+| `#/catalog` | 目录：全库表格，4 维筛选 + 6 种排序 + 分页，状态写入 URL |
+| `#/book/<bookId>` | 书目页：该书全部文本（版本、作者、来源、许可、字数） |
+| `#/read/<textId>[/<block>][?q=]` | 阅读器：分片懒加载、侧栏目录、字号/行距/繁简切换、文内检索、键盘翻块（`j` `k` `[` `]`）、阅读进度记忆 |
+| `#/search?q=` | 全文检索结果：命中片段高亮、总数与耗时，点击跳到阅读器对应块 |
+| `laozi.html` | 老子专题页：版本对读、繁简、词典、TTS（原 `index.html` 迁出，功能不变） |
+
+许可类别为 `restricted`（许可存疑或保留权利）的文本，阅读器顶部有醒目提示条。
+
+## 目录结构
+
+```
+site/
+├─ index.html / laozi.html      首页与老子专题页
+├─ serve.mjs                    本地静态服务 + /api/search（Node，无依赖）
+├─ assets/                      classics.js / classics-data.js / classics.css，及老子页既有资源
+├─ build/                       classics-build.mjs（数据构建）与 classics-lib/*（解析、语种、许可）
+├─ data/
+│   ├─ classics-catalog.json|js 目录（streams / books / texts / stats）
+│   ├─ texts/<textId>/           meta.json + pNNN.json.gz（分片正文）
+│   ├─ laozi/ index.js dict*.js tts-readings.js   老子专题数据、词典、朗读映射
+│   └─ fixture/                  开发用最小示例数据（?data=fixture）
+└─ vendor/                      Vue 3 全局构建、OpenCC、TTS 引擎
+```
+
+## 数据构建
+
+```bash
+node build/classics-build.mjs --src ../classics-texts   # 从文本库重建全部数据
+node build/classics-build.mjs --only 01_华夏/论语       # 只重建一部分
+```
+
+- 文本 ID = `t` + sha1(相对路径) 前 10 位；书 ID 同理。
+- 正文按块（标题/段落/引用/列表/预格式）解析，每片 ≤ 400 块且未压缩 ≤ 1.5 MB，gzip 后存 `pNNN.json.gz`。
+- `meta.json` 记录分片清单与目录树（`sections`），块序号全文本连续。
+
+## 检索服务
+
+```
+GET /api/search?q=<词>&stream=&lang=&book=&limit=50&ctx=90
+```
+
+- 多个词以空白分隔，AND 关系；拉丁文字大小写不敏感，中日韩与梵巴阿等按原样精确匹配。
+- 服务端用 `worker_threads` 并行解压分片并匹配，返回命中块、片段与高亮区间；全库单次查询约 2–3 秒。
+
+## 许可
+
+- 站点代码以 [MIT-NC 1.0](LICENSE) 授权（MIT + 仅限非商业用途）。
+- 站内文本来自 classics-texts，**各文本的许可依其原始来源而定**，逐条见文本库 front matter 的 `license` 字段与 [NOTICE.md](https://github.com/kingfree/classics-texts/blob/main/NOTICE.md)。
+- **`vendor/` 与 `data/dict*.js` 属第三方组件与数据，不适用 MIT-NC**，各自按原始许可授权；其中朗读引擎权重仅限非商业科研使用、不可商用，词典数据含 CC BY-SA 3.0 部分。详见 [NOTICE.md](NOTICE.md)。
+
+## 已知限制
+
+- 全文检索按原文匹配（多为繁体）；简体模式下阅读器内的本地匹配会先转简再比对。
+- 阅读器会依序加载全文分片以保证连续滚动与文内检索完整，未做按视口卸载。
+- 未做移动端真机验证，仅有响应式布局与窄屏样式。

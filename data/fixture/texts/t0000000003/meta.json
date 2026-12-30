@@ -1,0 +1,38 @@
+{
+ "id": "t0000000003",
+ "blocks": 14,
+ "parts": [
+  {
+   "file": "p001.json.gz",
+   "blocks": 8,
+   "bytes": 370
+  },
+  {
+   "file": "p002.json.gz",
+   "blocks": 6,
+   "bytes": 328
+  }
+ ],
+ "sections": [
+  {
+   "block": 0,
+   "lv": 1,
+   "x": "道德經·上篇"
+  },
+  {
+   "block": 4,
+   "lv": 2,
+   "x": "第二章"
+  },
+  {
+   "block": 8,
+   "lv": 2,
+   "x": "第八章"
+  },
+  {
+   "block": 11,
+   "lv": 2,
+   "x": "第十章"
+  }
+ ]
+}

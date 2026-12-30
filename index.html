@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>经典文本库 · 检索与阅读</title>
+<link rel="stylesheet" href="assets/classics.css">
+</head>
+<body>
+<div id="app" v-cloak></div>
+
+<!-- 外壳 -->
+<script type="text/x-template" id="tpl-app">
+  <div class="app" :class="{simp: prefs.simp}">
+    <header class="topbar">
+      <a class="brand" href="#/"><span class="brand-t">经典文本库</span><span class="brand-s">检索 · 目录 · 阅读</span></a>
+      <nav class="nav">
+        <a href="#/" :class="{on: route.name === 'home'}">首页</a>
+        <a href="#/catalog" :class="{on: route.name === 'catalog'}">目录</a>
+        <a href="#/search" :class="{on: route.name === 'search'}">全文检索</a>
+        <a href="laozi.html">老子专题</a>
+      </nav>
+      <div class="tools">
+        <span v-if="fixture" class="tag-fixture" title="当前使用 data/fixture 下的示例数据（URL 参数 ?data=fixture）">示例数据</span>
+        <button class="tool seg" :title="'繁体原文 / 简体显示（OpenCC）'" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
+      </div>
+    </header>
+    <main class="view">
+      <component :is="viewComp" :key="viewKey" :route="route"></component>
+    </main>
+    <footer class="foot">
+      <span>经典文本库<template v-if="catalog && catalog.generated"> · 数据生成于 {{ fmtDate(catalog.generated) }}</template></span>
+      <span class="dim">许可类别：公有领域 / 非商业授权 / 相同方式共享 / 许可存疑或保留权利（照录，仅供研究参考）</span>
+    </footer>
+  </div>
+</script>
+
+<!-- 首页 -->
+<script type="text/x-template" id="tpl-home">
+  <div class="home">
+    <section class="hero">
+      <h1 class="hero-t">检索经典</h1>
+      <p class="hero-s">输入书名、作者、版本或来源即时筛选目录；回车或点「全文检索」在全部文本中查找。</p>
+      <form class="bigsearch" @submit.prevent="onSubmit">
+        <input ref="qin" v-model="q" class="bigsearch-in" type="search" placeholder="书名 / 作者 / 版本 / 来源 / 检索词（按 / 聚焦，Esc 清空）" autocomplete="off" spellcheck="false">
+        <button class="btn primary" type="submit">全文检索</button>
+        <button v-if="q" class="btn ghost" type="button" @click="clearQ">清空</button>
+      </form>
+      <div class="hint dim">全文检索支持多词（空格分隔，AND）与 &quot;引号短语&quot;；输入时下方即显目录匹配。</div>
+    </section>
+
+    <div v-if="catStatus === 'error'" class="notice err">
+      <b>目录数据载入失败</b>：{{ catError }}
+      <p class="dim small">请确认已生成 <code>data/classics-catalog.json</code>，并通过 <code>node serve.mjs</code> 以 HTTP 方式访问（勿直接以 file:// 打开）。</p>
+      <button class="btn" type="button" @click="reload">重试</button>
+    </div>
+    <div v-else-if="!catalog" class="loading">目录载入中…</div>
+
+    <template v-else>
+      <section v-if="q" class="home-res">
+        <h2 class="sec-h">目录匹配 <span class="dim">书名 / 作者 / 版本 / 来源</span></h2>
+        <p v-if="!matches.total" class="empty">目录中没有匹配「{{ q }}」的书目或文本；可点「全文检索」检索正文。</p>
+        <template v-else>
+          <h3 class="sub-h">书目 <span class="dim">{{ matches.books.length }} 部</span></h3>
+          <ul class="match-list" v-if="matches.books.length">
+            <li v-for="b in matches.books" :key="b.id">
+              <a :href="'#/book/' + b.id">
+                <span class="m-t">{{ d(b.title) }}</span>
+                <span class="m-m">{{ d(b.author) || '佚名' }}<template v-if="b.era"> · {{ d(b.era) }}</template></span>
+                <span class="m-s">{{ streamLabel(b.stream) }} · {{ b._textCount }} 种文本 · {{ fmtNum(b._chars) }} 字</span>
+              </a>
+            </li>
+          </ul>
+          <p v-else class="empty small">无匹配书目。</p>
+          <h3 class="sub-h">文本 / 版本 <span class="dim">{{ matches.texts.length }} 种</span></h3>
+          <ul class="match-list" v-if="matches.texts.length">
+            <li v-for="t in matches.texts" :key="t.id">
+              <a :href="'#/read/' + t.id">
+                <span class="m-t">{{ d(t.title) }}</span>
+                <span class="m-m">{{ d(t.book) }}<template v-if="t.edition"> · {{ d(t.edition) }}</template></span>
+                <span class="m-s">{{ d(t.source) || '来源未记' }} · {{ fmtNum(t.chars) }} 字 · {{ licenseLabel(t.licenseClass) }}</span>
+              </a>
+            </li>
+          </ul>
+          <p v-else class="empty small">无匹配文本。</p>
+          <p class="dim small" v-if="matches.more">仅显示部分匹配（共 {{ matches.total }} 条），请继续输入缩小范围，或到「全文检索」。</p>
+        </template>
+      </section>
+
+      <template v-else>
+        <section class="recent" v-if="recent.length">
+          <h2 class="sec-h">最近阅读</h2>
+          <ul class="recent-list">
+            <li v-for="r in recent" :key="r.textId">
+              <a :href="'#/read/' + r.textId + (r.block ? '/' + r.block : '')">
+                <span class="r-t">{{ d(r.title) || r.textId }}</span>
+                <span class="r-b">{{ d(r.book) }}</span>
+                <span class="r-p">第 {{ r.block }} 块</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="stats-row">
+          <div class="stat"><b>{{ fmtNum(stats.streams) }}</b><span>脉络</span></div>
+          <div class="stat"><b>{{ fmtNum(stats.books) }}</b><span>书目</span></div>
+          <div class="stat"><b>{{ fmtNum(stats.texts) }}</b><span>文本</span></div>
+          <div class="stat"><b>{{ fmtNum(stats.chars) }}</b><span>字数</span></div>
+          <div class="stat"><b>{{ fmtNum(stats.words) }}</b><span>词数</span></div>
+        </section>
+
+        <section class="quick">
+          <div class="quick-col">
+            <h2 class="sec-h">脉络</h2>
+            <ul class="chips">
+              <li v-for="s in catalog.streams" :key="s.id"><a class="chip" :href="'#/catalog?stream=' + enc(s.id)">{{ streamLabel(s.id) }} <span class="cnt">{{ s.books }} 部 / {{ s.texts }} 种</span></a></li>
+            </ul>
+          </div>
+          <div class="quick-col">
+            <h2 class="sec-h">语种</h2>
+            <ul class="chips">
+              <li v-for="l in langs" :key="l.code"><a class="chip" :href="'#/catalog?lang=' + enc(l.code)">{{ langName(l.code) }} <span class="cnt">{{ l.count }} 种</span></a></li>
+            </ul>
+          </div>
+          <div class="quick-col">
+            <h2 class="sec-h">许可类别</h2>
+            <ul class="chips">
+              <li v-for="l in licenses" :key="l.code"><a class="chip" :class="'lc-' + l.code" :href="'#/catalog?lc=' + enc(l.code)">{{ licenseLabel(l.code) }} <span class="cnt">{{ l.count }} 种</span></a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="entry">
+          <a class="entry-card" href="#/catalog"><b>浏览全库目录</b><span>按脉络、语种、许可类别与来源筛选，查看 {{ fmtNum(stats.books) }} 部书的全部版本。</span></a>
+          <a class="entry-card" href="laozi.html"><b>老子专题 · 道德经诸本对读</b><span>二十余种底本逐章对读，繁简切换、词典注音与本地朗读。</span></a>
+        </section>
+      </template>
+    </template>
+  </div>
+</script>
+
+<!-- 目录页 -->
+<script type="text/x-template" id="tpl-catalog">
+  <div class="catalog page">
+    <header class="page-h">
+      <h1>全库目录</h1>
+      <p class="dim">筛选与排序条件写入地址栏，刷新或分享链接可复原。点击表头也可排序。</p>
+    </header>
+    <div v-if="catStatus === 'error'" class="notice err">
+      <b>目录数据载入失败</b>：{{ catError }}
+      <p class="dim small">请确认通过 <code>node serve.mjs</code> 访问且已生成目录数据。</p>
+      <button class="btn" type="button" @click="reload">重试</button>
+    </div>
+    <div v-else-if="!catalog" class="loading">目录载入中…</div>
+    <template v-else>
+      <form class="filters" @submit.prevent>
+        <input ref="qin" class="f-q" type="search" :value="fq" placeholder="筛选书名 / 作者 / 来源（按 / 聚焦）" autocomplete="off" @input="setFilter('q', $event.target.value)">
+        <label>脉络
+          <select :value="stream" @change="setFilter('stream', $event.target.value)">
+            <option value="">全部</option>
+            <option v-for="s in catalog.streams" :key="s.id" :value="s.id">{{ streamLabel(s.id) }}（{{ s.books }} 部）</option>
+          </select>
+        </label>
+        <label>语种
+          <select :value="lang" @change="setFilter('lang', $event.target.value)">
+            <option value="">全部</option>
+            <option v-for="l in langs" :key="l.code" :value="l.code">{{ langName(l.code) }}（{{ l.count }}）</option>
+          </select>
+        </label>
+        <label>许可类别
+          <select :value="lc" @change="setFilter('lc', $event.target.value)">
+            <option value="">全部</option>
+            <option v-for="l in licenses" :key="l.code" :value="l.code">{{ licenseLabel(l.code) }}（{{ l.count }}）</option>
+          </select>
+        </label>
+        <label>来源
+          <select :value="src" @change="setFilter('src', $event.target.value)">
+            <option value="">全部</option>
+            <option v-for="s in sourceList" :key="s" :value="s">{{ s }}</option>
+          </select>
+        </label>
+        <label>排序
+          <select :value="sort" @change="setFilter('sort', $event.target.value)">
+            <option value="title">书名</option>
+            <option value="stream">脉络</option>
+            <option value="texts">文本数</option>
+            <option value="chars">字数</option>
+            <option value="langs">语种数</option>
+            <option value="lc">许可类别</option>
+          </select>
+        </label>
+        <button class="btn ghost" type="button" :title="'切换升序 / 降序'" @click="toggleDir">{{ dir === 'asc' ? '↑ 升序' : '↓ 降序' }}</button>
+        <button v-if="hasFilter" class="btn ghost" type="button" @click="resetAll">清除筛选</button>
+      </form>
+      <p class="sum dim">筛选结果 <b>{{ rows.length }}</b> 部<template v-if="hasFilter">（全库 {{ catalog.books.length }} 部）</template> · 第 {{ curPage }} / {{ pages }} 页</p>
+      <div class="table-wrap">
+        <table class="ctable">
+          <thead>
+            <tr>
+              <th class="sortable" @click="setSort('title')">书名<span class="ar" v-if="sort === 'title'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
+              <th class="sortable" @click="setSort('stream')">脉络<span class="ar" v-if="sort === 'stream'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
+              <th class="num sortable" @click="setSort('texts')">文本数<span class="ar" v-if="sort === 'texts'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
+              <th class="sortable" @click="setSort('langs')">语种<span class="ar" v-if="sort === 'langs'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
+              <th class="num sortable" @click="setSort('chars')">字数<span class="ar" v-if="sort === 'chars'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
+              <th class="sortable" @click="setSort('lc')">许可类别<span class="ar" v-if="sort === 'lc'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="b in pageRows" :key="b.id">
+              <td class="c-title"><a :href="'#/book/' + b.id">{{ d(b.title) }}</a><span class="c-author" v-if="b.author">{{ d(b.author) }}</span></td>
+              <td>{{ streamLabel(b.stream) }}</td>
+              <td class="num">{{ b._textCount }}</td>
+              <td>{{ b._langs.map(langName).join(' / ') }}</td>
+              <td class="num">{{ fmtNum(b._chars) }}</td>
+              <td><span v-for="c in b._licenseClasses" :key="c" class="lc-badge" :class="'lc-' + c">{{ licenseLabel(c) }}</span></td>
+            </tr>
+            <tr v-if="!pageRows.length"><td colspan="6" class="empty">没有符合筛选条件的书目。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <nav class="pager" v-if="pages > 1">
+        <button class="btn" type="button" :disabled="curPage <= 1" @click="goPage(curPage - 1)">上一页</button>
+        <template v-for="(p, k) in pageNums" :key="k">
+          <span v-if="p === '…'" class="gap">…</span>
+          <button v-else class="btn pg" type="button" :class="{on: p === curPage}" @click="goPage(p)">{{ p }}</button>
+        </template>
+        <button class="btn" type="button" :disabled="curPage >= pages" @click="goPage(curPage + 1)">下一页</button>
+        <span class="dim goto">跳至 <input type="number" min="1" :max="pages" :value="curPage" @change="goPage(+$event.target.value)"> 页</span>
+      </nav>
+    </template>
+  </div>
+</script>
+
+<!-- 书目页 -->
+<script type="text/x-template" id="tpl-book">
+  <div class="book page">
+    <div v-if="catStatus === 'error'" class="notice err">
+      <b>目录数据载入失败</b>：{{ catError }}
+      <button class="btn" type="button" @click="reload">重试</button>
+    </div>
+    <div v-else-if="!catalog" class="loading">目录载入中…</div>
+    <div v-else-if="!book" class="notice err">未找到该书目（{{ bookId }}）。链接可能有误或目录数据未更新。<a href="#/catalog">返回目录</a></div>
+    <template v-else>
+      <nav class="crumb">
+        <a href="#/">首页</a> › <a href="#/catalog">目录</a> › <a :href="'#/catalog?stream=' + enc(book.stream)">{{ streamLabel(book.stream) }}</a> › <span>{{ d(book.title) }}</span>
+      </nav>
+      <header class="book-h">
+        <h1>{{ d(book.title) }}</h1>
+        <div class="book-meta">
+          <span v-if="book.author">{{ d(book.author) }}</span>
+          <span v-if="book.era">{{ d(book.era) }}</span>
+          <a :href="'#/catalog?stream=' + enc(book.stream)">{{ streamLabel(book.stream) }}</a>
+          <span>{{ texts.length }} 种文本</span>
+          <span>{{ fmtNum(book._chars) }} 字</span>
+          <span>{{ book._langs.map(langName).join(' / ') }}</span>
+        </div>
+      </header>
+      <p v-if="!texts.length" class="empty">目录数据中该书目没有文本记录。</p>
+      <ol class="text-list">
+        <li v-for="t in texts" :key="t.id" class="text-card" :class="{'is-restricted': t.licenseClass === 'restricted'}">
+          <div class="tc-main">
+            <h2><a :href="'#/read/' + t.id">{{ d(t.title) || t.file || t.id }}</a></h2>
+            <div class="tc-meta">
+              <span v-if="t.author">{{ d(t.author) }}</span>
+              <span v-if="t.edition">{{ d(t.edition) }}</span>
+              <span>来源：<a v-if="t.url" :href="t.url" target="_blank" rel="noopener">{{ d(t.source) || t.url }}</a><template v-else>{{ d(t.source) || '未记' }}</template></span>
+            </div>
+            <div class="tc-meta">
+              <span class="lc-badge" :class="'lc-' + (t.licenseClass || 'pd')">{{ licenseLabel(t.licenseClass) }}</span>
+              <span v-if="t.license">许可：{{ d(t.license) }}</span>
+              <span>语种：{{ langName(t.lang) }}</span>
+              <span>字数：{{ fmtNum(t.chars) }}</span>
+              <span v-if="t.blocks != null">块数：{{ fmtNum(t.blocks) }}</span>
+              <span v-if="t.parts != null">分片：{{ t.parts }}</span>
+            </div>
+            <p v-if="t.path" class="tc-path dim">{{ t.path }}</p>
+          </div>
+          <div class="tc-act">
+            <a class="btn primary" :href="'#/read/' + t.id">阅读</a>
+          </div>
+        </li>
+      </ol>
+      <p class="dim small">{{ LIC_NOTE }}</p>
+    </template>
+  </div>
+</script>
+
+<!-- 阅读器 -->
+<script type="text/x-template" id="tpl-read">
+  <div class="reader" :class="{'toc-off': !prefs.tocOpen, 'toc-drawer': tocDrawer}" :style="{'--fs': prefs.fs + 'px', '--lh': prefs.lh}">
+    <div v-if="tocDrawer" class="scrim" @click="tocDrawer = false"></div>
+    <aside class="toc" aria-label="文本目录">
+      <div class="toc-h">
+        <span class="toc-t">目录</span>
+        <button class="rb" type="button" :title="prefs.tocOpen ? '收起目录' : '展开目录'" @click="prefs.tocOpen = !prefs.tocOpen">{{ prefs.tocOpen ? '收起' : '展开' }}</button>
+        <button class="rb toc-close" type="button" @click="tocDrawer = false">关闭</button>
+      </div>
+      <nav class="toc-list" v-if="sections.length">
+        <button v-for="(s, k) in sections" :key="k" class="toc-item" type="button" :class="['lv-' + (s.lv || 1), {on: s.block === curBlock}]" :style="{paddingLeft: (0.75 + (clampLv(s.lv) - 1) * 0.85) + 'rem'}" :title="'第 ' + s.block + ' 块'" @click="jumpTo(s.block, true, 'start')">{{ d(s.x) || '（无题）' }}</button>
+      </nav>
+      <p v-else class="toc-empty dim">此文本无章节目录，可依据正文顺序阅读。</p>
+    </aside>
+
+    <section class="r-main">
+      <div class="r-head">
+        <nav class="crumb">
+          <a href="#/">首页</a> › <a href="#/catalog">目录</a>
+          <template v-if="bookId"> › <a :href="'#/book/' + bookId">{{ d(info.book) }}</a></template>
+          <template v-if="info.title"> › <span>{{ d(info.title) }}</span></template>
+        </nav>
+        <div class="r-title-row">
+          <h1 class="r-title">{{ d(info.title) || textId }}</h1>
+          <div class="r-tools">
+            <button v-if="!prefs.tocOpen" class="btn toc-open-btn" type="button" @click="prefs.tocOpen = true">目录</button>
+            <button class="btn only-narrow" type="button" @click="tocDrawer = true">目录</button>
+            <span class="r-tool-group" title="字号">
+              <button class="btn ico" type="button" aria-label="缩小字号" @click="bumpFs(-1)">A−</button>
+              <button class="btn ico" type="button" aria-label="放大字号" @click="bumpFs(1)">A+</button>
+            </span>
+            <span class="r-tool-group" title="行距">
+              <button class="btn ico" type="button" aria-label="减小行距" @click="bumpLh(-1)">行−</button>
+              <button class="btn ico" type="button" aria-label="增大行距" @click="bumpLh(1)">行+</button>
+            </span>
+            <button class="btn seg" type="button" :title="'繁体原文 / 简体显示（OpenCC）'" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
+            <button class="btn" type="button" :class="{on: sOpen}" title="文内检索（/）" @click="sOpen ? closeSearch() : openSearch()">检索</button>
+          </div>
+        </div>
+        <div class="r-meta">
+          <span v-if="info.author">{{ d(info.author) }}</span>
+          <span v-if="info.edition">{{ d(info.edition) }}</span>
+          <span v-if="info.source">来源：{{ d(info.source) }}</span>
+          <span class="lc-badge" :class="'lc-' + (info.licenseClass || 'pd')">{{ licenseLabel(info.licenseClass) }}</span>
+          <span v-if="meta">共 {{ fmtNum(meta.blocks) }} 块 · {{ partsTotal }} 个分片</span>
+        </div>
+      </div>
+
+      <div v-if="info.licenseClass === 'restricted'" class="restricted-bar" role="alert">
+        <b>许可存疑或保留权利，仅供研究参考</b>：本文照录以供研究；引用、转载或再分发前请自行核实原文来源与适用许可。<span v-if="info.license" class="dim">（{{ d(info.license) }}）</span>
+      </div>
+
+      <div v-if="sOpen" class="r-search">
+        <form class="r-sform" @submit.prevent>
+          <input ref="qin" v-model="sq" type="search" placeholder="在本文中检索（多词空格分隔；Esc 关闭）" autocomplete="off" spellcheck="false">
+          <button class="btn" type="button" @click="closeSearch">关闭</button>
+        </form>
+        <div v-if="sqTerms.length" class="r-sres">
+          <div class="sr-sec">
+            <h3>已载入部分 <span class="dim">{{ localHits.count }} 处匹配</span></h3>
+            <p v-if="!localHits.list.length" class="dim small">已载入的 {{ loadedCount }} 块中没有匹配。</p>
+            <ul class="hit-list" v-else>
+              <li v-for="h in localHits.list" :key="h.i"><button class="hit" type="button" @click="jumpTo(h.i, true, 'center')"><span class="hit-loc">第 {{ h.i }} 块</span><span class="hit-sn" v-html="h.html"></span></button></li>
+            </ul>
+            <p v-if="localHits.count > 100" class="dim small">仅列出前 100 处，共 {{ localHits.count }} 处。</p>
+          </div>
+          <div class="sr-sec">
+            <h3>服务端检索（本书）
+              <span class="dim" v-if="apiState === 'ok'">命中 {{ apiRes.total }} 块 · {{ apiRes.took_ms }} ms<template v-if="apiRes.truncated">（已截断，仅显示前 {{ apiRes.hits.length }} 条）</template></span>
+              <span class="dim" v-else-if="apiState === 'loading'">检索中…</span>
+            </h3>
+            <p v-if="apiState === 'err'" class="notice small">检索服务不可用（{{ apiErr }}），仅显示已载入部分的本地匹配。</p>
+            <ul class="hit-list" v-else-if="apiState === 'ok' && apiRes.hits.length">
+              <li v-for="(h, k) in apiRes.hits" :key="k">
+                <button class="hit" type="button" @click="openHit(h)">
+                  <span class="hit-loc">{{ d(h.book) }} · {{ d(h.title) }} · 第 {{ h.block }} 块</span>
+                  <span class="hit-sn" v-html="hlSnippet(h.snippet, h.hl)"></span>
+                </button>
+              </li>
+            </ul>
+            <p v-else-if="apiState === 'ok'" class="dim small">服务端未命中。</p>
+          </div>
+        </div>
+      </div>
+
+      <div v-if="err" class="notice err">
+        <b>载入失败</b>：{{ err }}
+        <button class="btn" type="button" @click="reload">重试</button>
+      </div>
+      <div v-else-if="loading" class="loading">文本载入中…</div>
+      <template v-else>
+        <div v-if="partErrs.length" class="notice err small">
+          部分分片载入失败：{{ partErrs.join('；') }}
+          <button class="btn" type="button" @click="retryParts">重试</button>
+        </div>
+        <div class="r-body" ref="bodyEl">
+          <template v-for="it in items" :key="it.i">
+            <div v-if="it.b.t === 'hr'" :id="'blk-' + it.i" class="blk-wrap" :data-block="it.i" :class="{cur: it.i === curBlock, flash: it.i === flashBlock}">
+              <hr class="blk-hr">
+            </div>
+            <div v-else-if="it.b.t === 'pre'" :id="'blk-' + it.i" class="blk-wrap" :data-block="it.i" :class="{cur: it.i === curBlock, flash: it.i === flashBlock}">
+              <pre class="blk blk-pre" v-html="blockHtml(it.b)"></pre>
+            </div>
+            <div v-else :id="'blk-' + it.i" class="blk-wrap" :data-block="it.i" :class="{cur: it.i === curBlock, flash: it.i === flashBlock}">
+              <component :is="tagOf(it.b)" :class="['blk', 'blk-' + it.b.t, it.b.lv ? 'lv-' + clampLv(it.b.lv) : '']" v-html="blockHtml(it.b)"></component>
+            </div>
+          </template>
+          <p v-if="!items.length && !partErrs.length" class="empty">本文暂无内容。</p>
+          <div v-if="!allLoaded && !partErrs.length" class="loading small">其余分片载入中…（已载入 {{ loadedCount }} / {{ meta ? meta.blocks : 0 }} 块）</div>
+        </div>
+        <nav class="r-foot dim">
+          <span>第 {{ curBlock }} / {{ meta ? (meta.blocks - 1) : 0 }} 块 · 分片 {{ curPart }} / {{ partsTotal }}</span>
+          <span class="keys"><span class="kbd">j</span>/<span class="kbd">k</span> 或 <span class="kbd">↑</span>/<span class="kbd">↓</span> 翻块 · <span class="kbd">[</span>/<span class="kbd">]</span> 跳分片 · <span class="kbd">/</span> 文内检索 · <span class="kbd">Esc</span> 关闭</span>
+        </nav>
+      </template>
+    </section>
+  </div>
+</script>
+
+<!-- 全文检索结果页 -->
+<script type="text/x-template" id="tpl-search">
+  <div class="search-page page">
+    <header class="page-h">
+      <h1>全文检索</h1>
+      <p class="dim">检索全部文本正文；结果可限定脉络与语种。</p>
+    </header>
+    <form class="sform" @submit.prevent>
+      <input ref="qin" v-model="q" type="search" placeholder="检索词：多词空格分隔（AND），&quot;引号&quot;为短语（按 / 聚焦）" autocomplete="off" spellcheck="false" @keydown.enter.prevent="submit">
+      <select v-model="stream" aria-label="限定脉络" @change="onFilterChange">
+        <option value="">全部脉络</option>
+        <option v-for="s in streams" :key="s.id" :value="s.id">{{ streamLabel(s.id) }}</option>
+      </select>
+      <select v-model="lang" aria-label="限定语种" @change="onFilterChange">
+        <option value="">全部语种</option>
+        <option v-for="l in langs" :key="l.code" :value="l.code">{{ langName(l.code) }}</option>
+      </select>
+      <button class="btn primary" type="submit" @click.prevent="submit">检索</button>
+    </form>
+    <p class="hint dim small">检索词按原文（多为繁体）匹配；也可 <a :href="'#/catalog' + (q ? '?q=' + enc(q) : '')">仅按目录筛选</a>。</p>
+
+    <div v-if="state === 'idle'" class="empty">输入关键词后回车。全文检索由本地服务 <code>/api/search</code> 提供，需通过 <code>node serve.mjs</code> 访问本站。</div>
+    <div v-else-if="state === 'loading'" class="loading">正在检索「{{ q }}」…</div>
+    <template v-else-if="state === 'err'">
+      <div class="notice err">
+        <b>全文检索不可用</b>：{{ error }}
+        <p class="dim small">可能原因：检索服务尚未就绪、本地服务未运行，或以 file:// 直接打开。运行 <code>node serve.mjs</code> 后重试；下方先给出目录匹配结果。</p>
+        <button class="btn" type="button" @click="retry">重试</button>
+      </div>
+      <section class="fallback">
+        <h2 class="sec-h">目录匹配（仅目录检索） <span class="dim">{{ local.length }} 条</span></h2>
+        <ul class="match-list" v-if="local.length">
+          <li v-for="m in local" :key="m.key">
+            <a :href="m.href"><span class="m-t">{{ d(m.title) }}</span><span class="m-m">{{ m.sub }}</span><span class="m-s">{{ m.meta }}</span></a>
+          </li>
+        </ul>
+        <p v-else class="empty">目录中也未找到匹配「{{ q }}」的书目或文本。</p>
+      </section>
+    </template>
+    <template v-else-if="state === 'ok' && res">
+      <p class="scount">「{{ res.q || q }}」共 <b>{{ fmtNum(res.total) }}</b> 处命中<span class="dim"> · 显示前 {{ res.hits.length }} 条 · 耗时 {{ res.took_ms }} ms</span></p>
+      <div v-if="res.truncated" class="notice warn small">命中较多（truncated），仅返回前 {{ res.hits.length }} 条；请增加关键词或限定脉络 / 语种以缩小结果。</div>
+      <ul class="shits" v-if="res.hits.length">
+        <li v-for="(h, i) in res.hits" :key="i">
+          <a class="shit" :href="hitHref(h)">
+            <span class="shit-h"><b>{{ d(h.book) }}</b> · {{ d(h.title) }} <span class="dim">· 第 {{ h.block }} 块<template v-if="h.lang"> · {{ langName(h.lang) }}</template></span></span>
+            <span class="shit-sn" v-html="hlSnippet(h.snippet, h.hl)"></span>
+          </a>
+        </li>
+      </ul>
+      <p v-else class="empty">没有匹配「{{ res.q || q }}」的文本。</p>
+    </template>
+  </div>
+</script>
+
+<script src="vendor/vue.global.prod.js"></script>
+<script src="vendor/opencc/t2cn.js"></script>
+<script src="assets/classics-data.js"></script>
+<script src="assets/classics.js"></script>
+</body>
+</html>

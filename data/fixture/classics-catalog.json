@@ -1,0 +1,315 @@
+{
+ "generated": "2026-12-31",
+ "version": 1,
+ "stats": {
+  "streams": 4,
+  "books": 6,
+  "texts": 7,
+  "chars": 1341,
+  "words": 1341
+ },
+ "streams": [
+  {
+   "id": "01_华夏",
+   "title": "华夏脉络",
+   "books": 2,
+   "texts": 3
+  },
+  {
+   "id": "02_印度佛教",
+   "title": "印度佛教",
+   "books": 1,
+   "texts": 1
+  },
+  {
+   "id": "03_希腊罗马基督教",
+   "title": "希腊罗马与基督教",
+   "books": 2,
+   "texts": 2
+  },
+  {
+   "id": "08_汉译名著",
+   "title": "汉译名著",
+   "books": 1,
+   "texts": 1
+  }
+ ],
+ "books": [
+  {
+   "id": "b0000000001",
+   "stream": "01_华夏",
+   "title": "论语",
+   "author": "孔子及其弟子",
+   "era": "春秋末—战国初编定",
+   "texts": [
+    "t0000000001",
+    "t0000000002"
+   ],
+   "chars": 379,
+   "langs": [
+    "zh"
+   ]
+  },
+  {
+   "id": "b0000000002",
+   "stream": "01_华夏",
+   "title": "道德经",
+   "author": "老子",
+   "era": "春秋末",
+   "texts": [
+    "t0000000003"
+   ],
+   "chars": 211,
+   "langs": [
+    "zh"
+   ]
+  },
+  {
+   "id": "b0000000003",
+   "stream": "02_印度佛教",
+   "title": "金刚经",
+   "author": "鸠摩罗什译",
+   "era": "姚秦",
+   "texts": [
+    "t0000000004"
+   ],
+   "chars": 130,
+   "langs": [
+    "zh"
+   ]
+  },
+  {
+   "id": "b0000000004",
+   "stream": "03_希腊罗马基督教",
+   "title": "理想国",
+   "author": "柏拉图",
+   "era": "约前375年",
+   "texts": [
+    "t0000000005"
+   ],
+   "chars": 364,
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "id": "b0000000005",
+   "stream": "03_希腊罗马基督教",
+   "title": "古兰经",
+   "author": "",
+   "era": "7世纪",
+   "texts": [
+    "t0000000006"
+   ],
+   "chars": 126,
+   "langs": [
+    "ar"
+   ]
+  },
+  {
+   "id": "b0000000006",
+   "stream": "08_汉译名著",
+   "title": "沙恭达罗",
+   "author": "迦梨陀娑",
+   "era": "约4—5世纪",
+   "texts": [
+    "t0000000007"
+   ],
+   "chars": 131,
+   "langs": [
+    "sa"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "t0000000001",
+   "bookId": "b0000000001",
+   "stream": "01_华夏",
+   "book": "论语",
+   "file": "01_論語（白文）.md",
+   "path": "01_华夏/论语/text/01_論語（白文）.md",
+   "title": "論語（白文）",
+   "author": "孔子及其弟子",
+   "edition": "維基文庫校本",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/論語",
+   "license": "公有領域",
+   "licenseClass": "pd",
+   "lang": "zh",
+   "chars": 254,
+   "words": 254,
+   "bytes": 567,
+   "sha256": "fbd12ef58254a1669713979962e4e2915a30b6d072de41809f5ce339bc757c63",
+   "blocks": 14,
+   "parts": 1,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  },
+  {
+   "id": "t0000000002",
+   "bookId": "b0000000001",
+   "stream": "01_华夏",
+   "book": "论语",
+   "file": "02_論語集注.md",
+   "path": "01_华夏/论语/text/02_論語集注.md",
+   "title": "論語集注",
+   "author": "朱熹",
+   "edition": "四書章句集注本",
+   "source": "維基文庫",
+   "url": "",
+   "license": "公有領域",
+   "licenseClass": "pd",
+   "lang": "zh",
+   "chars": 125,
+   "words": 125,
+   "bytes": 393,
+   "sha256": "2437907d33690f23b48cb2030e3ff8ffc05e202df2de78564d5f81421baa584a",
+   "blocks": 6,
+   "parts": 1,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  },
+  {
+   "id": "t0000000003",
+   "bookId": "b0000000002",
+   "stream": "01_华夏",
+   "book": "道德经",
+   "file": "01_道德經（王弼本）.md",
+   "path": "01_华夏/道德经/text/01_道德經（王弼本）.md",
+   "title": "道德經（王弼本）",
+   "author": "老子撰 · 王弼注",
+   "edition": "王弼注本",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/道德經",
+   "license": "公有領域",
+   "licenseClass": "pd",
+   "lang": "zh",
+   "chars": 211,
+   "words": 211,
+   "bytes": 698,
+   "sha256": "440eba8cb9b69618be6124a2f2c0833640840c7fc0bbef3df6eef6907053b0de",
+   "blocks": 14,
+   "parts": 2,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  },
+  {
+   "id": "t0000000004",
+   "bookId": "b0000000003",
+   "stream": "02_印度佛教",
+   "book": "金刚经",
+   "file": "01_金剛般若波羅蜜經.md",
+   "path": "02_印度佛教/金刚经/text/01_金剛般若波羅蜜經.md",
+   "title": "金剛般若波羅蜜經",
+   "author": "姚秦三藏法師鳩摩羅什譯",
+   "edition": "CBETA 本",
+   "source": "CBETA",
+   "url": "https://cbetaonline.dila.edu.tw/",
+   "license": "CC BY-NC 4.0（CBETA 非商業授權）",
+   "licenseClass": "nc",
+   "lang": "zh",
+   "chars": 130,
+   "words": 130,
+   "bytes": 419,
+   "sha256": "713d93fb48dce96ce27c63dac6122e2c458c894c0bdb93d00489ce6646704ab1",
+   "blocks": 6,
+   "parts": 1,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  },
+  {
+   "id": "t0000000005",
+   "bookId": "b0000000004",
+   "stream": "03_希腊罗马基督教",
+   "book": "理想国",
+   "file": "01_republic.md",
+   "path": "03_希腊罗马基督教/理想国/text/01_republic.md",
+   "title": "The Republic (Jowett translation)",
+   "author": "Plato · Benjamin Jowett",
+   "edition": "Project Gutenberg",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/",
+   "license": "Public Domain",
+   "licenseClass": "pd",
+   "lang": "en",
+   "chars": 364,
+   "words": 364,
+   "bytes": 319,
+   "sha256": "8196b0bc400556340365b2a0e6600a400543c7031a4f259bd618a81ee846a87c",
+   "blocks": 6,
+   "parts": 1,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  },
+  {
+   "id": "t0000000006",
+   "bookId": "b0000000005",
+   "stream": "03_希腊罗马基督教",
+   "book": "古兰经",
+   "file": "01_quran.md",
+   "path": "03_希腊罗马基督教/古兰经/text/01_quran.md",
+   "title": "القرآن الكريم（选段）",
+   "author": "传统归于穆罕默德口传",
+   "edition": "来源不详抄本",
+   "source": "来源不详",
+   "url": "",
+   "license": "许可存疑（来源不明，保留权利）",
+   "licenseClass": "restricted",
+   "lang": "ar",
+   "chars": 126,
+   "words": 126,
+   "bytes": 253,
+   "sha256": "848fa77bb428e6d4c6dfdaeb5f839bf1a0931501cd8a90c1afbaed06ee497d84",
+   "blocks": 5,
+   "parts": 1,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  },
+  {
+   "id": "t0000000007",
+   "bookId": "b0000000006",
+   "stream": "08_汉译名著",
+   "book": "沙恭达罗",
+   "file": "01_shakuntala.md",
+   "path": "08_汉译名著/沙恭达罗/text/01_shakuntala.md",
+   "title": "Abhijñānaśākuntalam（天城文排印）",
+   "author": "Kālidāsa",
+   "edition": "校样本",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/",
+   "license": "CC BY-SA 4.0",
+   "licenseClass": "sa",
+   "lang": "sa",
+   "chars": 131,
+   "words": 131,
+   "bytes": 272,
+   "sha256": "40765d828a75fb625bfd71a44852c5cf50437eb7c0481e11a12d76761020c51e",
+   "blocks": 4,
+   "parts": 1,
+   "cleaned": [
+    "eol",
+    "trailing-ws",
+    "html"
+   ]
+  }
+ ]
+}

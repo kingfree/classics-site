@@ -1,0 +1,18 @@
+{
+ "id": "t0000000002",
+ "blocks": 6,
+ "parts": [
+  {
+   "file": "p001.json.gz",
+   "blocks": 6,
+   "bytes": 393
+  }
+ ],
+ "sections": [
+  {
+   "block": 0,
+   "lv": 1,
+   "x": "論語集注序"
+  }
+ ]
+}

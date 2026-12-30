@@ -1,0 +1,18 @@
+{
+ "id": "t0000000006",
+ "blocks": 5,
+ "parts": [
+  {
+   "file": "p001.json.gz",
+   "blocks": 5,
+   "bytes": 253
+  }
+ ],
+ "sections": [
+  {
+   "block": 0,
+   "lv": 1,
+   "x": "الفاتحة"
+  }
+ ]
+}

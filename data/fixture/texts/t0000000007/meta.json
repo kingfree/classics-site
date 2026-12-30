@@ -1,0 +1,18 @@
+{
+ "id": "t0000000007",
+ "blocks": 4,
+ "parts": [
+  {
+   "file": "p001.json.gz",
+   "blocks": 4,
+   "bytes": 272
+  }
+ ],
+ "sections": [
+  {
+   "block": 0,
+   "lv": 1,
+   "x": "प्रथमोऽङ्कः"
+  }
+ ]
+}
