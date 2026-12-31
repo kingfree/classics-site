@@ -1234,6 +1234,9 @@
         if (sides.a.state !== "ok" || sides.b.state !== "ok") return null;
         if (!visA.value.length || !visB.value.length) return null;
         if (!Cmp || !Cmp.diffBlocks) return null;
+        // 注疏本把注文与经文混在一起，与底本逐字比对没有意义，不做异文高亮
+        var ra = leftVer.value && leftVer.value.role, rb = rightVer.value && rightVer.value.role;
+        if (ra === "注疏" || rb === "注疏") return null;
         try { return Cmp.diffBlocks(visA.value, visB.value); } catch (e) { return null; }
       });
       function buildRender(blocks, entries) {
@@ -1267,6 +1270,8 @@
         if (sides.a.state !== "ok" || sides.b.state !== "ok") return "";
         if (!visA.value.length || !visB.value.length) return "";
         if (diffRes.value) return "";
+        var ra = leftVer.value && leftVer.value.role, rb = rightVer.value && rightVer.value.role;
+        if (ra === "注疏" || rb === "注疏") return "所选版本含注疏：注文与底本不是逐字对应，未做异文高亮。";
         return "当前内容未做字级异文高亮（仅两侧均为中文且长度适中的正文启用）。";
       });
       function makeCol(side, label, key, ver, st, groups, rendered) {
