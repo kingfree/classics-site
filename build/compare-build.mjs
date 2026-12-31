@@ -60,6 +60,25 @@ function loadBlocks(textId) {
   return blocks;
 }
 
+/** 多 textId 版本：按 textIds 顺序拼出虚拟 meta（sections 块号加上前序偏移）。 */
+function concatMeta(ids) {
+  let off = 0;
+  const sections = [];
+  for (const id of ids) {
+    const m = loadMeta(id);
+    if (!m) return null;
+    for (const s of m.sections || []) sections.push({ block: (s.block | 0) + off, lv: s.lv, x: s.x });
+    off += m.blocks || 0;
+  }
+  return { blocks: off, sections };
+}
+/** 多 textId 版本：按 textIds 顺序拼出虚拟块序列。 */
+function concatBlocks(ids) {
+  let out = [];
+  for (const id of ids) out = out.concat(loadBlocks(id));
+  return out;
+}
+
 /** 拼接文本并记录每块起点，用于锚点定位。 */
 function buildFlat(blocks) {
   let s = "";
@@ -160,6 +179,31 @@ function sliceBlocks(blocks, from, to) {
   return out;
 }
 
+/**
+ * 物化 inline 前的块规范化：前端只认 {t:"h",lv?,x} 与 {t:"p",x}。
+ * h 保留 lv；hr / img 无正文，丢弃；其余块型一律降为 p；k 只保留约定取值。
+ */
+function normalizeForInline(blocks) {
+  const out = [];
+  for (const b of blocks) {
+    const x = (b && b.x) || "";
+    if (!x) continue;
+    const t = (b && b.t) || "p";
+    if (t === "hr" || t === "img") continue;
+    if (t === "h") {
+      const o = { t: "h", x };
+      if (b.lv) o.lv = b.lv;
+      if (b.k && BLOCK_KINDS.has(b.k)) o.k = b.k;
+      out.push(o);
+    } else {
+      const o = { t: "p", x };
+      if (b.k && BLOCK_KINDS.has(b.k)) o.k = b.k;
+      out.push(o);
+    }
+  }
+  return out;
+}
+
 // ---------- 单书构建 ----------
 function buildBook(cfgFile, cfg) {
   const tag = path.basename(cfgFile);
@@ -172,13 +216,14 @@ function buildBook(cfgFile, cfg) {
   const baseId = cfg.base;
   if (!baseId) { fail(tag + "：缺少 base"); return null; }
   const baseOv = (cfg.versions && cfg.versions[baseId]) || {};
-  if (!ownTextIds.has(baseId) && baseOv.kind !== "inline") { fail(tag + "：base " + baseId + " 不属于该书"); return null; }
+  if (!ownTextIds.has(baseId) && baseOv.kind !== "inline" && baseOv.kind !== "texts") { fail(tag + "：base " + baseId + " 不属于该书"); return null; }
 
   // ---- 版本表 ----
   const versionKeys = cfg.versions ? Object.keys(cfg.versions) : [...ownTextIds];
   if (!versionKeys.includes(baseId)) { fail(tag + "：base 必须在 versions 里"); return null; }
   const versions = [];
   const vByKey = new Map();
+  const idsByKey = new Map(); // key -> 该版本包含的 textId（按顺序）
   for (const key of versionKeys) {
     const ov = (cfg.versions && cfg.versions[key]) || {};
     const kind = ov.kind || "text";
@@ -199,6 +244,33 @@ function buildBook(cfgFile, cfg) {
       v.license = ov.license || t.license || "";
       v.licenseClass = ov.licenseClass || t.licenseClass || "pd";
       v.blocks = meta.blocks;
+      idsByKey.set(key, [key]);
+    } else if (kind === "texts") {
+      // 一个版本跨多个 textId（如同一译本的多分册）：按 textIds 顺序拼成一条虚拟块序列
+      const ids = Array.isArray(ov.textIds) ? ov.textIds.map((x) => String(x)) : [];
+      if (!ids.length) { fail(tag + "：版本 " + key + " 的 kind=texts 必须给出非空 textIds 数组"); continue; }
+      let bad = false;
+      let total = 0;
+      for (const id of ids) {
+        if (!ownTextIds.has(id)) { fail(tag + "：版本 " + key + " 的 textId " + id + " 不属于该书"); bad = true; continue; }
+        const m = loadMeta(id);
+        if (!m) { fail(tag + "：找不到 data/texts/" + id + "/meta.json（先跑 classics-build.mjs）"); bad = true; continue; }
+        total += m.blocks || 0;
+      }
+      if (bad) continue;
+      const t0 = textById.get(ids[0]) || {};
+      v.textIds = ids;
+      v.name = ov.name || t0.title || key;
+      v.short = ov.short || v.name;
+      v.role = ov.role || (key === baseId ? "底本" : "对读");
+      v.lang = ov.lang || t0.lang || "";
+      v.edition = ov.edition || t0.edition || "";
+      v.source = ov.source || t0.source || "";
+      v.url = ov.url || t0.url || "";
+      v.license = ov.license || t0.license || "";
+      v.licenseClass = ov.licenseClass || t0.licenseClass || "pd";
+      v.blocks = total;
+      idsByKey.set(key, ids);
     } else if (kind === "inline") {
       v.name = ov.name || key;
       v.short = ov.short || v.name;
@@ -206,7 +278,7 @@ function buildBook(cfgFile, cfg) {
       v.lang = ov.lang || "";
       v.file = "compare/" + bookId + "/" + key + ".json";
     } else {
-      fail(tag + "：版本 " + key + " 的 kind 只能是 text 或 inline"); continue;
+      fail(tag + "：版本 " + key + " 的 kind 只能是 text / texts / inline"); continue;
     }
     if (!ROLES.has(v.role)) { fail(tag + "：版本 " + key + " 的 role 只能是 " + [...ROLES].join("/")); continue; }
     for (const f of ["group", "canBase", "ancient", "year", "dateText", "desc", "caveat", "align", "notes", "sim", "order"]) {
@@ -216,6 +288,18 @@ function buildBook(cfgFile, cfg) {
     vByKey.set(key, v);
   }
 
+  // key -> 虚拟 meta / 块序列（多 textId 版本按顺序拼接）
+  const metaOfKey = (key) => {
+    const ids = idsByKey.get(key);
+    if (!ids) return null;
+    return ids.length === 1 ? loadMeta(ids[0]) : concatMeta(ids);
+  };
+  const blocksOfKey = (key) => {
+    const ids = idsByKey.get(key);
+    if (!ids) return [];
+    return ids.length === 1 ? loadBlocks(ids[0]) : concatBlocks(ids);
+  };
+
   // ---- 单元 ----
   let units = [];
   const align = cfg.align || "manual";
@@ -223,7 +307,7 @@ function buildBook(cfgFile, cfg) {
     if (!Array.isArray(cfg.units) || !cfg.units.length) { fail(tag + "：align=manual 时必须给出 units"); return null; }
     units = cfg.units.map((u, i) => ({ n: i + 1, title: u.title || "", part: u.part, note: u.note, refs: u.refs || {} }));
   } else if (align === "sections" || align === "order") {
-    const baseMeta = loadMeta(baseId);
+    const baseMeta = metaOfKey(baseId);
     if (!baseMeta) { fail(tag + "：align=" + align + " 需要 base 的 meta.json"); return null; }
     const level = cfg.sectionLevel == null ? 2 : cfg.sectionLevel;
     const baseSecs = pickSections(baseMeta, level, cfg.unitPattern);
@@ -234,9 +318,9 @@ function buildBook(cfgFile, cfg) {
     for (const key of versionKeys) {
       if (key === baseId) continue;
       const v = vByKey.get(key);
-      if (!v || v.kind !== "text") continue;
+      if (!v || (v.kind !== "text" && v.kind !== "texts")) continue;
       const ov = (cfg.versions && cfg.versions[key]) || {};
-      const meta = loadMeta(key);
+      const meta = metaOfKey(key);
       if (!meta) continue;
       const secs = pickSections(meta, ov.sectionLevel == null ? level : ov.sectionLevel, ov.sectionPattern);
       const ranges = rangesFromSections(meta, secs);
@@ -276,7 +360,7 @@ function buildBook(cfgFile, cfg) {
   const resolved = new Map(); // key -> [{n, fromPos, toPos, whole}]
   const needsInline = new Set();
   for (const [key, list] of refsByKey) {
-    const blocks = loadBlocks(key);
+    const blocks = blocksOfKey(key);
     if (!blocks.length) { fail(tag + "：读不到 " + key + " 的分片内容"); continue; }
     const flat = buildFlat(blocks);
     const froms = list.map(({ n, ref }) => {
@@ -327,22 +411,26 @@ function buildBook(cfgFile, cfg) {
     }
   }
 
+  // 多 textId 版本一律物化：前端只认单 textId 的 kind:text，跨文本的版本必须落成 inline 文件
+  for (const [key, v] of vByKey) if (v && v.kind === "texts") needsInline.add(key);
+
   // 物化需要字符级切分的版本
   const outBookDir = path.join(OUT, "compare", bookId);
   for (const key of needsInline) {
     const v = vByKey.get(key);
-    const blocks = loadBlocks(key);
+    const blocks = blocksOfKey(key);
     const flat = buildFlat(blocks);
     const outUnits = {};
     for (const r of resolved.get(key) || []) {
-      outUnits[String(r.n)] = sliceBlocks(blocks, locate(flat, r.fromPos), locate(flat, r.toPos));
+      outUnits[String(r.n)] = normalizeForInline(sliceBlocks(blocks, locate(flat, r.fromPos), locate(flat, r.toPos)));
     }
     fs.mkdirSync(outBookDir, { recursive: true });
     const file = "compare/" + bookId + "/" + key + ".json";
     fs.writeFileSync(path.join(OUT, file), JSON.stringify({ key, units: outUnits }));
     v.kind = "inline";
     v.file = file;
-    v.textId = key;
+    // 多 textId 版本保留 textIds 供溯源；单 textId 版本照旧写 textId
+    if (!v.textIds) v.textId = key;
     delete v.blocks;
     for (const u of units) if (u.refs[key] !== undefined) u.refs[key] = String(u.n);
   }
@@ -367,7 +455,7 @@ function buildBook(cfgFile, cfg) {
     const data = readJSON(p);
     for (const [uk, blocks] of Object.entries(data.units || {})) {
       (blocks || []).forEach((b, i) => {
-        if (!b || (b.t !== "h" && b.t !== "p") || typeof b.x !== "string") {
+        if (!b || typeof b.t !== "string" || !b.t || typeof b.x !== "string") {
           fail(tag + "：inline " + v.key + " 单元 " + uk + " 第 " + (i + 1) + " 块结构无效");
         } else if (b.k && !BLOCK_KINDS.has(b.k)) {
           fail(tag + "：inline " + v.key + " 单元 " + uk + " 第 " + (i + 1) + " 块的 k=" + b.k + " 不在允许取值内");

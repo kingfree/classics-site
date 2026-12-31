@@ -601,6 +601,27 @@ async function main() {
     bk.langs.add(r.lang);
   }
 
+  // 跨书目共享文本（classics-texts/tools/shared-texts.json）：同一份文本挂到多个书目下
+  const sharedFile = path.join(srcRoot, "tools", "shared-texts.json");
+  if (isFile(sharedFile)) {
+    try {
+      const shared = JSON.parse(fs.readFileSync(sharedFile, "utf8"));
+      const textByRel = new Map(texts.map((t) => [t.path, t]));
+      for (const e of shared.entries || []) {
+        const kt = textByRel.get(e.keep);
+        if (!kt) { console.warn("shared-texts.json：keep 不在本次构建范围内：" + e.keep); continue; }
+        for (const bp of e.alsoIn || []) {
+          const bk = bookMap.get(bp);
+          if (!bk) { console.warn("shared-texts.json：alsoIn 书目不在本次构建范围内：" + bp); continue; }
+          if (bk.texts.includes(kt.id)) continue;
+          bk.texts.push(kt.id);
+          bk.chars += kt.chars;
+          bk.langs.add(kt.lang);
+        }
+      }
+    } catch (err) { console.warn("读取 shared-texts.json 失败:", err.message); }
+  }
+
   const books = [...bookMap.values()].map((b) => ({
     id: b.id,
     stream: b.stream,

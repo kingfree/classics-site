@@ -52,7 +52,7 @@
 | 字段 | 含义 |
 |---|---|
 | `unitLabel` | 对读单元的量词：`章` / `篇` / `卷` / `段` / `节` / `品` |
-| `versions[].kind` | `text`＝正文在 `data/texts/<textId>/` 分片里；`inline`＝正文在 `data/compare/<bookId>/<key>.json` |
+| `versions[].kind` | `text`＝正文在 `data/texts/<textId>/` 分片里；`inline`＝正文在 `data/compare/<bookId>/<key>.json`；`texts`＝一个版本跨多个 textId（配置里写 `textIds`），构建时按顺序拼成一条块序列并**一律物化为 `inline`** |
 | `versions[].role` | `底本` / `对读` / `注疏` / `译文`；前端据此给默认左右栏 |
 | `units[].refs` | 每个版本在该单元的正文位置。`kind:text` 用 `[起始块, 结束块)`（左闭右开，块号从 0 起）；`kind:inline` 用该版本文件里的单元键（字符串）。**缺该单元就不写这个 key**，前端显示「缺此单元」 |
 | `units[].n` | 单元序号，从 1 起，前端用于目录与上下翻 |
@@ -100,6 +100,8 @@
 
 块结构与通用文本一致：`{ "t": "h", "lv": 1|2|3, "x": "标题" }` 或 `{ "t": "p", "x": "正文" }`。
 
+构建器物化 inline 时会先规范化：`h` 保留 `lv`；`hr` / `img` 无正文，丢弃；其余块型（`li` / `q` 等）一律降为 `p`；`k` 只保留上面六个取值。校验只要求 `t` 与 `x` 是非空字符串（手写的 inline 文件里出现 `li` / `q` 也能通过，前端同样按 `p` 渲染）。
+
 块可带**可选**的语义字段 `k`，前端据此区分经文与注疏，并支持「注疏开关」：
 
 | `k` | 含义 |
@@ -136,6 +138,28 @@
 - `title`：可选。产物与索引里显示的书名，缺省用目录里的书名。当对读范围与书名不一致时用它说清（例如书名写「今文29篇」而对读按通行五十八篇）。
 - `versions`：可选。不写时由文本目录自动补齐 `name/lang/edition/source/url/license/licenseClass`。
 
+### 一个版本跨多个 textId（`kind: "texts"`）
+
+同一译本分成多册入库时，用一个版本把它们串起来，避免下拉里出现「卷一／卷二／…」十几个并列版本：
+
+```json
+"versions": {
+  "lettres-persanes-fr": {
+    "kind": "texts",
+    "textIds": ["t4d854ecd39", "t89af031a98"],
+    "name": "孟德斯鸠：波斯人信札（法文原文，两册）",
+    "short": "法文原文",
+    "role": "底本",
+    "lang": "fr"
+  }
+}
+```
+
+- `textIds` 必须是**属于本书**的 textId，按册次顺序排列；`base` 也可以是 `texts` 版本。
+- 各 textId 的块按顺序首尾相接成一条**虚拟块序列**，单元 `refs` 的写法与 `kind:text` 完全相同（整块区间、字符区间、锚点），但块号与锚点位置都落在这条拼接后的序列上：第 2 册的块号 = 它的册内块号 + 第 1 册的总块数。
+- 因为前端只认单 textId 的 `kind:text`，`texts` 版本**一律物化**成 `data/compare/<bookId>/<key>.json`，产物里 `kind` 变成 `inline`、`refs` 变成单元号字符串，并保留 `textIds` 供溯源（不写 `textId`）。
+- `align: sections` / `order` 也支持 `texts`：各册的 `sections` 会按前序册的块数加上偏移后拼成虚拟 `meta`。
+
 ### 引用（`refs`）的写法
 
 `kind:text` 的版本，每个单元的引用有三种写法：
@@ -152,7 +176,7 @@
 
 **为什么用锚点**：CBETA 等来源是硬换行文本，单元边界常落在行中间。锚点定位精确到字符，且每条边界都是一句可人工复核的原文。
 
-**构建行为**：只要某个版本有一处引用不是整块区间，构建器就把该版本的各单元正文**切好写成 inline 文件**（`data/compare/<bookId>/<key>.json`），产物里该版本的 `kind` 变成 `inline`、`refs` 变成单元号字符串。全部是整块区间的版本保持 `kind:text`，不复制正文。
+**构建行为**：只要某个版本有一处引用不是整块区间，构建器就把该版本的各单元正文**切好写成 inline 文件**（`data/compare/<bookId>/<key>.json`），产物里该版本的 `kind` 变成 `inline`、`refs` 变成单元号字符串。全部是整块区间的版本保持 `kind:text`，不复制正文。`kind:texts` 的版本无论引用形态如何都物化。
 - `align`：
   - `manual`（默认）：单元与块区间全部手写。
   - `sections`：以 `base` 的 `meta.json` 里 `sections`（按 `sectionLevel` 过滤）切单元；其余版本用 `versions.<key>.sectionPattern`（正则，匹配该版本 section 标题）逐条对应，对不上的单元该版本缺。
@@ -160,8 +184,8 @@
 
 ## 三、构建校验（任何一条不满足即中止）
 
-1. `book` 在目录中存在；`base` 与 `versions` 里的 `textId` 都属于该书。
-2. `kind:text` 的块区间是整数、`0 ≤ start < end ≤ meta.blocks`；字符级区间与锚点必须能解析，且各单元区间互不重叠。
+1. `book` 在目录中存在；`base` 与 `versions` 里的 `textId`（`kind:texts` 则看 `textIds` 里的每一个）都属于该书。
+2. `kind:text` / `kind:texts` 的块区间是整数、`0 ≤ start < end ≤ 总块数`（`texts` 按拼接后的序列计）；字符级区间与锚点必须能解析，且各单元区间互不重叠。
 3. 每个 `refs` 的 key 都在 `versions` 里；`units[].n` 连续从 1 起。
 4. `kind:inline` 的 `units` 键覆盖 `refs` 里引用到的全部单元键。
 5. `unitLabel` 非空；`role` 只能是上面四个取值之一。
