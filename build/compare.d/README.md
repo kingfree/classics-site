@@ -133,6 +133,7 @@
 ```
 
 - `book`：书目路径（`classics-texts/catalog/books.json` 的 `path`），构建时换算成 `bookId`。
+- `title`：可选。产物与索引里显示的书名，缺省用目录里的书名。当对读范围与书名不一致时用它说清（例如书名写「今文29篇」而对读按通行五十八篇）。
 - `versions`：可选。不写时由文本目录自动补齐 `name/lang/edition/source/url/license/licenseClass`。
 
 ### 引用（`refs`）的写法

@@ -379,7 +379,7 @@ function buildBook(cfgFile, cfg) {
   const out = {
     bookId,
     book: cfg.book,
-    title: book.title,
+    title: cfg.title || book.title,
     generated: new Date().toISOString().slice(0, 10),
     unitLabel: cfg.unitLabel,
     note: cfg.note || "",

@@ -1,0 +1,843 @@
+{
+  "book": "03_希腊罗马基督教/旧约",
+  "unitLabel": "卷",
+  "base": "t8d2764bf05",
+  "align": "manual",
+  "note": "按希伯来圣经/新教正典旧约 39 卷分 39 个单元，一卷一单元（诗篇不按卷一至卷五细分）。以和合本为底本，KJV、Douay-Rheims 为对读；三本全部纳入。底本取和合本的理由：本站为中文站，左栏宜为中文；三本中和合本只收旧约 39 卷，经文止于《玛拉基书》4:6，无新约、无次经，整卷边界最干净；且每卷以独立卷题块「聖經 (和合本)/卷名」起卷，卷题全局唯一，可直接逐字复核。\n\n边界写法：各本单元边界一律以该本自己的原文卷题块为准，单元＝从该卷卷题块起、到下一卷卷题块前一个字符止（末单元见其备注），恰为该卷全部内容，不串卷、不残留上一卷字句。和合本（底本）与 KJV 用字符级锚点（from＝该卷卷题原文，toBefore＝下一卷卷题原文）：和合本卷题在文件里全局唯一（occurrence 均为 1）；KJV 的卷题先在卷首旧约书名目录块（block 1）出现一次、正文卷题块再出现一次，故 occurrence 取 2，少数短卷名（Ezra、Joel、Amos、Obadiah、Jonah、Micah、Nahum、Habakkuk、Zephaniah、Haggai、Zechariah、Malachi、Hosea 等）在正文里另有提及，已逐卷按「卷题块所在的实际出现序号」设定 occurrence，并逐单元核对切片首尾。DRV 因源数据含 t=li 列表块（22 个，其中 block 3087 是利未记首章注文的续块，落在卷内），构建器 inline 物化只接受 h/p 块，故 DRV 用整块区间 [起,止)，端点恰为卷题块块首与下一卷卷题块块首，与字符级锚点等价（每个 DRV 单元的边界锚点原文与块号列在 DRV 版本 notes 里）。\n\n新约已排除：KJV 的旧约在《玛拉基书》4:6 结束，新约自卷首题行「The New Testament of the King James Bible」（block 18721）与《马太福音》「The Gospel According to Saint Matthew」（block 18722）起，全部不入单元，末单元终点锚点即为该新约题行；DRV 的旧约在《玛拉基书》4:6 结束，其后为次经《玛加伯上》《玛加伯下》，新约自「THE NEW TESTAMENT OF OUR LORD AND SAVIOUR JESUS CHRIST」（block 31650）与《玛太福音》「THE HOLY GOSPEL OF JESUS CHRIST ACCORDING TO SAINT MATTHEW」（block 31651）起，不入单元；和合本全本只有旧约 39 卷，文件末尾即《玛拉基书》4:6，无《马太福音》及新约各卷。\n\n未设单元的次经（仅 DRV 有，天主教正典）：《多俾亚传》《友弟德传》《智慧篇》《德训篇》《巴录书》《玛加伯上》《玛加伯下》，以及厄斯德拉三、四书与《玛拿西祷言》等附录；它们夹在 DRV 的 39 卷之间或之后，故 DRV 侧在「尼希米记→以斯帖记」「雅歌→以赛亚书」「耶利米哀歌→以西结书」「玛拉基书→（新约）」四处单元之间留有次经缺口，属正常，不是漏切。DRV 卷内的次经补篇（以斯帖记 11–16 章、但以理书 13–14 章）仍属该卷，随卷保留，见各卷备注。\n\n文本特性：KJV、DRV 正文含卷题/章题/摘要与注文（DRV 的注文如「A firmament.... By this name is here understood…」与经文同块并列，未拆经注，仅作对读）；和合本章题在源数据里退化为占位块「#」，每卷卷首另有章目块、「NOTOC」与跨语言链接块，均随该卷页面保留。",
+  "groups": [
+    "中文底本",
+    "英文对读"
+  ],
+  "versions": {
+    "t8d2764bf05": {
+      "short": "和合本",
+      "role": "底本",
+      "lang": "zh",
+      "group": "中文底本",
+      "canBase": true,
+      "year": 1919,
+      "dateText": "1919（和合本圣经，维基文库本）",
+      "desc": "官话和合译本（1919），旧约 39 卷，仅此一版，无新约。每卷以「聖經 (和合本)/卷名」卷题块起，正文为分节短段。",
+      "caveat": "维基文库转录本：章题在源数据里退化为占位块「#」（h lv1，约 900 余处），每卷卷首有章目块（「1 · 2 · 3 …」）、「NOTOC」与跨语言链接块，均随卷保留；一节偶被拆成数块（如创世记 1:20–23）。",
+      "align": "marker",
+      "notes": [
+        "底本：中文站默认左栏，且是三本中唯一只含旧约 39 卷、无新约无次经的本子。",
+        "39 卷各占一单元，卷题块全局唯一，from 取卷题全字，toBefore 取下卷卷题全字。",
+        "《诗篇》全卷一个单元，卷内「詩篇卷一」至「詩篇卷五」五处小标题不作边界。",
+        "末单元（玛拉基书）终点取全书末句「免得我來咒詛徧地。」。"
+      ]
+    },
+    "t29be2c4273": {
+      "short": "KJV",
+      "role": "对读",
+      "lang": "en",
+      "group": "英文对读",
+      "canBase": false,
+      "year": 1611,
+      "dateText": "1611（King James Version；Project Gutenberg #10 电子本）",
+      "desc": "英王钦定本（1611），Project Gutenberg #10 电子本，含旧约 39 卷＋新约 27 卷（本对读只取旧约 39 卷）。每卷以卷题块起（如 The First Book of Moses: Called Genesis、The Book of Joshua、Malachi）。",
+      "caveat": "文件含新约 27 卷，自「The New Testament of the King James Bible」/「The Gospel According to Saint Matthew」起均不入单元；卷首 block 1、block 2 为旧约/新约书名目录块，不入任何单元。",
+      "align": "marker",
+      "notes": [
+        "卷题先在卷首旧约书名目录块出现一次，正文卷题块再出现一次，故各卷 from / toOccurrence 多为第 2 次出现。",
+        "Ezra、Hosea、Joel、Amos、Obadiah、Jonah、Micah、Nahum、Habakkuk、Zephaniah、Haggai、Zechariah、Malachi 等短卷名在正文里另有人名提及，已按卷题块所处的实际出现序号设 occurrence / toOccurrence，逐卷核对。",
+        "《撒母耳记上/下》《列王纪上/下》卷题块作「The First Book of Samuel」＋「Otherwise Called:／The First Book of the Kings」一系双题，两行题头随本卷单元。",
+        "末单元（玛拉基书）止于新约题行「The New Testament of the King James Bible」（第 2 次出现）之前。"
+      ]
+    },
+    "tf43b98ce93": {
+      "short": "DRV",
+      "role": "对读",
+      "lang": "en",
+      "group": "英文对读",
+      "canBase": false,
+      "year": 1609,
+      "dateText": "1609/1610 杜埃—兰斯译本；Challoner 1749—1752 修订（Project Gutenberg #1581 电子本）",
+      "desc": "杜埃—兰斯（Douay-Rheims）译本（旧约 1609/1610，Challoner 修订），据拉丁通行本译出，Project Gutenberg #1581 电子本；含旧约、次经、新约，本对读只取与希伯来圣经 39 卷对应的各卷。",
+      "caveat": "天主教正典：含《多俾亚传》《友弟德传》《智慧篇》《德训篇》《巴录书》《玛加伯上》《玛加伯下》等次经卷（不设单元），以及以斯帖记 11–16 章、但以理书 13–14 章两处卷内补篇（随卷保留）；经文间夹 Challoner 注文与每章摘要，未拆经注。",
+      "align": "marker",
+      "notes": [
+        "边界写法：整块区间 [起,止)（kind:text，直接读原文分片）——源数据有 22 个 t:\"li\" 列表块，其中 block 3087 是利未记首章注文的续块、落在卷内，构建器 inline 物化只接受 h/p 块，故本本保留整块区间；每个区间的起点＝该卷卷题块块首、终点＝下一卷卷题块块首，与卷题原文锚点等价。39 卷边界锚点原文与块号见下一条。",
+        "各卷边界（单元序号 卷名 [起块,止块) 起点原文）：1 创世记 [16,1733) 「THE BOOK OF GENESIS」；2 出埃及记 [1733,3079) 「THE BOOK OF EXODUS」；3 利未记 [3079,4022) 「THE BOOK OF LEVITICUS」；4 民数记 [4022,5428) 「THE BOOK OF NUMBERS」；5 申命记 [5428,6493) 「THE BOOK OF DEUTERONOMY」；6 约书亚记 [6493,7225) 「THE BOOK OF JOSUE」；7 士师记 [7225,7932) 「THE BOOK OF JUDGES」；8 路得记 [7932,8031) 「THE BOOK OF RUTH」；9 撒母耳记上 [8031,8954) 「THE FIRST BOOK OF SAMUEL, OTHERWISE CALLED THE FIRST BOOK OF KINGS」；10 撒母耳记下 [8954,9730) 「THE SECOND BOOK OF SAMUEL, OTHERWISE CALLED THE SECOND BOOK OF KINGS」；11 列王纪上 [9730,10634) 「THE THIRD BOOK OF KINGS」；12 列王纪下 [10634,11444) 「THE FOURTH BOOK OF KINGS」；13 历代志上 [11444,12468) 「THE FIRST BOOK OF PARALIPOMENON」；14 历代志下 [12468,13374) 「THE SECOND BOOK OF PARALIPOMENON」；15 以斯拉记 [13374,13682) 「THE FIRST BOOK OF ESDRAS」；16 尼希米记 [13682,14120) 「THE BOOK OF NEHEMIAS, WHICH IS CALLED THE SECOND OF ESDRAS」；17 以斯帖记 [14841,15155) 「THE BOOK OF ESTHER」；18 约伯记 [15155,16342) 「THE BOOK OF JOB」；19 诗篇 [16342,19519) 「THE BOOK OF PSALMS」；20 箴言 [19519,20492) 「THE BOOK OF PROVERBS」；21 传道书 [20492,20752) 「ECCLESIASTES」；22 雅歌 [20752,20908) 「SOLOMON’S CANTICLE OF CANTICLES」；23 以赛亚书 [23143,24640) 「THE PROPHECY OF ISAIAS」；24 耶利米书 [24640,26166) 「THE PROPHECY OF JEREMIAS」；25 耶利米哀歌 [26166,26333) 「THE LAMENTATIONS OF JEREMIAS」；26 以西结书 [26568,28021) 「THE PROPHECY OF EZECHIEL」；27 但以理书 [28021,28642) 「THE PROPHECY OF DANIEL」；28 何西阿书 [28642,28901) 「THE PROPHECY OF OSEE」；29 约珥书 [28901,28986) 「THE PROPHECY OF JOEL」；30 阿摩司书 [28986,29172) 「THE PROPHECY OF AMOS」；31 俄巴底亚书 [29172,29198) 「THE PROPHECY OF ABDIAS」；32 约拿书 [29198,29262) 「THE PROPHECY OF JONAS」；33 弥迦书 [29262,29412) 「THE PROPHECY OF MICHEAS」；34 那鸿书 [29412,29477) 「THE PROPHECY OF NAHUM」；35 哈巴谷书 [29477,29558) 「THE PROPHECY OF HABACUC」；36 西番雅书 [29558,29626) 「THE PROPHECY OF SOPHONIAS」；37 哈该书 [29626,29672) 「THE PROPHECY OF AGGEUS」；38 撒迦利亚书 [29672,29963) 「THE PROPHECY OF ZACHARIAS」；39 玛拉基书 [29963,30037) 「THE PROPHECY OF MALACHIAS」→止于次经卷题 [30037) 「THE FIRST BOOK OF MACHABEES」",
+        "卷名用拉丁通行本译名：Josue、1/2 Paralipomenon（历代志）、1 Esdras（以斯拉记）、Nehemias（尼希米记）、Canticle of Canticles（雅歌）、Isaias、Jeremias、Ezechiel、Osee、Abdias、Jonas、Micheas、Habacuc、Sophonias、Aggeus、Zacharias、Malachias。",
+        "《撒母耳记》在 DRV 作「THE FIRST/SECOND BOOK OF SAMUEL, OTHERWISE CALLED THE … BOOK OF KINGS」，《列王纪》作「THE THIRD/FOURTH BOOK OF KINGS」，卷次命名与和合本/KJV 不同而所指相同。",
+        "次经 7 卷不设单元；夹在 39 卷之间的次经造成四处单元间缺口（尼希米记→以斯帖记、雅歌→以赛亚书、耶利米哀歌→以西结书、玛拉基书→新约），属正常。",
+        "末单元（玛拉基书）止于次经《玛加伯上》卷题「THE FIRST BOOK OF MACHABEES」之前；新约自「THE NEW TESTAMENT OF OUR LORD AND SAVIOUR JESUS CHRIST」（block 31650）起，不入单元。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "创世记",
+      "note": "KJV 起点锚点「The First Book of Moses: Called Genesis」在文件里出现两次：第 1 次在卷首旧约书名目录块（block 1），第 2 次即《创世记》卷题块（block 4），故取 occurrence=2；以下 KJV 各卷卷题同此情形（目录块各出现一次，正文卷题块一次），均取 occurrence=2。和合本每卷卷题块后依次是章目块（「1 · 2 · 3 …」）、「NOTOC」、跨语言链接块，均属该卷维基页面自身成分，随本单元保留；和合本章题在源数据里退化为占位块「#」（h lv1）。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/創世記",
+          "toBefore": "聖經 (和合本)/出埃及記"
+        },
+        "t29be2c4273": {
+          "from": "The First Book of Moses: Called Genesis",
+          "occurrence": 2,
+          "toBefore": "The Second Book of Moses: Called Exodus",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          16,
+          1733
+        ]
+      }
+    },
+    {
+      "title": "出埃及记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/出埃及記",
+          "toBefore": "聖經 (和合本)/利未記"
+        },
+        "t29be2c4273": {
+          "from": "The Second Book of Moses: Called Exodus",
+          "occurrence": 2,
+          "toBefore": "The Third Book of Moses: Called Leviticus",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          1733,
+          3079
+        ]
+      }
+    },
+    {
+      "title": "利未记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/利未記",
+          "toBefore": "聖經 (和合本)/民數記"
+        },
+        "t29be2c4273": {
+          "from": "The Third Book of Moses: Called Leviticus",
+          "occurrence": 2,
+          "toBefore": "The Fourth Book of Moses: Called Numbers",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          3079,
+          4022
+        ]
+      }
+    },
+    {
+      "title": "民数记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/民數記",
+          "toBefore": "聖經 (和合本)/申命記"
+        },
+        "t29be2c4273": {
+          "from": "The Fourth Book of Moses: Called Numbers",
+          "occurrence": 2,
+          "toBefore": "The Fifth Book of Moses: Called Deuteronomy",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          4022,
+          5428
+        ]
+      }
+    },
+    {
+      "title": "申命记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/申命記",
+          "toBefore": "聖經 (和合本)/約書亞記"
+        },
+        "t29be2c4273": {
+          "from": "The Fifth Book of Moses: Called Deuteronomy",
+          "occurrence": 2,
+          "toBefore": "The Book of Joshua",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          5428,
+          6493
+        ]
+      }
+    },
+    {
+      "title": "约书亚记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/約書亞記",
+          "toBefore": "聖經 (和合本)/士師記"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Joshua",
+          "occurrence": 2,
+          "toBefore": "The Book of Judges",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          6493,
+          7225
+        ]
+      }
+    },
+    {
+      "title": "士师记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/士師記",
+          "toBefore": "聖經 (和合本)/路得記"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Judges",
+          "occurrence": 2,
+          "toBefore": "The Book of Ruth",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          7225,
+          7932
+        ]
+      }
+    },
+    {
+      "title": "路得记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/路得記",
+          "toBefore": "聖經 (和合本)/撒母耳記上"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Ruth",
+          "occurrence": 2,
+          "toBefore": "The First Book of Samuel",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          7932,
+          8031
+        ]
+      }
+    },
+    {
+      "title": "撒母耳记上",
+      "note": "三本卷名对照：和合本「撒母耳記上」＝KJV「The First Book of Samuel」（其后另有「Otherwise Called:／The First Book of the Kings」两行，属本卷题头，随本单元）＝DRV「THE FIRST BOOK OF SAMUEL, OTHERWISE CALLED THE FIRST BOOK OF KINGS」。KJV 的卷题词「The First Book of Samuel」只在卷首目录与本卷卷题各见一次；DRV 以「the Kings」命名这两卷，其后《列王纪上》在 DRV 作「THE THIRD BOOK OF KINGS」，卷次命名体系与和合本/KJV 不同，但所指为同一卷。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/撒母耳記上",
+          "toBefore": "聖經 (和合本)/撒母耳記下"
+        },
+        "t29be2c4273": {
+          "from": "The First Book of Samuel",
+          "occurrence": 2,
+          "toBefore": "The Second Book of Samuel",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          8031,
+          8954
+        ]
+      }
+    },
+    {
+      "title": "撒母耳记下",
+      "note": "KJV 卷题块为「The Second Book of Samuel」＋「Otherwise Called:／The Second Book of the Kings」；DRV 作「THE SECOND BOOK OF SAMUEL, OTHERWISE CALLED THE SECOND BOOK OF KINGS」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/撒母耳記下",
+          "toBefore": "聖經 (和合本)/列王紀上"
+        },
+        "t29be2c4273": {
+          "from": "The Second Book of Samuel",
+          "occurrence": 2,
+          "toBefore": "The First Book of the Kings",
+          "toOccurrence": 3
+        },
+        "tf43b98ce93": [
+          8954,
+          9730
+        ]
+      }
+    },
+    {
+      "title": "列王纪上",
+      "note": "KJV 卷题块为「The First Book of the Kings」＋「Commonly Called:／The Third Book of the Kings」（锚点「The First Book of the Kings」共 3 次：目录块、本卷卷题、KJV《撒母耳記上》题头里的「Otherwise Called」行，故取 occurrence=3）；DRV 作「THE THIRD BOOK OF KINGS」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/列王紀上",
+          "toBefore": "聖經 (和合本)/列王紀下"
+        },
+        "t29be2c4273": {
+          "from": "The First Book of the Kings",
+          "occurrence": 3,
+          "toBefore": "The Second Book of the Kings",
+          "toOccurrence": 3
+        },
+        "tf43b98ce93": [
+          9730,
+          10634
+        ]
+      }
+    },
+    {
+      "title": "列王纪下",
+      "note": "KJV 卷题块为「The Second Book of the Kings」＋「Commonly Called:／The Fourth Book of the Kings」（锚点共 3 次，原因同上，取 occurrence=3）；DRV 作「THE FOURTH BOOK OF KINGS」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/列王紀下",
+          "toBefore": "聖經 (和合本)/歷代志上"
+        },
+        "t29be2c4273": {
+          "from": "The Second Book of the Kings",
+          "occurrence": 3,
+          "toBefore": "The First Book of the Chronicles",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          10634,
+          11444
+        ]
+      }
+    },
+    {
+      "title": "历代志上",
+      "note": "DRV 作「THE FIRST BOOK OF PARALIPOMENON」（帕拉利波孟＝历代志，拉丁通行本卷名）。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/歷代志上",
+          "toBefore": "聖經 (和合本)/歷代志下"
+        },
+        "t29be2c4273": {
+          "from": "The First Book of the Chronicles",
+          "occurrence": 2,
+          "toBefore": "The Second Book of the Chronicles",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          11444,
+          12468
+        ]
+      }
+    },
+    {
+      "title": "历代志下",
+      "note": "DRV 作「THE SECOND BOOK OF PARALIPOMENON」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/歷代志下",
+          "toBefore": "聖經 (和合本)/以斯拉記"
+        },
+        "t29be2c4273": {
+          "from": "The Second Book of the Chronicles",
+          "occurrence": 2,
+          "toBefore": "Ezra",
+          "toOccurrence": 4
+        },
+        "tf43b98ce93": [
+          12468,
+          13374
+        ]
+      }
+    },
+    {
+      "title": "以斯拉记",
+      "note": "KJV 卷题块只作「Ezra」；该词在本文件出现 29 次（正文人名、以斯拉记内文等），卷题处是第 4 次出现，故取 occurrence=4。DRV 作「THE FIRST BOOK OF ESDRAS」（以斯拉记＝厄斯德拉上）；DRV 的「THE SECOND OF ESDRAS」即《尼希米记》，另立的《厄斯德拉三书》《厄斯德拉四书》属附录次经，不在本单元、也不设单元。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/以斯拉記",
+          "toBefore": "聖經 (和合本)/尼希米記"
+        },
+        "t29be2c4273": {
+          "from": "Ezra",
+          "occurrence": 4,
+          "toBefore": "The Book of Nehemiah",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          13374,
+          13682
+        ]
+      }
+    },
+    {
+      "title": "尼希米记",
+      "note": "DRV 作「THE BOOK OF NEHEMIAS, WHICH IS CALLED THE SECOND OF ESDRAS」；其后续的《多俾亚传》（THE BOOK OF TOBIAS）、《友弟德传》（THE BOOK OF JUDITH）为天主教次经，不设单元，本单元终点即止于《多俾亚传》卷题之前。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/尼希米記",
+          "toBefore": "聖經 (和合本)/以斯帖記"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Nehemiah",
+          "occurrence": 2,
+          "toBefore": "The Book of Esther",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          13682,
+          14120
+        ]
+      }
+    },
+    {
+      "title": "以斯帖记",
+      "note": "DRV《以斯帖记》含第 11–16 章（希腊文补篇，天主教正典与拉丁通行本固有成分），随本卷单元保留；新教 39 卷本（和合本、KJV）以斯帖记止于第 10 章。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/以斯帖記",
+          "toBefore": "聖經 (和合本)/約伯記"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Esther",
+          "occurrence": 2,
+          "toBefore": "The Book of Job",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          14841,
+          15155
+        ]
+      }
+    },
+    {
+      "title": "约伯记",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/約伯記",
+          "toBefore": "聖經 (和合本)/詩篇"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Job",
+          "occurrence": 2,
+          "toBefore": "The Book of Psalms",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          15155,
+          16342
+        ]
+      }
+    },
+    {
+      "title": "诗篇",
+      "note": "诗篇全卷作一个单元，不按卷一至卷五细分。和合本在「詩篇卷一」至「詩篇卷五」五处另有 h lv2 小标题（block 14435/15091/15586/15961/16298），均在本单元内部，不作单元边界。KJV「The Book of Psalms」＝DRV「THE BOOK OF PSALMS」（150 篇，两本均为 150 篇）。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/詩篇",
+          "toBefore": "聖經 (和合本)/箴言"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Psalms",
+          "occurrence": 2,
+          "toBefore": "The Proverbs",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          16342,
+          19519
+        ]
+      }
+    },
+    {
+      "title": "箴言",
+      "note": "KJV 卷题作「The Proverbs」；DRV 作「THE BOOK OF PROVERBS」，其卷内另有「THE PARABLES OF SOLOMON」（block 19796，相当于箴言第 10 章起的小标题）随本单元。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/箴言",
+          "toBefore": "聖經 (和合本)/傳道書"
+        },
+        "t29be2c4273": {
+          "from": "The Proverbs",
+          "occurrence": 2,
+          "toBefore": "Ecclesiastes",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          19519,
+          20492
+        ]
+      }
+    },
+    {
+      "title": "传道书",
+      "note": "KJV 卷题作「Ecclesiastes」；DRV 作「ECCLESIASTES」。注意勿与次经《德训篇》的拉丁名 Ecclesiasticus 相混：DRV 的「ECCLESIASTICUS」（block 21410）是次经德训篇，不设单元。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/傳道書",
+          "toBefore": "聖經 (和合本)/雅歌"
+        },
+        "t29be2c4273": {
+          "from": "Ecclesiastes",
+          "occurrence": 2,
+          "toBefore": "The Song of Solomon",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          20492,
+          20752
+        ]
+      }
+    },
+    {
+      "title": "雅歌",
+      "note": "和合本「雅歌」＝KJV「The Song of Solomon」＝DRV「SOLOMON'S CANTICLE OF CANTICLES」。DRV 雅歌之后为次经《智慧篇》（THE BOOK OF WISDOM）、《德训篇》（ECCLESIASTICUS），均不设单元，本单元终点止于《智慧篇》卷题之前；下一单元（以赛亚书）起点为「THE PROPHECY OF ISAIAS」，故 DRV 侧本单元与下一单元之间留有一次经缺口，属正常。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/雅歌",
+          "toBefore": "聖經 (和合本)/以賽亞書"
+        },
+        "t29be2c4273": {
+          "from": "The Song of Solomon",
+          "occurrence": 2,
+          "toBefore": "The Book of the Prophet Isaiah",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          20752,
+          20908
+        ]
+      }
+    },
+    {
+      "title": "以赛亚书",
+      "note": "DRV 作「THE PROPHECY OF ISAIAS」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/以賽亞書",
+          "toBefore": "聖經 (和合本)/耶利米書"
+        },
+        "t29be2c4273": {
+          "from": "The Book of the Prophet Isaiah",
+          "occurrence": 2,
+          "toBefore": "The Book of the Prophet Jeremiah",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          23143,
+          24640
+        ]
+      }
+    },
+    {
+      "title": "耶利米书",
+      "note": "DRV 作「THE PROPHECY OF JEREMIAS」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/耶利米書",
+          "toBefore": "聖經 (和合本)/耶利米哀歌"
+        },
+        "t29be2c4273": {
+          "from": "The Book of the Prophet Jeremiah",
+          "occurrence": 2,
+          "toBefore": "The Lamentations of Jeremiah",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          24640,
+          26166
+        ]
+      }
+    },
+    {
+      "title": "耶利米哀歌",
+      "note": "DRV 作「THE LAMENTATIONS OF JEREMIAS」，其卷内第 5 章题头作「THE PRAYER OF JEREMIAS THE PROPHET」（block 26309，下接「Lamentations Chapter 5」），仍是耶利米哀歌第 5 章，随本单元；其后的《巴录书》（THE PROPHECY OF BARUCH）为次经，不设单元，本单元终点即止于巴录书卷题之前。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/耶利米哀歌",
+          "toBefore": "聖經 (和合本)/以西結書"
+        },
+        "t29be2c4273": {
+          "from": "The Lamentations of Jeremiah",
+          "occurrence": 2,
+          "toBefore": "The Book of the Prophet Ezekiel",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          26166,
+          26333
+        ]
+      }
+    },
+    {
+      "title": "以西结书",
+      "note": "DRV 作「THE PROPHECY OF EZECHIEL」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/以西結書",
+          "toBefore": "聖經 (和合本)/但以理書"
+        },
+        "t29be2c4273": {
+          "from": "The Book of the Prophet Ezekiel",
+          "occurrence": 2,
+          "toBefore": "The Book of Daniel",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          26568,
+          28021
+        ]
+      }
+    },
+    {
+      "title": "但以理书",
+      "note": "DRV 作「THE PROPHECY OF DANIEL」，含第 13 章（苏撒拿传）、第 14 章（贝尔与龙），属天主教正典与拉丁通行本固有成分，随本卷单元保留；和合本、KJV 但以理书止于第 12 章。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/但以理書",
+          "toBefore": "聖經 (和合本)/何西阿書"
+        },
+        "t29be2c4273": {
+          "from": "The Book of Daniel",
+          "occurrence": 2,
+          "toBefore": "Hosea",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          28021,
+          28642
+        ]
+      }
+    },
+    {
+      "title": "何西阿书",
+      "note": "DRV 作「THE PROPHECY OF OSEE」。KJV 卷题「Hosea」在本文件出现 5 次（正文提及），卷题处为第 2 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/何西阿書",
+          "toBefore": "聖經 (和合本)/約珥書"
+        },
+        "t29be2c4273": {
+          "from": "Hosea",
+          "occurrence": 2,
+          "toBefore": "Joel",
+          "toOccurrence": 21
+        },
+        "tf43b98ce93": [
+          28642,
+          28901
+        ]
+      }
+    },
+    {
+      "title": "约珥书",
+      "note": "DRV 作「THE PROPHECY OF JOEL」。KJV 卷题「Joel」在本文件出现 23 次（正文人名提及，集中于历代志、以斯拉记等），卷题处为第 21 次，故取 occurrence=21。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/約珥書",
+          "toBefore": "聖經 (和合本)/阿摩司書"
+        },
+        "t29be2c4273": {
+          "from": "Joel",
+          "occurrence": 21,
+          "toBefore": "Amos",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          28901,
+          28986
+        ]
+      }
+    },
+    {
+      "title": "阿摩司书",
+      "note": "DRV 作「THE PROPHECY OF AMOS」。KJV 卷题「Amos」出现 10 次，卷题处为第 2 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/阿摩司書",
+          "toBefore": "聖經 (和合本)/俄巴底亞書"
+        },
+        "t29be2c4273": {
+          "from": "Amos",
+          "occurrence": 2,
+          "toBefore": "Obadiah",
+          "toOccurrence": 21
+        },
+        "tf43b98ce93": [
+          28986,
+          29172
+        ]
+      }
+    },
+    {
+      "title": "俄巴底亚书",
+      "note": "DRV 作「THE PROPHECY OF ABDIAS」（俄巴底亚）。KJV 卷题「Obadiah」出现 22 次（旧约人名，多见于历代志、尼希米记、耶利米书），卷题处为第 21 次，故取 occurrence=21。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/俄巴底亞書",
+          "toBefore": "聖經 (和合本)/約拿書"
+        },
+        "t29be2c4273": {
+          "from": "Obadiah",
+          "occurrence": 21,
+          "toBefore": "Jonah",
+          "toOccurrence": 3
+        },
+        "tf43b98ce93": [
+          29172,
+          29198
+        ]
+      }
+    },
+    {
+      "title": "约拿书",
+      "note": "DRV 作「THE PROPHECY OF JONAS」。KJV 卷题「Jonah」出现 21 次，卷题处为第 3 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/約拿書",
+          "toBefore": "聖經 (和合本)/彌迦書"
+        },
+        "t29be2c4273": {
+          "from": "Jonah",
+          "occurrence": 3,
+          "toBefore": "Micah",
+          "toOccurrence": 32
+        },
+        "tf43b98ce93": [
+          29198,
+          29262
+        ]
+      }
+    },
+    {
+      "title": "弥迦书",
+      "note": "DRV 作「THE PROPHECY OF MICHEAS」。KJV 卷题「Micah」出现 33 次，卷题处为第 32 次（紧邻其后的第 33 次是弥迦书 1:1 经文里的「Micah the Morasthite」）。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/彌迦書",
+          "toBefore": "聖經 (和合本)/那鴻書"
+        },
+        "t29be2c4273": {
+          "from": "Micah",
+          "occurrence": 32,
+          "toBefore": "Nahum",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          29262,
+          29412
+        ]
+      }
+    },
+    {
+      "title": "那鸿书",
+      "note": "DRV 作「THE PROPHECY OF NAHUM」。KJV 卷题「Nahum」出现 3 次，卷题处为第 2 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/那鴻書",
+          "toBefore": "聖經 (和合本)/哈巴谷書"
+        },
+        "t29be2c4273": {
+          "from": "Nahum",
+          "occurrence": 2,
+          "toBefore": "Habakkuk",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          29412,
+          29477
+        ]
+      }
+    },
+    {
+      "title": "哈巴谷书",
+      "note": "DRV 作「THE PROPHECY OF HABACUC」。KJV 卷题「Habakkuk」出现 4 次，卷题处为第 2 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/哈巴谷書",
+          "toBefore": "聖經 (和合本)/西番雅書"
+        },
+        "t29be2c4273": {
+          "from": "Habakkuk",
+          "occurrence": 2,
+          "toBefore": "Zephaniah",
+          "toOccurrence": 9
+        },
+        "tf43b98ce93": [
+          29477,
+          29558
+        ]
+      }
+    },
+    {
+      "title": "西番雅书",
+      "note": "DRV 作「THE PROPHECY OF SOPHONIAS」。KJV 卷题「Zephaniah」出现 12 次，卷题处为第 9 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/西番雅書",
+          "toBefore": "聖經 (和合本)/哈該書"
+        },
+        "t29be2c4273": {
+          "from": "Zephaniah",
+          "occurrence": 9,
+          "toBefore": "Haggai",
+          "toOccurrence": 4
+        },
+        "tf43b98ce93": [
+          29558,
+          29626
+        ]
+      }
+    },
+    {
+      "title": "哈该书",
+      "note": "DRV 作「THE PROPHECY OF AGGEUS」。KJV 卷题「Haggai」出现 13 次，卷题处为第 4 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/哈該書",
+          "toBefore": "聖經 (和合本)/撒迦利亞書"
+        },
+        "t29be2c4273": {
+          "from": "Haggai",
+          "occurrence": 4,
+          "toBefore": "Zechariah",
+          "toOccurrence": 37
+        },
+        "tf43b98ce93": [
+          29626,
+          29672
+        ]
+      }
+    },
+    {
+      "title": "撒迦利亚书",
+      "note": "DRV 作「THE PROPHECY OF ZACHARIAS」。KJV 卷题「Zechariah」出现 41 次（多为经文里的大祭司/先知撒迦利亚），卷题处为第 37 次。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/撒迦利亞書",
+          "toBefore": "聖經 (和合本)/瑪拉基書"
+        },
+        "t29be2c4273": {
+          "from": "Zechariah",
+          "occurrence": 37,
+          "toBefore": "Malachi",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          29672,
+          29963
+        ]
+      }
+    },
+    {
+      "title": "玛拉基书",
+      "note": "末单元（终点即旧约终点，新约/次经均止于其前）：KJV 终点锚点「The New Testament of the King James Bible」为该书名在文件里第 2 次出现（第 1 次在卷首新约书名目录块 block 2，第 2 次是 block 18721 的新约卷首题行），故取 toOccurrence=2；KJV 的《玛拉基书》止于 block 18719 的 4:5–6，其后 block 18720 为空块（t:hr，切块时自动略去）。DRV 终点为次经《玛加伯上》卷题（THE FIRST BOOK OF MACHABEES，block 30037）之前，其玛拉基书止于 4:6，其后为《玛加伯上》《玛加伯下》两次经卷，再后（block 31650）才是新约「THE NEW TESTAMENT OF OUR LORD AND SAVIOUR JESUS CHRIST」。和合本全本只收旧约 39 卷、无新约，终点取玛拉基书 4:6 末句「免得我來咒詛徧地。」。",
+      "refs": {
+        "t8d2764bf05": {
+          "from": "聖經 (和合本)/瑪拉基書",
+          "to": "他必使父親的心轉向兒女、兒女的心轉向父親、免得我來咒詛徧地。"
+        },
+        "t29be2c4273": {
+          "from": "Malachi",
+          "occurrence": 2,
+          "toBefore": "The New Testament of the King James Bible",
+          "toOccurrence": 2
+        },
+        "tf43b98ce93": [
+          29963,
+          30037
+        ]
+      }
+    }
+  ]
+}
