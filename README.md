@@ -17,11 +17,12 @@ PORT=9000 node serve.mjs  # 换端口
 | 路由 | 内容 |
 |---|---|
 | `#/` | 首页：大搜索框（`/` 聚焦、`Esc` 清空，输入即在目录里筛选书名/作者/版本/来源，回车跳全文检索）、脉络/语种/许可类别快捷筛选、全库统计、最近阅读 |
-| `#/catalog` | 目录：全库表格，4 维筛选 + 6 种排序 + 分页，状态写入 URL |
+| `#/catalog` | 目录：全库表格，4 维筛选 + 7 种排序 + 分页，状态写入 URL。**默认按经典年代升序**（原典成书年代，译本不改变位次；缺年代的排在末尾） |
 | `#/book/<bookId>` | 书目页：该书全部文本（版本、作者、来源、许可、字数） |
 | `#/read/<textId>[/<block>][?q=]` | 阅读器：分片懒加载、侧栏目录、字号/行距/繁简切换、文内检索、键盘翻块（`j` `k` `[` `]`）、阅读进度记忆 |
 | `#/search?q=` | 全文检索结果：命中片段高亮、总数与耗时，点击跳到阅读器对应块 |
-| `laozi.html` | 老子专题页：版本对读、繁简、词典、TTS（原 `index.html` 迁出，功能不变） |
+| `#/compare/<bookId>[/<unit>]` | 统一对读：两栏并排、版本切换、左右互换、异文高亮、注疏开关、单元目录、繁简/夜读/字号 |
+| `laozi.html` | 老子专题页（原有页面，功能不变；老子数据已同时迁入统一对读格式） |
 
 许可类别为 `restricted`（许可存疑或保留权利）的文本，阅读器顶部有醒目提示条。
 
@@ -31,11 +32,15 @@ PORT=9000 node serve.mjs  # 换端口
 site/
 ├─ index.html / laozi.html      首页与老子专题页
 ├─ serve.mjs                    本地静态服务 + /api/search（Node，无依赖）
-├─ assets/                      classics.js / classics-data.js / classics.css，及老子页既有资源
-├─ build/                       classics-build.mjs（数据构建）与 classics-lib/*（解析、语种、许可）
+├─ assets/                      classics.js / classics-data.js / classics-compare.js / classics.css，及老子页既有资源
+├─ build/                       classics-build.mjs（数据构建）、compare-build.mjs（对读构建）、
+│                               laozi-to-compare.mjs（老子数据迁移）、compare.d/（逐书对读配置）
 ├─ data/
-│   ├─ classics-catalog.json|js 目录（streams / books / texts / stats）
+│   ├─ classics-catalog.json|js 目录（streams / books / texts / stats；books 含 year/yearText/yearNote）
 │   ├─ texts/<textId>/           meta.json + pNNN.json.gz（分片正文）
+│   ├─ compare/<bookId>.json     对读书目的单元与版本表（契约见 build/compare.d/README.md）
+│   ├─ compare/<bookId>/<key>.json  需要字符级切分的版本的单元正文
+│   ├─ compare/index.json        已生成对读数据的书目索引
 │   ├─ laozi/ index.js dict*.js tts-readings.js   老子专题数据、词典、朗读映射
 │   └─ fixture/                  开发用最小示例数据（?data=fixture）
 └─ vendor/                      Vue 3 全局构建、OpenCC、TTS 引擎
@@ -46,7 +51,15 @@ site/
 ```bash
 node build/classics-build.mjs --src ../classics-texts   # 从文本库重建全部数据
 node build/classics-build.mjs --only 01_华夏/论语       # 只重建一部分
+
+node build/laozi-to-compare.mjs                          # 老子数据迁入统一对读格式
+node build/compare-build.mjs                             # 由 build/compare.d/*.json 生成对读数据
+node build/compare-build.mjs --only 心经                 # 只重建一本
 ```
+
+对读配置逐本推进：没有配置的书在书目页只列文本、不显示对读入口。配置与产物契约见
+[`build/compare.d/README.md`](build/compare.d/README.md)，其中单元边界用**原文锚点**定位
+（精确到字符），因为 CBETA 等来源是硬换行文本，边界常落在行中间。
 
 - 文本 ID = `t` + sha1(相对路径) 前 10 位；书 ID 同理。
 - 正文按块（标题/段落/引用/列表/预格式）解析，每片 ≤ 400 块且未压缩 ≤ 1.5 MB，gzip 后存 `pNNN.json.gz`。

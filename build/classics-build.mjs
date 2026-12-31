@@ -325,11 +325,15 @@ function loadBookMetaLookup(srcRoot) {
   const add = (dir, obj) => {
     if (!dir) return;
     const key = String(dir).replace(/\\/g, "/");
-    const cur = map.get(key) || { title: "", author: "", era: "" };
+    const cur = map.get(key) || {};
     map.set(key, {
       title: cur.title || obj.title || "",
       author: cur.author || obj.author || "",
       era: cur.era || obj.era || "",
+      year: cur.year != null ? cur.year : (obj.year != null ? obj.year : null),
+      yearText: cur.yearText || obj.yearText || "",
+      yearNote: cur.yearNote || obj.yearNote || "",
+      yearConfidence: cur.yearConfidence || obj.yearConfidence || "",
     });
   };
   // 兼容现有未清洗语料根下的 书单.json
@@ -350,7 +354,11 @@ function loadBookMetaLookup(srcRoot) {
     if (isFile(p)) {
       const j = JSON.parse(fs.readFileSync(p, "utf8"));
       const arr = Array.isArray(j) ? j : (j.books || []);
-      for (const x of arr) add(x.dir || x.path, { title: x.name || x.title || "", author: x.author || "", era: x.era || "" });
+      for (const x of arr) add(x.dir || x.path, {
+        title: x.name || x.title || "", author: x.author || "", era: x.era || "",
+        year: x.year != null ? x.year : null,
+        yearText: x.yearText || "", yearNote: x.yearNote || "", yearConfidence: x.yearConfidence || "",
+      });
     }
   } catch {}
   return map;
@@ -383,6 +391,10 @@ function buildBookInfo(booksFound, lookup) {
       title,
       author,
       era,
+      year: fb.year != null ? fb.year : null,
+      yearText: fb.yearText || "",
+      yearNote: fb.yearNote || "",
+      yearConfidence: fb.yearConfidence || "",
     });
   }
   return info;
@@ -574,6 +586,10 @@ async function main() {
         title: bookTitle,
         author: b ? b.author : "",
         era: b ? b.era : "",
+        year: b && b.year != null ? b.year : null,
+        yearText: b ? b.yearText || "" : "",
+        yearNote: b ? b.yearNote || "" : "",
+        yearConfidence: b ? b.yearConfidence || "" : "",
         texts: [],
         chars: 0,
         langs: new Set(),
@@ -591,6 +607,10 @@ async function main() {
     title: b.title,
     author: b.author,
     era: b.era,
+    year: b.year != null ? b.year : null,
+    yearText: b.yearText || b.era || "",
+    yearNote: b.yearNote || "",
+    yearConfidence: b.yearConfidence || "",
     texts: b.texts,
     chars: b.chars,
     langs: [...b.langs].sort(),

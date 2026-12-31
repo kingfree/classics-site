@@ -181,6 +181,7 @@
         </label>
         <label>排序
           <select :value="sort" @change="setFilter('sort', $event.target.value)">
+            <option value="era">年代</option>
             <option value="title">书名</option>
             <option value="stream">脉络</option>
             <option value="texts">文本数</option>
@@ -197,6 +198,7 @@
         <table class="ctable">
           <thead>
             <tr>
+              <th class="sortable" @click="setSort('era')">年代<span class="ar" v-if="sort === 'era'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
               <th class="sortable" @click="setSort('title')">书名<span class="ar" v-if="sort === 'title'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
               <th class="sortable" @click="setSort('stream')">脉络<span class="ar" v-if="sort === 'stream'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
               <th class="num sortable" @click="setSort('texts')">文本数<span class="ar" v-if="sort === 'texts'">{{ dir === 'asc' ? '▲' : '▼' }}</span></th>
@@ -207,14 +209,15 @@
           </thead>
           <tbody>
             <tr v-for="b in pageRows" :key="b.id">
-              <td class="c-title"><a :href="'#/book/' + b.id">{{ d(b.title) }}</a><span class="c-author" v-if="b.author">{{ d(b.author) }}</span></td>
+              <td class="c-era"><span class="era-t" :title="b.yearNote || ''">{{ b.yearText || '未详' }}</span><span v-if="b.yearConfidence === 'low'" class="era-c" title="年代为推测或不可考">存疑</span></td>
+              <td class="c-title"><a :href="'#/book/' + b.id">{{ d(b.title) }}</a><span v-if="compareIndex && compareIndex.books && compareIndex.books[b.id]" class="cmp-tag" title="本书有统一对读数据">对读</span><span class="c-author" v-if="b.author">{{ d(b.author) }}</span></td>
               <td>{{ streamLabel(b.stream) }}</td>
               <td class="num">{{ b._textCount }}</td>
               <td>{{ b._langs.map(langName).join(' / ') }}</td>
               <td class="num">{{ fmtNum(b._chars) }}</td>
               <td><span v-for="c in b._licenseClasses" :key="c" class="lc-badge" :class="'lc-' + c">{{ licenseLabel(c) }}</span></td>
             </tr>
-            <tr v-if="!pageRows.length"><td colspan="6" class="empty">没有符合筛选条件的书目。</td></tr>
+            <tr v-if="!pageRows.length"><td colspan="7" class="empty">没有符合筛选条件的书目。</td></tr>
           </tbody>
         </table>
       </div>
@@ -248,13 +251,19 @@
         <h1>{{ d(book.title) }}</h1>
         <div class="book-meta">
           <span v-if="book.author">{{ d(book.author) }}</span>
-          <span v-if="book.era">{{ d(book.era) }}</span>
+          <span v-if="book.yearText" class="c-era" :title="book.yearNote || ''">{{ d(book.yearText) }}<span v-if="book.yearConfidence === 'low'" class="era-c" title="年代为推测或不可考">存疑</span></span>
+          <span v-else-if="book.era">{{ d(book.era) }}</span>
           <a :href="'#/catalog?stream=' + enc(book.stream)">{{ streamLabel(book.stream) }}</a>
           <span>{{ texts.length }} 种文本</span>
           <span>{{ fmtNum(book._chars) }} 字</span>
           <span>{{ book._langs.map(langName).join(' / ') }}</span>
         </div>
+        <div v-if="compareInfo" class="book-acts">
+          <a class="btn primary" :href="'#/compare/' + bookId">统一对读</a>
+          <span class="dim small">{{ compareInfo.units || '—' }} 个单元 · {{ compareInfo.versions || '—' }} 个版本 · 并排对照与异文高亮</span>
+        </div>
       </header>
+      <p v-if="book.yearNote" class="bk-era-note dim small">年代依据：{{ d(book.yearNote) }}<template v-if="book.yearConfidence">（置信度：{{ book.yearConfidence }}）</template></p>
       <p v-if="!texts.length" class="empty">目录数据中该书目没有文本记录。</p>
       <ol class="text-list">
         <li v-for="t in texts" :key="t.id" class="text-card" :class="{'is-restricted': t.licenseClass === 'restricted'}">
@@ -460,9 +469,156 @@
   </div>
 </script>
 
+<!-- 统一对读 -->
+<script type="text/x-template" id="tpl-compare">
+  <div class="cmp-view" :class="{'toc-off': !prefs.tocOpen, 'toc-drawer': tocDrawer}" :style="{'--fs': prefs.fs + 'px', '--lh': prefs.lh}">
+    <div v-if="tocDrawer" class="scrim" @click="tocDrawer = false"></div>
+    <aside class="toc cmp-toc" aria-label="对读单元目录">
+      <div class="toc-h">
+        <span class="toc-t">单元目录</span>
+        <button class="rb" type="button" :title="prefs.tocOpen ? '收起目录' : '展开目录'" @click="prefs.tocOpen = !prefs.tocOpen">{{ prefs.tocOpen ? '收起' : '展开' }}</button>
+        <button class="rb toc-close" type="button" @click="tocDrawer = false">关闭</button>
+      </div>
+      <nav class="toc-list cmp-toc-list" v-if="cmpBook && unitGroups.length">
+        <div v-for="(pg, gi) in unitGroups" :key="gi" class="cmp-toc-grp">
+          <div v-if="pg.part" class="cmp-toc-part">{{ d(pg.part) }}</div>
+          <button v-for="u in pg.units" :key="u.n" class="toc-item cmp-toc-item" type="button"
+            :class="{on: u.n === unitN, miss: unitMissing(u)}"
+            :title="unitMissing(u) ? '当前所选版本中至少一侧缺此单元（仍可点击）' : ''"
+            @click="goUnit(u.n)">
+            <span class="cmp-toc-n">{{ u.n }}</span>
+            <span class="cmp-toc-t">{{ d(u.title) || ('第 ' + u.n + ' ' + unitLabel) }}</span>
+            <span v-if="unitMissing(u)" class="cmp-toc-miss">缺</span>
+          </button>
+        </div>
+      </nav>
+      <p v-else-if="bookState === 'ok'" class="toc-empty dim">本书对读数据没有单元。</p>
+    </aside>
+
+    <section class="cmp-main">
+      <div class="cmp-head">
+        <nav class="crumb">
+          <a href="#/">首页</a> › <a href="#/catalog">目录</a>
+          <template v-if="bookId"> › <a :href="'#/book/' + bookId">{{ d(bookTitle) }}</a></template>
+          <template v-if="curUnit"> › <span>对读 · 第 {{ curUnit.n }} {{ unitLabel }}</span></template>
+        </nav>
+        <div class="cmp-title-row">
+          <h1 class="cmp-title">{{ d(bookTitle) }}<span class="cmp-title-sub">统一对读</span></h1>
+          <div class="cmp-tools">
+            <button v-if="!prefs.tocOpen" class="btn toc-open-btn" type="button" @click="prefs.tocOpen = true">目录</button>
+            <button class="btn only-narrow" type="button" @click="tocDrawer = true">目录</button>
+            <span class="r-tool-group" title="字号">
+              <button class="btn ico" type="button" aria-label="缩小字号" @click="bumpFs(-1)">A−</button>
+              <button class="btn ico" type="button" aria-label="放大字号" @click="bumpFs(1)">A+</button>
+            </span>
+            <button class="btn seg" type="button" :disabled="!hasSimp" title="繁体原文 / 简体显示（OpenCC）" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
+            <button class="btn" type="button" :class="{on: prefs.zhu}" title="显示或隐藏注疏（注 / 疏 / 义 / 相关引述）" @click="prefs.zhu = !prefs.zhu">注疏{{ prefs.zhu ? '开' : '关' }}</button>
+            <button v-if="hasAncient" class="btn seg" type="button" title="出土文献：释文原字 / 通行字" @click="tx = !tx"><span :class="{on: !tx}">释文</span><span :class="{on: tx}">通行字</span></button>
+            <button class="btn" type="button" :class="{on: prefs.dark}" :aria-pressed="prefs.dark" @click="prefs.dark = !prefs.dark">夜读</button>
+            <button class="btn" type="button" :disabled="!canSwap" :title="swapTitle" @click="swapSides">⇄ 左右互换</button>
+            <a class="btn ghost" :href="'#/book/' + bookId">返回书目</a>
+          </div>
+        </div>
+        <div class="cmp-unit-head" v-if="curUnit">
+          <div class="cmp-unit-nav">
+            <button class="btn" type="button" :disabled="!hasPrev" @click="stepUnit(-1)">‹ 上一{{ unitLabel }}</button>
+            <h2 class="cmp-unit-title"><template v-if="curUnit.part">〔{{ d(curUnit.part) }}〕</template>第 {{ curUnit.n }} {{ unitLabel }}<template v-if="curUnit.title"> · {{ d(curUnit.title) }}</template></h2>
+            <button class="btn" type="button" :disabled="!hasNext" @click="stepUnit(1)">下一{{ unitLabel }} ›</button>
+          </div>
+          <p v-if="curUnit.note" class="cmp-unit-note">对齐说明：{{ d(curUnit.note) }}</p>
+          <p v-if="cmpBook && cmpBook.note" class="cmp-book-note dim small">{{ d(cmpBook.note) }}</p>
+        </div>
+      </div>
+
+      <div v-if="bookState === 'loading'" class="loading">对读数据载入中…</div>
+      <div v-else-if="bookState === 'error'" class="notice err">
+        <b>对读数据载入失败</b>：{{ bookErr }}
+        <p class="dim small">本书可能尚未配置对读数据。可返回 <a :href="'#/book/' + bookId">书目页</a> 或 <a href="#/catalog">目录</a>。</p>
+        <button class="btn" type="button" @click="loadBookData">重试</button>
+      </div>
+      <template v-else-if="cmpBook">
+        <div v-if="cmpBook.intro" class="cmp-intro"><p>{{ d(cmpBook.intro) }}</p></div>
+        <div v-if="!units.length" class="notice warn">本书对读数据没有任何单元。</div>
+        <div v-else-if="!curUnit" class="notice err">
+          未找到第 {{ unitN }} {{ unitLabel }}（共 {{ units.length }} 个单元）。
+          <a class="btn" :href="'#/compare/' + enc(bookId) + '/' + units[0].n">前往第 {{ units[0].n }} {{ unitLabel }}</a>
+        </div>
+        <template v-else>
+          <p v-if="diffStat" class="cmp-stat dim small">{{ diffStat }}</p>
+          <p v-else-if="diffNote" class="cmp-stat dim small">{{ diffNote }}</p>
+          <div class="cmp-cols">
+            <section v-for="c in cols" :key="c.side" class="cmp-col" :class="'cmp-col-' + c.side">
+              <header class="cmp-col-h">
+                <div class="cmp-col-sel">
+                  <span class="cmp-side-tag">{{ c.label }}</span>
+                  <select :value="c.key" :aria-label="c.label + '版本'" @change="setSide(c.side, $event.target.value)">
+                    <option v-if="!c.key" value="">（未选择）</option>
+                    <optgroup v-for="(g, gi) in c.groups" :key="gi" :label="d(g.name)">
+                      <option v-for="v in g.list" :key="v.key" :value="v.key">{{ d(v.name || v.short || v.key) }}</option>
+                    </optgroup>
+                  </select>
+                </div>
+                <template v-if="c.ver">
+                  <h2 class="cmp-ver-name">{{ d(c.ver.name) || c.ver.key }}</h2>
+                  <div class="cmp-ver-meta">
+                    <span class="cmp-role">{{ d(c.ver.role) || '未记' }}</span>
+                    <span v-if="c.ver.group" class="cmp-gtag">{{ d(c.ver.group) }}</span>
+                    <span v-if="c.dateText">{{ d(c.dateText) }}</span>
+                    <span v-if="c.alignText" class="cmp-gtag" title="该版本的对齐方式">对齐：{{ d(c.alignText) }}</span>
+                    <span v-if="c.ver.edition">版本：{{ d(c.ver.edition) }}</span>
+                    <span v-if="c.ver.source">来源：{{ d(c.ver.source) }}</span>
+                    <span v-if="c.ver.licenseClass || c.ver.license" class="lc-badge" :class="'lc-' + (c.ver.licenseClass || 'pd')">{{ licenseLabel(c.ver.licenseClass) }}</span>
+                    <span v-if="c.ver.license">许可：{{ d(c.ver.license) }}</span>
+                    <a v-if="c.ver.url" :href="c.ver.url" target="_blank" rel="noopener">原始链接</a>
+                    <span v-if="c.sim != null" class="cmp-sim" :class="{low: c.simLow}" title="该单元与底本的重合度；低于 50% 可能异文多或自动对齐错位">重合度 {{ c.simPct }}%<template v-if="c.simLow"> · 可能错位</template></span>
+                  </div>
+                  <p v-if="c.ver.desc" class="cmp-desc dim small">{{ d(c.ver.desc) }}</p>
+                  <div v-if="c.ver.licenseClass === 'restricted'" class="cmp-alert restricted" role="alert">
+                    <b>许可存疑或保留权利，仅供研究参考</b>：引用、转载或再分发前请自行核实原文来源与适用许可。<span v-if="c.ver.license" class="dim">（{{ d(c.ver.license) }}）</span>
+                  </div>
+                  <div v-if="c.ver.caveat" class="cmp-alert caveat" role="alert"><b>注意</b>：{{ d(c.ver.caveat) }}</div>
+                </template>
+              </header>
+              <div class="cmp-col-body">
+                <div v-if="c.state.state === 'loading'" class="loading small">载入中…</div>
+                <div v-else-if="c.state.state === 'idle' || c.state.state === 'nounit'" class="cmp-msg dim">等待载入…</div>
+                <div v-else-if="c.state.state === 'missing'" class="cmp-msg cmp-missing"><b>缺此单元</b>：{{ d(c.ver && (c.ver.short || c.ver.name)) || '该版本' }} 未收此{{ unitLabel }}。</div>
+                <div v-else-if="c.state.state === 'noversion'" class="cmp-msg dim">未选择版本。</div>
+                <div v-else-if="c.state.state === 'error'" class="notice err small">
+                  <b>载入失败</b>：{{ c.state.err }}
+                  <button class="btn" type="button" @click="retrySide">重试</button>
+                </div>
+                <template v-else-if="c.state.state === 'ok'">
+                  <p v-if="!c.rawCount" class="cmp-msg dim">此单元内容为空。</p>
+                  <p v-else-if="!c.blocks.length" class="cmp-msg dim">此单元仅有注疏内容，已按「注疏」开关隐藏。</p>
+                  <div v-else class="cmp-body">
+                    <component v-for="(b, i) in c.blocks" :is="b.tag" :key="i" class="cmp-blk" :class="['cmp-' + b.t, b.t === 'h' ? 'lv-' + b.lv : '', b.k ? 'k-' + b.k : 'k-text']">
+                      <span v-if="b.kLabel" class="cmp-klabel">{{ b.kLabel }}</span><span class="cmp-bx" v-html="b.html"></span>
+                    </component>
+                  </div>
+                  <details v-if="c.ver && c.ver.notes && c.ver.notes.length" class="cmp-notes">
+                    <summary>校勘说明（{{ c.ver.notes.length }}）</summary>
+                    <ul><li v-for="(nt, i) in c.ver.notes" :key="i">{{ d(nt) }}</li></ul>
+                  </details>
+                </template>
+              </div>
+            </section>
+          </div>
+          <nav class="cmp-foot dim">
+            <button class="btn" type="button" :disabled="!hasPrev" @click="stepUnit(-1)">‹ 上一{{ unitLabel }}</button>
+            <span class="keys"><span class="kbd">←</span> / <span class="kbd">→</span> 切换{{ unitLabel }} · 异文高亮仅比较中文正文</span>
+            <button class="btn" type="button" :disabled="!hasNext" @click="stepUnit(1)">下一{{ unitLabel }} ›</button>
+          </nav>
+        </template>
+      </template>
+    </section>
+  </div>
+</script>
+
 <script src="vendor/vue.global.prod.js"></script>
 <script src="vendor/opencc/t2cn.js"></script>
 <script src="assets/classics-data.js"></script>
+<script src="assets/classics-compare.js"></script>
 <script src="assets/classics.js"></script>
 </body>
 </html>

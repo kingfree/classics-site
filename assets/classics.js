@@ -7,6 +7,7 @@
 
   var Vue = window.Vue;
   var Data = window.ClassicsData;
+  var Cmp = window.ClassicsCompare || null;
   if (!Vue || !Data) {
     document.body.innerHTML = '<p style="padding:24px;font-family:serif">载入失败：缺少 Vue 或数据脚本。</p>';
     return;
@@ -122,6 +123,11 @@
       return { name: "read", params: { textId: seg[1] || "", block: isFinite(b) && b != null ? b : null }, query: query };
     }
     if (head === "search") return { name: "search", params: {}, query: query };
+    if (head === "compare") {
+      var cu = seg.length > 2 ? parseInt(seg[2], 10) : 1;
+      if (!isFinite(cu) || cu < 1) cu = 1;
+      return { name: "compare", params: { bookId: seg[1] || "", unit: cu }, query: query };
+    }
     return { name: "notfound", params: {}, query: query, path: path };
   }
   function buildHash(path, query) {
@@ -189,6 +195,8 @@
     fs: clampN(Number(savedPrefs.fs) || 18, 13, 30),
     lh: clampN(Number(savedPrefs.lh) || 1.9, 1.3, 2.8),
     tocOpen: savedPrefs.tocOpen !== false,
+    zhu: savedPrefs.zhu !== false,
+    dark: !!savedPrefs.dark,
   });
   var OPENCC = window.OpenCC, toSimp = null;
   if (OPENCC && OPENCC.Converter) {
@@ -197,9 +205,12 @@
   if (prefs.simp && !toSimp) prefs.simp = false;
   var simpOn = computed(function () { return !!(toSimp && prefs.simp); });
   watch(prefs, function () {
-    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen });
+    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark });
   }, { deep: true });
   watch(function () { return prefs.simp; }, function (v) { if (v && !toSimp) prefs.simp = false; });
+  watch(function () { return prefs.dark; }, function (v) {
+    try { document.documentElement.classList.toggle("dark", !!v); } catch (e) {}
+  }, { immediate: true });
 
   function d(s) {
     if (s == null) return "";
@@ -224,6 +235,11 @@
     var m = {};
     (catalog.texts || []).forEach(function (t) { var k = t.licenseClass || "pd"; m[k] = (m[k] || 0) + 1; });
     return Data.LIC_ORDER.filter(function (k) { return m[k]; }).map(function (k) { return { code: k, count: m[k] }; });
+  }
+  function loadCompareIndexInto(target) {
+    if (!Cmp || !Cmp.loadIndex) { target.value = { books: {} }; return; }
+    Cmp.loadIndex().then(function (idx) { target.value = idx || { books: {} }; })
+      .catch(function () { target.value = { books: {} }; });
   }
 
   // ============================================================
@@ -293,6 +309,7 @@
     setup: function (props) {
       var qin = ref(null);
       var PAGE_SIZE = 50;
+      var compareIndex = ref(null);
       var catalog = computed(function () { return store.catalog; });
       var catStatus = computed(function () { return store.catalogStatus; });
       var catError = computed(function () { return store.catalogError; });
@@ -302,8 +319,8 @@
       var lc = computed(function () { return props.route.query.lc || ""; });
       var src = computed(function () { return props.route.query.src || ""; });
       var sort = computed(function () {
-        var s = props.route.query.sort || "title";
-        return ["title", "stream", "texts", "chars", "langs", "lc"].indexOf(s) >= 0 ? s : "title";
+        var s = props.route.query.sort || "era";
+        return ["era", "title", "stream", "texts", "chars", "langs", "lc"].indexOf(s) >= 0 ? s : "era";
       });
       var dir = computed(function () { return props.route.query.dir === "desc" ? "desc" : "asc"; });
       var page = computed(function () { var p = parseInt(props.route.query.page, 10); return isFinite(p) && p > 0 ? p : 1; });
@@ -345,6 +362,15 @@
         var s = sort.value, mul = dir.value === "desc" ? -1 : 1;
         out.sort(function (a, b) {
           var r;
+          if (s === "era") {
+            // 缺年代的一律排在末尾，不随升降序翻转
+            var an = a.year == null, bn = b.year == null;
+            if (an !== bn) return an ? 1 : -1;
+            if (!an && a.year !== b.year) return (a.year - b.year) * mul;
+            r = coll(a.yearText || a.era || "", b.yearText || b.era || "");
+            if (r === 0) r = coll(a.title, b.title) || coll(a.id, b.id);
+            return r;
+          }
           if (s === "chars") r = (a._chars || 0) - (b._chars || 0);
           else if (s === "texts") r = (a._textCount || 0) - (b._textCount || 0);
           else if (s === "langs") r = (a._langs.length - b._langs.length) || coll(a._langs.join(","), b._langs.join(","));
@@ -381,7 +407,7 @@
         var qy = Object.assign({}, props.route.query);
         if (v === "" || v == null) delete qy[k]; else qy[k] = v;
         if (k !== "page") delete qy.page;
-        if (k === "sort" && qy.sort === "title") delete qy.sort;
+        if (k === "sort" && qy.sort === "era") delete qy.sort;
         if (k === "dir" && qy.dir === "asc") delete qy.dir;
         navigate(buildHash("/catalog", qy), true);
       }
@@ -407,13 +433,14 @@
       onMounted(function () {
         window.addEventListener("keydown", onKey);
         ensureCatalog().catch(function () {});
+        loadCompareIndexInto(compareIndex);
       });
       onBeforeUnmount(function () { window.removeEventListener("keydown", onKey); });
 
       return {
         qin: qin, catalog: catalog, catStatus: catStatus, catError: catError, fq: fq,
         stream: stream, lang: lang, lc: lc, src: src, sort: sort, dir: dir,
-        langs: langs, licenses: licenses, sourceList: sourceList,
+        langs: langs, licenses: licenses, sourceList: sourceList, compareIndex: compareIndex,
         rows: rows, pages: pages, curPage: curPage, pageRows: pageRows, pageNums: pageNums, hasFilter: hasFilter,
         setFilter: setFilter, setSort: setSort, toggleDir: toggleDir, goPage: goPage, resetAll: resetAll, reload: reload,
         d: d, fmtNum: fmtNum, enc: enc, langName: langName, licenseLabel: licenseLabel, streamLabel: streamLabel,
@@ -442,10 +469,19 @@
         if (!b) return [];
         return b._textObjs || [];
       });
+      var compareIndex = ref(null);
+      var compareInfo = computed(function () {
+        var idx = compareIndex.value;
+        return idx && idx.books && idx.books[bookId.value] ? idx.books[bookId.value] : null;
+      });
       function reload() { ensureCatalog(true).catch(function () {}); }
-      onMounted(function () { ensureCatalog().catch(function () {}); });
+      onMounted(function () {
+        ensureCatalog().catch(function () {});
+        loadCompareIndexInto(compareIndex);
+      });
       return {
         catalog: catalog, catStatus: catStatus, bookId: bookId, book: book, texts: texts,
+        compareInfo: compareInfo,
         reload: reload, d: d, fmtNum: fmtNum, enc: enc, langName: langName, licenseLabel: licenseLabel,
         streamLabel: streamLabel, LIC_NOTE: LIC_NOTE,
       };
@@ -942,9 +978,399 @@
   };
 
   // ============================================================
+  // 统一对读页（#/compare/<bookId>[/<unit>]）
+  // ============================================================
+  var CMP_KLABEL = { zhu: "注", shu: "疏", yi: "义", rel: "引" };
+  var CMP_ALIGN_LABEL = { marker: "标记对齐", auto: "自动对齐", none: "未对齐" };
+  function cmpIsMainK(k) { return !k || k === "jing" || k === "text"; }
+  // 出土文献 释文 → 通行字：X（Y）、X〈Y〉 显示为 Y
+  function tongxingText(s) {
+    return String(s == null ? "" : s)
+      .replace(/[^\s（）〔〕〈〉]（([^（）〈〉]{1,4})）/g, "$1")
+      .replace(/[^\s（）〔〕〈〉]〈([^〈〉（）]{1,4})〉/g, "$1");
+  }
+  function cmpCountMarks(entries) {
+    var n = 0;
+    (entries || []).forEach(function (e) {
+      var d = e && e.d;
+      if (!d) return;
+      for (var i = 0; i < d.length; i++) if (d[i] === 1) n++;
+    });
+    return n;
+  }
+  function cmpMarkHtml(x, d) {
+    x = x == null ? "" : String(x);
+    var n = x.length, out = "", i = 0;
+    while (i < n) {
+      var isD = i < d.length && d[i] === 1;
+      var j = i + 1;
+      while (j < n && ((j < d.length && d[j] === 1) === isD)) j++;
+      var seg = esc(x.slice(i, j));
+      out += isD ? '<mark class="cmp-diff">' + seg + '</mark>' : seg;
+      i = j;
+    }
+    return out;
+  }
+  function cmpGroupVersions(list, book) {
+    var order = book && Array.isArray(book.groups) && book.groups.length ? book.groups.slice() : ["底本", "对读", "注疏", "译文"];
+    var map = {}, names = [];
+    (list || []).forEach(function (v) {
+      if (!v || !v.key) return;
+      var g = v.group || v.role || "其他";
+      if (!map[g]) { map[g] = []; names.push(g); }
+      map[g].push(v);
+    });
+    var out = [];
+    order.forEach(function (g) { if (map[g]) { out.push({ name: g, list: map[g] }); delete map[g]; } });
+    names.forEach(function (g) { if (map[g]) { out.push({ name: g, list: map[g] }); delete map[g]; } });
+    return out;
+  }
+
+  var CompareView = {
+    name: "view-compare",
+    template: "#tpl-compare",
+    props: { route: Object },
+    setup: function (props) {
+      var tocDrawer = ref(false);
+      var tx = ref(false); // 出土文献：false 释文原字，true 通行字
+      var bookId = computed(function () { return props.route.params.bookId || ""; });
+      var unitN = computed(function () {
+        var n = parseInt(props.route.params.unit, 10);
+        return isFinite(n) && n > 0 ? n : 1;
+      });
+      var cmpBook = ref(null);
+      var bookState = ref("loading"); // loading | ok | error
+      var bookErr = ref("");
+      var leftKey = ref("");
+      var rightKey = ref("");
+      var sides = reactive({
+        a: { state: "idle", blocks: null, err: "" },
+        b: { state: "idle", blocks: null, err: "" },
+      });
+      var bookToken = 0, loadToken = 0;
+
+      var hasSimp = !!toSimp;
+      var bookMeta = computed(function () {
+        var c = store.catalog;
+        if (!c || !c.bookById) return null;
+        return c.bookById.get(bookId.value) || null;
+      });
+      var bookTitle = computed(function () {
+        var b = cmpBook.value;
+        if (b && (b.title || b.book)) return b.title || b.book;
+        var m = bookMeta.value;
+        return (m && m.title) || bookId.value;
+      });
+      var versions = computed(function () {
+        var b = cmpBook.value;
+        return b && Array.isArray(b.versions) ? b.versions : [];
+      });
+      var units = computed(function () {
+        var b = cmpBook.value;
+        return b && Array.isArray(b.units) ? b.units : [];
+      });
+      var unitLabel = computed(function () {
+        var b = cmpBook.value;
+        return (b && b.unitLabel) || "单元";
+      });
+      var curUnit = computed(function () {
+        var us = units.value, n = unitN.value;
+        for (var i = 0; i < us.length; i++) if (us[i].n === n) return us[i];
+        return null;
+      });
+      var curUnitIdx = computed(function () {
+        var us = units.value, n = unitN.value;
+        for (var i = 0; i < us.length; i++) if (us[i].n === n) return i;
+        return -1;
+      });
+      var hasPrev = computed(function () { return curUnitIdx.value > 0; });
+      var hasNext = computed(function () { return curUnitIdx.value >= 0 && curUnitIdx.value < units.value.length - 1; });
+      var unitGroups = computed(function () {
+        var us = units.value, out = [], map = {};
+        us.forEach(function (u) {
+          var p = u.part != null ? String(u.part) : "";
+          if (!map[p]) { map[p] = { part: p, units: [] }; out.push(map[p]); }
+          map[p].units.push(u);
+        });
+        return out;
+      });
+      function findVer(key) {
+        var vs = versions.value;
+        for (var i = 0; i < vs.length; i++) if (vs[i] && vs[i].key === key) return vs[i];
+        return null;
+      }
+      var leftVer = computed(function () { return findVer(leftKey.value); });
+      var rightVer = computed(function () { return findVer(rightKey.value); });
+      var leftGroups = computed(function () {
+        var b = cmpBook.value;
+        if (!b) return [];
+        var list = versions.value.filter(function (v) { return v && v.key && v.canBase !== false; });
+        return cmpGroupVersions(list, b);
+      });
+      var rightGroups = computed(function () {
+        return cmpGroupVersions(versions.value, cmpBook.value);
+      });
+      var canSwap = computed(function () {
+        if (!rightKey.value) return false;
+        var rv = rightVer.value;
+        return !!(rv && rv.canBase !== false);
+      });
+      var swapTitle = computed(function () {
+        if (!rightKey.value) return "右栏未选择版本，无法互换";
+        if (!canSwap.value) return "右栏版本不可作底本（canBase=false），不能换到左栏";
+        return "交换左右两栏版本";
+      });
+      var hasAncient = computed(function () {
+        return !!((leftVer.value && leftVer.value.ancient) || (rightVer.value && rightVer.value.ancient));
+      });
+
+      function unitHas(u, key) {
+        return !!(u && u.refs && key && Object.prototype.hasOwnProperty.call(u.refs, key));
+      }
+      function unitMissing(u) {
+        var lk = leftKey.value, rk = rightKey.value;
+        if (!lk && !rk) return false;
+        if (lk && !unitHas(u, lk)) return true;
+        if (rk && !unitHas(u, rk)) return true;
+        return false;
+      }
+
+      // ----- 载入 -----
+      function initVersions(b) {
+        var vs = (b && b.versions) || [];
+        var base = null, i;
+        for (i = 0; i < vs.length; i++) if (vs[i].role === "底本" && vs[i].canBase !== false) { base = vs[i]; break; }
+        if (!base) for (i = 0; i < vs.length; i++) if (vs[i].canBase !== false) { base = vs[i]; break; }
+        if (!base) base = vs[0] || null;
+        var lk = base ? base.key : "";
+        var rk = "";
+        var roles = ["对读", "译文"];
+        for (var r = 0; r < roles.length && !rk; r++) {
+          for (i = 0; i < vs.length; i++) {
+            if (vs[i].key !== lk && vs[i].role === roles[r]) { rk = vs[i].key; break; }
+          }
+        }
+        if (!rk) for (i = 0; i < vs.length; i++) if (vs[i].key !== lk) { rk = vs[i].key; break; }
+        leftKey.value = lk;
+        rightKey.value = rk;
+      }
+      function resetSides() {
+        sides.a = { state: "idle", blocks: null, err: "" };
+        sides.b = { state: "idle", blocks: null, err: "" };
+      }
+      function loadBookData() {
+        var id = bookId.value;
+        var my = ++bookToken;
+        loadToken++;
+        cmpBook.value = null;
+        bookState.value = "loading";
+        bookErr.value = "";
+        leftKey.value = "";
+        rightKey.value = "";
+        resetSides();
+        if (!Cmp) { bookState.value = "error"; bookErr.value = "对读数据脚本（classics-compare.js）未载入"; return; }
+        if (!id) { bookState.value = "error"; bookErr.value = "缺少书目编号"; return; }
+        Cmp.loadBook(id).then(function (b) {
+          if (my !== bookToken) return;
+          cmpBook.value = b;
+          initVersions(b);
+          bookState.value = "ok";
+        }).catch(function (e) {
+          if (my !== bookToken) return;
+          bookState.value = "error";
+          bookErr.value = e && e.message ? e.message : String(e);
+        });
+      }
+      function loadUnitsNow() {
+        var b = cmpBook.value;
+        if (!Cmp || !b || bookState.value !== "ok") return;
+        var n = unitN.value;
+        var unit = null, us = units.value;
+        for (var i = 0; i < us.length; i++) if (us[i].n === n) { unit = us[i]; break; }
+        var my = ++loadToken;
+        if (!unit) {
+          sides.a = { state: "nounit", blocks: null, err: "" };
+          sides.b = { state: "nounit", blocks: null, err: "" };
+          return;
+        }
+        [["a", leftKey.value], ["b", rightKey.value]].forEach(function (pair) {
+          var side = pair[0], key = pair[1];
+          if (!key) { sides[side] = { state: "noversion", blocks: null, err: "" }; return; }
+          sides[side] = { state: "loading", blocks: null, err: "" };
+          Cmp.loadUnit(b, key, n).then(function (blocks) {
+            if (my !== loadToken) return;
+            if (blocks == null) sides[side] = { state: "missing", blocks: null, err: "" };
+            else sides[side] = { state: "ok", blocks: blocks, err: "" };
+          }).catch(function (e) {
+            if (my !== loadToken) return;
+            var v = findVer(key);
+            var prefix = v ? (v.short || v.name || key) : key;
+            sides[side] = { state: "error", blocks: null, err: prefix + "：" + (e && e.message ? e.message : String(e)) };
+          });
+        });
+      }
+      function retrySide() { loadUnitsNow(); }
+
+      // ----- 显示文本（注疏开关 / 释文通行字 / 繁简） -----
+      function displayBlocks(st, ver) {
+        if (!st || st.state !== "ok" || !Array.isArray(st.blocks)) return [];
+        var useTx = !!(ver && ver.ancient && tx.value);
+        var simp = simpOn.value;
+        var out = [];
+        for (var i = 0; i < st.blocks.length; i++) {
+          var b = st.blocks[i];
+          if (!b) continue;
+          if (!prefs.zhu && !cmpIsMainK(b.k)) continue;
+          var x = b.x != null ? String(b.x) : "";
+          if (useTx) x = tongxingText(x);
+          if (simp) x = toSimp(x);
+          out.push({ t: b.t, lv: b.lv || 2, k: b.k || "", x: x });
+        }
+        return out;
+      }
+      var visA = computed(function () { return displayBlocks(sides.a, leftVer.value); });
+      var visB = computed(function () { return displayBlocks(sides.b, rightVer.value); });
+      var diffRes = computed(function () {
+        if (sides.a.state !== "ok" || sides.b.state !== "ok") return null;
+        if (!visA.value.length || !visB.value.length) return null;
+        if (!Cmp || !Cmp.diffBlocks) return null;
+        try { return Cmp.diffBlocks(visA.value, visB.value); } catch (e) { return null; }
+      });
+      function buildRender(blocks, entries) {
+        var out = [];
+        for (var i = 0; i < blocks.length; i++) {
+          var b = blocks[i];
+          var ent = entries && entries[i] ? entries[i] : null;
+          var x = b.x != null ? String(b.x) : "";
+          var html = ent && ent.d ? cmpMarkHtml(ent.x != null ? ent.x : x, ent.d) : esc(x);
+          var k = b.k || "";
+          out.push({
+            tag: b.t === "h" ? "h4" : "p",
+            t: b.t, lv: clampN(Number(b.lv) | 0, 1, 6),
+            k: k, kLabel: CMP_KLABEL[k] || "",
+            html: html,
+          });
+        }
+        return out;
+      }
+      var renderA = computed(function () { return buildRender(visA.value, diffRes.value ? diffRes.value.a : null); });
+      var renderB = computed(function () { return buildRender(visB.value, diffRes.value ? diffRes.value.b : null); });
+      var diffStat = computed(function () {
+        if (sides.a.state !== "ok" || sides.b.state !== "ok") return "";
+        var dr = diffRes.value;
+        if (!dr) return "";
+        var ca = cmpCountMarks(dr.a), cb = cmpCountMarks(dr.b);
+        if (!ca && !cb) return "两侧正文一致（仅比对经文 / 正文汉字）";
+        return "异文：左 " + ca + " 字、右 " + cb + " 字不同（仅比对经文 / 正文汉字，不计标点）";
+      });
+      var diffNote = computed(function () {
+        if (sides.a.state !== "ok" || sides.b.state !== "ok") return "";
+        if (!visA.value.length || !visB.value.length) return "";
+        if (diffRes.value) return "";
+        return "当前内容未做字级异文高亮（仅两侧均为中文且长度适中的正文启用）。";
+      });
+      function makeCol(side, label, key, ver, st, groups, rendered) {
+        var sim = null, simPct = 0, simLow = false;
+        if (ver && ver.sim && ver.sim[String(unitN.value)] != null) {
+          var s = Number(ver.sim[String(unitN.value)]);
+          if (isFinite(s)) { sim = s; simPct = Math.round(s * 100); simLow = s < 0.5; }
+        }
+        var dateText = "", alignText = "";
+        if (ver) {
+          if (ver.dateText) dateText = String(ver.dateText);
+          else if (ver.year != null && isFinite(Number(ver.year))) {
+            var yv = Number(ver.year);
+            dateText = yv < 0 ? "前" + (-yv) + "年" : yv + "年";
+          }
+          if (ver.align) alignText = CMP_ALIGN_LABEL[ver.align] || String(ver.align);
+        }
+        return {
+          side: side, label: label, key: key, ver: ver || null, state: st, groups: groups || [],
+          blocks: rendered || [], rawCount: st && st.blocks ? st.blocks.length : 0,
+          sim: sim, simPct: simPct, simLow: simLow, dateText: dateText, alignText: alignText,
+        };
+      }
+      var cols = computed(function () {
+        var sa = sides.a, sb = sides.b;
+        return [
+          makeCol("a", "左栏", leftKey.value, leftVer.value, sa, leftGroups.value, renderA.value),
+          makeCol("b", "右栏", rightKey.value, rightVer.value, sb, rightGroups.value, renderB.value),
+        ];
+      });
+
+      // ----- 交互 -----
+      function setSide(side, key) {
+        if (side === "a") leftKey.value = key;
+        else rightKey.value = key;
+      }
+      function swapSides() {
+        if (!canSwap.value) return;
+        var l = leftKey.value, r = rightKey.value;
+        leftKey.value = r;
+        rightKey.value = l;
+      }
+      function goUnit(n) {
+        if (!cmpBook.value) return;
+        tocDrawer.value = false;
+        var us = units.value, ok = false;
+        for (var i = 0; i < us.length; i++) if (us[i].n === n) { ok = true; break; }
+        if (!ok) return;
+        navigate("#/compare/" + enc(bookId.value) + "/" + n);
+      }
+      function stepUnit(delta) {
+        var us = units.value;
+        if (!us.length) return;
+        var idx = curUnitIdx.value;
+        if (idx < 0) idx = 0;
+        var t = idx + delta;
+        if (t < 0 || t >= us.length) return;
+        goUnit(us[t].n);
+      }
+      function bumpFs(delta) { prefs.fs = clampN(prefs.fs + delta, 13, 30); }
+      function onKey(e) {
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        var t = e.target, tag = t && t.tagName;
+        var editing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable);
+        if (editing) return;
+        if (e.key === "ArrowLeft") { e.preventDefault(); stepUnit(-1); }
+        else if (e.key === "ArrowRight") { e.preventDefault(); stepUnit(1); }
+      }
+
+      watch(bookId, function () { loadBookData(); });
+      watch([bookState, leftKey, rightKey, unitN], function () {
+        if (bookState.value === "ok") loadUnitsNow();
+      });
+      watch(unitN, function () { try { window.scrollTo(0, 0); } catch (e) {} });
+      onMounted(function () {
+        window.addEventListener("keydown", onKey);
+        ensureCatalog().catch(function () {});
+        loadBookData();
+      });
+      onBeforeUnmount(function () {
+        bookToken++;
+        loadToken++;
+        window.removeEventListener("keydown", onKey);
+      });
+
+      return {
+        prefs: prefs, tocDrawer: tocDrawer, tx: tx, bookId: bookId, unitN: unitN,
+        cmpBook: cmpBook, bookState: bookState, bookErr: bookErr, bookTitle: bookTitle,
+        unitLabel: unitLabel, units: units, unitGroups: unitGroups, curUnit: curUnit,
+        hasPrev: hasPrev, hasNext: hasNext, leftKey: leftKey, rightKey: rightKey,
+        leftVer: leftVer, rightVer: rightVer, leftGroups: leftGroups, rightGroups: rightGroups,
+        canSwap: canSwap, swapTitle: swapTitle, hasAncient: hasAncient, hasSimp: hasSimp,
+        cols: cols, diffStat: diffStat, diffNote: diffNote,
+        unitMissing: unitMissing, setSide: setSide, swapSides: swapSides, goUnit: goUnit,
+        stepUnit: stepUnit, bumpFs: bumpFs, retrySide: retrySide, loadBookData: loadBookData,
+        d: d, esc: esc, fmtNum: fmtNum, enc: enc, licenseLabel: licenseLabel,
+      };
+    },
+  };
+
+  // ============================================================
   // 根组件与挂载
   // ============================================================
-  var VIEWS = { home: "view-home", catalog: "view-catalog", book: "view-book", read: "view-read", search: "view-search" };
+  var VIEWS = { home: "view-home", catalog: "view-catalog", book: "view-book", read: "view-read", search: "view-search", compare: "view-compare" };
   var App = {
     template: "#tpl-app",
     setup: function () {
@@ -969,6 +1395,7 @@
   app.component("view-book", BookView);
   app.component("view-read", ReadView);
   app.component("view-search", SearchView);
+  app.component("view-compare", CompareView);
   app.component("view-notfound", {
     template:
       '<div class="page notfound"><h1>页面不存在</h1>' +

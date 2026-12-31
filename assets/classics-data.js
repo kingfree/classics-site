@@ -127,6 +127,11 @@
       b.title = b.title || "";
       b.author = b.author || "";
       b.era = b.era || "";
+      // 经典年代：year 为排序键（公元前年份为负数），缺年代时为 null
+      b.year = typeof b.year === "number" && isFinite(b.year) ? b.year : null;
+      b.yearText = b.yearText || b.era || "";
+      b.yearNote = b.yearNote || "";
+      b.yearConfidence = b.yearConfidence || "";
       b.textIds = Array.isArray(b.texts) ? b.texts.slice() : [];
       c.bookById.set(b.id, b);
     });
@@ -167,7 +172,7 @@
       b._licenseClasses = LIC_ORDER.filter(function (k) { return lcSet[k]; });
       Object.keys(lcSet).forEach(function (k) { if (LIC_ORDER.indexOf(k) < 0) b._licenseClasses.push(k); });
       b._sources = Object.keys(srcSet);
-      var hayParts = [b.title, b.author, b.era, b.stream, c.streamTitle[b.stream] || "", b.id];
+      var hayParts = [b.title, b.author, b.era, b.yearText, b.yearNote, b.stream, c.streamTitle[b.stream] || "", b.id];
       tlist.forEach(function (t) {
         hayParts.push(t.title, t.author, t.edition, t.source, t.file);
       });
