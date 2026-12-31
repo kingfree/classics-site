@@ -582,7 +582,7 @@
               <div class="cmp-col-body">
                 <div v-if="c.state.state === 'loading'" class="loading small">载入中…</div>
                 <div v-else-if="c.state.state === 'idle' || c.state.state === 'nounit'" class="cmp-msg dim">等待载入…</div>
-                <div v-else-if="c.state.state === 'missing'" class="cmp-msg cmp-missing"><b>缺此单元</b>：{{ d(c.ver && (c.ver.short || c.ver.name)) || '该版本' }} 未收此{{ unitLabel }}。</div>
+                <div v-else-if="c.state.state === 'missing'" class="cmp-msg cmp-missing"><b>缺此单元</b>：{{ d(c.ver && (c.ver.short || c.ver.name)) || '该版本' }} 未收此{{ unitLabel }}。<template v-if="altsFor(c.side).length"><p class="cmp-alt-tip">本{{ unitLabel }}可改用：</p><button v-for="v in altsFor(c.side)" :key="v.key" class="btn" type="button" @click="setSide(c.side, v.key)">{{ d(v.short || v.name) }}</button></template></div>
                 <div v-else-if="c.state.state === 'noversion'" class="cmp-msg dim">未选择版本。</div>
                 <div v-else-if="c.state.state === 'error'" class="notice err small">
                   <b>载入失败</b>：{{ c.state.err }}

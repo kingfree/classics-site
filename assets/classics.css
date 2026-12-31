@@ -477,6 +477,8 @@ mark { background: var(--mark); color: var(--mark-ink); padding: 0 0.08em; borde
 }
 .cmp-msg { padding: 16px 4px; color: var(--muted); font-family: var(--sans); font-size: 13.5px; line-height: 1.7; }
 .cmp-missing { color: #8a5a2a; background: var(--warn-bg); border: 1px dashed #d9a27a; border-radius: var(--radius); padding: 12px 14px; }
+.cmp-missing .cmp-alt-tip { margin: 8px 0 4px; }
+.cmp-missing .btn { margin: 0 6px 4px 0; }
 .cmp-notes { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 8px; font-family: var(--sans); font-size: 12.5px; color: var(--ink-2); }
 .cmp-notes summary { cursor: pointer; color: var(--muted); }
 .cmp-notes ul { margin: 6px 0 0; padding-left: 18px; line-height: 1.65; }

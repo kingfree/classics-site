@@ -1134,6 +1134,24 @@
         if (rk && !unitHas(u, rk)) return true;
         return false;
       }
+      // 某一侧缺此单元时，给出本单元有内容的其它版本，供一键切换
+      function altsFor(side) {
+        if (bookState.value !== "ok" || !cmpBook.value) return [];
+        var us = units.value, n = unitN.value, u = null, i;
+        for (i = 0; i < us.length; i++) if (us[i].n === n) { u = us[i]; break; }
+        if (!u) return [];
+        var cur = side === "a" ? leftKey.value : rightKey.value;
+        var other = side === "a" ? rightKey.value : leftKey.value;
+        var out = [];
+        for (i = 0; i < versions.value.length; i++) {
+          var v = versions.value[i];
+          if (!v || !v.key || v.key === cur || v.key === other) continue;
+          if (side === "a" && v.canBase === false) continue;
+          if (!unitHas(u, v.key)) continue;
+          out.push(v);
+        }
+        return out;
+      }
 
       // ----- 载入 -----
       function initVersions(b) {
@@ -1365,7 +1383,7 @@
         leftVer: leftVer, rightVer: rightVer, leftGroups: leftGroups, rightGroups: rightGroups,
         canSwap: canSwap, swapTitle: swapTitle, hasAncient: hasAncient, hasSimp: hasSimp,
         cols: cols, diffStat: diffStat, diffNote: diffNote,
-        unitMissing: unitMissing, setSide: setSide, swapSides: swapSides, goUnit: goUnit,
+        unitMissing: unitMissing, altsFor: altsFor, setSide: setSide, swapSides: swapSides, goUnit: goUnit,
         stepUnit: stepUnit, bumpFs: bumpFs, retrySide: retrySide, loadBookData: loadBookData,
         d: d, esc: esc, fmtNum: fmtNum, enc: enc, licenseLabel: licenseLabel,
       };
