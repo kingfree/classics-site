@@ -140,11 +140,17 @@ function resolveTo(tag, key, unitN, ref, flat, blocks) {
 /** 按 [from,to) 从块序列里切出块数组（保留 t/lv/k，丢掉空块）。 */
 function sliceBlocks(blocks, from, to) {
   const out = [];
+  const same = from[0] === to[0];
   for (let b = from[0]; b <= to[0] && b < blocks.length; b++) {
     const src = blocks[b];
     let x = src.x || "";
-    if (b === from[0]) x = x.slice(from[1]);
-    if (b === to[0]) x = x.slice(0, to[1]);
+    // 起点与终点落在同一块时，两个偏移都是块内绝对偏移，必须一次截取；
+    // 否则先把 from 截掉再按绝对 to 截，会多丢 from[1] 个字符。
+    if (same) x = x.slice(from[1], to[1]);
+    else {
+      if (b === from[0]) x = x.slice(from[1]);
+      if (b === to[0]) x = x.slice(0, to[1]);
+    }
     if (x === "") continue;
     const o = { t: src.t || "p", x };
     if (src.lv) o.lv = src.lv;

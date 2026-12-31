@@ -1,0 +1,1654 @@
+{
+  "book": "01_华夏/周易·经",
+  "unitLabel": "卦",
+  "base": "t5818bf7283",
+  "align": "manual",
+  "note": "以维基文库白文《周易（白文·六十四卦）》为底本，按六十四卦分单元（通行卦序：乾至未濟），底本每卦只取卦辞与六爻爻辞（乾坤另含用九、用六），不含《彖》《象》《文言》等十翼（十翼另属《周易·传》，不在本次对读范围）：单元自各卦「易經」段卦辞首字起（不取维基章节导航、卦象等模板块），止于该卦「*彖曰：」前（彖曰在底本共出现 64 次，按卦序取第 n 次）。三部注疏本（四庫注疏、阮元注疏、周易集解）中王弼、韓康伯注、孔穎達疏（及李鼎祚集解）与经文逐句交织，且王弼本系列的彖、象、小象排在卦辞之后、爻辞之间，经传注疏在注疏本中无法按「经」单切（切在彖前会连同爻辞一并丢掉），故注疏本每卦单元取该本整卦：自该本卦首（四庫、阮元本为卦象符号行，集解本为「(乾下乾上)。乾：…」式卦首段）起，至下一卦卦首之前（各卷末卦止于该卷卷末标记之前：四庫本止于「周易注疏卷N／周易注疏卷N考證」前，阮元本止于「周易兼義卷之N」前，集解本止于卷末导航「|previous=上一卷|next=下一卷」前；集解本卦末附于本卦之后的下一卦《序卦》条文与注（传文）止于「《序卦》曰：」前，阮元本卦间篇题「周易上經泰傳第二」等止于篇题前），单元内含该卦卦爻辞及其彖、象、文言与音义、注、疏（集解注）；系辞以下十翼、各卷卷首序、提要及卷末校勘记、考证均不入单元。注疏三本均标 role=注疏，按契约不参与底本字级异文比对。四庫本与阮元本同属王弼、韓康伯注·孔穎達疏《周易注疏》而版本不同（四庫全書本／十三經注疏阮元校刻本），正文高度重合，本配置两本并收以便跨版本对读，可各自切换。四庫本原数据以整卷为超大块，起点与终点锚点常落在同一块内；构建器的同块切片缺陷已修正（起止同块时两个偏移都按块内绝对偏移一次截取），故四庫本与其他版本一样按原文锚点由构建器切分。",
+  "versions": {
+    "t5818bf7283": {
+      "short": "白文",
+      "role": "底本",
+      "notes": [
+        "維基文庫校本《周易（白文·六十四卦）》。每卦只取「易經」一段（卦辞与六爻爻辞，乾坤含用九、用六），止于该卦「*彖曰：」之前；彖、象、文言不纳入。",
+        "单元自卦辞首字起（如「乾：元亨。利貞。」），不取该卦的章节导航、卦象等维基模板块；原文维基标记（*、**、*#）照原样保留。"
+      ]
+    },
+    "t365e57ab68": {
+      "name": "周易注疏（王弼、韓康伯注·孔穎達疏，四庫全書本）",
+      "short": "四庫注疏",
+      "role": "注疏",
+      "lang": "zh",
+      "caveat": "無標點、多異體字；原數據以整卷為超大塊，單元按原文錨點切分。",
+      "notes": [
+        "王弼、韓康伯注，孔穎達疏，四庫全書本。因經傳注疏在注疏本中逐句混排（彖、象排在卦辭之後、爻辭之前），每卦取整卦為單元：自卦象符號行（如「䷀〈乾下乾上〉」）起，至下一卦卦象符號行前，或該卷卷末「周易注疏卷N／周易注疏卷N考證」前止。",
+        "與阮元校刻本同書異本，文字高度重合，本配置兩本並收；不參與字級異文比對。"
+      ]
+    },
+    "t63144da527": {
+      "short": "阮元注疏",
+      "role": "注疏",
+      "notes": [
+        "王弼、韓康伯注，孔穎達疏，十三經注疏·阮元校刻本（附校勘記、音義，卷首序、卷末校勘記在單元之外）。每卦取整卦為單元：以各卦「䷀ 乾卦」式卦象卦名行為起點（此式在正文與校勘記各見一次，取正文第一次），止於下一卦卦首之前；各卷末卦（蒙、豫、離、益、歸妹、未濟）止於該卷卷末題「周易兼義卷之N」之前；泰、噬嗑、咸、夬、豐五卦後另見篇題「周易上經泰傳第二」等，止於篇題之前。",
+        "彖、象、小象排在卦辭之後、爻辭之間（王弼本排法），經傳注疏不可單切，故整卦保留。",
+        "與四庫全書本同書異本，本配置兩本並收；不參與字級異文比對。"
+      ]
+    },
+    "t6a2c41c934": {
+      "short": "集解",
+      "role": "注疏",
+      "notes": [
+        "李鼎祚《周易集解》。每卦取整卦為單元：以「(乾下乾上)。乾：…」式卦首段為起點，止於下一卦卦首段之前；各卷末卦止於該卷卷末導航「|previous=上一卷|next=下一卷」之前（卷一末卦乾止於「|next=下一卷」前）；其餘各卦止於本卦末所附下一卦《序卦》條文「《序卦》曰：」之前（序卦為傳文，不入單元）。",
+        "小過卦首「(艮上震上)」係原書刻誤（當作艮下震上）；照錄原文。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "乾",
+      "refs": {
+        "t5818bf7283": {
+          "from": "乾：元亨。利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 1
+        },
+        "t365e57ab68": {
+          "from": "䷀〈乾下乾上〉",
+          "toBefore": "周易注疏卷一\n周易注疏卷一考證"
+        },
+        "t63144da527": {
+          "from": "䷀ 乾卦",
+          "occurrence": 1,
+          "toBefore": "䷁ 坤卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下乾上)。乾：元、享、利、貞。案",
+          "toBefore": "|next=下一卷",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "坤",
+      "refs": {
+        "t5818bf7283": {
+          "from": "坤：元亨。利牝馬之貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 2
+        },
+        "t365e57ab68": {
+          "from": "䷁〈坤下坤上〉",
+          "toBefore": "䷂〈震下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷁ 坤卦",
+          "occurrence": 1,
+          "toBefore": "䷂ 屯卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下坤上)。坤：元亨，利牝馬之貞。",
+          "toBefore": "《序卦》曰：有天地，然後萬物生焉。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "屯",
+      "refs": {
+        "t5818bf7283": {
+          "from": "屯：元亨，利貞。勿用有攸往，利建侯。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 3
+        },
+        "t365e57ab68": {
+          "from": "䷂〈震下坎上〉",
+          "toBefore": "䷃〈坎下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷂ 屯卦",
+          "occurrence": 1,
+          "toBefore": "䷃ 蒙卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下坎上)。屯：元、亨、利、貞。虞",
+          "toBefore": "《序卦》曰：物生必蒙，故受之以蒙。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "蒙",
+      "refs": {
+        "t5818bf7283": {
+          "from": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 4
+        },
+        "t365e57ab68": {
+          "from": "䷃〈坎下艮上〉",
+          "toBefore": "䷄〈乾下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷃ 蒙卦",
+          "occurrence": 1,
+          "toBefore": "周易兼義卷之一",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下艮上)。蒙：亨。虞翻曰：艮三之",
+          "toBefore": "《序卦》曰：物稚不可不養也。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "需",
+      "refs": {
+        "t5818bf7283": {
+          "from": "需：有孚，光亨。貞吉，利涉大川。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 5
+        },
+        "t365e57ab68": {
+          "from": "䷄〈乾下坎上〉",
+          "toBefore": "䷅〈坎下乾上〉"
+        },
+        "t63144da527": {
+          "from": "䷄ 需卦",
+          "occurrence": 1,
+          "toBefore": "䷅ 訟卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下坎上)。需：有孚，光亨，貞吉。",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "訟",
+      "refs": {
+        "t5818bf7283": {
+          "from": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 6
+        },
+        "t365e57ab68": {
+          "from": "䷅〈坎下乾上〉",
+          "toBefore": "周易注疏卷二\n周易注疏卷二考證"
+        },
+        "t63144da527": {
+          "from": "䷅ 訟卦",
+          "occurrence": 1,
+          "toBefore": "䷆ 師卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下乾上)。訟：有孚，幹寶曰：訟，",
+          "toBefore": "《序卦》曰：訟必有眾起，故受之以師。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "師",
+      "refs": {
+        "t5818bf7283": {
+          "from": "師：貞丈人吉，无咎。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 7
+        },
+        "t365e57ab68": {
+          "from": "䷆〈坎下坤上〉",
+          "toBefore": "䷇〈坤下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷆ 師卦",
+          "occurrence": 1,
+          "toBefore": "䷇ 比卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下坤上)。師：貞，丈人吉，無咎。",
+          "toBefore": "《序卦》曰：眾必有所比，故受之以比。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "比",
+      "refs": {
+        "t5818bf7283": {
+          "from": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 8
+        },
+        "t365e57ab68": {
+          "from": "䷇〈坤下坎上〉",
+          "toBefore": "䷈〈乾下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷇ 比卦",
+          "occurrence": 1,
+          "toBefore": "䷈ 小畜卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下坎上)。比：吉。虞翻曰：師二上",
+          "toBefore": "《序卦》曰：比必有所畜，故受之以小畜。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "小畜",
+      "refs": {
+        "t5818bf7283": {
+          "from": "小畜：亨。密雲不雨，自我西郊。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 9
+        },
+        "t365e57ab68": {
+          "from": "䷈〈乾下巽上〉",
+          "toBefore": "䷉〈兌下乾上〉"
+        },
+        "t63144da527": {
+          "from": "䷈ 小畜卦",
+          "occurrence": 1,
+          "toBefore": "䷉ 履卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下巽上)。小畜：亨。侯果曰：四為",
+          "toBefore": "《序卦》曰：物畜然後有禮，故受之以履。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "履",
+      "refs": {
+        "t5818bf7283": {
+          "from": "履虎尾，不咥人，亨。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 10
+        },
+        "t365e57ab68": {
+          "from": "䷉〈兌下乾上〉",
+          "toBefore": "䷊〈乾下坤上〉"
+        },
+        "t63144da527": {
+          "from": "䷉ 履卦",
+          "occurrence": 1,
+          "toBefore": "䷊ 泰卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下乾上)。履：履虎尾，不咥人。亨",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 2
+        }
+      }
+    },
+    {
+      "title": "泰",
+      "refs": {
+        "t5818bf7283": {
+          "from": "泰：小往大來，吉亨。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 11
+        },
+        "t365e57ab68": {
+          "from": "䷊〈乾下坤上〉",
+          "toBefore": "䷋〈坤下乾上〉"
+        },
+        "t63144da527": {
+          "from": "䷊ 泰卦",
+          "occurrence": 1,
+          "toBefore": "周易上經泰傳第二",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下坤上)。泰：小往大來，吉、亨。",
+          "toBefore": "《序卦》曰：物不可以終通，故受之以否。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "阮元本此卦后另有篇题「周易上經泰傳第二」，不入单元。"
+    },
+    {
+      "title": "否",
+      "refs": {
+        "t5818bf7283": {
+          "from": "否之匪人，不利君子貞，大往小來。\n*#初六，拔茅茹以其彙，貞吉。亨。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 12
+        },
+        "t365e57ab68": {
+          "from": "䷋〈坤下乾上〉",
+          "toBefore": "䷌〈離下乾上〉"
+        },
+        "t63144da527": {
+          "from": "䷋ 否卦",
+          "occurrence": 1,
+          "toBefore": "䷌ 同人卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下乾上)。否：否之匪人，不利君子",
+          "toBefore": "《序卦》曰：物不可以終否，故受之以同人。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "同人",
+      "refs": {
+        "t5818bf7283": {
+          "from": "同人于野，亨。 利涉大川，利君子貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 13
+        },
+        "t365e57ab68": {
+          "from": "䷌〈離下乾上〉",
+          "toBefore": "䷍〈乾下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷌ 同人卦",
+          "occurrence": 1,
+          "toBefore": "䷍ 大有卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下乾上)。同人：同人於野，亨。鄭",
+          "toBefore": "《序卦》曰：與人同者，物必歸焉，故受之以大有。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "大有",
+      "refs": {
+        "t5818bf7283": {
+          "from": "大有：元亨。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 14
+        },
+        "t365e57ab68": {
+          "from": "䷍〈乾下離上〉",
+          "toBefore": "周易注疏卷三\n周易注疏卷三考證"
+        },
+        "t63144da527": {
+          "from": "䷍ 大有卦",
+          "occurrence": 1,
+          "toBefore": "䷎ 謙卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下離上)。大有：元亨。虞翻曰：與",
+          "toBefore": "《序卦》曰：有大者不可以盈，故受之以謙。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "謙",
+      "refs": {
+        "t5818bf7283": {
+          "from": "謙：亨，君子有終。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 15
+        },
+        "t365e57ab68": {
+          "from": "䷎〈艮下坤上〉",
+          "toBefore": "䷏〈坤下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷎ 謙卦",
+          "occurrence": 1,
+          "toBefore": "䷏ 豫卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下坤上)。謙：亨。虞翻曰：乾上九",
+          "toBefore": "《序卦》曰：有大而能謙，必豫。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "豫",
+      "refs": {
+        "t5818bf7283": {
+          "from": "豫：利建侯行師。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 16
+        },
+        "t365e57ab68": {
+          "from": "䷏〈坤下震上〉",
+          "toBefore": "䷐〈震下兌上〉"
+        },
+        "t63144da527": {
+          "from": "䷏ 豫卦",
+          "occurrence": 1,
+          "toBefore": "周易兼義卷第二",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下震上)。豫：利建侯、行師。鄭玄",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 3
+        }
+      }
+    },
+    {
+      "title": "隨",
+      "refs": {
+        "t5818bf7283": {
+          "from": "隨：元亨。利貞。无咎。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 17
+        },
+        "t365e57ab68": {
+          "from": "䷐〈震下兌上〉",
+          "toBefore": "䷳〈巽下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷐ 隨卦",
+          "occurrence": 1,
+          "toBefore": "䷑ 蠱卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下兌上)。隨：元、亨、利、貞，無",
+          "toBefore": "《序卦》曰：以喜隨人者，必有事，故受之以蠱。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "蠱",
+      "refs": {
+        "t5818bf7283": {
+          "from": "蠱：元亨。利涉大川。先甲三日，後甲三日。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 18
+        },
+        "t365e57ab68": {
+          "from": "䷳〈巽下艮上〉",
+          "toBefore": "䷒〈兌下坤上〉"
+        },
+        "t63144da527": {
+          "from": "䷑ 蠱卦",
+          "occurrence": 1,
+          "toBefore": "䷒ 臨卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下艮上)。蠱：元亨。虞翻曰：泰初",
+          "toBefore": "《序卦》曰：有事而後可大，故受之以臨。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "臨",
+      "refs": {
+        "t5818bf7283": {
+          "from": "臨：元亨。利貞。至于八月有凶。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 19
+        },
+        "t365e57ab68": {
+          "from": "䷒〈兌下坤上〉",
+          "toBefore": "䷓〈坤下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷒ 臨卦",
+          "occurrence": 1,
+          "toBefore": "䷓ 觀卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下坤上)。臨：元、亨、利、貞。虞",
+          "toBefore": "《序卦》曰：物大然後可觀也。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "觀",
+      "refs": {
+        "t5818bf7283": {
+          "from": "觀：盥而不薦，有孚顒若。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 20
+        },
+        "t365e57ab68": {
+          "from": "䷓〈坤下巽上〉",
+          "toBefore": "䷔〈震下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷓ 觀卦",
+          "occurrence": 1,
+          "toBefore": "䷔ 噬嗑卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下巽上)。觀：盥而不薦，有孚颙若",
+          "toBefore": "《序卦》曰：可觀而後有所合，故受之以噬嗑。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "噬嗑",
+      "refs": {
+        "t5818bf7283": {
+          "from": "噬嗑：亨。利用獄。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 21
+        },
+        "t365e57ab68": {
+          "from": "䷔〈震下離上〉",
+          "toBefore": "䷕〈離下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷔ 噬嗑卦",
+          "occurrence": 1,
+          "toBefore": "周易上經噬嗑傳第三",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下離上)。噬嗑：享，利用獄。虞翻",
+          "toBefore": "《序卦》曰：物不可以茍合而已，故受之以賁。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "阮元本此卦后另有篇题「周易上經噬嗑傳第三」，不入单元。"
+    },
+    {
+      "title": "賁",
+      "refs": {
+        "t5818bf7283": {
+          "from": "賁：亨。小利有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 22
+        },
+        "t365e57ab68": {
+          "from": "䷕〈離下艮上〉",
+          "toBefore": "周易注疏卷四\n周易注疏卷四考證"
+        },
+        "t63144da527": {
+          "from": "䷕ 賁卦",
+          "occurrence": 1,
+          "toBefore": "䷖ 剝卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下艮上)。賁：亨。虞翻曰：泰上之",
+          "toBefore": "《序卦》曰：致飾然後通則盡矣，故受之以剝。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "剝",
+      "refs": {
+        "t5818bf7283": {
+          "from": "剝：不利。有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 23
+        },
+        "t365e57ab68": {
+          "from": "䷖〈坤下艮上〉",
+          "toBefore": "䷗〈震下坤上〉"
+        },
+        "t63144da527": {
+          "from": "䷖ 剝卦",
+          "occurrence": 1,
+          "toBefore": "䷗ 復卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下艮上)。剝：不利有攸往。虞翻曰",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 4
+        }
+      }
+    },
+    {
+      "title": "復",
+      "refs": {
+        "t5818bf7283": {
+          "from": "復：亨。出入无疾，朋來无咎。反復其道，七日來復，利有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 24
+        },
+        "t365e57ab68": {
+          "from": "䷗〈震下坤上〉",
+          "toBefore": "䷘〈震下乾上〉"
+        },
+        "t63144da527": {
+          "from": "䷗ 復卦",
+          "occurrence": 1,
+          "toBefore": "䷘ 無妄卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下坤上)。復：亨。何妥曰：復者，",
+          "toBefore": "《序卦》曰：復則不妄矣，故受之以無妄。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "无妄",
+      "refs": {
+        "t5818bf7283": {
+          "from": "无妄：元亨。利貞。其匪正有眚，不利有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 25
+        },
+        "t365e57ab68": {
+          "from": "䷘〈震下乾上〉",
+          "toBefore": "䷙〈乾下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷘ 無妄卦",
+          "occurrence": 1,
+          "toBefore": "䷙ 大畜卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下乾上)。無妄。何妥曰：乾上震下",
+          "toBefore": "《序卦》曰：有無妄然後可畜，故受之以大畜。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "大畜",
+      "refs": {
+        "t5818bf7283": {
+          "from": "大畜：利貞，不家食吉，利涉大川。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 26
+        },
+        "t365e57ab68": {
+          "from": "䷙〈乾下艮上〉",
+          "toBefore": "䷚〈震下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷙ 大畜卦",
+          "occurrence": 1,
+          "toBefore": "䷚ 頤卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下艮上)。大畜：利貞。虞翻曰：大",
+          "toBefore": "《序卦》曰：物畜然後可養，故受之以頤。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "頤",
+      "refs": {
+        "t5818bf7283": {
+          "from": "頤：貞吉。觀頤，自求口實。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 27
+        },
+        "t365e57ab68": {
+          "from": "䷚〈震下艮上〉",
+          "toBefore": "䷛〈巽下兌上〉"
+        },
+        "t63144da527": {
+          "from": "䷚ 頤卦",
+          "occurrence": 1,
+          "toBefore": "䷛ 大過卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下艮上)。頤：貞吉。虞翻曰：晉四",
+          "toBefore": "《序卦》曰：不養則不可動，故受之以大過。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "大過",
+      "refs": {
+        "t5818bf7283": {
+          "from": "大過：棟橈，利有攸往，亨。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 28
+        },
+        "t365e57ab68": {
+          "from": "䷛〈巽下兌上〉",
+          "toBefore": "䷜〈坎下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷛ 大過卦",
+          "occurrence": 1,
+          "toBefore": "䷜ 坎卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下兌上)。大過：棟橈。虞翻曰：大",
+          "toBefore": "《序卦》曰：物不可以終過，故受之以坎。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "坎",
+      "refs": {
+        "t5818bf7283": {
+          "from": "習坎：有孚，維心亨。行有尚。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 29
+        },
+        "t365e57ab68": {
+          "from": "䷜〈坎下坎上〉",
+          "toBefore": "䷝〈離下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷜ 坎卦",
+          "occurrence": 1,
+          "toBefore": "䷝ 離卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下坎上)。坎：習坎，有孚，唯心亨",
+          "toBefore": "《序卦》曰：陷必有所麗，故受之以離。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "白文卦辞题作「習坎：有孚，維心亨。行有尚。」；通行卦名坎。"
+    },
+    {
+      "title": "離",
+      "refs": {
+        "t5818bf7283": {
+          "from": "離：利貞。亨。畜牝牛，吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 30
+        },
+        "t365e57ab68": {
+          "from": "䷝〈離下離上〉",
+          "toBefore": "周易注疏卷五\n周易注疏卷五考證"
+        },
+        "t63144da527": {
+          "from": "䷝ 離卦",
+          "occurrence": 1,
+          "toBefore": "周易兼義卷第三",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下離上)。離：利貞，亨。虞翻曰：",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 5
+        }
+      }
+    },
+    {
+      "title": "咸",
+      "refs": {
+        "t5818bf7283": {
+          "from": "咸：亨。利貞。取女吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 31
+        },
+        "t365e57ab68": {
+          "from": "䷞〈艮下兌上〉",
+          "toBefore": "䷟〈巽下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷞ 咸卦",
+          "occurrence": 1,
+          "toBefore": "周易下經傳第四",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下兌上)。咸：亨，利貞，取女吉。",
+          "toBefore": "《序卦》曰：夫婦之道，不可不久也。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "阮元本此卦后另有篇题「周易下經傳第四」，不入单元。"
+    },
+    {
+      "title": "恆",
+      "refs": {
+        "t5818bf7283": {
+          "from": "恆：亨，无咎。利貞，利有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 32
+        },
+        "t365e57ab68": {
+          "from": "䷟〈巽下震上〉",
+          "toBefore": "䷠〈艮下乾上〉"
+        },
+        "t63144da527": {
+          "from": "䷟ 恆卦",
+          "occurrence": 1,
+          "toBefore": "䷠ 遯卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下震上)。恒：亨，無咎，利貞。虞",
+          "toBefore": "《序卦》曰：物不可以久居其所，故受之以遁。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "遯",
+      "refs": {
+        "t5818bf7283": {
+          "from": "遯：亨。小利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 33
+        },
+        "t365e57ab68": {
+          "from": "䷠〈艮下乾上〉",
+          "toBefore": "䷡〈乾下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷠ 遯卦",
+          "occurrence": 1,
+          "toBefore": "䷡ 大壯卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下乾上)。遁：亨。虞翻曰：陰消姤",
+          "toBefore": "《序卦》曰：物不可以終遁，故受之以大壯。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "大壯",
+      "refs": {
+        "t5818bf7283": {
+          "from": "大壯：利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 34
+        },
+        "t365e57ab68": {
+          "from": "䷡〈乾下震上〉",
+          "toBefore": "䷢〈坤下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷡ 大壯卦",
+          "occurrence": 1,
+          "toBefore": "䷢ 晉卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下震上)。大壯：利貞。虞翻曰：陽",
+          "toBefore": "《序卦》曰：物不可以終壯，故受之以晉。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "晉",
+      "refs": {
+        "t5818bf7283": {
+          "from": "晉：康侯用錫馬蕃庶，晝日三接。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 35
+        },
+        "t365e57ab68": {
+          "from": "䷢〈坤下離上〉",
+          "toBefore": "䷣〈離下坤上〉"
+        },
+        "t63144da527": {
+          "from": "䷢ 晉卦",
+          "occurrence": 1,
+          "toBefore": "䷣ 明夷卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下離上)。晉：康侯用錫馬蕃庶，晝",
+          "toBefore": "《序卦》曰：進必有所傷，故受之以明夷。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "明夷",
+      "refs": {
+        "t5818bf7283": {
+          "from": "明夷：利艱貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 36
+        },
+        "t365e57ab68": {
+          "from": "䷣〈離下坤上〉",
+          "toBefore": "䷤〈離下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷣ 明夷卦",
+          "occurrence": 1,
+          "toBefore": "䷤ 家人卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下坤上)。明夷：利艱貞。虞翻曰：",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 6
+        }
+      }
+    },
+    {
+      "title": "家人",
+      "refs": {
+        "t5818bf7283": {
+          "from": "家人：利女貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 37
+        },
+        "t365e57ab68": {
+          "from": "䷤〈離下巽上〉",
+          "toBefore": "周易注疏卷六\n周易注疏卷六考證"
+        },
+        "t63144da527": {
+          "from": "䷤ 家人卦",
+          "occurrence": 1,
+          "toBefore": "䷥ 睽卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下巽上)。家人：利女貞。虞翻曰：",
+          "toBefore": "《序卦》曰：家道窮必乖，故受之以睽。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "睽",
+      "refs": {
+        "t5818bf7283": {
+          "from": "睽：小事吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 38
+        },
+        "t365e57ab68": {
+          "from": "䷥〈兌下離上〉",
+          "toBefore": "䷦〈艮下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷥ 睽卦",
+          "occurrence": 1,
+          "toBefore": "䷦ 蹇卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下離上)。睽：小事吉。虞翻曰：大",
+          "toBefore": "《序卦》曰：乖必有難，故受之以蹇。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "蹇",
+      "refs": {
+        "t5818bf7283": {
+          "from": "蹇：利西南，不利東北；利見大人，貞吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 39
+        },
+        "t365e57ab68": {
+          "from": "䷦〈艮下坎上〉",
+          "toBefore": "䷧〈坎下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷦ 蹇卦",
+          "occurrence": 1,
+          "toBefore": "䷧ 解卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下坎上)。蹇：利西南，不利東北。",
+          "toBefore": "《序卦》曰：物不可以終難，故受之以解。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "解",
+      "refs": {
+        "t5818bf7283": {
+          "from": "解：利西南，无所往，其來復吉。有攸往，夙吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 40
+        },
+        "t365e57ab68": {
+          "from": "䷧〈坎下震上〉",
+          "toBefore": "䷨〈兌下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷧ 解卦",
+          "occurrence": 1,
+          "toBefore": "䷨ 損卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下震上)。解：利西南，虞翻曰：臨",
+          "toBefore": "《序卦》曰：緩必有所失，故受之以損。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "損",
+      "refs": {
+        "t5818bf7283": {
+          "from": "損：有孚，元吉。无咎，可貞，利有攸往。曷之用？二簋可用享。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 41
+        },
+        "t365e57ab68": {
+          "from": "䷨〈兌下艮上〉",
+          "toBefore": "䷩〈震下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷨ 損卦",
+          "occurrence": 1,
+          "toBefore": "䷩ 益卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下艮上)。損：有孚，元吉，無咎可",
+          "toBefore": "《序卦》曰：損而不已必益，故受之以益。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "益",
+      "refs": {
+        "t5818bf7283": {
+          "from": "益：利有攸往。利涉大川。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 42
+        },
+        "t365e57ab68": {
+          "from": "䷩〈震下巽上〉",
+          "toBefore": "䷪〈乾下兌上〉"
+        },
+        "t63144da527": {
+          "from": "䷩ 益卦",
+          "occurrence": 1,
+          "toBefore": "周易兼義卷第四",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下巽上)。益：利有攸往。虞翻曰：",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 7
+        }
+      }
+    },
+    {
+      "title": "夬",
+      "refs": {
+        "t5818bf7283": {
+          "from": "夬：揚于王庭，孚號，有厲，告自邑，不利即戎，利有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 43
+        },
+        "t365e57ab68": {
+          "from": "䷪〈乾下兌上〉",
+          "toBefore": "周易注疏卷七\n周易注疏卷七考證"
+        },
+        "t63144da527": {
+          "from": "䷪ 夬卦",
+          "occurrence": 1,
+          "toBefore": "周易下經夬傳第五",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(乾下兌上)。夬：夬，揚於王庭。虞翻",
+          "toBefore": "《序卦》曰：決必有遇，故受之以姤。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "阮元本此卦后另有篇题「周易下經夬傳第五」，不入单元。"
+    },
+    {
+      "title": "姤",
+      "refs": {
+        "t5818bf7283": {
+          "from": "姤：女壯，勿用取女。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 44
+        },
+        "t365e57ab68": {
+          "from": "䷫〈巽下乾上〉",
+          "toBefore": "䷬〈坤下兌上〉"
+        },
+        "t63144da527": {
+          "from": "䷫ 姤卦",
+          "occurrence": 1,
+          "toBefore": "䷬ 萃卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下乾上)。姤：姤，女壯，虞翻曰：",
+          "toBefore": "《序卦》曰：物相遇而後聚，故受之以萃。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "萃",
+      "refs": {
+        "t5818bf7283": {
+          "from": "萃：王假有廟，利見大人，亨。利貞。用大牲吉，利有攸往。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 45
+        },
+        "t365e57ab68": {
+          "from": "䷬〈坤下兌上〉",
+          "toBefore": "䷭〈巽下坤上〉"
+        },
+        "t63144da527": {
+          "from": "䷬ 萃卦",
+          "occurrence": 1,
+          "toBefore": "䷭ 升卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坤下兌上)。萃：亨，王假有廟。虞翻",
+          "toBefore": "《序卦》曰：聚而上者謂之升，故受之以升也。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "升",
+      "refs": {
+        "t5818bf7283": {
+          "from": "升：元亨，用見大人，勿恤，南征吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 46
+        },
+        "t365e57ab68": {
+          "from": "䷭〈巽下坤上〉",
+          "toBefore": "䷮〈坎下兌上〉"
+        },
+        "t63144da527": {
+          "from": "䷭ 升卦",
+          "occurrence": 1,
+          "toBefore": "䷮ 困卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下坤上)。升：鄭玄曰：升，上也。",
+          "toBefore": "《序卦》曰：升而不已必困，故受之以困。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "困",
+      "refs": {
+        "t5818bf7283": {
+          "from": "困：亨，貞大人吉，无咎，有言不信。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 47
+        },
+        "t365e57ab68": {
+          "from": "䷮〈坎下兌上〉",
+          "toBefore": "䷯〈巽下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷮ 困卦",
+          "occurrence": 1,
+          "toBefore": "䷯ 井卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下兌上)。困：亨，鄭玄曰：坎為月",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 8
+        }
+      }
+    },
+    {
+      "title": "井",
+      "refs": {
+        "t5818bf7283": {
+          "from": "井：改邑不改井，无喪无得，往來井井。汔至亦未繘井。羸其瓶，凶。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 48
+        },
+        "t365e57ab68": {
+          "from": "䷯〈巽下坎上〉",
+          "toBefore": "䷰〈離下兌上〉"
+        },
+        "t63144da527": {
+          "from": "䷯ 井卦",
+          "occurrence": 1,
+          "toBefore": "䷰ 革卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下坎上)。井：鄭玄曰：坎，水也。",
+          "toBefore": "《序卦》曰：井道不可不革也，故受之以革。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "革",
+      "refs": {
+        "t5818bf7283": {
+          "from": "革：已日乃孚，元亨。利貞。悔亡。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 49
+        },
+        "t365e57ab68": {
+          "from": "䷰〈離下兌上〉",
+          "toBefore": "䷱〈巽下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷰ 革卦",
+          "occurrence": 1,
+          "toBefore": "䷱ 鼎卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下兌上)。革：鄭玄曰：革，改也。",
+          "toBefore": "《序卦》曰：革物者莫若鼎，故受之以鼎。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "鼎",
+      "refs": {
+        "t5818bf7283": {
+          "from": "鼎：元吉，亨。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 50
+        },
+        "t365e57ab68": {
+          "from": "䷱〈巽下離上〉",
+          "toBefore": "周易注疏卷八\n周易注疏卷八考證"
+        },
+        "t63144da527": {
+          "from": "䷱ 鼎卦",
+          "occurrence": 1,
+          "toBefore": "䷲ 震卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下離上)。鼎：鄭玄曰：鼎，象也。",
+          "toBefore": "《序卦》曰：主器者莫若長子，故受之以震。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "震",
+      "refs": {
+        "t5818bf7283": {
+          "from": "震：亨。震來虩虩，笑言啞啞。震驚百里，不喪匕鬯。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 51
+        },
+        "t365e57ab68": {
+          "from": "䷲〈震下震上〉",
+          "toBefore": "䷳〈艮下艮上〉"
+        },
+        "t63144da527": {
+          "from": "䷲ 震卦",
+          "occurrence": 1,
+          "toBefore": "䷳ 艮卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(震下震上)。震：亨。鄭玄曰：震為雷",
+          "toBefore": "《序卦》曰：物不可以終動，止之，故受之以艮。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "艮",
+      "refs": {
+        "t5818bf7283": {
+          "from": "艮：艮其背，不獲其身，行其庭，不見其人，无咎。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 52
+        },
+        "t365e57ab68": {
+          "from": "䷳〈艮下艮上〉",
+          "toBefore": "䷴〈艮下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷳ 艮卦",
+          "occurrence": 1,
+          "toBefore": "䷴ 漸卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下艮上)。艮：艮其背，鄭玄曰：艮",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 9
+        }
+      }
+    },
+    {
+      "title": "漸",
+      "refs": {
+        "t5818bf7283": {
+          "from": "漸：女歸吉，利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 53
+        },
+        "t365e57ab68": {
+          "from": "䷴〈艮下巽上〉",
+          "toBefore": "䷵〈兌下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷴ 漸卦",
+          "occurrence": 1,
+          "toBefore": "䷵ 歸妹卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下巽上)。漸：女歸吉，利貞。虞翻",
+          "toBefore": "《序卦》曰：進必有所歸，故受之以歸妹。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "歸妹",
+      "refs": {
+        "t5818bf7283": {
+          "from": "歸妹：征凶，无攸利。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 54
+        },
+        "t365e57ab68": {
+          "from": "䷵〈兌下震上〉",
+          "toBefore": "䷶〈離下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷵ 歸妹卦",
+          "occurrence": 1,
+          "toBefore": "周易兼義卷第五",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下震上)。歸妹：虞翻曰：歸，嫁也",
+          "toBefore": "《序卦》曰：得其所歸者必大，故受之以豐。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "豐",
+      "refs": {
+        "t5818bf7283": {
+          "from": "豐：亨。王假之，勿憂，宜日中。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 55
+        },
+        "t365e57ab68": {
+          "from": "䷶〈離下震上〉",
+          "toBefore": "䷷〈艮下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷶ 豐卦",
+          "occurrence": 1,
+          "toBefore": "周易下經豐傳第六",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下震上)。豐：亨，虞翻曰：此卦三",
+          "toBefore": "《序卦》曰：窮大者必失其居，故受之以旅。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "阮元本此卦后另有篇题「周易下經豐傳第六」，不入单元。"
+    },
+    {
+      "title": "旅",
+      "refs": {
+        "t5818bf7283": {
+          "from": "旅：小亨，旅貞吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 56
+        },
+        "t365e57ab68": {
+          "from": "䷷〈艮下離上〉",
+          "toBefore": "䷸〈巽下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷷ 旅卦",
+          "occurrence": 1,
+          "toBefore": "䷸ 巽卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮下離上)。旅：小亨，旅貞吉。虞翻",
+          "toBefore": "《序卦》曰：旅無所容，故受之以巽。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "巽",
+      "refs": {
+        "t5818bf7283": {
+          "from": "巽：小亨。利有攸往。利見大人。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 57
+        },
+        "t365e57ab68": {
+          "from": "䷸〈巽下巽上〉",
+          "toBefore": "周易注疏卷九\n周易注疏卷九考證"
+        },
+        "t63144da527": {
+          "from": "䷸ 巽卦",
+          "occurrence": 1,
+          "toBefore": "䷹ 兌卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(巽下巽上)。巽：小亨，利有攸往，利",
+          "toBefore": "《序卦》曰：入而後說之，故受之以兌。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "兌",
+      "refs": {
+        "t5818bf7283": {
+          "from": "兌：亨。利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 58
+        },
+        "t365e57ab68": {
+          "from": "䷹〈兌下兌上〉",
+          "toBefore": "䷺〈坎下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷹ 兌卦",
+          "occurrence": 1,
+          "toBefore": "䷺ 渙卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下兌上)。兌：亨，利貞。虞翻曰：",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 10
+        }
+      }
+    },
+    {
+      "title": "渙",
+      "refs": {
+        "t5818bf7283": {
+          "from": "渙：亨，王假有廟，利涉大川，利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 59
+        },
+        "t365e57ab68": {
+          "from": "䷺〈坎下巽上〉",
+          "toBefore": "䷻〈兌下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷺ 渙卦",
+          "occurrence": 1,
+          "toBefore": "䷻ 節卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下巽上)。渙：亨。虞翻曰：否四之",
+          "toBefore": "《序卦》曰：物不可以終離，故受之以節。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "節",
+      "refs": {
+        "t5818bf7283": {
+          "from": "節：亨。苦節不可貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 60
+        },
+        "t365e57ab68": {
+          "from": "䷻〈兌下坎上〉",
+          "toBefore": "䷼〈兌下巽上〉"
+        },
+        "t63144da527": {
+          "from": "䷻ 節卦",
+          "occurrence": 1,
+          "toBefore": "䷼ 中孚卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下坎上)。節：亨，虞翻曰：泰三之",
+          "toBefore": "《序卦》曰：節而信之，故受之以中孚。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "中孚",
+      "refs": {
+        "t5818bf7283": {
+          "from": "中孚：豚魚吉，利涉大川，利貞。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 61
+        },
+        "t365e57ab68": {
+          "from": "䷼〈兌下巽上〉",
+          "toBefore": "䷽〈艮下震上〉"
+        },
+        "t63144da527": {
+          "from": "䷼ 中孚卦",
+          "occurrence": 1,
+          "toBefore": "䷽ 小過卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(兌下巽上)。中孚：虞翻曰：訟四之初",
+          "toBefore": "《序卦》曰：有其信者必行之，故受之以小過。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "小過",
+      "refs": {
+        "t5818bf7283": {
+          "from": "小過：亨。利貞。可小事，不可大事。飛鳥遺之音，不宜上宜下，大吉。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 62
+        },
+        "t365e57ab68": {
+          "from": "䷽〈艮下震上〉",
+          "toBefore": "䷾〈離下坎上〉"
+        },
+        "t63144da527": {
+          "from": "䷽ 小過卦",
+          "occurrence": 1,
+          "toBefore": "䷾ 既濟卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(艮上震上)。小過：亨，利貞。虞翻曰",
+          "toBefore": "《序卦》曰：有過物者必濟，故受之以既濟。",
+          "toOccurrence": 1
+        }
+      },
+      "note": "集解本卦首作「(艮上震上)」（当作艮下震上），照录原文。"
+    },
+    {
+      "title": "既濟",
+      "refs": {
+        "t5818bf7283": {
+          "from": "既濟：亨小。利貞。初吉終亂。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 63
+        },
+        "t365e57ab68": {
+          "from": "䷾〈離下坎上〉",
+          "toBefore": "䷿〈坎下離上〉"
+        },
+        "t63144da527": {
+          "from": "䷾ 既濟卦",
+          "occurrence": 1,
+          "toBefore": "䷿ 未濟卦",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(離下坎上)。既濟：亨小。利貞。虞翻",
+          "toBefore": "《序卦》曰：物不可窮也，故受之以未濟終焉。",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "未濟",
+      "refs": {
+        "t5818bf7283": {
+          "from": "未濟：亨。小狐汔濟，濡其尾，无攸利。",
+          "toBefore": "*彖曰：",
+          "toOccurrence": 64
+        },
+        "t365e57ab68": {
+          "from": "䷿〈坎下離上〉",
+          "toBefore": "周易注疏卷十\n周易注疏卷十考證"
+        },
+        "t63144da527": {
+          "from": "䷿ 未濟卦",
+          "occurrence": 1,
+          "toBefore": "周易兼義卷第六",
+          "toOccurrence": 1
+        },
+        "t6a2c41c934": {
+          "from": "(坎下離上)。未濟：亨。虞翻曰：否二",
+          "toBefore": "|previous=上一卷|next=下一卷",
+          "toOccurrence": 11
+        }
+      }
+    }
+  ]
+}
