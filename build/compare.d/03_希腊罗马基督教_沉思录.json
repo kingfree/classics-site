@@ -5,9 +5,10 @@
   "align": "manual",
   "groups": [
     "英文 Long 译",
-    "英文 Chrystal 译"
+    "英文 Chrystal 译",
+    "中译"
   ],
-  "note": "按马可·奥勒留原书十二卷（Book I–XII）分单元，unitLabel「卷」，另设「书前」一单元收两本卷首题名页、目录与导言。以 George Long 英译（t6166eaf05d，Project Gutenberg #2680，745 块）为底本，与 George W. Chrystal 英译（tf410b772c9，据 1742 年 Foulis 译本重译，1902，Project Gutenberg #55317，555 块）对读。本库暂无中译，当前为两种英译并排。\n\n① 多文本成因（实测题块与块型）：本书两个文本是**同一著作《Meditations》（Ta eis heauton）的两种独立英译**（Long 与 Chrystal，译者、底本各不相同：Chrystal 据 1742 年 Foulis 译本重译），不是同一译本分册，也不是多部著作合刊；两本十二卷卷题齐全、卷序一致（见各单元 note），故各作一个独立版本。\n\n② Long 英译（t6166eaf05d，745 块：p 744、h 1）：块 0 库内 h1 题；1–3 题名与 CONTENTS 首项；4–19 Contents 细目；20「INTRODUCTION」至 46 为 Long 导言；47–53 为 1634/1701 旧版题名页文字（「MARCUS AURELIUS ANTONINUS THE ROMAN EMPEROR / HIS FIRST BOOK / …」）；以上 0–53 归「书前」单元。卷题块（单块 p）：54「THE FIRST BOOK」、72「THE SECOND BOOK」、88「THE THIRD BOOK」、106「THE FOURTH BOOK」、150「THE FIFTH BOOK」、182「THE SIXTH BOOK」、236「THE SEVENTH BOOK」、282「THE EIGHTH BOOK」、341「THE NINTH BOOK」、385「THE TENTH BOOK」、424「THE ELEVENTH BOOK」、456「THE TWELFTH BOOK」；卷内为罗马数字分节的 p 块（55「I. Of my grandfather Verus…」起）。卷末 484「APPENDIX」（马可·奥勒留与 Fronto 书信，484–583）、584「NOTES」（校注）、630「GLOSSARY」（名词表，至 744）不入单元（261 块）。\n\n③ Chrystal 英译（tf410b772c9，555 块：p 70、li 484、h 1）：块 0 库内 h1 题；1–6 题名与出版信息（1902 年 Edinburgh: Otto Schulze & Co.）；以上 0–6 归「书前」单元。卷题块（单块 p）：7「BOOK I.」、24「BOOK II.」、44「BOOK III.」、62「BOOK IV.」、115「BOOK V.」、159「BOOK VI.」、220「BOOK VII.」、300「BOOK VIII.」、365「BOOK IX.」、413「BOOK X.」、455「BOOK XI.」、514「BOOK XII.」；正文以 li 块一节一条，另有个别 p 块（如第五卷 156–157、第九卷 367–368）。每卷末有「END OF THE … BOOK.」与写作地点（22「IN THE COUNTRY OF THE QUADI, BY THE GRANUA.」、42「AT CARNUNTUM.」），随卷收在单元内；554「THE END.」不入单元（1 块）。\n\n④ 粒度：两本皆十二卷卷题齐全，立 12 个单元（卷一…卷十二）；卷内节数两本不同（Long 以罗马数字编号分节、Chrystal 无序），故只到卷级，不做逐节对齐；两本皆为英译、译者不同，仅按卷并排，不做字级异文比对。\n\n⑤ 单元外块数自洽：Long 745 = 单元内 484 + 单元外 261；Chrystal 555 = 单元内 554 + 单元外 1（554「THE END.」）。\n\n⑥ 许可与显著标注：两本 licenseClass 均为 pd（公有领域，Project Gutenberg 电子本），无 sa／nc／restricted 限制。",
+  "note": "按马可·奥勒留原书十二卷（Book I–XII）分单元，unitLabel「卷」，另设「书前」一单元收两本卷首题名页、目录与导言。以 George Long 英译（t6166eaf05d，Project Gutenberg #2680，745 块）为底本，与 George W. Chrystal 英译（tf410b772c9，据 1742 年 Foulis 译本重译，1902，Project Gutenberg #55317，555 块）对读。本库暂无中译，当前为两种英译并排。\n\n① 多文本成因（实测题块与块型）：本书两个文本是**同一著作《Meditations》（Ta eis heauton）的两种独立英译**（Long 与 Chrystal，译者、底本各不相同：Chrystal 据 1742 年 Foulis 译本重译），不是同一译本分册，也不是多部著作合刊；两本十二卷卷题齐全、卷序一致（见各单元 note），故各作一个独立版本。\n\n② Long 英译（t6166eaf05d，745 块：p 744、h 1）：块 0 库内 h1 题；1–3 题名与 CONTENTS 首项；4–19 Contents 细目；20「INTRODUCTION」至 46 为 Long 导言；47–53 为 1634/1701 旧版题名页文字（「MARCUS AURELIUS ANTONINUS THE ROMAN EMPEROR / HIS FIRST BOOK / …」）；以上 0–53 归「书前」单元。卷题块（单块 p）：54「THE FIRST BOOK」、72「THE SECOND BOOK」、88「THE THIRD BOOK」、106「THE FOURTH BOOK」、150「THE FIFTH BOOK」、182「THE SIXTH BOOK」、236「THE SEVENTH BOOK」、282「THE EIGHTH BOOK」、341「THE NINTH BOOK」、385「THE TENTH BOOK」、424「THE ELEVENTH BOOK」、456「THE TWELFTH BOOK」；卷内为罗马数字分节的 p 块（55「I. Of my grandfather Verus…」起）。卷末 484「APPENDIX」（马可·奥勒留与 Fronto 书信，484–583）、584「NOTES」（校注）、630「GLOSSARY」（名词表，至 744）不入单元（261 块）。\n\n③ Chrystal 英译（tf410b772c9，555 块：p 70、li 484、h 1）：块 0 库内 h1 题；1–6 题名与出版信息（1902 年 Edinburgh: Otto Schulze & Co.）；以上 0–6 归「书前」单元。卷题块（单块 p）：7「BOOK I.」、24「BOOK II.」、44「BOOK III.」、62「BOOK IV.」、115「BOOK V.」、159「BOOK VI.」、220「BOOK VII.」、300「BOOK VIII.」、365「BOOK IX.」、413「BOOK X.」、455「BOOK XI.」、514「BOOK XII.」；正文以 li 块一节一条，另有个别 p 块（如第五卷 156–157、第九卷 367–368）。每卷末有「END OF THE … BOOK.」与写作地点（22「IN THE COUNTRY OF THE QUADI, BY THE GRANUA.」、42「AT CARNUNTUM.」），随卷收在单元内；554「THE END.」不入单元（1 块）。\n\n④ 粒度：两本皆十二卷卷题齐全，立 12 个单元（卷一…卷十二）；卷内节数两本不同（Long 以罗马数字编号分节、Chrystal 无序），故只到卷级，不做逐节对齐；两本皆为英译、译者不同，仅按卷并排，不做字级异文比对。\n\n⑤ 单元外块数自洽：Long 745 = 单元内 484 + 单元外 261；Chrystal 555 = 单元内 554 + 单元外 1（554「THE END.」）。\n\n⑥ 许可与显著标注：两本 licenseClass 均为 pd（公有领域，Project Gutenberg 电子本），无 sa／nc／restricted 限制。\n【中译与授权】本库中译（t6f70adc518）据George Long 英译（PG #2680）逐块译出（源段与译段 1:1，745/745；站点块 745/745），2026 年入库并接入全部 13 个单元；许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc，已在版本 caveat 首段、版本 notes 与文本 front matter 的 license 字段显著标注，转载或再分发须保留。",
   "versions": {
     "t6166eaf05d": {
       "short": "Long 英译",
@@ -44,12 +45,31 @@
         "各卷块数：17／20／18／53／44／61／80／65／48／42／59／40；各卷末块为「END OF THE FIRST BOOK.」（23）、「END OF THE SECOND BOOK.」（43，前有 42「AT CARNUNTUM.」）、61「END OF THE THIRD BOOK.」、114、158、219、299、364、412、454、513「END OF THE ELEVENTH BOOK.」；第十二卷末块 553「You have lived, O man, as a citizen of this great city…」，554「THE END.」在单元外。",
         "个别节为 p 块（如 367「He who lies sins against the same divinity…」、368）、第五卷含数段 p 块（156–157），照录。555 = 单元内 554 + 单元外 1。"
       ]
+    },
+    "t6f70adc518": {
+      "short": "中译（本库译本）",
+      "role": "译文",
+      "lang": "zh",
+      "group": "中译",
+      "canBase": false,
+      "year": 2026,
+      "dateText": "本库中译，2026 年入库；据 Project Gutenberg #2680（George Long 英译）逐块译出",
+      "desc": "《沉思录》本库中译，745 块（h×1、p×744），覆盖 13/13 单元；单元内 484 块。",
+      "caveat": "【授权】本译本为本库（AI）译本，许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc，不得用于商业出版或再授权，转载须保留本标注。【体例】逐块对译：源文每块对应中译一块（745/745）；卷题、节题、导言、注释、附录书信与词汇表照译；希腊文与拉丁文字形保留原样；专名首次出现括注原文；源本拼写讹误按可读语义译出，不加译者按语。",
+      "align": "manual",
+      "notes": [
+        "结构：745 块（h×1、p×744），与Long 英译底本完全一致。",
+        "逐块对译：源段与译段按空行切分后 1:1（745/745），站点块数亦相同（745/745）；入库前已独立复核（front matter 四必填齐全、U+FFFD=0、无本地路径、多处逐块抽查）。",
+        "单元区间：全部 13 个单元与Long 英译底本同值。",
+        "所据版本：George Long 英译（PG #2680）；本译本未据其他语种转译。",
+        "【许可与显著标注】本译本许可为 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc；本栏 caveat 首段、front matter 的 license 字段与本条共同构成显著标注，转载或再分发须保留。"
+      ]
     }
   },
   "units": [
     {
       "title": "书前（题名页·目录·导言）",
-      "note": "两本卷首内容不同，只并列不对译：Long 本为 1–3 题名与 CONTENTS 首项、4–19 Contents 细目（NOTES、INTRODUCTION、FIRST–TWELFTH BOOK、APPENDIX、GLOSSARY）、20–46 Long 导言（含 46 所附英译书目）、47–53 旧版题名页文字；Chrystal 本仅 1–6 六行题名与出版信息（1902）。",
+      "note": "两本卷首内容不同，只并列不对译：Long 本为 1–3 题名与 CONTENTS 首项、4–19 Contents 细目（NOTES、INTRODUCTION、FIRST–TWELFTH BOOK、APPENDIX、GLOSSARY）、20–46 Long 导言（含 46 所附英译书目）、47–53 旧版题名页文字；Chrystal 本仅 1–6 六行题名与出版信息（1902）。 中译（t6f70adc518）册内块 [0, 54)：54 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           0,
@@ -58,12 +78,16 @@
         "tf410b772c9": [
           0,
           7
+        ],
+        "t6f70adc518": [
+          0,
+          54
         ]
       }
     },
     {
       "title": "卷一（THE FIRST BOOK／BOOK I）",
-      "note": "Long 英译 54「THE FIRST BOOK」至 71（18 块）；Chrystal 英译 7「BOOK I.」至 23（17 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 54「THE FIRST BOOK」至 71（18 块）；Chrystal 英译 7「BOOK I.」至 23（17 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [54, 72)：18 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           54,
@@ -72,12 +96,16 @@
         "tf410b772c9": [
           7,
           24
+        ],
+        "t6f70adc518": [
+          54,
+          72
         ]
       }
     },
     {
       "title": "卷二（THE SECOND BOOK／BOOK II）",
-      "note": "Long 英译 72「THE SECOND BOOK」至 87（16 块）；Chrystal 英译 24「BOOK II.」至 43（20 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 72「THE SECOND BOOK」至 87（16 块）；Chrystal 英译 24「BOOK II.」至 43（20 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [72, 88)：16 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           72,
@@ -86,12 +114,16 @@
         "tf410b772c9": [
           24,
           44
+        ],
+        "t6f70adc518": [
+          72,
+          88
         ]
       }
     },
     {
       "title": "卷三（THE THIRD BOOK／BOOK III）",
-      "note": "Long 英译 88「THE THIRD BOOK」至 105（18 块）；Chrystal 英译 44「BOOK III.」至 61（18 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 88「THE THIRD BOOK」至 105（18 块）；Chrystal 英译 44「BOOK III.」至 61（18 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [88, 106)：18 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           88,
@@ -100,12 +132,16 @@
         "tf410b772c9": [
           44,
           62
+        ],
+        "t6f70adc518": [
+          88,
+          106
         ]
       }
     },
     {
       "title": "卷四（THE FOURTH BOOK／BOOK IV）",
-      "note": "Long 英译 106「THE FOURTH BOOK」至 149（44 块）；Chrystal 英译 62「BOOK IV.」至 114（53 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 106「THE FOURTH BOOK」至 149（44 块）；Chrystal 英译 62「BOOK IV.」至 114（53 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [106, 150)：44 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           106,
@@ -114,12 +150,16 @@
         "tf410b772c9": [
           62,
           115
+        ],
+        "t6f70adc518": [
+          106,
+          150
         ]
       }
     },
     {
       "title": "卷五（THE FIFTH BOOK／BOOK V）",
-      "note": "Long 英译 150「THE FIFTH BOOK」至 181（32 块）；Chrystal 英译 115「BOOK V.」至 158（44 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 150「THE FIFTH BOOK」至 181（32 块）；Chrystal 英译 115「BOOK V.」至 158（44 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [150, 182)：32 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           150,
@@ -128,12 +168,16 @@
         "tf410b772c9": [
           115,
           159
+        ],
+        "t6f70adc518": [
+          150,
+          182
         ]
       }
     },
     {
       "title": "卷六（THE SIXTH BOOK／BOOK VI）",
-      "note": "Long 英译 182「THE SIXTH BOOK」至 235（54 块）；Chrystal 英译 159「BOOK VI.」至 219（61 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 182「THE SIXTH BOOK」至 235（54 块）；Chrystal 英译 159「BOOK VI.」至 219（61 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [182, 236)：54 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           182,
@@ -142,12 +186,16 @@
         "tf410b772c9": [
           159,
           220
+        ],
+        "t6f70adc518": [
+          182,
+          236
         ]
       }
     },
     {
       "title": "卷七（THE SEVENTH BOOK／BOOK VII）",
-      "note": "Long 英译 236「THE SEVENTH BOOK」至 281（46 块）；Chrystal 英译 220「BOOK VII.」至 299（80 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 236「THE SEVENTH BOOK」至 281（46 块）；Chrystal 英译 220「BOOK VII.」至 299（80 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [236, 282)：46 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           236,
@@ -156,12 +204,16 @@
         "tf410b772c9": [
           220,
           300
+        ],
+        "t6f70adc518": [
+          236,
+          282
         ]
       }
     },
     {
       "title": "卷八（THE EIGHTH BOOK／BOOK VIII）",
-      "note": "Long 英译 282「THE EIGHTH BOOK」至 340（59 块）；Chrystal 英译 300「BOOK VIII.」至 364（65 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 282「THE EIGHTH BOOK」至 340（59 块）；Chrystal 英译 300「BOOK VIII.」至 364（65 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [282, 341)：59 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           282,
@@ -170,12 +222,16 @@
         "tf410b772c9": [
           300,
           365
+        ],
+        "t6f70adc518": [
+          282,
+          341
         ]
       }
     },
     {
       "title": "卷九（THE NINTH BOOK／BOOK IX）",
-      "note": "Long 英译 341「THE NINTH BOOK」至 384（44 块）；Chrystal 英译 365「BOOK IX.」至 412（48 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 341「THE NINTH BOOK」至 384（44 块）；Chrystal 英译 365「BOOK IX.」至 412（48 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [341, 385)：44 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           341,
@@ -184,12 +240,16 @@
         "tf410b772c9": [
           365,
           413
+        ],
+        "t6f70adc518": [
+          341,
+          385
         ]
       }
     },
     {
       "title": "卷十（THE TENTH BOOK／BOOK X）",
-      "note": "Long 英译 385「THE TENTH BOOK」至 423（39 块）；Chrystal 英译 413「BOOK X.」至 454（42 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 385「THE TENTH BOOK」至 423（39 块）；Chrystal 英译 413「BOOK X.」至 454（42 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [385, 424)：39 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           385,
@@ -198,12 +258,16 @@
         "tf410b772c9": [
           413,
           455
+        ],
+        "t6f70adc518": [
+          385,
+          424
         ]
       }
     },
     {
       "title": "卷十一（THE ELEVENTH BOOK／BOOK XI）",
-      "note": "Long 英译 424「THE ELEVENTH BOOK」至 455（32 块）；Chrystal 英译 455「BOOK XI.」至 513（59 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 424「THE ELEVENTH BOOK」至 455（32 块）；Chrystal 英译 455「BOOK XI.」至 513（59 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [424, 456)：32 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           424,
@@ -212,12 +276,16 @@
         "tf410b772c9": [
           455,
           514
+        ],
+        "t6f70adc518": [
+          424,
+          456
         ]
       }
     },
     {
       "title": "卷十二（THE TWELFTH BOOK／BOOK XII）",
-      "note": "Long 英译 456「THE TWELFTH BOOK」至 483（28 块）；Chrystal 英译 514「BOOK XII.」至 553（40 块）。两种英译各自独立，只按卷并排，不做字级异文比对。",
+      "note": "Long 英译 456「THE TWELFTH BOOK」至 483（28 块）；Chrystal 英译 514「BOOK XII.」至 553（40 块）。两种英译各自独立，只按卷并排，不做字级异文比对。 中译（t6f70adc518）册内块 [456, 484)：28 块，与Long 英译底本同值（两版块序逐一相同，均为 745 块）。",
       "refs": {
         "t6166eaf05d": [
           456,
@@ -226,6 +294,10 @@
         "tf410b772c9": [
           514,
           554
+        ],
+        "t6f70adc518": [
+          456,
+          484
         ]
       }
     }
