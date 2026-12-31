@@ -1,0 +1,104 @@
+{
+  "book": "07_艾德勒书单/123_柏格森_时间与自由意志·物质与记忆·创造进化论·道德与宗教的两个来源",
+  "title": "《时间与自由意志》《物质与记忆》《创造进化论》《道德与宗教的两个来源》",
+  "unitLabel": "章",
+  "base": "bergson-en",
+  "align": "manual",
+  "note": "本书目（《时间与自由意志》《物质与记忆》《创造进化论》《道德与宗教的两个来源》）实际入库两册，均为柏格森（Henri Bergson，1941 年卒）著作的英译本 Project Gutenberg 公有领域电子本：册一《创造进化论》（Creative Evolution，英译专名作者为 Arthur Mitchell，PG #26163，1602 块）、册二《时间与自由意志》（Time and Free Will，F. L. Pogson 译，PG #56852，612 块）。书目题名所列举的《物质与记忆》《道德与宗教的两个来源》两书本库未入库，留痕，不虚构对应。两册是两部不同著作（非同一著作的分册），按「同一作者多部著作合刊」用 kind:\"texts\" 串成一个版本「bergson-en」，按册次拼接（1602＋612＝2214 块）：册二块号＝册内块号＋1602。本库暂无中译，单栏通读。\\n\\n一、单元粒度：unitLabel「章」，共 8 单元——《创造进化论》5 单元（导论＋第一至四章）；《时间与自由意志》3 单元（第一至三章）。每单元以本章章题块起、止于下一章章题块之前。\\n\\n二、逐块核对（册内块号，2026-12-31 实测）：\\n《创造进化论》（t303504de7f，1602 块：h×1、p×1563、hr×35、li×3）：块 0 库内 h1；1–9 书名页；10「TRANSLATOR'S NOTE」；17–49 为目录（19「INTRODUCTION ix」、20–25「CHAPTER I–IV」目录条、26 起各章细目）；正文自块 50「INTRODUCTION」起；章题块 66「CHAPTER I」、231「CHAPTER II」、379「CHAPTER III」、503「CHAPTER IV」；块 650 起「INDEX」为索引（至 1601），不入单元，故第四章收至块 650 之前。\\n《时间与自由意志》（tad5f118fbf，612 块：h×1、p×610、li×1）：块 0 库内 h1；1–17 书名页（TIME AND FREE WILL／Authorized Translation by F. L. POGSON／LONDON 1913）；18–204「TRANSLATOR'S PREFACE」；205–209「AUTHOR'S PREFACE」；210–228 为目录（211–214「CHAPTER I–III」目录条、215 起各章细目）；正文自块 229「CHAPTER I」起；章题块 360「CHAPTER II」、439「CHAPTER III」；第三章正文至块 601，602–611 为章末注释（「[1] On this point see Lange…」等，属第三章），至本册末块 611，故第三章收至 [439,612)。\\n\\n三、块型与引法：两册共 h×2、hr×35（皆在《创造进化论》正文内）、li×4。texts 版本一律物化为 inline，hr 丢弃、li 降为 p（构建器自动规范化），文本照录不改；单元 refs 为虚拟块整块区间。\\n\\n四、单元外内容：册一 0–49（库内标题、书名页、TRANSLATOR'S NOTE、目录）与 650–1601（索引）；册二（虚拟 1602 起）1602–1830（库内标题、书名页、TRANSLATOR'S PREFACE、AUTHOR'S PREFACE、目录）。\\n\\n五、排除与取舍：两册为两部不同著作，非重本，全部保留（5-gram 互覆盖近 0）；书目题名所列另两书未入库，已留痕。许可：两册均为 Project Gutenberg 公有领域（pd）。无 NC／restricted 文本。",
+  "versions": {
+    "bergson-en": {
+      "kind": "texts",
+      "textIds": [
+        "t303504de7f",
+        "tad5f118fbf"
+      ],
+      "name": "柏格森著作两种（英文，Project Gutenberg 两册）",
+      "short": "英文两册合刊",
+      "role": "底本",
+      "lang": "en",
+      "align": "manual"
+    }
+  },
+  "units": [
+    {
+      "title": "《创造进化论》导论（Introduction）",
+      "part": "《创造进化论》（Creative Evolution）",
+      "refs": {
+        "bergson-en": [
+          50,
+          66
+        ]
+      }
+    },
+    {
+      "title": "《创造进化论》第一章　生命的进化：机械论与目的论（Chapter I. The Evolution of Life—Mechanism and Teleology）",
+      "part": "《创造进化论》（Creative Evolution）",
+      "refs": {
+        "bergson-en": [
+          66,
+          231
+        ]
+      }
+    },
+    {
+      "title": "《创造进化论》第二章　生命进化的分歧方向：麻木、智慧、本能（Chapter II. The Divergent Directions of the Evolution of Life）",
+      "part": "《创造进化论》（Creative Evolution）",
+      "refs": {
+        "bergson-en": [
+          231,
+          379
+        ]
+      }
+    },
+    {
+      "title": "《创造进化论》第三章　生命的意义：自然的秩序与智慧的形式（Chapter III. On the Meaning of Life）",
+      "part": "《创造进化论》（Creative Evolution）",
+      "refs": {
+        "bergson-en": [
+          379,
+          503
+        ]
+      }
+    },
+    {
+      "title": "《创造进化论》第四章　思维的摄影机式的机制与机械论的幻象（Chapter IV. The Cinematographical Mechanism of Thought）",
+      "part": "《创造进化论》（Creative Evolution）",
+      "refs": {
+        "bergson-en": [
+          503,
+          650
+        ]
+      }
+    },
+    {
+      "title": "《时间与自由意志》第一章　心理状态的强度（Chapter I. The Intensity of Psychic States）",
+      "part": "《时间与自由意志》（Time and Free Will）",
+      "refs": {
+        "bergson-en": [
+          1831,
+          1962
+        ]
+      }
+    },
+    {
+      "title": "《时间与自由意志》第二章　意识状态的多样性（Chapter II. The Multiplicity of Conscious States）",
+      "part": "《时间与自由意志》（Time and Free Will）",
+      "refs": {
+        "bergson-en": [
+          1962,
+          2041
+        ]
+      }
+    },
+    {
+      "title": "《时间与自由意志》第三章　意识状态的组织（Chapter III. The Organization of Conscious States）",
+      "part": "《时间与自由意志》（Time and Free Will）",
+      "refs": {
+        "bergson-en": [
+          2041,
+          2214
+        ]
+      }
+    }
+  ]
+}

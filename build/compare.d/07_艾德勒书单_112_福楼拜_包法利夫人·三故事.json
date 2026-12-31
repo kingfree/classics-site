@@ -1,0 +1,535 @@
+{
+  "book": "07_艾德勒书单/112_福楼拜_包法利夫人·三故事",
+  "unitLabel": "章",
+  "base": "taab89e8cdb",
+  "align": "manual",
+  "groups": [
+    "法文原文",
+    "英译"
+  ],
+  "note": "以福楼拜《包法利夫人》法文原文（taab89e8cdb，Project Gutenberg #14155）为底本，与英译本（tb715eac18c，Project Gutenberg #2413，Eleanor Marx Aveling 译）按全书三部三十五章对读，unitLabel「章」。法文本以 p 块 PARTIE 标题（13「PREMIÈRE PARTIE」、312「DEUXIÈME PARTIE」、1695「TROISIÈME PARTIE」）与章题罗马数字 p 块（14「I」…2978「XI」）分章；英译本以 11「Part I」／333「Part II」／1625「Part III」与 12「Chapter One」…2751「Chapter Eleven」分章。两部章数逐部对应：第一部 9 章、第二部 15 章、第三部 11 章，共 35 单元。每部第一部章单元起始含该部 PARTIE／Part 标题块。\n\n不入单元者：法文本 0–12（块 0 库内 h1 题；1–4 书名与作者名；5「Table des matières」目录；6–12 致 Marie-Antoine-Jules Senard 献词，署「GUSTAVE FLAUBERT」与日期「Paris, 12 avril 1857」）不含正文，不入单元；英译本 0–10（块 0 库内 h1 题；1–4 书名与译者、献词题；5–9 献词与日期；10「MADAME BOVARY」书名页）不入单元。两本均无卷末附录；法本末块 3045「Il vient de recevoir la croix d'honneur.」与英本末块 2820「He has just received the cross of the Legion of Honour.」为正文终点，随末章照录。\n\n说明：本集题为「包法利夫人·三故事」，但本库仅收《包法利夫人》法文与英译两种文本，未收《三故事》，故本对读仅覆盖《包法利夫人》。",
+  "versions": {
+    "taab89e8cdb": {
+      "short": "法文原文",
+      "role": "底本",
+      "group": "法文原文",
+      "canBase": true,
+      "lang": "fr",
+      "year": 1857,
+      "dateText": "1857（Project Gutenberg #14155）",
+      "desc": "福楼拜《Madame Bovary》法文原文（Project Gutenberg #14155），三部三十五章，附献词与目录。",
+      "caveat": "Project Gutenberg 法文录入本，含断行与印刷体标点，照录不改；卷首含目录（块 5，全章节目录合于一 p 块）与献词，不入单元。",
+      "notes": [
+        "3046 块（h 1、p 3045）。块 0 库内 h1 题；1–12 卷首（书名、献词、目录，见书级 note）；部题块 13「PREMIÈRE PARTIE」、312「DEUXIÈME PARTIE」、1695「TROISIÈME PARTIE」；章题块：第一部 14「I」、69「II」、104「III」、131「IV」、146「V」、155「VI」、169「VII」、199「VIII」、264「IX」；第二部 313「I」…1625「XV」（位于 313/365/414/482/501/582/738/814/1012/1141/1228/1311/1464/1565/1625）；第三部 1696「I」…2978「XI」（1696/1872/1987/2011/2049/2226/2423/2600/2819/2921/2978）。",
+        "覆盖 35/35；单元外仅 0–12（13 块）。"
+      ]
+    },
+    "tb715eac18c": {
+      "short": "英译（Aveling）",
+      "role": "译文",
+      "group": "英译",
+      "canBase": false,
+      "lang": "en",
+      "year": 1886,
+      "dateText": "1886（Eleanor Marx Aveling 译；Project Gutenberg #2413）",
+      "desc": "福楼拜《Madame Bovary》英译本（Eleanor Marx Aveling 译，Project Gutenberg #2413），三部三十五章。",
+      "caveat": "Project Gutenberg 录入本，含断行与注号，照录不改；卷首 0–10 书名与献词不入单元。",
+      "notes": [
+        "2821 块（h 1、p 2820）。块 0 库内 h1 题；1–10 书名页与献词；部题块 11「Part I」、333「Part II」、1625「Part III」；章题块：第一部 12「Chapter One」、67「Chapter Two」、105「Chapter Three」、132「Chapter Four」、151「Chapter Five」、162「Chapter Six」、180「Chapter Seven」、207「Chapter Eight」、286「Chapter Nine」；第二部 334「Chapter One」…1562「Chapter Fifteen」（334/387/436/508/533/609/747/817/998/1111/1186/1269/1415/1504/1562）；第三部 1626「Chapter One」…2751「Chapter Eleven」（1626/1781/1874/1895/1929/2080/2264/2419/2615/2707/2751）。",
+        "覆盖 35/35；单元外仅 0–10（11 块）。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一部（Première Partie／Part I） 第1章（I／Chapter One）",
+      "refs": {
+        "taab89e8cdb": [
+          13,
+          69
+        ],
+        "tb715eac18c": [
+          11,
+          67
+        ]
+      },
+      "note": "法文 13（13「PREMIÈRE PARTIE」+ 章题「I」）至 68；英译 11（11「Part I」+ 「Chapter One」）至 66。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第2章（II／Chapter Two）",
+      "refs": {
+        "taab89e8cdb": [
+          69,
+          104
+        ],
+        "tb715eac18c": [
+          67,
+          105
+        ]
+      },
+      "note": "法文 69（章题「II」）至 103；英译 67（「Chapter Two」）至 104。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第3章（III／Chapter Three）",
+      "refs": {
+        "taab89e8cdb": [
+          104,
+          131
+        ],
+        "tb715eac18c": [
+          105,
+          132
+        ]
+      },
+      "note": "法文 104（章题「III」）至 130；英译 105（「Chapter Three」）至 131。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第4章（IV／Chapter Four）",
+      "refs": {
+        "taab89e8cdb": [
+          131,
+          146
+        ],
+        "tb715eac18c": [
+          132,
+          151
+        ]
+      },
+      "note": "法文 131（章题「IV」）至 145；英译 132（「Chapter Four」）至 150。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第5章（V／Chapter Five）",
+      "refs": {
+        "taab89e8cdb": [
+          146,
+          155
+        ],
+        "tb715eac18c": [
+          151,
+          162
+        ]
+      },
+      "note": "法文 146（章题「V」）至 154；英译 151（「Chapter Five」）至 161。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第6章（VI／Chapter Six）",
+      "refs": {
+        "taab89e8cdb": [
+          155,
+          169
+        ],
+        "tb715eac18c": [
+          162,
+          180
+        ]
+      },
+      "note": "法文 155（章题「VI」）至 168；英译 162（「Chapter Six」）至 179。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第7章（VII／Chapter Seven）",
+      "refs": {
+        "taab89e8cdb": [
+          169,
+          199
+        ],
+        "tb715eac18c": [
+          180,
+          207
+        ]
+      },
+      "note": "法文 169（章题「VII」）至 198；英译 180（「Chapter Seven」）至 206。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第8章（VIII／Chapter Eight）",
+      "refs": {
+        "taab89e8cdb": [
+          199,
+          264
+        ],
+        "tb715eac18c": [
+          207,
+          286
+        ]
+      },
+      "note": "法文 199（章题「VIII」）至 263；英译 207（「Chapter Eight」）至 285。"
+    },
+    {
+      "title": "第一部（Première Partie／Part I） 第9章（IX／Chapter Nine）",
+      "refs": {
+        "taab89e8cdb": [
+          264,
+          312
+        ],
+        "tb715eac18c": [
+          286,
+          333
+        ]
+      },
+      "note": "法文 264（章题「IX」）至 311；英译 286（「Chapter Nine」）至 332。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第1章（I／Chapter One）",
+      "refs": {
+        "taab89e8cdb": [
+          312,
+          365
+        ],
+        "tb715eac18c": [
+          333,
+          387
+        ]
+      },
+      "note": "法文 312（312「DEUXIÈME PARTIE」+ 章题「I」）至 364；英译 333（333「Part II」+ 「Chapter One」）至 386。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第2章（II／Chapter Two）",
+      "refs": {
+        "taab89e8cdb": [
+          365,
+          414
+        ],
+        "tb715eac18c": [
+          387,
+          436
+        ]
+      },
+      "note": "法文 365（章题「II」）至 413；英译 387（「Chapter Two」）至 435。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第3章（III／Chapter Three）",
+      "refs": {
+        "taab89e8cdb": [
+          414,
+          482
+        ],
+        "tb715eac18c": [
+          436,
+          508
+        ]
+      },
+      "note": "法文 414（章题「III」）至 481；英译 436（「Chapter Three」）至 507。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第4章（IV／Chapter Four）",
+      "refs": {
+        "taab89e8cdb": [
+          482,
+          501
+        ],
+        "tb715eac18c": [
+          508,
+          533
+        ]
+      },
+      "note": "法文 482（章题「IV」）至 500；英译 508（「Chapter Four」）至 532。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第5章（V／Chapter Five）",
+      "refs": {
+        "taab89e8cdb": [
+          501,
+          582
+        ],
+        "tb715eac18c": [
+          533,
+          609
+        ]
+      },
+      "note": "法文 501（章题「V」）至 581；英译 533（「Chapter Five」）至 608。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第6章（VI／Chapter Six）",
+      "refs": {
+        "taab89e8cdb": [
+          582,
+          738
+        ],
+        "tb715eac18c": [
+          609,
+          747
+        ]
+      },
+      "note": "法文 582（章题「VI」）至 737；英译 609（「Chapter Six」）至 746。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第7章（VII／Chapter Seven）",
+      "refs": {
+        "taab89e8cdb": [
+          738,
+          814
+        ],
+        "tb715eac18c": [
+          747,
+          817
+        ]
+      },
+      "note": "法文 738（章题「VII」）至 813；英译 747（「Chapter Seven」）至 816。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第8章（VIII／Chapter Eight）",
+      "refs": {
+        "taab89e8cdb": [
+          814,
+          1012
+        ],
+        "tb715eac18c": [
+          817,
+          998
+        ]
+      },
+      "note": "法文 814（章题「VIII」）至 1011；英译 817（「Chapter Eight」）至 997。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第9章（IX／Chapter Nine）",
+      "refs": {
+        "taab89e8cdb": [
+          1012,
+          1141
+        ],
+        "tb715eac18c": [
+          998,
+          1111
+        ]
+      },
+      "note": "法文 1012（章题「IX」）至 1140；英译 998（「Chapter Nine」）至 1110。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第10章（X／Chapter Ten）",
+      "refs": {
+        "taab89e8cdb": [
+          1141,
+          1228
+        ],
+        "tb715eac18c": [
+          1111,
+          1186
+        ]
+      },
+      "note": "法文 1141（章题「X」）至 1227；英译 1111（「Chapter Ten」）至 1185。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第11章（XI／Chapter Eleven）",
+      "refs": {
+        "taab89e8cdb": [
+          1228,
+          1311
+        ],
+        "tb715eac18c": [
+          1186,
+          1269
+        ]
+      },
+      "note": "法文 1228（章题「XI」）至 1310；英译 1186（「Chapter Eleven」）至 1268。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第12章（XII／Chapter Twelve）",
+      "refs": {
+        "taab89e8cdb": [
+          1311,
+          1464
+        ],
+        "tb715eac18c": [
+          1269,
+          1415
+        ]
+      },
+      "note": "法文 1311（章题「XII」）至 1463；英译 1269（「Chapter Twelve」）至 1414。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第13章（XIII／Chapter Thirteen）",
+      "refs": {
+        "taab89e8cdb": [
+          1464,
+          1565
+        ],
+        "tb715eac18c": [
+          1415,
+          1504
+        ]
+      },
+      "note": "法文 1464（章题「XIII」）至 1564；英译 1415（「Chapter Thirteen」）至 1503。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第14章（XIV／Chapter Fourteen）",
+      "refs": {
+        "taab89e8cdb": [
+          1565,
+          1625
+        ],
+        "tb715eac18c": [
+          1504,
+          1562
+        ]
+      },
+      "note": "法文 1565（章题「XIV」）至 1624；英译 1504（「Chapter Fourteen」）至 1561。"
+    },
+    {
+      "title": "第二部（Deuxième Partie／Part II） 第15章（XV／Chapter Fifteen）",
+      "refs": {
+        "taab89e8cdb": [
+          1625,
+          1695
+        ],
+        "tb715eac18c": [
+          1562,
+          1625
+        ]
+      },
+      "note": "法文 1625（章题「XV」）至 1694；英译 1562（「Chapter Fifteen」）至 1624。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第1章（I／Chapter One）",
+      "refs": {
+        "taab89e8cdb": [
+          1695,
+          1872
+        ],
+        "tb715eac18c": [
+          1625,
+          1781
+        ]
+      },
+      "note": "法文 1695（1695「TROISIÈME PARTIE」+ 章题「I」）至 1871；英译 1625（1625「Part III」+ 「Chapter One」）至 1780。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第2章（II／Chapter Two）",
+      "refs": {
+        "taab89e8cdb": [
+          1872,
+          1987
+        ],
+        "tb715eac18c": [
+          1781,
+          1874
+        ]
+      },
+      "note": "法文 1872（章题「II」）至 1986；英译 1781（「Chapter Two」）至 1873。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第3章（III／Chapter Three）",
+      "refs": {
+        "taab89e8cdb": [
+          1987,
+          2011
+        ],
+        "tb715eac18c": [
+          1874,
+          1895
+        ]
+      },
+      "note": "法文 1987（章题「III」）至 2010；英译 1874（「Chapter Three」）至 1894。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第4章（IV／Chapter Four）",
+      "refs": {
+        "taab89e8cdb": [
+          2011,
+          2049
+        ],
+        "tb715eac18c": [
+          1895,
+          1929
+        ]
+      },
+      "note": "法文 2011（章题「IV」）至 2048；英译 1895（「Chapter Four」）至 1928。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第5章（V／Chapter Five）",
+      "refs": {
+        "taab89e8cdb": [
+          2049,
+          2226
+        ],
+        "tb715eac18c": [
+          1929,
+          2080
+        ]
+      },
+      "note": "法文 2049（章题「V」）至 2225；英译 1929（「Chapter Five」）至 2079。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第6章（VI／Chapter Six）",
+      "refs": {
+        "taab89e8cdb": [
+          2226,
+          2423
+        ],
+        "tb715eac18c": [
+          2080,
+          2264
+        ]
+      },
+      "note": "法文 2226（章题「VI」）至 2422；英译 2080（「Chapter Six」）至 2263。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第7章（VII／Chapter Seven）",
+      "refs": {
+        "taab89e8cdb": [
+          2423,
+          2600
+        ],
+        "tb715eac18c": [
+          2264,
+          2419
+        ]
+      },
+      "note": "法文 2423（章题「VII」）至 2599；英译 2264（「Chapter Seven」）至 2418。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第8章（VIII／Chapter Eight）",
+      "refs": {
+        "taab89e8cdb": [
+          2600,
+          2819
+        ],
+        "tb715eac18c": [
+          2419,
+          2615
+        ]
+      },
+      "note": "法文 2600（章题「VIII」）至 2818；英译 2419（「Chapter Eight」）至 2614。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第9章（IX／Chapter Nine）",
+      "refs": {
+        "taab89e8cdb": [
+          2819,
+          2921
+        ],
+        "tb715eac18c": [
+          2615,
+          2707
+        ]
+      },
+      "note": "法文 2819（章题「IX」）至 2920；英译 2615（「Chapter Nine」）至 2706。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第10章（X／Chapter Ten）",
+      "refs": {
+        "taab89e8cdb": [
+          2921,
+          2978
+        ],
+        "tb715eac18c": [
+          2707,
+          2751
+        ]
+      },
+      "note": "法文 2921（章题「X」）至 2977；英译 2707（「Chapter Ten」）至 2750。"
+    },
+    {
+      "title": "第三部（Troisième Partie／Part III） 第11章（XI／Chapter Eleven）",
+      "refs": {
+        "taab89e8cdb": [
+          2978,
+          3046
+        ],
+        "tb715eac18c": [
+          2751,
+          2821
+        ]
+      },
+      "note": "法文 2978（章题「XI」）至 3045；英译 2751（「Chapter Eleven」）至 2820。"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "book": "08_汉译名著/经济/035_中世纪经济社会史（上下册）",
+  "unitLabel": "卷",
+  "base": "thompson-en",
+  "note": "汤普森《中世纪经济社会史（300—1300）》英文原本（1928 年初版，archive.org 扫描）分两卷入库，同一著作的同一版本，故用一个 kind:texts 版本跨两册按卷序拼成一条块序列：卷二块号 = 册内块号 + 3417（卷一总块数）。以卷为单元（共两卷）；两卷各成一文件、卷内无跨卷同级题界可据，故不细到章。均为公有领域。",
+  "units": [
+    {
+      "title": "卷一（Vol. I）",
+      "refs": {
+        "thompson-en": [
+          0,
+          3417
+        ]
+      }
+    },
+    {
+      "title": "卷二（Vol. II）",
+      "refs": {
+        "thompson-en": [
+          3417,
+          8462
+        ]
+      }
+    }
+  ],
+  "versions": {
+    "thompson-en": {
+      "kind": "texts",
+      "textIds": [
+        "t2ae2679156",
+        "t035a8ac6b8"
+      ],
+      "name": "汤普森：中世纪经济社会史（上下册，英文原著，1928 年初版，archive.org 扫描）",
+      "short": "英文原著（上下两卷）",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文原著",
+      "caveat": "archive.org 扫描 OCR，章题有讹形（如「CHAPTER in」「CHAPTER Vm」「CHAPTER XXIIl」「CHAPTER XXVt」），照录不改。",
+      "notes": [
+        "上卷 3417 块、下卷 5045 块；两册按册序拼接，第 2 册起始块号 3417。",
+        "卷首出版信息、卷末索引与出版商广告照录。"
+      ]
+    }
+  }
+}

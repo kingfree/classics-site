@@ -1,0 +1,644 @@
+{
+  "book": "03_希腊罗马基督教/利维坦",
+  "unitLabel": "章",
+  "base": "t01a5f833b9",
+  "note": "以霍布斯《利维坦》四编四十七章为单元，按章题切分。词本说明：Project Gutenberg 英文全本（底本）47 章章题齐备（第 40 章题「CHAPTER XL OF...」无句点照录原文，第 46 章某本作「CHAP. XLVI.」），Molesworth 英文全集本（PG #73957）47 章亦可按章题定位并逐章对应（经章数核对为 47:47）。两本的第 47 章后各有「A REVIEW, AND CONCLUSION」（全书结语）与 FINIS/Transcriber’s Note 一卷外附加物，不入单元。第 4 个文本（1651 年初版影印 OCR）与拉丁文译本（1676 印本 OCR）因 OCR 不能可靠按章定位而未纳入对读，理由见书级 note 与各版本 caveat。 未纳入的文本（量化依据）：(1) tc15da129c7（1651 年初版影印 OCR，4486 块）——全篇章题 OCR 讹形严重（如「Chap.6. *3」「Chap.179,」「Chap. 4. ver. 1.)」等，页码页眉与正文混行，无可辨的 47 章章题序列），按章切分必错位，故不纳入；(2) tb8d1ca6bf4（拉丁文译本 1676 年印本 OCR，3151 块）——全篇仅首 58 块「PARS PRIMA」一处可辨，CAPUT/章题全部 OCR 讹毁（检索 CAPUT/Caput 仅得 4 处互不相关的残片），无法不臆测定位章界，故不纳入。两本均为公有领域，仅不在本对读配置中作对齐。",
+  "units": [
+    {
+      "title": "第1章 Of Sense",
+      "refs": {
+        "t01a5f833b9": [
+          95,
+          101
+        ],
+        "ta8c26fc81e": [
+          103,
+          112
+        ]
+      }
+    },
+    {
+      "title": "第2章 Of Imagination",
+      "refs": {
+        "t01a5f833b9": [
+          101,
+          116
+        ],
+        "ta8c26fc81e": [
+          112,
+          130
+        ]
+      }
+    },
+    {
+      "title": "第3章 Of the Consequence or Trayne of Imaginations",
+      "refs": {
+        "t01a5f833b9": [
+          116,
+          135
+        ],
+        "ta8c26fc81e": [
+          130,
+          151
+        ]
+      }
+    },
+    {
+      "title": "第4章 Of Speech",
+      "refs": {
+        "t01a5f833b9": [
+          135,
+          171
+        ],
+        "ta8c26fc81e": [
+          151,
+          190
+        ]
+      }
+    },
+    {
+      "title": "第5章 Of Reason, and Science.",
+      "refs": {
+        "t01a5f833b9": [
+          171,
+          203
+        ],
+        "ta8c26fc81e": [
+          190,
+          223
+        ]
+      }
+    },
+    {
+      "title": "第6章 Of the Interiour Beginnings of Voluntary Motions",
+      "refs": {
+        "t01a5f833b9": [
+          203,
+          277
+        ],
+        "ta8c26fc81e": [
+          223,
+          341
+        ]
+      }
+    },
+    {
+      "title": "第7章 Of the Ends or Resolutions of Discourse",
+      "refs": {
+        "t01a5f833b9": [
+          277,
+          288
+        ],
+        "ta8c26fc81e": [
+          341,
+          352
+        ]
+      }
+    },
+    {
+      "title": "第8章 Of the Vertues Commonly Called Intellectual; and their Contrary Defects",
+      "refs": {
+        "t01a5f833b9": [
+          288,
+          327
+        ],
+        "ta8c26fc81e": [
+          352,
+          392
+        ]
+      }
+    },
+    {
+      "title": "第9章 Of the Severall Subjects of Knowledge",
+      "refs": {
+        "t01a5f833b9": [
+          327,
+          383
+        ],
+        "ta8c26fc81e": [
+          392,
+          404
+        ]
+      }
+    },
+    {
+      "title": "第10章 Of Power, Worth, Dignity, Honour and Worthiness",
+      "refs": {
+        "t01a5f833b9": [
+          383,
+          441
+        ],
+        "ta8c26fc81e": [
+          404,
+          471
+        ]
+      }
+    },
+    {
+      "title": "第11章 Of the Difference of Manners",
+      "refs": {
+        "t01a5f833b9": [
+          441,
+          489
+        ],
+        "ta8c26fc81e": [
+          471,
+          522
+        ]
+      }
+    },
+    {
+      "title": "第12章 Of Religion",
+      "refs": {
+        "t01a5f833b9": [
+          489,
+          538
+        ],
+        "ta8c26fc81e": [
+          522,
+          577
+        ]
+      }
+    },
+    {
+      "title": "第13章 Of the Naturall Condition of Mankind, as Concerning their Felicity, and Misery",
+      "refs": {
+        "t01a5f833b9": [
+          538,
+          559
+        ],
+        "ta8c26fc81e": [
+          577,
+          601
+        ]
+      }
+    },
+    {
+      "title": "第14章 Of the First and Second Naturall Lawes, and of Contracts",
+      "refs": {
+        "t01a5f833b9": [
+          559,
+          623
+        ],
+        "ta8c26fc81e": [
+          601,
+          666
+        ]
+      }
+    },
+    {
+      "title": "第15章 Of Other Lawes of Nature",
+      "refs": {
+        "t01a5f833b9": [
+          623,
+          694
+        ],
+        "ta8c26fc81e": [
+          666,
+          740
+        ]
+      }
+    },
+    {
+      "title": "第16章 Of Persons, Authors, and Things Personated",
+      "refs": {
+        "t01a5f833b9": [
+          694,
+          730
+        ],
+        "ta8c26fc81e": [
+          740,
+          778
+        ]
+      }
+    },
+    {
+      "title": "第17章 Of the Causes, Generation, and Definition of a Common-wealth",
+      "refs": {
+        "t01a5f833b9": [
+          730,
+          757
+        ],
+        "ta8c26fc81e": [
+          778,
+          804
+        ]
+      }
+    },
+    {
+      "title": "第18章 Of the Rights of Soveraignes by Institution",
+      "refs": {
+        "t01a5f833b9": [
+          757,
+          797
+        ],
+        "ta8c26fc81e": [
+          804,
+          846
+        ]
+      }
+    },
+    {
+      "title": "第19章 Of the Severall Kinds of Common-wealth by Institution, and of Succession to the Soveraigne Power",
+      "refs": {
+        "t01a5f833b9": [
+          797,
+          830
+        ],
+        "ta8c26fc81e": [
+          846,
+          883
+        ]
+      }
+    },
+    {
+      "title": "第20章 Of Dominion Paternall and Despoticall",
+      "refs": {
+        "t01a5f833b9": [
+          830,
+          862
+        ],
+        "ta8c26fc81e": [
+          883,
+          918
+        ]
+      }
+    },
+    {
+      "title": "第21章 Of the Liberty of Subjects",
+      "refs": {
+        "t01a5f833b9": [
+          862,
+          906
+        ],
+        "ta8c26fc81e": [
+          918,
+          964
+        ]
+      }
+    },
+    {
+      "title": "第22章 Of Systemes Subject, Politicall, and Private",
+      "refs": {
+        "t01a5f833b9": [
+          906,
+          959
+        ],
+        "ta8c26fc81e": [
+          964,
+          1022
+        ]
+      }
+    },
+    {
+      "title": "第23章 Of the Publique Ministers of Soveraign Power",
+      "refs": {
+        "t01a5f833b9": [
+          959,
+          980
+        ],
+        "ta8c26fc81e": [
+          1022,
+          1045
+        ]
+      }
+    },
+    {
+      "title": "第24章 Of the Nutrition, and Procreation of a Common-wealth",
+      "refs": {
+        "t01a5f833b9": [
+          980,
+          1006
+        ],
+        "ta8c26fc81e": [
+          1045,
+          1072
+        ]
+      }
+    },
+    {
+      "title": "第25章 Of Counsell",
+      "refs": {
+        "t01a5f833b9": [
+          1006,
+          1026
+        ],
+        "ta8c26fc81e": [
+          1072,
+          1095
+        ]
+      }
+    },
+    {
+      "title": "第26章 Of Civill Lawes",
+      "refs": {
+        "t01a5f833b9": [
+          1026,
+          1101
+        ],
+        "ta8c26fc81e": [
+          1095,
+          1171
+        ]
+      }
+    },
+    {
+      "title": "第27章 Of Crimes, Excuses, and Extenuations",
+      "refs": {
+        "t01a5f833b9": [
+          1101,
+          1188
+        ],
+        "ta8c26fc81e": [
+          1171,
+          1261
+        ]
+      }
+    },
+    {
+      "title": "第28章 Of Punishments, and Rewards",
+      "refs": {
+        "t01a5f833b9": [
+          1188,
+          1239
+        ],
+        "ta8c26fc81e": [
+          1261,
+          1314
+        ]
+      }
+    },
+    {
+      "title": "第29章 Of Those Things that Weaken, or Tend to the Dissolution of a Common-wealth",
+      "refs": {
+        "t01a5f833b9": [
+          1239,
+          1280
+        ],
+        "ta8c26fc81e": [
+          1314,
+          1357
+        ]
+      }
+    },
+    {
+      "title": "第30章 Of the Office of the Soveraign Representative",
+      "refs": {
+        "t01a5f833b9": [
+          1280,
+          1334
+        ],
+        "ta8c26fc81e": [
+          1357,
+          1413
+        ]
+      }
+    },
+    {
+      "title": "第31章 Of the Kingdome of God by Nature",
+      "refs": {
+        "t01a5f833b9": [
+          1334,
+          1394
+        ],
+        "ta8c26fc81e": [
+          1413,
+          1478
+        ]
+      }
+    },
+    {
+      "title": "第32章 Of the Principles of Christian Politiques",
+      "refs": {
+        "t01a5f833b9": [
+          1394,
+          1412
+        ],
+        "ta8c26fc81e": [
+          1478,
+          1497
+        ]
+      }
+    },
+    {
+      "title": "第33章 Of the Number, Antiquity, Scope, Authority, and Interpreters of the Books of Holy Scripture",
+      "refs": {
+        "t01a5f833b9": [
+          1412,
+          1461
+        ],
+        "ta8c26fc81e": [
+          1497,
+          1544
+        ]
+      }
+    },
+    {
+      "title": "第34章 Of the Signification of Spirit, Angel, and Inspiration in the Books of Holy Scripture",
+      "refs": {
+        "t01a5f833b9": [
+          1461,
+          1499
+        ],
+        "ta8c26fc81e": [
+          1544,
+          1586
+        ]
+      }
+    },
+    {
+      "title": "第35章 Of the Signification in Scripture of Kingdome of God, of Holy, Sacred, and Sacrament",
+      "refs": {
+        "t01a5f833b9": [
+          1499,
+          1525
+        ],
+        "ta8c26fc81e": [
+          1586,
+          1615
+        ]
+      }
+    },
+    {
+      "title": "第36章 Of the Word of God, and of Prophets",
+      "refs": {
+        "t01a5f833b9": [
+          1525,
+          1561
+        ],
+        "ta8c26fc81e": [
+          1615,
+          1657
+        ]
+      }
+    },
+    {
+      "title": "第37章 Of Miracles, and their Use",
+      "refs": {
+        "t01a5f833b9": [
+          1561,
+          1584
+        ],
+        "ta8c26fc81e": [
+          1657,
+          1680
+        ]
+      }
+    },
+    {
+      "title": "第38章 Of the Signification in Scripture of Eternall Life, Hell, Salvation, the World to Come, and Redemption",
+      "refs": {
+        "t01a5f833b9": [
+          1584,
+          1626
+        ],
+        "ta8c26fc81e": [
+          1680,
+          1729
+        ]
+      }
+    },
+    {
+      "title": "第39章 Of the Signification in Scripture of the Word Church",
+      "refs": {
+        "t01a5f833b9": [
+          1626,
+          1636
+        ],
+        "ta8c26fc81e": [
+          1729,
+          1742
+        ]
+      }
+    },
+    {
+      "title": "第40章 Of the Rights of the Kingdome of God, in Abraham, Moses, High Priests, and the Kings of Judah",
+      "refs": {
+        "t01a5f833b9": [
+          1636,
+          1663
+        ],
+        "ta8c26fc81e": [
+          1742,
+          1772
+        ]
+      }
+    },
+    {
+      "title": "第41章 Of the Office of our Blessed Saviour",
+      "refs": {
+        "t01a5f833b9": [
+          1663,
+          1681
+        ],
+        "ta8c26fc81e": [
+          1772,
+          1794
+        ]
+      }
+    },
+    {
+      "title": "第42章 Of Power Ecclesiasticall",
+      "refs": {
+        "t01a5f833b9": [
+          1681,
+          1868
+        ],
+        "ta8c26fc81e": [
+          1794,
+          1987
+        ]
+      }
+    },
+    {
+      "title": "第43章 Of What is Necessary for a Mans Reception Into the Kingdome of Heaven.",
+      "refs": {
+        "t01a5f833b9": [
+          1868,
+          1914
+        ],
+        "ta8c26fc81e": [
+          1987,
+          2037
+        ]
+      }
+    },
+    {
+      "title": "第44章 Of Spirituall Darknesse from Misinterpretation of Scripture",
+      "refs": {
+        "t01a5f833b9": [
+          1914,
+          1977
+        ],
+        "ta8c26fc81e": [
+          2037,
+          2103
+        ]
+      }
+    },
+    {
+      "title": "第45章 Of Daemonology, and Other Reliques of the Religion of the Gentiles",
+      "refs": {
+        "t01a5f833b9": [
+          1977,
+          2037
+        ],
+        "ta8c26fc81e": [
+          2103,
+          2166
+        ]
+      }
+    },
+    {
+      "title": "第46章 Of Darknesse from Vain Philosophy, and Fabulous Traditions",
+      "refs": {
+        "t01a5f833b9": [
+          2037,
+          2111
+        ],
+        "ta8c26fc81e": [
+          2166,
+          2242
+        ]
+      }
+    },
+    {
+      "title": "第47章 Of the Benefit that Proceedeth from Such Darknesse, and to Whom it Accreweth",
+      "refs": {
+        "t01a5f833b9": [
+          2111,
+          2164
+        ],
+        "ta8c26fc81e": [
+          2242,
+          2295
+        ]
+      }
+    }
+  ],
+  "versions": {
+    "t01a5f833b9": {
+      "name": "利维坦（Leviathan，英文全本，Project Gutenberg #3207）",
+      "short": "英文全本（PG）",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文",
+      "notes": [
+        "依据 Pelican Classics 版（据 1651 初版）录入，章题保留 1651 拼写（如 KINGDOME、NATURALL）。",
+        "卷首出版信息、致 Francis Godolphin 献辞、CONTENTS OF THE CHAPTERS 目录与 TRANSCRIBER’S NOTES 均不入单元。",
+        "第 47 章后「A REVIEW, AND CONCLUSION」为全书结语，非章内文字，不入单元。"
+      ]
+    },
+    "ta8c26fc81e": {
+      "name": "利维坦（The English Works of Thomas Hobbes, Vol. III，Molesworth 编，1839/1840）",
+      "short": "英文全集本（Molesworth）",
+      "role": "对读",
+      "lang": "en",
+      "group": "英文",
+      "notes": [
+        "章题格式多为「CHAPTER I.」，第 46 章作「CHAP. XLVI.」；每章正文附 Sidenote 边注（入单元，照录）。",
+        "卷首总目与卷末出版商书目、Transcriber’s Note（OCR 校记）与结语「A REVIEW, AND CONCLUSION」均不入单元。"
+      ]
+    }
+  }
+}

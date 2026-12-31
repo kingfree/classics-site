@@ -1,0 +1,405 @@
+{
+  "book": "07_艾德勒书单/104_达尔文_物种起源·人类的由来自传",
+  "title": "《物种起源》《人类的由来》自传",
+  "unitLabel": "章",
+  "base": "darwin-en",
+  "align": "manual",
+  "note": "本书目（《物种起源》《人类的由来》自传）下辖三册英文原作，均为达尔文（Charles Darwin，1882 年卒）著作的 Project Gutenberg 公有领域电子本，是三部不同著作（非同一著作的分册）：册一《物种起源》（On the Origin of Species，PG #1228，1337 块）、册二《人类的由来》（The Descent of Man，PG #2300，4190 块）、册三《达尔文自传》（The Autobiography of Charles Darwin，PG #2010，177 块）。按「同一作者多部著作合刊」用 kind:\"texts\" 串成一个版本「darwin-en」，按册次拼接（1337＋4190＋177＝5704 块）：册二块号＝册内块号＋1337，册三＋5527。本库暂无中译，单栏通读。\\n\\n一、单元粒度：unitLabel「章」，共 38 单元——《物种起源》15 单元（导言＋第一至十四章）；《人类的由来》22 单元（导论＋第一至二十一章，章题冠以所属部 Part I/II/III）；《达尔文自传》1 单元（源本无章题块，全书为一单元，块 [5534,5704)）。每单元以本著作本章章题块起、止于下一章章题块之前。\\n\\n二、逐块核对（册内块号，2026-12-31 实测）：\\n《物种起源》（t02e4647919，1337 块：h×1、p×1322、li×14）：块 0 库内 h1；1–15 书名页与出版行；16–60 为目录（16「INTRODUCTION.」，33–59 为「CHAPTER I.–CHAPTER 14.」目录条，照录）；61「ON THE ORIGIN OF SPECIES.」书名行；正文自块 62「INTRODUCTION.」起；章题块（body 用罗马数字）依次 73、121、146、175、247、299、364、416、472、525、577、624、656、722（第一至十四章）；块 772 起「INDEX」为索引（块 773–1336 皆为索引条目如「Birds: acquiring fear…」），不入单元，故第十四章收至块 772 之前。\\n《人类的由来》（tc5eba27081，4190 块：h×1、p×4152、li×37）：块 0 库内 h1；1–2 书名；3–4「CONTENTS」与「PREFACE TO THE SECOND EDITION. DETAILED TABLE OF CONTENTS」；5–7 为三部分目录条（PART I／PART II／PART III，内含章目）；8–12 为第二版序（「PREFACE TO THE SECOND EDITION.」至「DOWN, BECKENHAM, KENT, September, 1874.」）；13「DETAILED TABLE OF CONTENTS」；14–38 为详细目录（14「INTRODUCTION.」、15「PART I.」、16–22 为第一至七章目、23「PART II.」、24–34 为第八至十八章目、35「PART III.」、36–38 为第十九至二十一章目）；39「THE DESCENT OF MAN; AND SELECTION IN RELATION TO SEX.」书名行；正文自块 40「INTRODUCTION.」起；块 47「PART I. THE DESCENT OR ORIGIN OF MAN.」（48 起第一章）、476「PART II. SEXUAL SELECTION.」（477 起第八章）、1239「PART III. SEXUAL SELECTION IN RELATION TO MAN, AND CONCLUSION.」（1240 起第十九章）为部题块，各部首章单元自部题块起（以使部题不被并入上一章）；章题块 48、86、165、229、291、332、375、477、606、641、725、778、842、926、1005、1050、1131、1180、1240、1301、1354；块 1393 起「INDEX」为索引（至 4188），块 4189「THE END.」，不入单元，故第二十一章收至块 1393 之前。\\n《达尔文自传》（t72f80482d6，177 块：h×1、p×174、li×2）：块 0 库内 h1；1–4 书名页（THE AUTOBIOGRAPHY OF CHARLES DARWIN／From The Life and Letters of Charles Darwin／By Charles Darwin／Edited by his Son Francis Darwin）；5「CONTENTS」；6 为目录条（照录）；正文自块 7「[My father's autobiographical recollections…」起至末块 176，全为一单元。\\n\\n三、块型与引法：三册共 h×3（各册块 0 为库内标题）、li×53。texts 版本一律物化为 inline，li 降为 p（构建器自动规范化），文本照录不改；单元 refs 为虚拟块整块区间。\\n\\n四、单元外内容：册一 0–61（库内标题、书名页、目录、书名行）与 772–1336（索引）；册二 1337–1376（库内标题、书名、CONTENTS、第二版序、DETAILED TABLE OF CONTENTS 与书名行）与虚拟 2730–5526（索引与 THE END）；册三 5527–5533（库内标题、书名页、CONTENTS 与目录条）。\\n\\n五、排除与取舍：三册为三部不同著作，非重本，全部保留（5-gram 互覆盖近 0）；无版本被排除。许可：三册均为 Project Gutenberg 公有领域（pd）。无 NC／restricted 文本。",
+  "versions": {
+    "darwin-en": {
+      "kind": "texts",
+      "textIds": [
+        "t02e4647919",
+        "tc5eba27081",
+        "t72f80482d6"
+      ],
+      "name": "达尔文著作三种（英文，Project Gutenberg 三册）",
+      "short": "英文三册合刊",
+      "role": "底本",
+      "lang": "en",
+      "align": "manual"
+    }
+  },
+  "units": [
+    {
+      "title": "《物种起源》导言（Introduction）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          62,
+          73
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第一章　家养状况下的变异（Chapter I. Variation under Domestication）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          73,
+          121
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第二章　自然状况下的变异（Chapter II. Variation under Nature）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          121,
+          146
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第三章　生存斗争（Chapter III. Struggle for Existence）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          146,
+          175
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第四章　自然选择（Chapter IV. Natural Selection）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          175,
+          247
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第五章　变异的法则（Chapter V. Laws of Variation）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          247,
+          299
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第六章　学说的难点（Chapter VI. Difficulties on Theory）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          299,
+          364
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第七章　本能（Chapter VII. Instinct）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          364,
+          416
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第八章　杂交（Chapter VIII. Hybridism）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          416,
+          472
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第九章　地质记录的不完全（Chapter IX. On the Imperfection of the Geological Record）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          472,
+          525
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第十章　生物在地质上的演替（Chapter X. On the Geological Succession of Organic Beings）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          525,
+          577
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第十一章　地理分布（Chapter XI. Geographical Distribution）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          577,
+          624
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第十二章　地理分布（续）（Chapter XII. Geographical Distribution—continued）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          624,
+          656
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第十三章　生物的亲缘关系：形态学、胚胎学、残迹器官（Chapter XIII. Mutual Affinities of Organic Beings）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          656,
+          722
+        ]
+      }
+    },
+    {
+      "title": "《物种起源》第十四章　复述与结论（Chapter XIV. Recapitulation and Conclusion）",
+      "part": "《物种起源》（On the Origin of Species）",
+      "refs": {
+        "darwin-en": [
+          722,
+          772
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》导论（Introduction）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1377,
+          1384
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第一章　人类由某种低等生物演化而来的证据（Chapter I. The Evidence of the Descent of Man from Some Lower Form）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1384,
+          1423
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第二章　人类由某种低等生物演化的方式（Chapter II. On the Manner of Development of Man）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1423,
+          1502
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第三章　人类与低等动物的心理能力比较（Chapter III. Comparison of the Mental Powers of Man and the Lower Animals）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1502,
+          1566
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第四章　人类与低等动物的心理能力比较（续）（Chapter IV. Comparison of the Mental Powers—continued）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1566,
+          1628
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第五章　原始与文明时代智力与道德能力的发展（Chapter V. On the Development of the Intellectual and Moral Faculties）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1628,
+          1669
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第六章　人类的亲缘关系与系谱（Chapter VI. On the Affinities and Genealogy of Man）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1669,
+          1712
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第一部 第七章　人类的种族（Chapter VII. On the Races of Man）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1712,
+          1813
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第八章　性选择的原则（Chapter VIII. Principles of Sexual Selection）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1813,
+          1943
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第九章　动物界低等纲的副性征（Chapter IX. Secondary Sexual Characters in the Lower Classes）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1943,
+          1978
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十章　昆虫的副性征（Chapter X. Secondary Sexual Characters of Insects）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          1978,
+          2062
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十一章　昆虫（续）鳞翅目（Chapter XI. Insects, continued. Lepidoptera）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2062,
+          2115
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十二章　鱼类、两栖类和爬行类的副性征（Chapter XII. Fishes, Amphibians, and Reptiles）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2115,
+          2179
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十三章　鸟类的副性征（Chapter XIII. Secondary Sexual Characters of Birds）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2179,
+          2263
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十四章　鸟类（续）（Chapter XIV. Birds—continued）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2263,
+          2342
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十五章　鸟类（续）（Chapter XV. Birds—continued）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2342,
+          2387
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十六章　鸟类（续完）（Chapter XVI. Birds—concluded）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2387,
+          2468
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十七章　哺乳类的副性征（Chapter XVII. Secondary Sexual Characters of Mammals）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2468,
+          2517
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第二部 第十八章　哺乳类的副性征（续）（Chapter XVIII. Secondary Sexual Characters of Mammals—continued）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2517,
+          2576
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第三部 第十九章　人类的副性征（Chapter XIX. Secondary Sexual Characters of Man）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2576,
+          2638
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第三部 第二十章　人类的副性征（续）（Chapter XX. Secondary Sexual Characters of Man—continued）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2638,
+          2691
+        ]
+      }
+    },
+    {
+      "title": "《人类的由来》第三部 第二十一章　总论与结论（Chapter XXI. General Summary and Conclusion）",
+      "part": "《人类的由来》（The Descent of Man）",
+      "refs": {
+        "darwin-en": [
+          2691,
+          2730
+        ]
+      }
+    },
+    {
+      "title": "《达尔文自传》（The Autobiography of Charles Darwin）",
+      "part": "《达尔文自传》",
+      "refs": {
+        "darwin-en": [
+          5534,
+          5704
+        ]
+      }
+    }
+  ]
+}

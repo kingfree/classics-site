@@ -1,0 +1,87 @@
+{
+  "book": "08_汉译名著/经济/008_政治经济学新原理",
+  "title": "政治经济学新原理",
+  "unitLabel": "卷",
+  "base": "sismondi-np-fr",
+  "align": "manual",
+  "note": "本书目为西斯蒙第《政治经济学新原理》1827 年法文第二版（Nouveaux principes d'économie politique，archive.org 扫描本 OCR）分两卷入藏：卷一 te8414d2c44（2731 块）、卷二 t55955163c0（2553 块）。本配置用 kind:\"texts\" 单一版本「sismondi-np-fr」跨两册（textIds＝[te8414d2c44, t55955163c0]），虚拟块序列＝卷一 0–2730 ＋ 卷二 2731–5283（卷二块号＝册内块号＋2731，共 5284 块）。本库暂无中译，单栏通读。\\n\\n一、单元粒度与边界：按《新原理》固有七卷（LIVRE PREMIER–SEPTIÈME）立 7 个单元，unitLabel「卷」，单元序号＝卷次 1–7；卷一收卷一至卷四，卷二收卷五至卷七（两册接缝正在第四卷末与第五卷首之间，无正文缺囗）。各卷以本卷卷题块起、止于下一卷卷题块之前，卷末收至目录/索引块之前。逐卷程序核对（册内块号）——卷一：块 0 库内 h1；1–12 为扫描残块；13 起书名页「NOUVEAUX PRINCIPES / ou / DE LA RICHESSE…」「A PARIS…1827」等；其後为「AVERTISSEMENT DE LA SECONDE ÉDITION」（含页眉残行「SUR CETTE SECONDE ÉDITION. Xvij」等）；块 120–121「PRINCIPES D'ÉCONOMIE POLITIQUE.」书名行；正文自块 122「LIYRE PREMIER」（OCR 讹形，即 LIVRE PREMIER，照录不改；块 123 卷题「OBJET DE l'économie POLITIQUE, ET ORIGINE DE CETTE SCIENCE.」）起；卷题块依次 122、336「LIVRE SECOND.」（337 卷题「FORMATION ET PROGRÈS DE LA RICHESSE.」）、675「LIVRE TROISIEME.」（676「DE LA RICHESSE TERRITORIALE.」）、1292「LIVRE QUATRIÈME.」（1293「DE LA RICHESSE COMMERCIALE.」）；第四卷末含「ADDITION AU LIVRE III」（块 1845 起）等附录性增补，均在第四卷正文内随卷保留；块 1865–1867 起「TABLE / DES MATIÈRES」为第一卷目录（1869 起为「OBJET DE l'économie POLITIQUE…」等目录条目），不入单元，故第四卷收至块 1866 之前（虚拟块 1866）。卷一 2731 块中，块 0–121 书前（含库内标题、扫描残块、书名页、告读者、书名行）、1866–2730 目录与卷末扫描残块，均不入单元。\\n卷二：块 0 库内 h1；1–60 扫描残块与书名页（「NOUVEAUX PRINCIPES D'ÉCONOMIE POLITIQUE.」在块 59–60）；正文自块 61「LIVRE CINQUIÈME.」（62「DU NUMÉRAIRE.」）起；卷题块依次 61、609「LIVRE SIXIÈME」（610「DE l'impôt.」）、984「LIVRE SEPTIÈME」（985「DE LA population:.」）；块 1777「TABLE ANALYTIQUE」起为卷二目录（1780 起为「LIVRE CINQUIEME.」等条目），不入单元，故第七卷收至卷二期块 1777 之前（虚拟块 4508）。卷末 1777–2552（目录及扫描残块）不入单元。\\n\\n二、块型与引法：卷一 h×1、p×2725、li×2、q×3；卷二 h×1、p×2547、q×3、li×2。texts 版本一律物化为 inline，hr 丢弃、li/q 等降为 p（构建器自动规范化），文本照录不改；单元 refs 为虚拟块整块区间。\\n\\n三、OCR 留痕：两册均为 archive.org 扫描本 OCR，页眉页码残行混入正文块（如卷一 90「SUR CETTE SECONDE ÉDITION. Xvij」、110「XXlj AVERTISSEMENT」、127「TOME I. 1」、1842「LIVRE IV, CHAPITRE XII. 463」），卷题亦有讹形（卷一 122「LIYRE PREMIER」、676/1293 之卷题大小写混杂），一律照录不改；单元边界只取可确认的卷题块，不受页眉干扰。\\n\\n四、排除与取舍：本书目仅此两册（同一版本同次印刷之分卷），非重复本，无版本被排除。许可：两册均为公有领域（pd，作者 1842 年卒，1827 年法文本）。无 NC／restricted 文本。",
+  "versions": {
+    "sismondi-np-fr": {
+      "kind": "texts",
+      "textIds": [
+        "te8414d2c44",
+        "t55955163c0"
+      ],
+      "name": "西斯蒙第：政治经济学新原理（1827 年法文版，两册）",
+      "short": "1827 法文原本（两册）",
+      "role": "底本",
+      "lang": "fr",
+      "align": "manual"
+    }
+  },
+  "units": [
+    {
+      "title": "第一卷　论政治经济学的对象及这门科学的起源（LIVRE PREMIER: Objet de l'économie politique, et origine de cette science）",
+      "refs": {
+        "sismondi-np-fr": [
+          122,
+          336
+        ]
+      }
+    },
+    {
+      "title": "第二卷　论财富的形成与进步（LIVRE SECOND: Formation et progrès de la richesse）",
+      "refs": {
+        "sismondi-np-fr": [
+          336,
+          675
+        ]
+      }
+    },
+    {
+      "title": "第三卷　论土地财富（LIVRE TROISIÈME: De la richesse territoriale）",
+      "refs": {
+        "sismondi-np-fr": [
+          675,
+          1292
+        ]
+      }
+    },
+    {
+      "title": "第四卷　论商业财富（LIVRE QUATRIÈME: De la richesse commerciale）",
+      "refs": {
+        "sismondi-np-fr": [
+          1292,
+          1866
+        ]
+      }
+    },
+    {
+      "title": "第五卷　论货币（LIVRE CINQUIÈME: Du numéraire）",
+      "refs": {
+        "sismondi-np-fr": [
+          2792,
+          3340
+        ]
+      }
+    },
+    {
+      "title": "第六卷　论税收（LIVRE SIXIÈME: De l'impôt）",
+      "refs": {
+        "sismondi-np-fr": [
+          3340,
+          3715
+        ]
+      }
+    },
+    {
+      "title": "第七卷　论人口（LIVRE SEPTIÈME: De la population）",
+      "refs": {
+        "sismondi-np-fr": [
+          3715,
+          4508
+        ]
+      }
+    }
+  ]
+}

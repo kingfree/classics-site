@@ -1,0 +1,514 @@
+{
+  "book": "03_希腊罗马基督教/莎士比亚全集",
+  "title": "莎士比亚全集",
+  "unitLabel": "剧",
+  "base": "td9479527da",
+  "align": "manual",
+  "note": "按莎剧通行篇目立 38 个单元（unitLabel「剧」，单元序号 1–38，次序依全集本剧名字母序），单元 title 取通行中译剧名＋英文原题。两版本均以「[起始块, 结束块)」整块区间定位，均为 kind:text，不物化 inline。\n\n版本与实测结构（2026-12-31 逐块核对 site/data/texts）：\n① 全集本（td9479527da，Project Gutenberg #100，40933 块：h×1、p×40922、li×9、hr×1）——底本：块 0 库内标题；1–4 书名页「The Complete Works of William Shakespeare / by William Shakespeare」、Contents 与一行总目；块 5–314 为十四行诗集（5「THE SONNETS」、6 起 154 首、314「THE END」）；戏剧正文自块 315「ALL'S WELL THAT ENDS WELL」起，38 部剧题头块（全大写）依次 315、1437、2965、3953、4668、6069、7171、8582、9567、10670、11599、12524、13560、14615、15514、16213、17227、18565、19763、20649、21745、22540、23823、24491、25631、27054、27889、28620、30001、31098、32218、33011、34010、34773、36176、37285、38313、39414，末剧《冬天的故事》[39414, 40367)；40367–40932 为诗集（THE PASSIONATE PILGRIM、THE PHOENIX AND THE TURTLE、THE RAPE OF LUCRECE、VENUS AND ADONIS，末块 40932「FINIS」）。每剧题头后原书附 Contents 与 Dramatis Personæ（如《亨利八世》块 14615 剧题、14616–14622 目录与剧中人物表、14623 再次剧题──均属本剧正文，随本剧保留；《罗密欧与朱丽叶》30001 后 30003「THE PROLOGUE.」等同理）。\n② 第一对开本（tacbfa7094d，Project Gutenberg #2270，27210 块：h×1、p×27029、li×178、hr×2）——对读：块 0 库内标题；1–57 卷首（1–11 执行董事说明、13–17 扫描者说明、18–19 PG 说明含「Shakespeare's First Folio/35 Plays」、20–22「To the Reader.」、23 书名页「MR. William SHAKESPEARES Comedies, Histories & Tragedies」、24–31 献辞「TO THE MOST NOBLE AND INCOMPARABLE PAIRE OF BRETHREN」及 JOHN HEMINGE／HENRY CONDELL 署名、32–35「To the great Variety of Readers.」、36–42「A CATALOGVE of the Seuerall Comedies, Historie, and Tragedies」含 COMEDIES.／HISTORIES.／TRAGEDIES. 分类总目、43–54 赞诗（BEN JONSON 等）、55 书名行、56–57「The Names of the Principall Actors in all these Playes」）；戏剧正文自块 58「The Tempest」起，35 部剧题头块（首字母大写的短 p 块，如 58「The Tempest」、812「The Two Gentlemen of Verona」、1529「The Merry Wiues of Windsor」、2392「Measvre, For Measure」、3210「The Comedie of Errors」、4608「Loues Labour's lost」、8159「All's Well, that Ends Well」、21003「The Tragedie of Julius Caesar」、22442「The Tragedie of Hamlet」、25206「The Tragedie of Anthonie, and Cleopatra」、26367「The Tragedie of Cymbeline」），末剧《辛白林》至册末 27209「FINIS. THE TRAGEDIE OF CYMBELINE.」。对开本电子本为 35 剧（块 19 自称「35 Plays」）：缺《配力克里斯》《两贵亲》（对开本原未收），并缺《特洛伊罗斯与克瑞西达》（全书 27210 块检索「Troil」「Cresse」命中 0，PG #2270 实未录该剧）；对开本无十四行诗与诗集。对开本各剧末尾原书「FINIS. …」「THE ACTORS NAMES.」等随所在剧保留（如块 13074「THE ACTORS NAMES.」、13076 第二部《亨利四世》收场白在《亨利五世》块 13077 之前，属第二部《亨利四世》；块 21000「THE ACTORS NAMES.」、21002「THE LIFE OF TYMON OF ATHENS.」在《裘力斯·恺撒》块 21003 之前，属《雅典的泰门》）。\n③ 对开本与全集本剧目对应：38 单元中 35 单元两本皆有，全集本的《泰尔亲王配力克里斯》（单元 26）、《特洛伊罗斯与克瑞西达》（单元 34）、《两贵亲》（单元 37）对开本缺。两本次序不同（全集本按剧名字母序；对开本按 1623 原书 Comedies→Histories→Tragedies 编次），按剧名实指映射，非错位。\n\n排除版本（量化依据）：t5623413e73（莎士比亚十四行诗，Project Gutenberg #1041，311 块：h×1、p×310）——系 1609 年四开本十四行诗集而非戏剧，无法与 38 个「剧」单元对应；其与全集本十四行诗段（块 5–314）5-gram 双向覆盖 87.2%（诗集→全集本）／87.8%（全集本→诗集），判为同一组诗（154 首同序，异文仅标点与古拼写），全集本已完整收录于单元外块 5–314，故不设版本、留痕。本书 3 个 textId 收 2 个。\n\n块型与引法：全集本 h×1／p×40922／li×9／hr×1；对开本 h×1／p×27029／li×178／hr×2。两本均保持整块区间，文本照录不改（对开本的 17 世纪拼写如「liue」「Loues Labour's lost」「Measvre, For Measure」「Anthonie」与全集本弯引号「’」照录）。\n\n单元外内容：全集本 0–4（库内标题、书名页、Contents 与一行总目）、5–314 十四行诗集（THE SONNETS…THE END）、40367–40932 诗集（THE PASSIONATE PILGRIM、THE PHOENIX AND THE TURTLE、THE RAPE OF LUCRECE 含 THE ARGUMENT.、VENUS AND ADONIS，止于 40932 FINIS）；对开本 0–57（库内标题、执行董事与扫描者说明、PG 说明、To the Reader、书名页、献辞、致读者、分类总目 CATALOGVE、赞诗四首、书名行、演员表）。两本均无索引等后缀。\n\n许可：两本均为 Project Gutenberg 公有领域（pd：PG #100、#2270），原书 1623 年首印，作者 1616 年卒；无 restricted 文本。",
+  "versions": {
+    "td9479527da": {
+      "short": "全集本（PG #100）",
+      "role": "底本",
+      "lang": "en",
+      "group": "全集本"
+    },
+    "tacbfa7094d": {
+      "short": "第一对开本（1623，PG #2270）",
+      "role": "对读",
+      "lang": "en",
+      "group": "第一对开本"
+    }
+  },
+  "groups": [
+    "全集本",
+    "第一对开本"
+  ],
+  "units": [
+    {
+      "title": "《终成眷属》（All's Well That Ends Well）",
+      "refs": {
+        "td9479527da": [
+          315,
+          1437
+        ],
+        "tacbfa7094d": [
+          8159,
+          9020
+        ]
+      }
+    },
+    {
+      "title": "《安东尼与克莉奥佩特拉》（Antony and Cleopatra）",
+      "refs": {
+        "td9479527da": [
+          1437,
+          2965
+        ],
+        "tacbfa7094d": [
+          25206,
+          26367
+        ]
+      }
+    },
+    {
+      "title": "《皆大欢喜》（As You Like It）",
+      "refs": {
+        "td9479527da": [
+          2965,
+          3953
+        ],
+        "tacbfa7094d": [
+          6612,
+          7347
+        ]
+      }
+    },
+    {
+      "title": "《错中错》（The Comedy of Errors）",
+      "refs": {
+        "td9479527da": [
+          3953,
+          4668
+        ],
+        "tacbfa7094d": [
+          3210,
+          3774
+        ]
+      }
+    },
+    {
+      "title": "《科利奥兰纳斯》（Coriolanus）",
+      "refs": {
+        "td9479527da": [
+          4668,
+          6069
+        ],
+        "tacbfa7094d": [
+          17911,
+          18988
+        ]
+      }
+    },
+    {
+      "title": "《辛白林》（Cymbeline）",
+      "refs": {
+        "td9479527da": [
+          6069,
+          7171
+        ],
+        "tacbfa7094d": [
+          26367,
+          27210
+        ]
+      }
+    },
+    {
+      "title": "《哈姆雷特》（Hamlet）",
+      "refs": {
+        "td9479527da": [
+          7171,
+          8582
+        ],
+        "tacbfa7094d": [
+          22442,
+          23392
+        ]
+      }
+    },
+    {
+      "title": "《亨利四世》上篇（Henry IV, Part 1）",
+      "refs": {
+        "td9479527da": [
+          8582,
+          9567
+        ],
+        "tacbfa7094d": [
+          11556,
+          12300
+        ]
+      }
+    },
+    {
+      "title": "《亨利四世》下篇（Henry IV, Part 2）",
+      "refs": {
+        "td9479527da": [
+          9567,
+          10670
+        ],
+        "tacbfa7094d": [
+          12300,
+          13077
+        ]
+      }
+    },
+    {
+      "title": "《亨利五世》（Henry V）",
+      "refs": {
+        "td9479527da": [
+          10670,
+          11599
+        ],
+        "tacbfa7094d": [
+          13077,
+          13806
+        ]
+      }
+    },
+    {
+      "title": "《亨利六世》上篇（Henry VI, Part 1）",
+      "refs": {
+        "td9479527da": [
+          11599,
+          12524
+        ],
+        "tacbfa7094d": [
+          13806,
+          14537
+        ]
+      }
+    },
+    {
+      "title": "《亨利六世》中篇（Henry VI, Part 2）",
+      "refs": {
+        "td9479527da": [
+          12524,
+          13560
+        ],
+        "tacbfa7094d": [
+          14537,
+          15336
+        ]
+      }
+    },
+    {
+      "title": "《亨利六世》下篇（Henry VI, Part 3）",
+      "refs": {
+        "td9479527da": [
+          13560,
+          14615
+        ],
+        "tacbfa7094d": [
+          15336,
+          16159
+        ]
+      }
+    },
+    {
+      "title": "《亨利八世》（Henry VIII）",
+      "refs": {
+        "td9479527da": [
+          14615,
+          15514
+        ],
+        "tacbfa7094d": [
+          17215,
+          17911
+        ]
+      }
+    },
+    {
+      "title": "《约翰王》（King John）",
+      "refs": {
+        "td9479527da": [
+          15514,
+          16213
+        ],
+        "tacbfa7094d": [
+          10479,
+          11011
+        ]
+      }
+    },
+    {
+      "title": "《裘力斯·恺撒》（Julius Caesar）",
+      "refs": {
+        "td9479527da": [
+          16213,
+          17227
+        ],
+        "tacbfa7094d": [
+          21003,
+          21756
+        ]
+      }
+    },
+    {
+      "title": "《李尔王》（King Lear）",
+      "refs": {
+        "td9479527da": [
+          17227,
+          18565
+        ],
+        "tacbfa7094d": [
+          23392,
+          24290
+        ]
+      }
+    },
+    {
+      "title": "《爱的徒劳》（Love's Labour's Lost）",
+      "refs": {
+        "td9479527da": [
+          18565,
+          19763
+        ],
+        "tacbfa7094d": [
+          4608,
+          5511
+        ]
+      }
+    },
+    {
+      "title": "《麦克白》（Macbeth）",
+      "refs": {
+        "td9479527da": [
+          19763,
+          20649
+        ],
+        "tacbfa7094d": [
+          21756,
+          22442
+        ]
+      }
+    },
+    {
+      "title": "《一报还一报》（Measure for Measure）",
+      "refs": {
+        "td9479527da": [
+          20649,
+          21745
+        ],
+        "tacbfa7094d": [
+          2392,
+          3210
+        ]
+      }
+    },
+    {
+      "title": "《威尼斯商人》（The Merchant of Venice）",
+      "refs": {
+        "td9479527da": [
+          21745,
+          22540
+        ],
+        "tacbfa7094d": [
+          6006,
+          6612
+        ]
+      }
+    },
+    {
+      "title": "《温莎的风流娘儿们》（The Merry Wives of Windsor）",
+      "refs": {
+        "td9479527da": [
+          22540,
+          23823
+        ],
+        "tacbfa7094d": [
+          1529,
+          2392
+        ]
+      }
+    },
+    {
+      "title": "《仲夏夜之梦》（A Midsummer Night's Dream）",
+      "refs": {
+        "td9479527da": [
+          23823,
+          24491
+        ],
+        "tacbfa7094d": [
+          5511,
+          6006
+        ]
+      }
+    },
+    {
+      "title": "《无事生非》（Much Ado About Nothing）",
+      "refs": {
+        "td9479527da": [
+          24491,
+          25631
+        ],
+        "tacbfa7094d": [
+          3774,
+          4608
+        ]
+      }
+    },
+    {
+      "title": "《奥赛罗》（Othello）",
+      "refs": {
+        "td9479527da": [
+          25631,
+          27054
+        ],
+        "tacbfa7094d": [
+          24290,
+          25206
+        ]
+      }
+    },
+    {
+      "title": "《泰尔亲王配力克里斯》（Pericles, Prince of Tyre）",
+      "note": "第一对开本（PG #2270）缺此剧（对开本原未收《配力克里斯》）；全集本 [27054,27889)。",
+      "refs": {
+        "td9479527da": [
+          27054,
+          27889
+        ]
+      }
+    },
+    {
+      "title": "《理查二世》（Richard II）",
+      "refs": {
+        "td9479527da": [
+          27889,
+          28620
+        ],
+        "tacbfa7094d": [
+          11011,
+          11556
+        ]
+      }
+    },
+    {
+      "title": "《理查三世》（Richard III）",
+      "refs": {
+        "td9479527da": [
+          28620,
+          30001
+        ],
+        "tacbfa7094d": [
+          16159,
+          17215
+        ]
+      }
+    },
+    {
+      "title": "《罗密欧与朱丽叶》（Romeo and Juliet）",
+      "refs": {
+        "td9479527da": [
+          30001,
+          31098
+        ],
+        "tacbfa7094d": [
+          19541,
+          20276
+        ]
+      }
+    },
+    {
+      "title": "《驯悍记》（The Taming of the Shrew）",
+      "refs": {
+        "td9479527da": [
+          31098,
+          32218
+        ],
+        "tacbfa7094d": [
+          7347,
+          8159
+        ]
+      }
+    },
+    {
+      "title": "《暴风雨》（The Tempest）",
+      "refs": {
+        "td9479527da": [
+          32218,
+          33011
+        ],
+        "tacbfa7094d": [
+          58,
+          812
+        ]
+      }
+    },
+    {
+      "title": "《雅典的泰门》（Timon of Athens）",
+      "refs": {
+        "td9479527da": [
+          33011,
+          34010
+        ],
+        "tacbfa7094d": [
+          20276,
+          21003
+        ]
+      }
+    },
+    {
+      "title": "《泰特斯·安德洛尼克斯》（Titus Andronicus）",
+      "refs": {
+        "td9479527da": [
+          34010,
+          34773
+        ],
+        "tacbfa7094d": [
+          18988,
+          19541
+        ]
+      }
+    },
+    {
+      "title": "《特洛伊罗斯与克瑞西达》（Troilus and Cressida）",
+      "note": "第一对开本（PG #2270）缺此剧（全书 27210 块检索「Troil」「Cresse」命中 0，该电子本未录此剧；对开本 1623 年原目次中有《特洛伊罗斯与克瑞西达》）；全集本 [34773,36176)。",
+      "refs": {
+        "td9479527da": [
+          34773,
+          36176
+        ]
+      }
+    },
+    {
+      "title": "《第十二夜》（Twelfth Night）",
+      "refs": {
+        "td9479527da": [
+          36176,
+          37285
+        ],
+        "tacbfa7094d": [
+          9020,
+          9834
+        ]
+      }
+    },
+    {
+      "title": "《维洛那二绅士》（The Two Gentlemen of Verona）",
+      "refs": {
+        "td9479527da": [
+          37285,
+          38313
+        ],
+        "tacbfa7094d": [
+          812,
+          1529
+        ]
+      }
+    },
+    {
+      "title": "《两贵亲》（The Two Noble Kinsmen）",
+      "note": "第一对开本（PG #2270）缺此剧（对开本原未收《两贵亲》）；全集本 [38313,39414)。",
+      "refs": {
+        "td9479527da": [
+          38313,
+          39414
+        ]
+      }
+    },
+    {
+      "title": "《冬天的故事》（The Winter's Tale）",
+      "note": "全集本此单元止于块 39413「FINIS」；块 40367「THE PASSIONATE PILGRIM」起为诗集，不入单元。对开本 [9834,10479)，册末止于 27209「FINIS. THE TRAGEDIE OF CYMBELINE.」（对应单元 6）。",
+      "refs": {
+        "td9479527da": [
+          39414,
+          40367
+        ],
+        "tacbfa7094d": [
+          9834,
+          10479
+        ]
+      }
+    }
+  ]
+}

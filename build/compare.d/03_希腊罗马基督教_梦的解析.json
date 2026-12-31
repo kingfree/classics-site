@@ -1,0 +1,219 @@
+{
+  "book": "03_希腊罗马基督教/梦的解析",
+  "unitLabel": "章",
+  "base": "t5e3db2798f",
+  "align": "manual",
+  "title": "梦的解析（Die Traumdeutung，德文两本对 Brill 英译两本）",
+  "note": "按弗洛伊德原著七章立 7 单元（unitLabel「章」），四版本实测（2026-12-31 逐块核对）：① 德文 Gutenberg 本（t5e3db2798f，Project Gutenberg #40739 德文本，含 Otto Rank 增补，3049 块：h 455、p 2496、hr 9、li 89）：块 0 库内标题与卷首 Vorworte、Inhalt（目录）、Literatur 目录等（0–75）不入单元；章题各占两块（章号块＋章名块）：I 76–77、II 400–401、III 484–485、IV 514–515、V 589–590、VI 903–904、VII 1790–1791；第七章止于块 2045（末段「Daran ist natürlich nicht zu denken…」），块 2046「VIII. Literaturverzeichnis.」起为文献目录（2046–3048，h 455 个多在此）不入单元。② 德文第 3 版增订本 OCR（t9f08dbfe54，Leipzig/Wien: Franz Deuticke 1911，archive.org 扫描本，2896 块：h 1、p 2717、li 176、q 2）：块 0 库内标题、Vorworte（23、31）、目录（39–65）不入单元；章界块：I 66（块 66「I.」＋67 章名 OCR「…Traumprobleine.*)」）、II 524（「11.」＝II 讹形，525–526 章名）、III 663、IV 762、V 821–822、VI 1523–1524、VII 2410；第七章止于块 2701，块 2702「VIII. Literaturverzeiclinis,」起为文献目录不入单元；卷内大量 OCR 页眉（如 1547「Vf. Die Traumarbeit.」、662、685 等）、页码与脚注 li 块照录不改。③ 英译 Brill 本（t63d2b882c0，A. A. Brill 1913 英译，Project Gutenberg #66048，2748 块：h 1、p 2692、li 53、hr 2）：块 0–41 为库内标题、Preface、目录等不入单元；章界块：I 42、II 282、III 350、IV 368、V 422、VI 723、VII 1057；第七章至块 1482（含书末 Footnote 70–118 脚注与 PSYCHOANALYTIC LITERATURE OF DREAMS 文献表，均属第七章后附注，随第七章保留），块 1483「INDEX」至末为索引不入单元。④ 同 Brill 译本 1913 Macmillan 版 OCR（t5265591ec6，archive.org 扫描本，3287 块：h 1、p 2909、li 370、q 7）：块 0–89 为书名页、Preface、Transcriber 注等不入单元；章界块：I 90（90「I」＋91 章名）、II 545（OCR 合并「IT METHOD…」）、III 709（「ITT」）、IV 760、V 894（「vs」）、VI 1584、VII 2326（「Vil」）；第七章至块 2851，块 2852「VIII LITERARY INDEX」起为文献索引（后又有 INDEX），不入单元；OCR 页眉（如 2338「PSYCHOLOGY OF DREAM ACTIVITIES 405」等）照录不改。跨语言（德—英）仅并排显示，不做字级异文比对；德文两本（Gutenberg 本 vs 1911 第 3 版 OCR）与英文两本（Gutenberg 本 vs 1913 OCR）同源互校。",
+  "groups": [
+    "德文原文",
+    "英译"
+  ],
+  "versions": {
+    "t5e3db2798f": {
+      "short": "德文 Gutenberg 本",
+      "role": "底本",
+      "lang": "de",
+      "group": "德文原文",
+      "canBase": true,
+      "year": 1900,
+      "dateText": "Die Traumdeutung；Project Gutenberg #40739（德文本，含 Otto Rank 增补）",
+      "desc": "弗洛伊德《Die Traumdeutung》德文 Gutenberg 本（含 Otto Rank 增补），3049 块；七章＋Literaturverzeichnis。",
+      "notes": [
+        "章界：I 76、II 400、III 484、IV 514、V 589、VI 903、VII 1790；第七章止于 2045，2046 起为 Literaturverzeichnis。",
+        "块 0–75 卷首 Vorworte/Inhalt 不入单元；Literaturverzeichnis（2046–3048）不入单元。"
+      ]
+    },
+    "t9f08dbfe54": {
+      "short": "德文 1911 第 3 版 OCR",
+      "role": "对读",
+      "lang": "de",
+      "group": "德文原文",
+      "canBase": false,
+      "year": 1911,
+      "dateText": "Die Traumdeutung，3. vermehrte Auflage，Leipzig / Wien: Franz Deuticke, 1911（archive.org 扫描本 OCR）",
+      "desc": "1911 年第 3 版增订本德文 OCR 全文，2896 块；七章＋Literaturverzeichnis；OCR 页眉与讹字照录。",
+      "notes": [
+        "章界：I 66、II 524、III 663、IV 762、V 821、VI 1523、VII 2410；2702 起为 Literaturverzeichnis 不入单元。",
+        "块 0–65 卷首（Vorworte 23/31、目录 39–65）不入单元；OCR 讹形（524「11.」、2702「Literaturverzeiclinis,」、67「Traumprobleine.*)」）照录不改。"
+      ]
+    },
+    "t63d2b882c0": {
+      "short": "Brill 英译（Gutenberg 本）",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1913,
+      "dateText": "The Interpretation of Dreams，A. A. Brill 译，1913；Project Gutenberg #66048",
+      "desc": "A. A. Brill 1913 英译（Gutenberg #66048），2748 块；七章＋INDEX。",
+      "notes": [
+        "章界：I 42、II 282、III 350、IV 368、V 422、VI 723、VII 1057；INDEX 1483 起不入单元。",
+        "块 0–41 卷首（Preface、目录等）不入单元；书末 Footnote 70–118 与 PSYCHOANALYTIC LITERATURE OF DREAMS 随第七章保留。"
+      ]
+    },
+    "t5265591ec6": {
+      "short": "Brill 英译（1913 扫描 OCR）",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1913,
+      "dateText": "The Interpretation of Dreams，A. A. Brill 译，London: George Allen & Co. / New York: Macmillan, 1913（archive.org 扫描本 OCR）",
+      "desc": "同 Brill 1913 英译的 Macmillan 版 OCR 全本，3287 块；七章＋LITERARY INDEX/INDEX；OCR 讹字照录。",
+      "notes": [
+        "章界：I 90、II 545、III 709、IV 760、V 894、VI 1584、VII 2326；VIII LITERARY INDEX 2852 起不入单元。",
+        "块 0–89 卷首（书名页、Preface、Transcriber 注等）不入单元；OCR 页眉（如 2338、2345 等「PSYCHOLOGY OF DREAM ACTIVITIES NNN」）照录不改。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一章 梦问题的科学文献（Die wissenschaftliche Literatur der Traumprobleme）",
+      "refs": {
+        "t5e3db2798f": [
+          76,
+          400
+        ],
+        "t9f08dbfe54": [
+          66,
+          524
+        ],
+        "t63d2b882c0": [
+          42,
+          282
+        ],
+        "t5265591ec6": [
+          90,
+          545
+        ]
+      }
+    },
+    {
+      "title": "第二章 梦的解析方法（Die Methode der Traumdeutung）",
+      "refs": {
+        "t5e3db2798f": [
+          400,
+          484
+        ],
+        "t9f08dbfe54": [
+          524,
+          663
+        ],
+        "t63d2b882c0": [
+          282,
+          350
+        ],
+        "t5265591ec6": [
+          545,
+          709
+        ]
+      }
+    },
+    {
+      "title": "第三章 梦是愿望的满足（Der Traum ist eine Wunscherfüllung）",
+      "refs": {
+        "t5e3db2798f": [
+          484,
+          514
+        ],
+        "t9f08dbfe54": [
+          663,
+          762
+        ],
+        "t63d2b882c0": [
+          350,
+          368
+        ],
+        "t5265591ec6": [
+          709,
+          760
+        ]
+      }
+    },
+    {
+      "title": "第四章 梦的歪曲（Die Traumentstellung）",
+      "refs": {
+        "t5e3db2798f": [
+          514,
+          589
+        ],
+        "t9f08dbfe54": [
+          762,
+          821
+        ],
+        "t63d2b882c0": [
+          368,
+          422
+        ],
+        "t5265591ec6": [
+          760,
+          894
+        ]
+      }
+    },
+    {
+      "title": "第五章 梦的材料与来源（Das Traummaterial und die Traumquellen）",
+      "refs": {
+        "t5e3db2798f": [
+          589,
+          903
+        ],
+        "t9f08dbfe54": [
+          821,
+          1523
+        ],
+        "t63d2b882c0": [
+          422,
+          723
+        ],
+        "t5265591ec6": [
+          894,
+          1584
+        ]
+      }
+    },
+    {
+      "title": "第六章 梦的工作（Die Traumarbeit）",
+      "refs": {
+        "t5e3db2798f": [
+          903,
+          1790
+        ],
+        "t9f08dbfe54": [
+          1523,
+          2410
+        ],
+        "t63d2b882c0": [
+          723,
+          1057
+        ],
+        "t5265591ec6": [
+          1584,
+          2326
+        ]
+      }
+    },
+    {
+      "title": "第七章 梦过程的心理学（Zur Psychologie der Traumvorgänge）",
+      "refs": {
+        "t5e3db2798f": [
+          1790,
+          2046
+        ],
+        "t9f08dbfe54": [
+          2410,
+          2702
+        ],
+        "t63d2b882c0": [
+          1057,
+          1483
+        ],
+        "t5265591ec6": [
+          2326,
+          2852
+        ]
+      }
+    }
+  ]
+}

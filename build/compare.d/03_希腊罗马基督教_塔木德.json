@@ -1,0 +1,130 @@
+{
+  "book": "03_希腊罗马基督教/塔木德",
+  "unitLabel": "部",
+  "base": "t327d5c51ff",
+  "align": "manual",
+  "groups": [
+    "Rodkinson 英译"
+  ],
+  "note": "以 Michael L. Rodkinson 英译《巴比伦塔木德》（t327d5c51ff，archive.org 扫描本，Rodkinson 新译本 1896–1903，十卷合辑，1918 年重印；公有领域）为底本，按源文本的十个「Book」（每 Book 含两卷，对应若干 tractate）立 10 个单元，unitLabel「部」。\n\n重要：源文本十卷的装订/扫描顺序与 Book 编号不符，实测按块序依次为 Book 1（块 16）、Book 6（2656）、Book 2（4503）、Book 7（6835）、Book 3（8787）、Book 8（11601）、Book 4（13484）、Book 9（16518）、Book 5（18529）、Book 10（20805）。本配置单元顺序照源块序排列（避免引用乱序），各单元标题标出原书 Book 编号（Book 1／6／2／7／3／8／4／9／5／10）与原卷次（Vols. I–XX）、所含 tractate。\n\n各单元内容（据源内标题块）：Book 1（Vols. I–II）Tract Sabbath（块 18「Book 1 (Vols. I and II)」、20「Tract Sabbath」、38「Volume I.」、39「TRACT SABBATH」、1408「Volume II.」）；Book 6（Vols. XI–XII）Tract Baba Kama Part II 与 Baba Metzia（2658「Book 6 (Vols. XI. and XII.)」、2660–2665）；Book 2（Vols. III–IV）Erubin、Shekalim、Rosh Hashana（4505「Book 2 (Vols. III and IV)」、4507–4515）；Book 7（Vols. XIII–XIV）Baba Bathra（6837「Book 7 (Vols. XIII. and XIV.)」、6839–6843）；Book 3（Vols. V–VI）Pesachim、Yomah、Hagiga（8789「Section Moed (Festivals)」、8791「Book 3: Volumes V. and VI.」、8792–8797）；Book 8（Vols. XV–XVI）Sanhedrin（11603「Book 8 Section Jurisprudence (Damages)」、11606「Tract Sanhedrin」、11617「Volumes VII. and VIII. (XV. and XVI.)」）；Book 4（Vols. VII–VIII）Betzah、Succah、Moed Katan、Taanith、Megilla、Ebel Rabbathi（13487–13501「Book 4: Volumes VII. and VIII.」）；Book 9（Vols. XVII–XVIII）Maccoth、Shebuoth、Eduyoth、Abuda Zara、Horioth（16520「Book 9 (Vols. XVII. and XVIII.)」、16522–16533）；Book 5（Vols. IX–X）Aboth、Derech Eretz-Rabba、Eretz-Zuta、Baba Kama（18531「Book 5 (Vols. IX and X)」、18533–18541）；Book 10（Vols. XIX–XX）The History of the Talmud（20807「Book 10 (Vols. I and II)」、20809「The History of the Talmud」、20823「Volume I. (XIX.)」）。\n\n单元外内容：块 0–15（0 库内 h1 题、1–15 电子书封面与「Table of Contents」卷目，为电子版重排的目录，不等于原书正文）不入单元。源文本末块 22715 止于「Note by redactor: Since the synopses which follow are simply duplicate」句子中断，为源数据截断，照录不改并已在第 10 单元 note 标注。\n\n排除版本及依据：tf5750d03f5《犹太文献选：塔木德、米德拉什与卡巴拉选译》（Project Gutenberg #14368，Maurice H. Harris 编，146,754 词，3543 块）为按主题编选的英译选集（块 22「THE TALMUD」、2112「THE MIDRASHIM」、2333「THE KABBALA」，内含大量格言与小故事，如 2412–2921 的箴言集），并非 Rodkinson 十卷本的对应译本，无 tractate/章 层级可与本书 10 个 Book 单元一一对应（其「THE TALMUD」部分为混合摘录）；故不作为对读版本（照录留档）。\n\n许可：Rodkinson 译本为公有领域（1896–1903 出版，1921 年前；licenseClass=pd）；Harris 选集亦为 pd。",
+  "versions": {
+    "t327d5c51ff": {
+      "short": "Rodkinson 英译",
+      "role": "底本",
+      "group": "Rodkinson 英译",
+      "canBase": true,
+      "lang": "en",
+      "year": 1903,
+      "dateText": "1896–1903（Michael L. Rodkinson 新译本，十卷；1918 年重印；archive.org 扫描本）",
+      "desc": "《巴比伦塔木德》Michael L. Rodkinson 英译，十卷合辑，按十个 Book（每 Book 两卷）排列，含 Sabbath、Erubin、Pesachim、Baba Metzia、Sanhedrin 等 tractate 及《塔木德史》。",
+      "caveat": "源文本十卷装订/扫描顺序与 Book 编号不符（块序为 Book 1、6、2、7、3、8、4、9、5、10），照录不改；末块 22715 句子中断，源数据截断。OCR 页眉页码、脚注与讹字照录。",
+      "notes": [
+        "22716 块（h 1、p 22466、li 249）。块 0 库内 h1 题；1–15 电子版封面与总目录；16 起正文（「The Babylonian Talmud」），十个 Book 起始块：16（Book 1）、2656（Book 6）、4503（Book 2）、6835（Book 7）、8787（Book 3）、11601（Book 8）、13484（Book 4）、16518（Book 9）、18529（Book 5）、20805（Book 10）。",
+        "单元区间：[16,2656)／[2656,4503)／[4503,6835)／[6835,8787)／[8787,11601)／[11601,13484)／[13484,16518)／[16518,18529)／[18529,20805)／[20805,22716)，覆盖 10/10；单元外 0–15。",
+        "排除版本 tf5750d03f5 见书级 note；源数据末块 22715 截断见第 10 单元 note。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "Book 1（Vols. I–II）：Tract Sabbath（安息日论）",
+      "refs": {
+        "t327d5c51ff": [
+          16,
+          2656
+        ]
+      },
+      "note": "源文本块 16（「The Babylonian Talmud」/「Book 1」）至 2655。"
+    },
+    {
+      "title": "Book 6（Vols. XI–XII）：Tract Baba Kama（First Gate, Part II）与 Tract Baba Metzia（Middle Gate）",
+      "refs": {
+        "t327d5c51ff": [
+          2656,
+          4503
+        ]
+      },
+      "note": "源文本块 2656（「The Babylonian Talmud」/「Book 6」）至 4502。"
+    },
+    {
+      "title": "Book 2（Vols. III–IV）：Tracts Erubin、Shekalim、Rosh Hashana",
+      "refs": {
+        "t327d5c51ff": [
+          4503,
+          6835
+        ]
+      },
+      "note": "源文本块 4503（「The Babylonian Talmud」/「Book 2」）至 6834。"
+    },
+    {
+      "title": "Book 7（Vols. XIII–XIV）：Tract Baba Bathra（Last Gate）",
+      "refs": {
+        "t327d5c51ff": [
+          6835,
+          8787
+        ]
+      },
+      "note": "源文本块 6835（「The Babylonian Talmud」/「Book 7」）至 8786。"
+    },
+    {
+      "title": "Book 3（Vols. V–VI）：Tracts Pesachim、Yomah、Hagiga",
+      "refs": {
+        "t327d5c51ff": [
+          8787,
+          11601
+        ]
+      },
+      "note": "源文本块 8787（「The Babylonian Talmud」/「Book 3」）至 11600。"
+    },
+    {
+      "title": "Book 8（Vols. XV–XVI）：Section Jurisprudence (Damages) — Tract Sanhedrin",
+      "refs": {
+        "t327d5c51ff": [
+          11601,
+          13484
+        ]
+      },
+      "note": "源文本块 11601（「The Babylonian Talmud」/「Book 8」）至 13483。"
+    },
+    {
+      "title": "Book 4（Vols. VII–VIII）：Tracts Betzah、Succah、Moed Katan、Taanith、Megilla、Ebel Rabbathi",
+      "refs": {
+        "t327d5c51ff": [
+          13484,
+          16518
+        ]
+      },
+      "note": "源文本块 13484（「The Babylonian Talmud」/「Book 4」）至 16517。"
+    },
+    {
+      "title": "Book 9（Vols. XVII–XVIII）：Tracts Maccoth、Shebuoth、Eduyoth、Abuda Zara、Horioth",
+      "refs": {
+        "t327d5c51ff": [
+          16518,
+          18529
+        ]
+      },
+      "note": "源文本块 16518（「The Babylonian Talmud」/「Book 9」）至 18528。"
+    },
+    {
+      "title": "Book 5（Vols. IX–X）：Tracts Aboth、Derech Eretz-Rabba、Eretz-Zuta、Baba Kama",
+      "refs": {
+        "t327d5c51ff": [
+          18529,
+          20805
+        ]
+      },
+      "note": "源文本块 18529（「The Babylonian Talmud」/「Book 5」）至 20804。"
+    },
+    {
+      "title": "Book 10（Vols. XIX–XX）：The History of the Talmud（《塔木德史》）",
+      "refs": {
+        "t327d5c51ff": [
+          20805,
+          22716
+        ]
+      },
+      "note": "源文本块 20805（「The Babylonian Talmud」/「Book 10」）至 22715。源文本末块 22715 止于「…are simply duplicate」（句子中断，源数据截断），照录不改。"
+    }
+  ]
+}

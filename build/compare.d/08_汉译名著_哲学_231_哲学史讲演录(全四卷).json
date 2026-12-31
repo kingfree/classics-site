@@ -1,0 +1,133 @@
+{
+  "book": "08_汉译名著/哲学/231_哲学史讲演录(全四卷)",
+  "title": "哲学史讲演录 ( 全四卷 )",
+  "unitLabel": "篇",
+  "base": "hegel-histphil-en",
+  "align": "manual",
+  "note": "本书目为黑格尔《哲学史讲演录》Haldane 英译本（E. S. Haldane 译，卷三与 Frances H. Simson 合译）之三卷（Project Gutenberg #51635／#51636／#58169，均公有领域）：卷一 t2414496521（1023 块）、卷二 te602a97196（832 块）、卷三 tc612a72d4d（2067 块）。三卷是同一著作同一译本的分卷，本配置用 kind:\"texts\" 单一版本「hegel-histphil-en」串三册（textIds＝[t2414496521, te602a97196, tc612a72d4d]），虚拟块序列＝卷一 0–1022 ＋ 卷二 1023–1854（册内＋1023）＋ 卷三 1855–3921（册内＋1855），共 3922 块。本库暂无中译，单栏通读。\\n\\n一、单元粒度：unitLabel「篇」，共 12 单元。译本原著以「部（Part）—时期（Period/Section）—章（Chapter）」分级，三卷的分界并不与「部」重合（第一部希腊哲学的 Chapter III 在卷二开头，第二部、第三部在卷三），故把三卷拼接后按原著自有的 Part／Section／Chapter 题头分单元：卷首导论 1 单元、第一部希腊哲学 5 单元（第一时期三章＋第二时期＋第三时期）、第二部中世纪哲学 1 单元、第三部近代哲学 5 单元（绪论、第一时期、第二时期两章、第三时期）。单卷之内的单元较粗（一个「时期」跨多章），因源题头只到「时期」级（第二/三时期无章题块），不上溯到人物小节（A. PLATO.、B. ARISTOTLE. 等）以免臆测对齐。每单元以本段自身的题头块起、止于下一题头块之前；卷末脚注区不计入。\\n\\n二、逐块核对（册内块号，2026-12-31 实测）：\\n卷一（1023 块：h×1、p×902、li×120）：0 库内 h1；1–98 书名页、TRANSLATOR'S NOTE（16）、CONTENTS（21–98，含「PART ONE」「GREEK PHILOSOPHY」「SECTION ONE」等目录行）；正文自块 99「INTRODUCTION」起；110–352 内「ORIENTAL PHILOSOPHY」（310）及「A. CHINESE PHILOSOPHY.」（315）、「B. INDIAN PHILOSOPHY.」（324）并入导论单元；块 353「PART ONE」、354「GREEK PHILOSOPHY」、355「INTRODUCTION」、375「SECTION ONE」、376「FIRST PERIOD, FROM THALES TO ARISTOTLE」、381「CHAPTER I」同属第一时期第一章单元；块 679「CHAPTER II」（680「FIRST PERIOD, SECOND DIVISION…」）；块 847「FOOTNOTES:」起至 1020 为卷一尾注、1021–1022 为 TRANSCRIBER'S NOTE，不入单元，故 Chapter II 止于 847。\\n卷二（832 块：h×1、p×774、li×57）：0 库内 h1；1–62 书名页与 CONTENTS（16–62）；正文自块 63「CHAPTER III」（64「FIRST PERIOD, THIRD DIVISION: PLATO AND ARISTOTLE.」）起；块 303「SECTION TWO」（304「SECOND PERIOD: DOGMATISM AND SCEPTICISM.」）；块 464「SECTION THREE」（465「THIRD PERIOD: THE NEO-PLATONISTS.」）；块 571「FOOTNOTES:」起至 829 为卷二尾注、830–831 为 TRANSCRIBER'S NOTE，不入单元，故第三时期止于 571。\\n卷三（2067 块：h×1、p×1942、li×122、hr×2）：0 库内 h1；1–103 书名页与 CONTENTS（15–103，含「PART TWO」「PART THREE」等目录行）；正文自块 104「PART TWO」（105「PHILOSOPHY OF THE MIDDLE AGES」、106「INTRODUCTION」）起；块 134「SECTION ONE」（阿拉伯哲学）、152「SECTION TWO」（经院哲学）、269「SECTION THREE」（学术复兴）均在中世纪哲学单元内；块 344「PART THREE」（345「MODERN PHILOSOPHY」、346「INTRODUCTION」）；块 375「SECTION ONE」（376「MODERN PHILOSOPHY IN ITS FIRST STATEMENT」）；块 432「SECTION TWO」（433「PERIOD OF THE THINKING UNDERSTANDING」、437「CHAPTER I」）；块 608「CHAPTER II」（609「TRANSITION PERIOD」）；块 689「SECTION THREE」（690「RECENT GERMAN PHILOSOPHY」）；块 863「FOOTNOTES:」起至 1301 为卷三尾注、1302「INDEX」至 2006 为索引、2007–2063 为「CORRIGENDA IN VOLS. I. & II.」、2064–2066 为 TRANSCRIBER'S NOTES，俱不入单元，故第三时期止于 863。\\n\\n三、块型与引法：三卷共 h×3（各卷块 0 为库内标题）、hr×2（卷三正文内）、li×299。texts 版本一律物化为 inline，hr 丢弃、li 降为 p（构建器自动规范化），文本照录不改；单元 refs 为虚拟块整块区间。\\n\\n四、单元外内容：卷一 0–98（库内标题、书名页、译者附记、目录）与 847–1022（尾注、转录者注）；卷二 1023–1085（库内标题、书名页、目录）与 1594–1854（尾注、转录者注）；卷三 1855–1958（库内标题、书名页、目录）与 2718–3921（尾注、索引、勘误、转录者注）。\\n\\n五、排除与取舍：三卷为同一著作同一译本的分卷，非重复本，无版本被排除。许可：三卷均为 Project Gutenberg 公有领域（pd）。无 NC／restricted 文本。",
+  "versions": {
+    "hegel-histphil-en": {
+      "kind": "texts",
+      "textIds": [
+        "t2414496521",
+        "te602a97196",
+        "tc612a72d4d"
+      ],
+      "name": "黑格尔：哲学史讲演录（Haldane 英译，三册）",
+      "short": "Haldane 英译（三册）",
+      "role": "底本",
+      "lang": "en",
+      "align": "manual"
+    }
+  },
+  "units": [
+    {
+      "title": "导论（Introduction；末附「东方哲学」章：中国哲学、印度哲学）",
+      "refs": {
+        "hegel-histphil-en": [
+          99,
+          353
+        ]
+      }
+    },
+    {
+      "title": "第一部　希腊哲学·第一时期第一章（Chapter I：爱奥尼亚学派至阿那克萨戈拉）",
+      "refs": {
+        "hegel-histphil-en": [
+          353,
+          679
+        ]
+      }
+    },
+    {
+      "title": "第一部　希腊哲学·第一时期第二章（Chapter II：智者派至小苏格拉底学派）",
+      "refs": {
+        "hegel-histphil-en": [
+          679,
+          847
+        ]
+      }
+    },
+    {
+      "title": "第一部　希腊哲学·第一时期第三章（Chapter III：柏拉图与亚里士多德）",
+      "refs": {
+        "hegel-histphil-en": [
+          1086,
+          1326
+        ]
+      }
+    },
+    {
+      "title": "第一部　希腊哲学·第二时期（Second Period：独断主义与怀疑主义）",
+      "refs": {
+        "hegel-histphil-en": [
+          1326,
+          1487
+        ]
+      }
+    },
+    {
+      "title": "第一部　希腊哲学·第三时期（Third Period：新柏拉图派）",
+      "refs": {
+        "hegel-histphil-en": [
+          1487,
+          1594
+        ]
+      }
+    },
+    {
+      "title": "第二部　中世纪哲学（Part Two：阿拉伯哲学、经院哲学、学术复兴）",
+      "refs": {
+        "hegel-histphil-en": [
+          1959,
+          2199
+        ]
+      }
+    },
+    {
+      "title": "第三部　近代哲学·绪论（Part Three: Introduction）",
+      "refs": {
+        "hegel-histphil-en": [
+          2199,
+          2230
+        ]
+      }
+    },
+    {
+      "title": "第三部　近代哲学·第一时期（Section One：近代哲学之最初形态——培根、波墨）",
+      "refs": {
+        "hegel-histphil-en": [
+          2230,
+          2287
+        ]
+      }
+    },
+    {
+      "title": "第三部　近代哲学·第二时期第一章（Chapter I：知性形而上学）",
+      "refs": {
+        "hegel-histphil-en": [
+          2287,
+          2463
+        ]
+      }
+    },
+    {
+      "title": "第三部　近代哲学·第二时期第二章（Chapter II：过渡时期）",
+      "refs": {
+        "hegel-histphil-en": [
+          2463,
+          2544
+        ]
+      }
+    },
+    {
+      "title": "第三部　近代哲学·第三时期（Section Three：最近德国哲学——雅可比、康德、费希特、谢林等）",
+      "refs": {
+        "hegel-histphil-en": [
+          2544,
+          2718
+        ]
+      }
+    }
+  ]
+}

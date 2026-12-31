@@ -1,0 +1,56 @@
+{
+  "book": "08_汉译名著/经济/047_货币论（上下卷）",
+  "unitLabel": "卷",
+  "base": "keynes-money",
+  "align": "manual",
+  "groups": [
+    "英文原著（上下卷）"
+  ],
+  "note": "凯恩斯《货币论》（A Treatise on Money，1930 年初版）英文原著，archive.org 扫描本分上卷（Vol. I: The Pure Theory of Money）、下卷（Vol. II: The Applied Theory of Money）两册入库，按册序拼合为一个版本「货币论（英文两册）」（kind:texts）。本库仅此一种文本（商务印书馆汉译本仍在版权保护期，未收），故本对读为单版本，按原书两卷立 2 个单元，unitLabel「卷」。\n\n实测结构：上卷 t6474eb6a08（3220 块）：0 库内 h1 题；1–373 卷首（1–29「BY THE SAME AUTHOR」书目、30–46 书名/版权页、47–64 PREFACE、65–373 CONTENTS 与 BOOK I 起目录）；374「BOOK I」起正文（内含 BOOK I 374、BOOK II 741、BOOK III 1442、BOOK IV 2342 及 CHAPTER 1–21）；3218「END OF VOL.」、3219 印刷版权行不入单元。下卷 ta12126de01（6444 块，拼接偏移 3220）：0 库内 h1 题；1–167 卷首（图书馆藏印、CONTENTS 等）；168「BOOK V」起正文（内含 BOOK V 168、BOOK VI、BOOK VII 3964 及 CHAPTER 22–38）；5805 起「INDEX」至 6443 索引与图书馆印不入单元。\n\n下卷 BOOK VI 卷首题块疑为 OCR 缺失/讹形（页眉自 ch.29 中即有「BK. VI」，3948 亦见「BK. VI」，正文 3964「BOOK VII」下接 CHAPTER 31），且下卷若干章题（ch.30、32、36）OCR 残缺，故不强行细分至章，统一按册（卷）层级对齐，避免臆测错位。\n\n照录不改：两册均为 OCR 扫描本，含断行、页眉页码（如「A TREATISE ON MONEY」「CH. 21 INTERNATIONAL DISEQUILIBRIUM 363」）与讹字，照录保留原块位。",
+  "versions": {
+    "keynes-money": {
+      "kind": "texts",
+      "textIds": [
+        "t6474eb6a08",
+        "ta12126de01"
+      ],
+      "name": "凯恩斯：货币论（A Treatise on Money，英文原著，上卷+下卷）",
+      "short": "英文原著",
+      "role": "底本",
+      "group": "英文原著（上下卷）",
+      "canBase": true,
+      "lang": "en",
+      "year": 1930,
+      "dateText": "1930（初版，Macmillan and Co., Limited，London；archive.org 扫描本）",
+      "desc": "凯恩斯《A Treatise on Money》英文原著，archive.org 扫描本分两册（Vol. I The Pure Theory of Money／Vol. II The Applied Theory of Money），按册序拼合为一个版本。",
+      "caveat": "两册合并版本（kind:texts）：上卷 t6474eb6a08 3220 块、下卷 ta12126de01 6444 块，拼接总块数 9664；下卷块号为册内块号 +3220。两册均为 OCR 扫描，讹字与页眉页码照录不改；下卷部分章题残缺，故按卷层级对齐。",
+      "notes": [
+        "上卷 3220 块：0 库内 h1 题；1–373 卷首（书目、书名页、Preface、Contents）；正文自 374「BOOK I」起至 3217，含 BOOK I–IV 与 CHAPTER 1–21；3218「END OF VOL.」与 3219 印刷行不入单元。",
+        "下卷 6444 块：0 库内 h1 题；1–167 卷首（图书馆藏印、CONTENTS 等）；正文自 168「BOOK V」起至 5804，含 BOOK V–VII 与 CHAPTER 22–38；5805「INDEX」至 6443 索引及图书馆印不入单元。",
+        "单元区间（拼接序列）：[0,3220)（上卷）／[3220,9664)（下卷），覆盖 2/2。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "上卷（Vol. I: The Pure Theory of Money）",
+      "refs": {
+        "keynes-money": [
+          0,
+          3220
+        ]
+      },
+      "note": "上卷 t6474eb6a08 全 3220 块（0 库内 h1 题，1–373 卷首，374「BOOK I」起正文至 3217，3218「END OF VOL.」/3219 印刷行随卷照录）。"
+    },
+    {
+      "title": "下卷（Vol. II: The Applied Theory of Money）",
+      "refs": {
+        "keynes-money": [
+          3220,
+          9664
+        ]
+      },
+      "note": "下卷 ta12126de01 全 6444 块（拼接 3220–9663；0 库内 h1 题，1–167 卷首，168「BOOK V」起正文至 5804，5805 起 INDEX 随卷照录）。"
+    }
+  ]
+}

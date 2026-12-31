@@ -1,0 +1,156 @@
+{
+  "book": "03_希腊罗马基督教/追忆似水年华",
+  "unitLabel": "卷",
+  "base": "proust-fr",
+  "note": "以《追忆似水年华》长河本人的七卷为单元。法文原文分十四册入库、Moncrieff 英译分七册入库，各自用 kind:texts 按卷次顺序拼成一条块序列，单元边界即各卷首册的文本首块（即各册 h1 卷题块）。法英两本卷内分章不同（法文本卷一分 Première partie/Deuxième partie、Un amour de Swann、Noms de pays 等，英译分 PART/CHAPTER 且卷数分法不一），只有「卷」是两本共同且能不臆测定位的层级，故不细到章。未见各卷外的独立文本。全部版本均公有领域。",
+  "units": [
+    {
+      "title": "卷一 在斯万家那边（Du côté de chez Swann）",
+      "note": "含法文本 Première partie: Combray、Un amour de Swann、Troisième partie: Noms de pays: le nom；英译 Within a Budding Grove 之前一卷（Swann's Way）。",
+      "refs": {
+        "proust-fr": [
+          0,
+          1033
+        ],
+        "proust-en": [
+          0,
+          1077
+        ]
+      }
+    },
+    {
+      "title": "卷二 在少女们身旁（À l'ombre des jeunes filles en fleurs）",
+      "note": "法文本拆为 Première/Deuxième/Troisième partie 三册（298+274+244 块），按序拼接；英译为 Within a Budding Grove（PG #63532）。",
+      "refs": {
+        "proust-fr": [
+          1033,
+          1849
+        ],
+        "proust-en": [
+          1077,
+          1860
+        ]
+      }
+    },
+    {
+      "title": "卷三 盖尔芒特家那边（Le Côté de Guermantes）",
+      "refs": {
+        "proust-fr": [
+          1849,
+          3539
+        ],
+        "proust-en": [
+          1860,
+          3273
+        ]
+      }
+    },
+    {
+      "title": "卷四 索多姆与戈摩尔（Sodome et Gomorrhe）",
+      "refs": {
+        "proust-fr": [
+          3539,
+          3987
+        ],
+        "proust-en": [
+          3273,
+          5925
+        ]
+      }
+    },
+    {
+      "title": "卷五 女囚（La Prisonnière）",
+      "refs": {
+        "proust-fr": [
+          3987,
+          4371
+        ],
+        "proust-en": [
+          5925,
+          8282
+        ]
+      }
+    },
+    {
+      "title": "卷六 女逃亡者（Albertine disparue / The Sweet Cheat Gone）",
+      "note": "法文本拆为 Tome 1、Tome 2 两册（114+186 块）。",
+      "refs": {
+        "proust-fr": [
+          4371,
+          4671
+        ],
+        "proust-en": [
+          8282,
+          9736
+        ]
+      }
+    },
+    {
+      "title": "卷七 重现的时光（Le Temps retrouvé）",
+      "note": "法文本拆为 Tome 1、Tome 2 两册（136+188 块）。",
+      "refs": {
+        "proust-fr": [
+          4671,
+          4995
+        ],
+        "proust-en": [
+          9736,
+          11124
+        ]
+      }
+    }
+  ],
+  "versions": {
+    "proust-fr": {
+      "kind": "texts",
+      "textIds": [
+        "tb3c05662b4",
+        "t2550ae3514",
+        "t6687e8b246",
+        "t3198ad0428",
+        "t4ffeaeabfc",
+        "t194d543511",
+        "teeb06e4b75",
+        "tad8a2ffd5f",
+        "t749a1a5d28",
+        "t791d6708d0",
+        "tc69376dbd7",
+        "tedf720e646",
+        "t7b8d4ba9a5",
+        "tb74294b7bb"
+      ],
+      "name": "追忆似水年华（法文原文，七卷十四册）",
+      "short": "法文原文",
+      "role": "底本",
+      "lang": "fr",
+      "group": "原文",
+      "notes": [
+        "七卷按卷次拼成一条虚拟块序列（卷一→卷七），各卷首册首块为 h1 卷题块。",
+        "《在斯万家那边》为 1913 年本（PG #2650），其余各卷为 1920–25 年 Gallimard 本（PG）。",
+        "卷四有两册；卷三、卷六、卷七也各分册，册间衔接可能含原书卷端与版权页。"
+      ]
+    },
+    "proust-en": {
+      "kind": "texts",
+      "textIds": [
+        "t33c1dca1d7",
+        "t02651a5b90",
+        "te6aaf28d4c",
+        "t4ab7afb0ff",
+        "tb382f4386d",
+        "t7be0a196ea",
+        "t89faf7692a"
+      ],
+      "name": "追忆似水年华（C. K. Scott Moncrieff 英译，七卷）",
+      "short": "Moncrieff 英译",
+      "role": "对读",
+      "lang": "en",
+      "group": "英译",
+      "caveat": "各卷为 archive.org 扫描本或 Project Gutenberg 录入本（存在 OCR 噪声与分页符），按卷拼接。",
+      "notes": [
+        "卷三、卷四、卷五、卷六、卷七为 1920 年代 Modern Library 扫描本（OCR）；卷一、卷二为 PG 录入本。",
+        "卷数七卷与法文原本一一对应，但卷内分章（PART/CHAPTER）与法文本不一致。"
+      ]
+    }
+  }
+}

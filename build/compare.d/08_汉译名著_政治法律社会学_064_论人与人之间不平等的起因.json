@@ -1,0 +1,104 @@
+{
+  "book": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因",
+  "unitLabel": "篇",
+  "base": "t66559d5b15",
+  "align": "manual",
+  "title": "论人与人之间不平等的起因（法文原文对英译）",
+  "note": "按卢梭原著结构立 5 单元（unitLabel「篇」）：序言、卷首题名与开篇导论、第一部分、第二部分、注释（Notes 1–19）。两本实测（2026-12-31 逐块核对）：① 法文原文（t66559d5b15，维基文库校本，218 块：h 26、p 188、q 1、li 3）：块 0 库内标题 h、「Discours …/Préface」导航 h（块 1）、「Sommaire | À la République de Genève | Préface | Première partie | Seconde partie | Notes」导航 p 块（块 2，另有块 21、84、143 同文导航块，及 h 块 20、83、142 为维基文库分页导航题头「…/Première partie」「…/Seconde partie」「…/Notes」）——维基文库导航残块，不入单元；块 3「PRÉFACE.」至块 19（含 Juvenal 题词 16–19）为序言；块 22–26 为「DISCOURS SUR L’ORIGINE ET LES FONDEMENTS DE L’INÉGALITÉ PARMI LES HOMMES.」题名分五行，块 27–33 为开篇（「C’est de l’homme que j’ai à parler…」）；块 34 h「PREMIÈRE PARTIE.」至块 82 为第一部分（块 81–82 为 li 尾注）；块 85「SECONDE PARTIE.」至块 141 为第二部分（块 141 为 li 尾注）；块 144 h「NOTES」至末块 217 为注释 1–19（h lv3「Note 1」…「Note 19」）。② 英译本（te87c55ab86，Gutenberg 校本，133 块：h 1、p 132）：块 0 库内标题、1 书名、2「By J. J. Rousseau」、3–8「INTRODUCTORY NOTE」编者小传、9–10「QUESTION PROPOSED BY THE ACADEMY OF DIJON」征答题，属卷首另附内容，不入单元；块 11「A DISCOURSE UPON THE ORIGIN AND THE FOUNDATION OF THE INEQUALITY AMONG MANKIND」起至块 18 为止为卷首题名与开篇导论（对应法文块 22–33）；块 19「DISCOURSE FIRST PART」至块 70 为第一部分；块 71「SECOND PART」至块 131 为第二部分；块 132 为「[Transcriber’s Note: …]」校记，不入单元。英译本无卢梭自序（Préface）与尾注（Notes），故单元 1、5「英译本缺此单元」，以卷首署题与编者导言代序的内容留在单元外（见上）。因英译本缺序与注，法文为底本；跨语言仅并排显示，不做字级异文比对。",
+  "groups": [
+    "法文原文",
+    "英译"
+  ],
+  "versions": {
+    "t66559d5b15": {
+      "short": "法文原文",
+      "role": "底本",
+      "lang": "fr",
+      "group": "法文原文",
+      "canBase": true,
+      "year": 1755,
+      "desc": "卢梭《论人与人之间不平等的起因》法文原本（维基文库校本），218 块，含自序、开篇、二部分与注释 1–19。",
+      "notes": [
+        "维基文库导航残块：h 块 1、20、83、142；p 块 2、21、84、143（「Sommaire | …」）；均不入单元。",
+        "单元 1 [3,20)；单元 2 [22,34)（块 20–21 导航挡在中间，不入单元）；单元 3 [34,83)；单元 4 [85,142)；单元 5 [144,218)。",
+        "块 81、82、141 为 li 型尾注，块 141 引句属第二部分正文尾注，照录保留。"
+      ]
+    },
+    "te87c55ab86": {
+      "short": "英译",
+      "role": "对读",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "desc": "Gutenberg 英译本（A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind），133 块。",
+      "notes": [
+        "单元 2 [11,19)、单元 3 [19,71)、单元 4 [71,132)；块 132 为 Transcriber’s Note，不入单元。",
+        "英译本缺卢梭自序与 19 条尾注（单元 1、5「缺此单元」）；卷首另有编者 INTRODUCTORY NOTE（3–8）与 ACADEMY OF DIJON 征答题（9–10），非原文对应内容，不入单元。",
+        "章内段落对应关系良好；跨语言不做字级比对。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "序言（Préface）",
+      "refs": {
+        "t66559d5b15": [
+          3,
+          20
+        ]
+      },
+      "note": "英译本缺此单元：英译本无卢梭自序（Préface），卷首另以编者 INTRODUCTORY NOTE 代序（不入单元）。"
+    },
+    {
+      "title": "卷首题名与开篇导论",
+      "refs": {
+        "t66559d5b15": [
+          22,
+          34
+        ],
+        "te87c55ab86": [
+          11,
+          19
+        ]
+      },
+      "note": "法文块 22–26 为题名五行、27–33 为开篇「C’est de l’homme que j’ai à parler」；英译块 11–18 对应。法文块 20–21 为维基文库导航残块，不收。"
+    },
+    {
+      "title": "第一部分（Première Partie）",
+      "refs": {
+        "t66559d5b15": [
+          34,
+          83
+        ],
+        "te87c55ab86": [
+          19,
+          71
+        ]
+      }
+    },
+    {
+      "title": "第二部分（Seconde Partie）",
+      "refs": {
+        "t66559d5b15": [
+          85,
+          142
+        ],
+        "te87c55ab86": [
+          71,
+          132
+        ]
+      },
+      "note": "法文块 83–84 为导航残块不收；英译块 132 为校记不收。"
+    },
+    {
+      "title": "注释（Notes 1–19）",
+      "refs": {
+        "t66559d5b15": [
+          144,
+          218
+        ]
+      },
+      "note": "英译本缺此单元：英译本无尾注。"
+    }
+  ]
+}

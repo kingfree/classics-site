@@ -1,0 +1,1433 @@
+{
+  "book": "03_希腊罗马基督教/随笔集",
+  "title": "随笔集（蒙田）",
+  "unitLabel": "篇",
+  "base": "t9a40645dbe",
+  "align": "manual",
+  "note": "按蒙田《随笔集》通行篇目立 107 个单元（unitLabel「篇」，单元序号 1–107），第一卷（LIVRE PREMIER）I–LVII＝单元 1–57、第二卷（LIVRE SECOND）I–XXXVII＝单元 58–94、第三卷（LIVRE TROISIÈME）I–XIII＝单元 95–107；单元 title 取「卷次＋篇次＋Cotton 英译原题（全大写，去句末点）」。Cotton 英译为 kind:\"text\" 整块区间；法文本三册为 kind:\"texts\" 版本「montaigne-fr」，块号为三册拼接后的虚拟块号（第 2 册起＝册内块号＋2301，第 3 册＋3800）。\n\n版本与实测结构（2026-12-31 逐块核对 site/data/texts）：\n① Cotton 英译（Hazlitt 编，t9a40645dbe，Project Gutenberg #3600，5494 块：h×1、p×5490、li×3）——底本。块 0 库内标题；1–212 为卷首（1「ESSAYS OF MICHEL DE MONTAIGNE」、2 译者编者行、3「1877」、4「CONTENTS OF VOLUME 1. Preface The Life of Montaigne The Letters of Montaigne」、5 起「PREFACE.」、75 起「THE LIFE OF MONTAIGNE」等）；此电子本为 PG 十九分卷本的合订本，正文中逐卷插有「ETEXT EDITOR’S BOOKMARKS:」书签表与「ESSAYS OF MICHEL DE MONTAIGNE／Translated by Charles Cotton／Edited by William Carew Hazlitt／1877／CONTENTS OF VOLUME n.」分卷残页（分卷残页起块：213、410、639、793、982、1301、1578、1821、2071、2925、3300、3578、3781、4008、4393、4587、4897、5237、5490）。本配置每个单元取「本篇章题块 → 本章内首个『ETEXT EDITOR’S BOOKMARKS:』块之前」（该块若不在本章内则止于下一章题块前），故全部书签表、分卷首残页、三处「BOOK THE FIRST／SECOND／THIRD」行（219、1830、3790）与尾块 5490–5493 均在单元外、不入单元。107 个章题块为全大写短块「CHAPTER I…LVII／I…XXXVII／I…XIII」（222 起至 5245「CHAPTER XIII」），唯第二卷第十二章章题与篇题同块（2264「Chapter XII. Apology For Raimond Sebond.」）；第三卷第五章处有重复章题块 4016「CHAPTER V」与 4018「CHAPTER V.」（同单元照录）。实得 107 章齐备、卷次篇次连续。\n② 法文原本（kind:\"texts\" 版本「montaigne-fr」，textIds＝[t279552f501, t108452a03e, tabc42ba1b4]，Project Gutenberg #48529／#49168／#58801，2301＋1499＋1252＝5052 块；三册块型 h×3、p×5024、li×19、hr×6）——对读。三册为「TEXTE ET TRADUCTION」本：每册先十六世纪法文原文（原拼写照录，如 373「LA plus commune façon d'amollir les cœurs…」），后接现代法语译文。本配置只取原文段：第 1 册 [370,1338)（370「LIVRE PREMIER.」→ 371「CHAPITRE I.」…1202「CHAPITRE LVII.」→ 1210「FIN DV PREMIER LIVRE.」；1211「LIVRE SECOND.」→ 1212「CHAPITRE I.」…1310「CHAPITRE VI.」），第 2 册 [45,796)（45「LIVRE SECOND. (Suite).」→ 46「CHAPITRE VII.」…789「CHAPITRE XXXV.」→ 795 末段，796 起为译文），第 3 册 [45,654)（45「LIVRE SECOND. (ORIGINAL) (Suite.)」→ 46「CHAPITRE XXXVI.」→ 67「CHAPITRE XXXVII.」→ 93「FIN DV SECOND LIVRE. (ORIGINAL)」；94「LIVRE TROISIÈME. (ORIGINAL)」→ 95「CHAPITRE I.」…580「CHAPITRE XIII.」→ 653「FIN DES ESSAIS. (ORIGINAL)」）。三册原文段章题依次为 57＋6＋29＋2＋13＝107，与英译本逐篇对应（章号古体「IIII」（4）、「LIIII」（54）、「XXXIIII」（34）照录）。译文段（第 1 册 [1338,2301)、第 2 册 [796,1499)、第 3 册 [654,1252)，含 1338「L'AUTEUR AU LECTEUR」、1345「LIVRE PREMIER」译文、654「LIVRE SECOND. (TRADUCTION)」等）与各册卷首（0 库内标题、1–10 PG 说明、各册「Au lecteur」「ESSAIS DE MONTAIGNE」、第 1 册 59–360 的「TABLE GÉNÉRALE DES CHAPITRES」与条目索引、第 1 册 361–369「ESSAIS／DE／MICHEL SEIGNEVR／DE MONTAIGNE／CI I XCV／TEXTE ET TRADUCTION／AV LECTEVR」及原文致读者、第 2 册 1–44、第 3 册 1–44 的卷首与目录）均不入单元。\n\n排除版本：td468b2cd78（Project Gutenberg #58706，11233 块：h×1、p×11203、li×28、hr×1，元数据题「Essais de Montaigne 卷四（法文原本）」）——实测非连续正文，而是版本异文与逐章注释卷：块 480「SOMMAIRE DES ESSAIS.」、481「(RELEVÉ DES SOMMAIRES INTERCALÉS DANS LA TRADUCTION).」、482「[B.5] LIVRE PREMIER.」起为各章提要目录（如 484「=Divers moyens mènent à même fin=, =I=, 17.--…」）；块 897–899「VARIANTES／DE L’ÉDITION DE 1595 PAR RAPPORT AUX ÉDITIONS DE 1580 ET 1588／AV LECTEVR.」与 1124–1127「ESSAIS DE MONTAIGNE／VARIANTES／DE L’ÉDITION DE 1595 PAR RAPPORT A L’EXEMPLAIRE DE BORDEAUX／LIVRE I.」起为 1595 版异文表（按行登记，如 1128「=16.=--=Ch. I.=--4, la constance et la resolution, R…」）；块 3301「[F.271] PREMIER LIVRE」、3302「CHAPITRE I.」以下为逐章校勘注释（如 3304「6, +Galles+.--Connu sous le nom de «Prince Noir»…」）。全书无连续散文正文（各章注释块按行号短条排列，与英法正文的篇章无整篇对应），无法在不臆测的前提下按篇定位，故不设版本、留痕。本书 5 个 textId 收 4 个（英译 1＋法文原文 3 册），排除 1 个。\n\n对齐核验：英译本与法文本原文段均按章题块（CHAPTER n／CHAPITRE n）程序定位，两本次序与章号逐篇一致（第一卷 57、第二卷 37、第三卷 13）；法文本三册分段与英译本卷次对应（册 1＝第一卷全卷＋第二卷 I–VI；册 2＝第二卷 VII–XXXV；册 3＝第二卷 XXXVI–XXXVII＋第三卷全卷）。文本照录不改（英译本书眉行、分卷残页照原样留于单元外；法文本古拼写、古体章号、拉丁文引诗与「=…=」原书排版标记照录）。\n\n单元外内容：英译本 0–212（库内标题、卷首：书题、PREFACE、THE LIFE OF MONTAIGNE、The Letters 等）；英译本正文中 19 处分卷书签表与卷首残页（起块见上，含 213–221、410–421、639–646、793–800、982–989、1301–1308、1578–1585、1821–1830、2071–2078、2925–2932、3300–3307、3578–3585、3781–3790、4008–4015、4393–4400、4587–4594、4897–4904、5237–5244）及尾 5490–5493（「ETEXT EDITOR’S BOOKMARKS:」与全书共用书签表两枚）；法文本各册卷首（册 1 [0,370) 除 370 起：库内标题、PG 说明、Au lecteur、ESSAIS DE MONTAIGNE、TABLE GÉNÉRALE DES CHAPITRES、版本题页与原文致读者；册 2 [0,45)；册 3 [0,45)）、三册译文段（册 1 [1338,2301)、册 2 [796,1499)、册 3 [654,1252)）；册 2 原文段止于 795、册 3 原文段止于 653 之后至译文起块（796／654）之间仅各留 1 块。\n\n许可：五本均为 Project Gutenberg 公有领域（pd：PG #3600 Cotton 英译 1685／Hazlitt 编 1877；PG #48529／#49168／#58801／#58706 法文原文本，作者 1592 年卒）。无 restricted 文本。",
+  "versions": {
+    "t9a40645dbe": {
+      "short": "Cotton 英译（Hazlitt 编）",
+      "role": "底本",
+      "lang": "en",
+      "group": "英译"
+    },
+    "montaigne-fr": {
+      "kind": "texts",
+      "textIds": [
+        "t279552f501",
+        "t108452a03e",
+        "tabc42ba1b4"
+      ],
+      "name": "蒙田《随笔集》（法文原本，三册，PG #48529／#49168／#58801）",
+      "short": "法文原文（三册）",
+      "role": "对读",
+      "lang": "fr",
+      "align": "manual",
+      "group": "法文原文"
+    }
+  },
+  "groups": [
+    "英译",
+    "法文原文"
+  ],
+  "units": [
+    {
+      "title": "第一卷 第 1 篇（CHAPTER I）　THAT MEN BY VARIOUS WAYS ARRIVE AT THE SAME END",
+      "note": "全集本块 213–221 为原电子书分卷书签与卷首残页（213「ETEXT EDITOR’S BOOKMARKS:」、215–218 卷首行、219「BOOK THE FIRST」、220「CONTENTS OF VOLUME 2.」、221 目次行），不入单元，本单元自块 222「CHAPTER I」起；法文本自册 1 块 370「LIVRE PREMIER.」起 [370,376)。",
+      "refs": {
+        "t9a40645dbe": [
+          222,
+          231
+        ],
+        "montaigne-fr": [
+          370,
+          376
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 2 篇（CHAPTER II）　OF SORROW",
+      "refs": {
+        "t9a40645dbe": [
+          231,
+          255
+        ],
+        "montaigne-fr": [
+          376,
+          391
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 3 篇（CHAPTER III）　THAT OUR AFFECTIONS CARRY THEMSELVES BEYOND US",
+      "refs": {
+        "t9a40645dbe": [
+          255,
+          281
+        ],
+        "montaigne-fr": [
+          391,
+          400
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 4 篇（CHAPTER IV）　THAT THE SOUL EXPENDS ITS PASSIONS UPON FALSE OBJECTS, WHERE THE TRUE ARE WANTING",
+      "refs": {
+        "t9a40645dbe": [
+          281,
+          298
+        ],
+        "montaigne-fr": [
+          400,
+          411
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 5 篇（CHAPTER V）　WHETHER THE GOVERNOR OF A PLACE BESIEGED OUGHT HIMSELF TO GO OUT TO PARLEY",
+      "refs": {
+        "t9a40645dbe": [
+          298,
+          313
+        ],
+        "montaigne-fr": [
+          411,
+          419
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 6 篇（CHAPTER VI）　THAT THE HOUR OF PARLEY DANGEROUS",
+      "refs": {
+        "t9a40645dbe": [
+          313,
+          326
+        ],
+        "montaigne-fr": [
+          419,
+          425
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 7 篇（CHAPTER VII）　THAT THE INTENTION IS JUDGE OF OUR ACTIONS",
+      "refs": {
+        "t9a40645dbe": [
+          326,
+          330
+        ],
+        "montaigne-fr": [
+          425,
+          428
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 8 篇（CHAPTER VIII）　OF IDLENESS",
+      "refs": {
+        "t9a40645dbe": [
+          330,
+          345
+        ],
+        "montaigne-fr": [
+          428,
+          439
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 9 篇（CHAPTER IX）　OF LIARS",
+      "refs": {
+        "t9a40645dbe": [
+          345,
+          357
+        ],
+        "montaigne-fr": [
+          439,
+          443
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 10 篇（CHAPTER X）　OF QUICK OR SLOW SPEECH",
+      "refs": {
+        "t9a40645dbe": [
+          357,
+          364
+        ],
+        "montaigne-fr": [
+          443,
+          447
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 11 篇（CHAPTER XI）　OF PROGNOSTICATIONS",
+      "refs": {
+        "t9a40645dbe": [
+          364,
+          400
+        ],
+        "montaigne-fr": [
+          447,
+          457
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 12 篇（CHAPTER XII）　OF CONSTANCY",
+      "refs": {
+        "t9a40645dbe": [
+          400,
+          410
+        ],
+        "montaigne-fr": [
+          457,
+          462
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 13 篇（CHAPTER XIII）　THE CEREMONY OF THE INTERVIEW OF PRINCES",
+      "refs": {
+        "t9a40645dbe": [
+          418,
+          424
+        ],
+        "montaigne-fr": [
+          462,
+          465
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 14 篇（CHAPTER XIV）　THAT MEN ARE JUSTLY PUNISHED FOR BEING OBSTINATE IN THE DEFENCE OF A FORT THAT IS NOT IN REASON TO BE DEFENDED",
+      "refs": {
+        "t9a40645dbe": [
+          424,
+          430
+        ],
+        "montaigne-fr": [
+          465,
+          469
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 15 篇（CHAPTER XV）　OF THE PUNISHMENT OF COWARDICE",
+      "refs": {
+        "t9a40645dbe": [
+          430,
+          438
+        ],
+        "montaigne-fr": [
+          469,
+          474
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 16 篇（CHAPTER XVI）　A PROCEEDING OF SOME AMBASSADORS",
+      "refs": {
+        "t9a40645dbe": [
+          438,
+          451
+        ],
+        "montaigne-fr": [
+          474,
+          482
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 17 篇（CHAPTER XVII）　OF FEAR",
+      "refs": {
+        "t9a40645dbe": [
+          451,
+          464
+        ],
+        "montaigne-fr": [
+          482,
+          489
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 18 篇（CHAPTER XVIII）　THAT MEN ARE NOT TO JUDGE OF OUR HAPPINESS TILL AFTER DEATH",
+      "refs": {
+        "t9a40645dbe": [
+          464,
+          480
+        ],
+        "montaigne-fr": [
+          489,
+          498
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 19 篇（CHAPTER XIX）　THAT TO STUDY PHILOSOPY IS TO LEARN TO DIE",
+      "refs": {
+        "t9a40645dbe": [
+          480,
+          606
+        ],
+        "montaigne-fr": [
+          498,
+          572
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 20 篇（CHAPTER XX）　OF THE FORCE OF IMAGINATION",
+      "refs": {
+        "t9a40645dbe": [
+          606,
+          634
+        ],
+        "montaigne-fr": [
+          572,
+          585
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 21 篇（CHAPTER XXI）　THAT THE PROFIT OF ONE MAN IS THE DAMAGE OF ANOTHER",
+      "refs": {
+        "t9a40645dbe": [
+          634,
+          639
+        ],
+        "montaigne-fr": [
+          585,
+          589
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 22 篇（CHAPTER XXII）　OF CUSTOM, AND THAT WE SHOULD NOT EASILY CHANGE A LAW RECEIVED",
+      "refs": {
+        "t9a40645dbe": [
+          647,
+          704
+        ],
+        "montaigne-fr": [
+          589,
+          600
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 23 篇（CHAPTER XXIII）　VARIOUS EVENTS FROM THE SAME COUNSEL",
+      "refs": {
+        "t9a40645dbe": [
+          704,
+          727
+        ],
+        "montaigne-fr": [
+          600,
+          605
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 24 篇（CHAPTER XXIV）　OF PEDANTRY",
+      "refs": {
+        "t9a40645dbe": [
+          727,
+          793
+        ],
+        "montaigne-fr": [
+          605,
+          621
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 25 篇（CHAPTER XXV）　OF THE EDUCATION OF CHILDREN",
+      "refs": {
+        "t9a40645dbe": [
+          801,
+          958
+        ],
+        "montaigne-fr": [
+          621,
+          668
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 26 篇（CHAPTER XXVI）　THAT IT IS FOLLY TO MEASURE TRUTH AND ERROR BY OUR OWN CAPACITY",
+      "refs": {
+        "t9a40645dbe": [
+          958,
+          982
+        ],
+        "montaigne-fr": [
+          668,
+          681
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 27 篇（CHAPTER XXVII）　OF FRIENDSHIP",
+      "refs": {
+        "t9a40645dbe": [
+          990,
+          1047
+        ],
+        "montaigne-fr": [
+          681,
+          710
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 28 篇（CHAPTER XXVIII）　NINE AND TWENTY SONNETS OF ESTIENNE DE LA BOITIE",
+      "refs": {
+        "t9a40645dbe": [
+          1047,
+          1052
+        ],
+        "montaigne-fr": [
+          710,
+          860
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 29 篇（CHAPTER XXIX）　OF MODERATION",
+      "refs": {
+        "t9a40645dbe": [
+          1052,
+          1077
+        ],
+        "montaigne-fr": [
+          860,
+          868
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 30 篇（CHAPTER XXX）　OF CANNIBALS",
+      "refs": {
+        "t9a40645dbe": [
+          1077,
+          1125
+        ],
+        "montaigne-fr": [
+          868,
+          884
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 31 篇（CHAPTER XXXI）　THAT A MAN IS SOBERLY TO JUDGE OF THE DIVINE ORDINANCES",
+      "refs": {
+        "t9a40645dbe": [
+          1125,
+          1134
+        ],
+        "montaigne-fr": [
+          884,
+          888
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 32 篇（CHAPTER XXXII）　THAT WE ARE TO AVOID PLEASURES, EVEN AT THE EXPENSE OF LIFE",
+      "refs": {
+        "t9a40645dbe": [
+          1134,
+          1140
+        ],
+        "montaigne-fr": [
+          888,
+          893
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 33 篇（CHAPTER XXXIII）　THAT FORTUNE IS OFTENTIMES OBSERVED TO ACT BY THE RULE OF REASON",
+      "refs": {
+        "t9a40645dbe": [
+          1140,
+          1154
+        ],
+        "montaigne-fr": [
+          893,
+          902
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 34 篇（CHAPTER XXXIV）　OF ONE DEFECT IN OUR GOVERNMENT",
+      "refs": {
+        "t9a40645dbe": [
+          1154,
+          1159
+        ],
+        "montaigne-fr": [
+          902,
+          905
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 35 篇（CHAPTER XXXV）　OF THE CUSTOM OF WEARING CLOTHES",
+      "refs": {
+        "t9a40645dbe": [
+          1159,
+          1174
+        ],
+        "montaigne-fr": [
+          905,
+          915
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 36 篇（CHAPTER XXXVI）　OF CATO THE YOUNGER",
+      "refs": {
+        "t9a40645dbe": [
+          1174,
+          1207
+        ],
+        "montaigne-fr": [
+          915,
+          930
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 37 篇（CHAPTER XXXVII）　THAT WE LAUGH AND CRY FOR THE SAME THING",
+      "refs": {
+        "t9a40645dbe": [
+          1207,
+          1232
+        ],
+        "montaigne-fr": [
+          930,
+          945
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 38 篇（CHAPTER XXXVIII）　OF SOLITUDE",
+      "refs": {
+        "t9a40645dbe": [
+          1232,
+          1301
+        ],
+        "montaigne-fr": [
+          945,
+          985
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 39 篇（CHAPTER XXXIX）　A CONSIDERATION UPON CICERO",
+      "refs": {
+        "t9a40645dbe": [
+          1309,
+          1327
+        ],
+        "montaigne-fr": [
+          985,
+          992
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 40 篇（CHAPTER XL）　THAT THE RELISH FOR GOOD AND EVIL DEPENDS IN GREAT MEASURE UPON THE OPINION WE HAVE OF THEM",
+      "refs": {
+        "t9a40645dbe": [
+          1327,
+          1419
+        ],
+        "montaigne-fr": [
+          992,
+          1011
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 41 篇（CHAPTER XLI）　NOT TO COMMUNICATE A MAN’S HONOUR",
+      "refs": {
+        "t9a40645dbe": [
+          1419,
+          1432
+        ],
+        "montaigne-fr": [
+          1011,
+          1017
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 42 篇（CHAPTER XLII）　OF THE INEQUALITY AMOUNGST US",
+      "refs": {
+        "t9a40645dbe": [
+          1432,
+          1508
+        ],
+        "montaigne-fr": [
+          1017,
+          1062
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 43 篇（CHAPTER XLIII）　OF SUMPTUARY LAWS",
+      "refs": {
+        "t9a40645dbe": [
+          1508,
+          1517
+        ],
+        "montaigne-fr": [
+          1062,
+          1066
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 44 篇（CHAPTER XLIV）　OF SLEEP",
+      "refs": {
+        "t9a40645dbe": [
+          1517,
+          1521
+        ],
+        "montaigne-fr": [
+          1066,
+          1069
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 45 篇（CHAPTER XLV）　OF THE BATTLE OF DREUX",
+      "refs": {
+        "t9a40645dbe": [
+          1521,
+          1526
+        ],
+        "montaigne-fr": [
+          1069,
+          1072
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 46 篇（CHAPTER XLVI）　OF NAMES",
+      "refs": {
+        "t9a40645dbe": [
+          1526,
+          1552
+        ],
+        "montaigne-fr": [
+          1072,
+          1086
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 47 篇（CHAPTER XLVII）　OF THE UNCERTAINTY OF OUR JUDGMENT",
+      "refs": {
+        "t9a40645dbe": [
+          1552,
+          1578
+        ],
+        "montaigne-fr": [
+          1086,
+          1100
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 48 篇（CHAPTER XLVIII）　OF WAR HORSES, OR DESTRIERS",
+      "refs": {
+        "t9a40645dbe": [
+          1586,
+          1647
+        ],
+        "montaigne-fr": [
+          1100,
+          1118
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 49 篇（CHAPTER XLIX）　OF ANCIENT CUSTOMS",
+      "refs": {
+        "t9a40645dbe": [
+          1647,
+          1695
+        ],
+        "montaigne-fr": [
+          1118,
+          1144
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 50 篇（CHAPTER L）　OF DEMOCRITUS AND HERACLITUS",
+      "refs": {
+        "t9a40645dbe": [
+          1695,
+          1707
+        ],
+        "montaigne-fr": [
+          1144,
+          1149
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 51 篇（CHAPTER LI）　OF THE VANITY OF WORDS",
+      "refs": {
+        "t9a40645dbe": [
+          1707,
+          1722
+        ],
+        "montaigne-fr": [
+          1149,
+          1157
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 52 篇（CHAPTER LII）　OF THE PARSIMONY OF THE ANCIENTS",
+      "refs": {
+        "t9a40645dbe": [
+          1722,
+          1727
+        ],
+        "montaigne-fr": [
+          1157,
+          1160
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 53 篇（CHAPTER LIII）　OF A SAYING OF CAESAR",
+      "refs": {
+        "t9a40645dbe": [
+          1727,
+          1738
+        ],
+        "montaigne-fr": [
+          1160,
+          1167
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 54 篇（CHAPTER LIV）　OF VAIN SUBTLETIES",
+      "refs": {
+        "t9a40645dbe": [
+          1738,
+          1749
+        ],
+        "montaigne-fr": [
+          1167,
+          1170
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 55 篇（CHAPTER LV）　OF SMELLS",
+      "refs": {
+        "t9a40645dbe": [
+          1749,
+          1767
+        ],
+        "montaigne-fr": [
+          1170,
+          1182
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 56 篇（CHAPTER LVI）　OF PRAYERS",
+      "refs": {
+        "t9a40645dbe": [
+          1767,
+          1807
+        ],
+        "montaigne-fr": [
+          1182,
+          1202
+        ]
+      }
+    },
+    {
+      "title": "第一卷 第 57 篇（CHAPTER LVII）　OF AGE",
+      "note": "全集本止于块 1821「ETEXT EDITOR’S BOOKMARKS:」前（块 1821–1830 为分卷书签、卷首行与「BOOK THE SECOND」）；法文本册 1 章 LVII [1202,1211)，含末块 1210「FIN DV PREMIER LIVRE.」。",
+      "refs": {
+        "t9a40645dbe": [
+          1807,
+          1821
+        ],
+        "montaigne-fr": [
+          1202,
+          1212
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 1 篇（CHAPTER I）　OF THE INCONSTANCY OF OUR ACTIONS",
+      "refs": {
+        "t9a40645dbe": [
+          1831,
+          1873
+        ],
+        "montaigne-fr": [
+          1212,
+          1232
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 2 篇（CHAPTER II）　OF DRUNKENNESS",
+      "refs": {
+        "t9a40645dbe": [
+          1873,
+          1930
+        ],
+        "montaigne-fr": [
+          1232,
+          1263
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 3 篇（CHAPTER III）　A CUSTOM OF THE ISLE OF CEA",
+      "refs": {
+        "t9a40645dbe": [
+          1930,
+          1993
+        ],
+        "montaigne-fr": [
+          1263,
+          1289
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 4 篇（CHAPTER IV）　TO-MORROW’S A NEW DAY",
+      "refs": {
+        "t9a40645dbe": [
+          1993,
+          2000
+        ],
+        "montaigne-fr": [
+          1289,
+          1292
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 5 篇（CHAPTER V）　OF CONSCIENCE",
+      "refs": {
+        "t9a40645dbe": [
+          2000,
+          2025
+        ],
+        "montaigne-fr": [
+          1292,
+          1310
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 6 篇（CHAPTER VI）　USE MAKES PERFECT",
+      "refs": {
+        "t9a40645dbe": [
+          2025,
+          2071
+        ],
+        "montaigne-fr": [
+          1310,
+          1338
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 7 篇（CHAPTER VII）　OF RECOMPENSES OF HONOUR",
+      "refs": {
+        "t9a40645dbe": [
+          2079,
+          2092
+        ],
+        "montaigne-fr": [
+          2346,
+          2353
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 8 篇（CHAPTER VIII）　OF THE AFFECTION OF FATHERS TO THEIR CHILDREN",
+      "refs": {
+        "t9a40645dbe": [
+          2092,
+          2137
+        ],
+        "montaigne-fr": [
+          2353,
+          2370
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 9 篇（CHAPTER IX）　OF THE ARMS OF THE PARTHIANS",
+      "refs": {
+        "t9a40645dbe": [
+          2137,
+          2158
+        ],
+        "montaigne-fr": [
+          2370,
+          2379
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 10 篇（CHAPTER X）　OF BOOKS",
+      "refs": {
+        "t9a40645dbe": [
+          2158,
+          2192
+        ],
+        "montaigne-fr": [
+          2379,
+          2391
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 11 篇（CHAPTER XI）　OF CRUELTY",
+      "refs": {
+        "t9a40645dbe": [
+          2192,
+          2264
+        ],
+        "montaigne-fr": [
+          2391,
+          2423
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 12 篇（CHAPTER XII）　Apology For Raimond Sebond",
+      "note": "全集本章题与篇题同块：块 2264「Chapter XII. Apology For Raimond Sebond.」（原书唯一混合式章题，照录）；法文本册 2 块 122「CHAPITRE XII.」（虚拟块 2423）。",
+      "refs": {
+        "t9a40645dbe": [
+          2264,
+          2925
+        ],
+        "montaigne-fr": [
+          2423,
+          2788
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 13 篇（CHAPTER XIII）　OF JUDGING OF THE DEATH OF ANOTHER",
+      "refs": {
+        "t9a40645dbe": [
+          2933,
+          2976
+        ],
+        "montaigne-fr": [
+          2788,
+          2809
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 14 篇（CHAPTER XIV）　THAT OUR MIND HINDERS ITSELF",
+      "refs": {
+        "t9a40645dbe": [
+          2976,
+          2981
+        ],
+        "montaigne-fr": [
+          2809,
+          2812
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 15 篇（CHAPTER XV）　THAT OUR DESIRES ARE AUGMENTED BY DIFFICULTY",
+      "refs": {
+        "t9a40645dbe": [
+          2981,
+          3032
+        ],
+        "montaigne-fr": [
+          2812,
+          2838
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 16 篇（CHAPTER XVI）　OF GLORY",
+      "refs": {
+        "t9a40645dbe": [
+          3032,
+          3135
+        ],
+        "montaigne-fr": [
+          2838,
+          2876
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 17 篇（CHAPTER XVII）　OF PRESUMPTION",
+      "refs": {
+        "t9a40645dbe": [
+          3135,
+          3300
+        ],
+        "montaigne-fr": [
+          2876,
+          2949
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 18 篇（CHAPTER XVIII）　OF GIVING THE LIE",
+      "refs": {
+        "t9a40645dbe": [
+          3308,
+          3329
+        ],
+        "montaigne-fr": [
+          2949,
+          2960
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 19 篇（CHAPTER XIX）　OF LIBERTY OF CONSCIENCE",
+      "refs": {
+        "t9a40645dbe": [
+          3329,
+          3341
+        ],
+        "montaigne-fr": [
+          2960,
+          2963
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 20 篇（CHAPTER XX）　THAT WE TASTE NOTHING PURE",
+      "refs": {
+        "t9a40645dbe": [
+          3341,
+          3370
+        ],
+        "montaigne-fr": [
+          2963,
+          2972
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 21 篇（CHAPTER XXI）　AGAINST IDLENESS",
+      "refs": {
+        "t9a40645dbe": [
+          3370,
+          3384
+        ],
+        "montaigne-fr": [
+          2972,
+          2976
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 22 篇（CHAPTER XXII）　OF POSTING",
+      "refs": {
+        "t9a40645dbe": [
+          3384,
+          3395
+        ],
+        "montaigne-fr": [
+          2976,
+          2979
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 23 篇（CHAPTER XXIII）　OF ILL MEANS EMPLOYED TO A GOOD END",
+      "refs": {
+        "t9a40645dbe": [
+          3395,
+          3420
+        ],
+        "montaigne-fr": [
+          2979,
+          2995
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 24 篇（CHAPTER XXIV）　OF THE ROMAN GRANDEUR",
+      "refs": {
+        "t9a40645dbe": [
+          3420,
+          3430
+        ],
+        "montaigne-fr": [
+          2995,
+          3000
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 25 篇（CHAPTER XXV）　NOT TO COUNTERFEIT BEING SICK",
+      "refs": {
+        "t9a40645dbe": [
+          3430,
+          3440
+        ],
+        "montaigne-fr": [
+          3000,
+          3005
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 26 篇（CHAPTER XXVI）　OF THUMBS",
+      "refs": {
+        "t9a40645dbe": [
+          3440,
+          3454
+        ],
+        "montaigne-fr": [
+          3005,
+          3014
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 27 篇（CHAPTER XXVII）　COWARDICE THE MOTHER OF CRUELTY",
+      "refs": {
+        "t9a40645dbe": [
+          3454,
+          3489
+        ],
+        "montaigne-fr": [
+          3014,
+          3029
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 28 篇（CHAPTER XXVIII）　ALL THINGS HAVE THEIR SEASON",
+      "refs": {
+        "t9a40645dbe": [
+          3489,
+          3508
+        ],
+        "montaigne-fr": [
+          3029,
+          3040
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 29 篇（CHAPTER XXIX）　OF VIRTUE",
+      "refs": {
+        "t9a40645dbe": [
+          3508,
+          3532
+        ],
+        "montaigne-fr": [
+          3040,
+          3049
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 30 篇（CHAPTER XXX）　OF A MONSTROUS CHILD",
+      "refs": {
+        "t9a40645dbe": [
+          3532,
+          3543
+        ],
+        "montaigne-fr": [
+          3049,
+          3052
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 31 篇（CHAPTER XXXI）　OF ANGER",
+      "refs": {
+        "t9a40645dbe": [
+          3543,
+          3578
+        ],
+        "montaigne-fr": [
+          3052,
+          3067
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 32 篇（CHAPTER XXXII）　DEFENCE OF SENECA AND PLUTARCH",
+      "refs": {
+        "t9a40645dbe": [
+          3586,
+          3599
+        ],
+        "montaigne-fr": [
+          3067,
+          3070
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 33 篇（CHAPTER XXXIII）　THE STORY OF SPURINA",
+      "refs": {
+        "t9a40645dbe": [
+          3599,
+          3617
+        ],
+        "montaigne-fr": [
+          3070,
+          3075
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 34 篇（CHAPTER XXXIV）　OBSERVATION ON THE MEANS TO CARRY ON A WAR ACCORDING TO JULIUS CAESAR",
+      "refs": {
+        "t9a40645dbe": [
+          3617,
+          3654
+        ],
+        "montaigne-fr": [
+          3075,
+          3090
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 35 篇（CHAPTER XXXV）　OF THREE GOOD WOMEN",
+      "refs": {
+        "t9a40645dbe": [
+          3654,
+          3672
+        ],
+        "montaigne-fr": [
+          3090,
+          3097
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 36 篇（CHAPTER XXXVI）　OF THE MOST EXCELLENT MEN",
+      "refs": {
+        "t9a40645dbe": [
+          3672,
+          3708
+        ],
+        "montaigne-fr": [
+          3845,
+          3867
+        ]
+      }
+    },
+    {
+      "title": "第二卷 第 37 篇（CHAPTER XXXVII）　OF THE RESEMBLANCE OF CHILDREN TO THEIR FATHERS",
+      "note": "全集本止于块 3781「ETEXT EDITOR’S BOOKMARKS:」前（块 3781–3790 为分卷书签、卷首行与「BOOK THE THIRD」）；法文本册 3 章 XXXVII [67,94)，含末块 93「FIN DV SECOND LIVRE. (ORIGINAL)」。",
+      "refs": {
+        "t9a40645dbe": [
+          3708,
+          3781
+        ],
+        "montaigne-fr": [
+          3867,
+          3894
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 1 篇（CHAPTER I）　OF PROFIT AND HONESTY",
+      "refs": {
+        "t9a40645dbe": [
+          3791,
+          3864
+        ],
+        "montaigne-fr": [
+          3894,
+          3909
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 2 篇（CHAPTER II）　OF REPENTANCE",
+      "refs": {
+        "t9a40645dbe": [
+          3864,
+          3904
+        ],
+        "montaigne-fr": [
+          3909,
+          3921
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 3 篇（CHAPTER III）　OF THREE COMMERCES",
+      "refs": {
+        "t9a40645dbe": [
+          3904,
+          3954
+        ],
+        "montaigne-fr": [
+          3921,
+          3931
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 4 篇（CHAPTER IV）　OF DIVERSION",
+      "refs": {
+        "t9a40645dbe": [
+          3954,
+          4008
+        ],
+        "montaigne-fr": [
+          3931,
+          3955
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 5 篇（CHAPTER V）　UPON SOME VERSES OF VIRGIL",
+      "note": "全集本第三卷第五章前有原电子书分卷残页（块 4010–4015：书签行、卷首行「ESSAYS OF MICHEL DE MONTAIGNE／Translated by Charles Cotton／Edited by William Carew Hazlitt／1877」、「CONTENTS OF VOLUME 15.」「V. Upon Some verses of Virgil.」），不入单元，本单元自块 4016「CHAPTER V」起；块 4018「CHAPTER V.」为原书重复标题，随本单元照录；法文本册 3 块 155「CHAPITRE V.」（虚拟块 3955）。",
+      "refs": {
+        "t9a40645dbe": [
+          4016,
+          4393
+        ],
+        "montaigne-fr": [
+          3955,
+          4133
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 6 篇（CHAPTER VI）　OF COACHES",
+      "refs": {
+        "t9a40645dbe": [
+          4401,
+          4474
+        ],
+        "montaigne-fr": [
+          4133,
+          4159
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 7 篇（CHAPTER VII）　OF THE INCONVENIENCE OF GREATNESS",
+      "refs": {
+        "t9a40645dbe": [
+          4474,
+          4490
+        ],
+        "montaigne-fr": [
+          4159,
+          4162
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 8 篇（CHAPTER VIII）　OF THE ART OF CONFERENCE",
+      "refs": {
+        "t9a40645dbe": [
+          4490,
+          4587
+        ],
+        "montaigne-fr": [
+          4162,
+          4188
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 9 篇（CHAPTER IX）　OF VANITY",
+      "refs": {
+        "t9a40645dbe": [
+          4595,
+          4897
+        ],
+        "montaigne-fr": [
+          4188,
+          4299
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 10 篇（CHAPTER X）　OF MANAGING THE WILL",
+      "refs": {
+        "t9a40645dbe": [
+          4905,
+          5030
+        ],
+        "montaigne-fr": [
+          4299,
+          4329
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 11 篇（CHAPTER XI）　OF CRIPPLES",
+      "refs": {
+        "t9a40645dbe": [
+          5030,
+          5092
+        ],
+        "montaigne-fr": [
+          4329,
+          4338
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 12 篇（CHAPTER XII）　OF PHYSIOGNOMY",
+      "refs": {
+        "t9a40645dbe": [
+          5092,
+          5237
+        ],
+        "montaigne-fr": [
+          4338,
+          4380
+        ]
+      }
+    },
+    {
+      "title": "第三卷 第 13 篇（CHAPTER XIII）　OF EXPERIENCE",
+      "note": "全集本止于块 5490「ETEXT EDITOR’S BOOKMARKS:」前（5490–5493 为书签表）；法文本册 3 章 XIII [580,654)，含末块 653「FIN DES ESSAIS. (ORIGINAL)」。",
+      "refs": {
+        "t9a40645dbe": [
+          5245,
+          5490
+        ],
+        "montaigne-fr": [
+          4380,
+          4454
+        ]
+      }
+    }
+  ]
+}

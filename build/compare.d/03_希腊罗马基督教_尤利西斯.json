@@ -1,0 +1,77 @@
+{
+  "book": "03_希腊罗马基督教/尤利西斯",
+  "unitLabel": "篇",
+  "base": "t84db8306b7",
+  "align": "manual",
+  "title": "尤利西斯（Ulysses，1922 巴黎版三本对读）",
+  "note": "《尤利西斯》1922 年巴黎初版全文在三个文本中均无章节/分回题块（1922 年首版不标 18 episode 题），故按不臆测原则不强行切分，全书立 1 单元（unitLabel「篇」，单元题「全书（1922 巴黎版正文）」）。三文本实测（2026-12-31 逐块核对）：① t84db8306b7（Project Gutenberg #4300，据 1922 巴黎版文字，7164 块：h 1、p 7143、hr 18、li 2）为底本：块 0 库内标题、1–11 卷首（题名页、Contents 目录「— I —」等）不入单元；块 11「— I —」后块 12「Stately, plump Buck Mulligan came from the stairhead…」为正文首句，至块 7161（卷末末段）止，单元 [11,7162)；块 7162–7163 为卷末题记「Trieste-Zurich-Paris / 1914-1921」不入单元。② t94b48b78c1（1922 年巴黎 Shakespeare and Company 印本，archive.org 扫描 OCR，8393 块：h 2、p 8337、q 8、li 46）：块 0 库内标题、1–100 卷首（书名页、版权页、广告与空白页 OCR 残片）不入单元；块 101「Stately, plump Buck Mulligan…」起为正文，至块 8384（末段）止，单元 [101,8385)；块 8385–8389 为卷末题记（Trieste-Zurich-Paris / PRINTED FOR SYLVIA BEACH BY MAURICE DARANTIERE…）、8390–8392 为 OCR 墨渍残块，均不入单元；卷内页码/页眉 OCR 块照录。③ t7cb0ffe840（1922 年巴黎 Egoist Press / John Rodker 印本，archive.org 扫描 OCR，9402 块：h 5、p 9386、li 9、hr 2）：块 0 库内标题、1–540 为勘误表（ERRATA，逐页列「Page … for … read …」）OCR，不入单元；块 541「Stately, plump Buck Mulligan…」起为正文，至块 9345（末段）止，单元 [541,9346)；块 9346–9351 为卷末题记（PRINTED BY MAURICE DARANTIERE… DIJON, FRANCE），9352–9401 为出版商附录「EXTRACTS from PRESS NOTICES / ULYSSES」各国评论摘录，均不入单元；卷内 OCR 讹字（如「Holies street」「Deshil Holies Eamus」）照录不改。三本文字去非字母后 5-gram 双向互覆盖：t7cb→t94 94.0%、t7cb→t84 93.7%、t94→t84 96.5%（均为同一 1922 版正文的三次排印/扫描，非同译异本；单向覆盖差异来自 OCR 噪声）。三本同语，可做字级异文比对（OCR 噪声会把异文标多，属预期）。",
+  "groups": [
+    "巴黎版（Gutenberg 电子本）",
+    "巴黎版（Shakespeare & Co. 扫描本）",
+    "巴黎版（Egoist Press 扫描本）"
+  ],
+  "versions": {
+    "t84db8306b7": {
+      "short": "Gutenberg 本",
+      "role": "底本",
+      "lang": "en",
+      "group": "巴黎版（Gutenberg 电子本）",
+      "canBase": true,
+      "year": 1922,
+      "dateText": "Ulysses, 1922 巴黎版文字；Project Gutenberg #4300（pre-1923 print editions）",
+      "desc": "《Ulysses》据 1922 年巴黎版文字（Project Gutenberg #4300），7164 块；全书正文 [11,7162)。",
+      "notes": [
+        "块 0 库内标题、1–11 卷首（含 Contents 与「— I —」分节标记）不入单元；7162–7163 卷末题记不入单元。",
+        "含 hr 18、li 2，kind:text 保留块型。"
+      ]
+    },
+    "t94b48b78c1": {
+      "short": "Shakespeare & Co. 扫描本",
+      "role": "对读",
+      "lang": "en",
+      "group": "巴黎版（Shakespeare & Co. 扫描本）",
+      "canBase": false,
+      "year": 1922,
+      "dateText": "Ulysses, Shakespeare and Company, Paris 1922（archive.org 扫描本 OCR）",
+      "desc": "1922 年 Shakespeare and Company 印本 OCR 全本，8393 块；正文 [101,8385)。",
+      "notes": [
+        "块 0、1–100 卷首（书名页、版权页、广告与空白页）不入单元；8385–8389 题记、8390–8392 墨渍残块不入单元。",
+        "OCR 页眉页码（如「706」「7i2」等）散落卷内，照录不改。"
+      ]
+    },
+    "t7cb0ffe840": {
+      "short": "Egoist Press 扫描本",
+      "role": "对读",
+      "lang": "en",
+      "group": "巴黎版（Egoist Press 扫描本）",
+      "canBase": false,
+      "year": 1922,
+      "dateText": "Ulysses, John Rodker for the Egoist Press, Paris 1922（archive.org 扫描本 OCR）",
+      "desc": "1922 年 Egoist Press / John Rodker 印本 OCR 全本，9402 块；正文 [541,9346)。",
+      "notes": [
+        "块 0、1–540 为勘误表（ERRATA）OCR，不入单元；9346–9351 题记、9352–9401「EXTRACTS from PRESS NOTICES」评论摘录不入单元。",
+        "OCR 讹字（如「Holies street」「Deshil Holies Eamus」）照录不改。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "全书（1922 巴黎版正文）",
+      "refs": {
+        "t84db8306b7": [
+          11,
+          7162
+        ],
+        "t94b48b78c1": [
+          101,
+          8385
+        ],
+        "t7cb0ffe840": [
+          541,
+          9346
+        ]
+      },
+      "note": "1922 年版无章节题块，三本均以「Stately, plump Buck Mulligan…」为正文首句（块 11/101/541）；三本同文不同印本/扫描，5-gram 互覆盖 93.7–96.5%。"
+    }
+  ]
+}

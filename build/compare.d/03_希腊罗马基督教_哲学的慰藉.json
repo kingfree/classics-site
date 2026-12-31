@@ -1,0 +1,99 @@
+{
+  "book": "03_希腊罗马基督教/哲学的慰藉",
+  "unitLabel": "卷",
+  "base": "te195ea7269",
+  "note": "以波爱修斯《哲学的慰藉》原书五卷（BOOK I–V / LIBER I–V）为单元。James 英译本（PG #14328）每卷卷首有「BOOK I.」等卷题块（其后接该卷提要 SUMMARY 与正文重题），Loeb 拉英对照本（PG #13316，Stewart & Rand 校译）以「LIBER I.」「INCIPIT LIBER II」等拉丁卷题起。卷内原有 Prose/Metre（散文/诗）分节，各本编号方式不同（James 作 SONG/CH.，Loeb 作 I./II.），故只对齐到卷。未纳入对读的文本：Chaucer 中古英语译本（t654692da12，Morris 编 1868）：该本第三卷起首标记「INCIPIT LIBER TERCIUS」在本扫描中缺失（第一卷末 EXPLICIT LIBER PRIMUS 块 681、第二卷起 INCIPIT LIBER SECUNDUS 块 684 可辨，而第二卷末至第三卷末之间无卷首卷题，第三卷末 EXPLICIT LIBER TERCIUS 在块 2422），且该本含编者导论、拉丁原文对照、按原印本与规范化两次排印及大量 sidenote，卷内分篇全为行注形式，无法不臆测定位卷界，故不入单元。",
+  "units": [
+    {
+      "title": "第一卷（BOOK I / LIBER I）",
+      "refs": {
+        "te195ea7269": [
+          33,
+          120
+        ],
+        "t13ad8c576e": [
+          361,
+          477
+        ]
+      }
+    },
+    {
+      "title": "第二卷（BOOK II / LIBER II）",
+      "refs": {
+        "te195ea7269": [
+          120,
+          196
+        ],
+        "t13ad8c576e": [
+          477,
+          583
+        ]
+      }
+    },
+    {
+      "title": "第三卷（BOOK III / LIBER III）",
+      "refs": {
+        "te195ea7269": [
+          196,
+          469
+        ],
+        "t13ad8c576e": [
+          583,
+          737
+        ]
+      }
+    },
+    {
+      "title": "第四卷（BOOK IV / LIBER IV）",
+      "refs": {
+        "te195ea7269": [
+          469,
+          665
+        ],
+        "t13ad8c576e": [
+          737,
+          844
+        ]
+      }
+    },
+    {
+      "title": "第五卷（BOOK V / LIBER V）",
+      "refs": {
+        "te195ea7269": [
+          665,
+          771
+        ],
+        "t13ad8c576e": [
+          844,
+          942
+        ]
+      }
+    }
+  ],
+  "versions": {
+    "te195ea7269": {
+      "name": "哲学的慰藉（The Consolation of Philosophy，H. R. James 英译，PG #14328，1897）",
+      "short": "James 英译",
+      "role": "底本",
+      "lang": "en",
+      "group": "英译",
+      "notes": [
+        "各卷卷题块「BOOK I.」等之后紧跟该卷提要（SUMMARY），提要入该卷单元。",
+        "卷末块 770 为「End of Project Gutenberg's The Consolation of Philosophy」版权声明行，照录于第五卷尾。",
+        "卷首（0–32 块）出版信息与目录（BOOK I–V 提要表）不入单元。"
+      ]
+    },
+    "t13ad8c576e": {
+      "name": "哲学的慰藉与神学短论（The Theological Tractates and The Consolation of Philosophy，拉丁原文与英译对照，Loeb 1918，PG #13316）",
+      "short": "Loeb 拉英对照",
+      "role": "对读",
+      "lang": "en",
+      "group": "拉英对照",
+      "caveat": "该文件前半（0–357 块）为《神学短论》拉丁文与英译（Theological Tractates），与原书《哲学的慰藉》无关，不入单元；《哲学的慰藉》（Philosophiae Consolationis）自块 358 起，拉丁文与英译逐节交错，卷题「LIBER I.」等与「THE FIRST BOOK OF BOETHIUS」并存。",
+      "notes": [
+        "五卷卷界以拉丁卷题块定位：LIBER I 361、INCIPIT LIBER II 477、INCIPIT LIBER III 583、INCIPIT LIBER IV 737、INCIPIT LIBER V 844。",
+        "注释放照录于各卷单元内。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "book": "03_希腊罗马基督教/希波克拉底文集",
+  "unitLabel": "篇",
+  "base": "t334d14cb83",
+  "align": "manual",
+  "title": "希波克拉底文集（Perseus 希腊文对 Loeb 对照本与 Adams 英译）",
+  "note": "按希波克拉底文集各「篇」（treatise）立 24 单元（unitLabel「篇」），单元题作拉丁篇名＋英译名＋中文译名。本书 6 个入库文本实测（2026-12-31 逐块核对 site/data/texts 与 classics-texts/catalog/texts.json）：① Perseus 希腊文校本（t334d14cb83，1822 块：h1×20 含块 0 库内标题、h2×18、p×1784；CC BY-SA 3.0，licenseClass=sa），19 个 h1 篇题，起块依次 1 De prisca medicina、28 De aere aquis locis、56 Prognosticon、108 De diaeta in morbis acutis、146 De diaeta acutorum（h2 明标 ΠΕΡΙ ΔΙΑΙΤΗΣ ΟΞΕΩΝ ΝΟΘΑ，伪篇）、224 De morbis popularibus、322 De capitis vulneribus、366 De officina medici、418 De fracturis、516 De articulis、692 Vectiarius、778 Aphorismi、1613 Jusjurandum、1615 De morbo sacro、1653 De ulceribus、1709 De haemorrhoidibus、1729 De fistulis、1751 De alimento、1807 Praeceptiones（末篇止于 1822 卷末）；作底本（覆盖 18/24 篇，为各本最多）。Perseus 无 De arte、De flatibus、De lege、De decenti ornatu、De medico、De dentitione 六篇，故单元 14–19 缺此单元。② Adams 英译卷一 Gutenberg 本（t8def151e77，2027 块：h1×1、p×1588、li×423、hr×15；公有领域），只收 6 篇：论古代医学 [559,600)、论风水地方 [600,650)、预后论 [650,751)、急性病摄生法 [751,845，含块 784–844 伪篇附录 APPENDIX TO THE WORK ON REGIMEN IN ACUTE DISEASES)、流行病第一三卷 [845,983)、头部创伤论 [983,1092)；块 0–558 卷首与 Preliminary Discourse、块 1092–2026「FOOTNOTES:」起全书脚注（[1]…[808] 编号集中排于书末）不入单元；覆盖 6/24 篇。③ Adams 英译第二种扫描本（td51804e324，3636 块，archive.org Google 扫描 OCR；公有领域）：经核对为 Adams 同一英译的另一扫描（块 1616「THE WORKS OF HIPPOCRATES.」、卷末 3590「EXPLANATION OF THE PLATES TO VOL. I.」），收同样 6 篇，起块 1617、1733、2067、2397、2736、3319，止块 1733、2067、2397、2736、3319、3590（止于图版说明前）；与 Gutenberg 本去非字母 5-gram 单向覆盖 77.90%、反向 27.19%（反向低因本扫描本脚注随页混排计入正文范围，而 Gutenberg 本脚注集中于卷末），确属同译两扫，故并收互校不判重；块 0–1616（Google 声明、译者序、卷一目录、Preliminary Discourse）与 3590–3635（图版说明、图书馆藏印）不入单元；覆盖 6/24 篇。④ Loeb 卷一（td23fa20bb6，3732 块：h1×1、p×3633、q×35、li×63；Jones 希腊文—英译对照，1923；美国/中国公有领域、英国/欧盟版权至 2033），收 6 篇：论古代医学 [648,1044)、论风水地方 [1044,1523)、流行病第一三卷 [1523,2851)、誓词 [2851,2931)、医诫 [2931,3218)、营养论 [3218,3496)；块 0–647 卷首、Preface、General Introduction 与块 3496–3731 卷末 Postscript、印刷说明、书目广告不入单元；覆盖 6/24 篇。⑤ Loeb 卷二（t7ff142943f，3721 块；Jones 对照，1923；同上版权注记），收 9 篇：预后论 [890,1282)、急性病摄生法 [1282,1809)、神圣病论 [1809,2289)、论医术 [2289,2522)、论气息 [2522,2783)、论法 [2783,2866)、论医者仪范 [2866,3186)、论医师 [3186,3256)、出齿论 [3256,3428)；块 0–889 卷首、Preface、Introductory Essays 与块 3428–3491 编者 Postscript、3492 起印刷说明与广告不入单元；覆盖 9/24 篇。⑥ Loeb 卷三（tf36895ccac，3602 块；Withington 对照，1927；公有领域），收 5 篇外科著作：头部创伤论 [162,515)、外科论 [515,774)、骨折论 [856,1599)、关节论 [1599,2941)、复位器械论 [2941,3327)；块 0–161 卷首与 General Introduction、块 774–855 三篇合序（FRACTURES, JOINTS, MOCHLICON＋INTRODUCTION，外科三篇共同导论）、块 3327 起编者附录（APPENDIX NOTES ON JOINTS LXXX 等）与图版说明及书目广告不入单元；覆盖 5/24 篇。书内篇目覆盖矩阵：Perseus 18 篇（除论医术/论气息/论法/论医者仪范/论医师/出齿论 6 篇）；Adams v1＝v2＝论古代医学、论风水地方、预后论、急性病摄生法、流行病第一三卷、头部创伤论 6 篇；Loeb I＝论古代医学、论风水地方、流行病第一三卷、誓词、医诫、营养论 6 篇；Loeb II＝预后论、急性病摄生法、神圣病论、论医术、论气息、论法、论医者仪范、论医师、出齿论 9 篇；Loeb III＝头部创伤论、外科论、骨折论、关节论、复位器械论 5 篇。仅 Perseus 有的 4 篇：箴言（Aphorismi，Loeb 第四卷未入库）、溃疡论、痔论、瘘管论；仅 Loeb II 有的 6 篇：论医术、论气息、论法、论医者仪范、论医师、出齿论。诸本皆为选集，无单一文本覆盖全书 24 篇，缺篇一律「缺此单元」并在单元 note 注明原因。特别处理：Perseus 将伪篇 De diaeta acutorum（块 146–223）另立 h1，Adams 本作急性病摄生法之附录（块 784–844 / 2549 起），Loeb 卷二于急性病摄生法篇内合刊，本对读统一并入单元 4「Regimen in Acute Diseases」（Perseus 取 [108,224) 整段），不另立篇。Loeb 卷二块 3428「POSTSCRIPT」为编者校勘附记、非希波克拉底篇目，Loeb 卷一 3496「POSTSCRIPT」同，均不入单元。许可与标注：Perseus 希腊文本 CC BY-SA 3.0（licenseClass=sa，已在版本 caveat 标注）；Adams 两本与 Loeb 三卷公有领域（pd；Loeb 卷一、卷二另注明英国/欧盟版权至 2033 年，已在 caveat 写明）。跨语言（希腊—英）与英译两本仅并排显示，不做字级异文；Loeb 为希英逐章对照，其希腊文可与 Perseus 互校。",
+  "groups": [
+    "希腊文（Perseus）",
+    "Loeb 对照本",
+    "Adams 英译"
+  ],
+  "versions": {
+    "t334d14cb83": {
+      "short": "Perseus 希腊文本",
+      "role": "底本",
+      "lang": "el",
+      "group": "希腊文（Perseus）",
+      "canBase": true,
+      "dateText": "Perseus Digital Library，canonical-greekLit: tlg0627（19 篇希腊文校本）",
+      "desc": "Perseus 希腊文校本 19 篇（tlg0627），1822 块；本对读底本，覆盖 18/24 篇。",
+      "caveat": "源为维基/CC BY-SA 3.0（Perseus Digital Library，licenseClass=sa），照录不改；h1 为拉丁篇题（如「De prisca medicina」）、h2 为希腊文篇题或章节题；无校注与译文，纯希腊文。",
+      "align": "marker",
+      "notes": [
+        "1822 块（h1×20 含块 0 库内标题、h2×18、p×1784）。19 篇起止块（[起,止)）：De prisca medicina [1,28)、De aere aquis locis [28,56)、Prognosticon [56,108)、De diaeta in morbis acutis [108,146)、De diaeta acutorum [146,224)、De morbis popularibus [224,322)、De capitis vulneribus [322,366)、De officina medici [366,418)、De fracturis [418,516)、De articulis [516,692)、Vectiarius [692,778)、Aphorismi [778,1613)、Jusjurandum [1613,1615)、De morbo sacro [1615,1653)、De ulceribus [1653,1709)、De haemorrhoidibus [1709,1729)、De fistulis [1729,1751)、De alimento [1751,1807)、Praeceptiones [1807,1822)。",
+        "De diaeta acutorum（块 146–223）篇题下 h2「ΠΕΡΙ ΔΙΑΙΤΗΣ ΟΞΕΩΝ ΝΟΘΑ.」（标明伪篇），并入单元 4 与真篇合一。",
+        "Aphorismi [778,1613) 含七卷箴言逐条编号块（1.–87. 等），块数 835 为全本最大篇；Jusjurandum 仅 2 块（块 1613 篇题、1614 为一整段誓词正文）。"
+      ]
+    },
+    "td23fa20bb6": {
+      "short": "Loeb 卷一（Jones）",
+      "role": "译文",
+      "lang": "el",
+      "group": "Loeb 对照本",
+      "canBase": false,
+      "year": 1923,
+      "dateText": "Hippocrates, Vol. I，W. H. S. Jones 希腊文—英译对照，Loeb Classical Library（London: Heinemann / New York: Putnam 1923；archive.org 扫描 OCR）",
+      "desc": "Loeb Classical Library 卷一（Jones 希腊文—英译对照，1923），收 6 篇：论古代医学、论风水地方、流行病第一三卷、誓词、医诫、营养论；覆盖 6/24 篇。",
+      "caveat": "版权：美国公有领域；中国（译者 Jones 1963 年去世满 50 年）公有领域；英国/欧盟版权至 2033 年（本库按 licenseClass=pd 照录）。OCR 未经校对，页眉页码、脚注、希腊文与转写讹形（如「PREEACK」「PRECEPITS」「Peal」）照录不改；卷首题页、目录、Preface、General Introduction（块 0–647）与卷末 Postscript（块 3496–3500）、印刷说明、Loeb 书目广告（块 3501–3731）不入单元。",
+      "align": "marker",
+      "notes": [
+        "3732 块（h1×1、p×3633、q×35、li×63）。希腊文与英译逐章对照混排；每篇有 INTRODUCTION（校勘导论，随篇入单元）。六篇起止块（[起,止)）：论古代医学 [648,1044)、论风水地方 [1044,1523)、流行病第一三卷 [1523,2851)、誓词 [2851,2931)、医诫 [2931,3218)、营养论 [3218,3496)。",
+        "起块：648「ANCIENT MEDICINE」、1044「AIRS. WATERS PLACES」、1523「EPIDEMICS I AND III」、2851「THE OATH」、2931「PRECEPITS」（PRECEPTS 之 OCR 讹形）、3218「NUTRIMENT」。",
+        "流行病第一三卷（Epidemics I and III）在 Loeb 合为一篇，含导论与两卷病例；块 3496「POSTSCRIPT」为编者卷末附记（预告卷二篇目与校勘说明），不入单元。"
+      ]
+    },
+    "t7ff142943f": {
+      "short": "Loeb 卷二（Jones）",
+      "role": "译文",
+      "lang": "el",
+      "group": "Loeb 对照本",
+      "canBase": false,
+      "year": 1923,
+      "dateText": "Hippocrates, Vol. II，W. H. S. Jones 希腊文—英译对照，Loeb Classical Library 1923（archive.org 扫描 OCR）",
+      "desc": "Loeb Classical Library 卷二（Jones 希腊文—英译对照，1923），收 9 篇：预后论、急性病摄生法、神圣病论、论医术、论气息、论法、论医者仪范、论医师、出齿论；覆盖 9/24 篇。",
+      "caveat": "版权：美国/中国公有领域，英国/欧盟版权至 2033 年（本库按 licenseClass=pd 照录）。OCR 未经校对，页眉页码、脚注、希腊文与转写讹形照录不改；卷首题页、目录、Preface、Introductory Essays（块 0–889）与卷末 Postscript（块 3428–3491）、印刷说明、Loeb 书目广告（块 3492–3720）不入单元。",
+      "align": "marker",
+      "notes": [
+        "3721 块（h1×1、p×3533、li×171、q×15、hr×1）。九篇起止块（[起,止)）：预后论 [890,1282)、急性病摄生法 [1282,1809)、神圣病论 [1809,2289)、论医术 [2289,2522)、论气息 [2522,2783)、论法 [2783,2866)、论医者仪范 [2866,3186)、论医师 [3186,3256)、出齿论 [3256,3428)。",
+        "起块：890「PROGNOSTIC」、1282「REGIMEN IN “ACUTE DISEASES」、1809「THE. SACRED: DISEASE」、2289「INTRODUCTION」（The Art 之题页 OCR 残块 2271–2288 归神圣病论单元；The Art 英文题首见 2323「PAE ART」、希腊篇题 2318「ΠΕΡῚ ΤΕΧΝΗΣ」）、2522「BREATHS」、2783「LAW」、2866「DECORUM」、3186「PHYSICIAN」、3256「DENTITION」。",
+        "块 3428–3491 为「POSTSCRIPT」（编者校勘附记，含对摄生法/神圣病/医者仪范/论法/医诫诸篇的校读意见），非希波克拉底篇目，不入单元。"
+      ]
+    },
+    "tf36895ccac": {
+      "short": "Loeb 卷三（Withington）",
+      "role": "译文",
+      "lang": "el",
+      "group": "Loeb 对照本",
+      "canBase": false,
+      "year": 1927,
+      "dateText": "Hippocrates, Vol. III，E. T. Withington 希腊文—英译对照，Loeb Classical Library 1927（archive.org 扫描 OCR）",
+      "desc": "Loeb Classical Library 卷三（Withington 希腊文—英译对照，1927），收 5 篇外科著作：头部创伤论、外科论、骨折论、关节论、复位器械论；覆盖 5/24 篇。",
+      "caveat": "公有领域（美国 1927 年出版已满 95 年；英国/欧盟译者 Withington 1939 年去世满 70 年；中国满 50 年）。OCR 未经校对，页眉页码、脚注、希腊文与转写讹形照录不改；卷首题页、目录、译者序、General Introduction（块 0–161）与三篇合序（块 774–855）、卷末附录与注记（块 3327–?）、图版、书目广告不入单元。",
+      "align": "marker",
+      "notes": [
+        "3602 块（h1×1、p×3427、li×?、q×?、hr×? 等）。五篇起止块（[起,止)）：头部创伤论 [162,515)、外科论 [515,774)、骨折论 [856,1599)、关节论 [1599,2941)、复位器械论 [2941,3327)。",
+        "起块：162「ON WOUNDS IN THE HEAD」、515「IN THE SURGERY」（块 514 为 OCR 残块收于上篇末）、856「ON FRACTURES」、1599「TIEPI APOPON」（ΠΕΡΙ ΑΡΘΡΩΝ，块 1603 英文题「ON JOINTS」）、2941「MOXAIKON」（MOCHLIKON，块 2946 英文题「INSTRUMENTS OF REDUCTION」）。",
+        "块 774–855 为三篇合序（774「FRACTURES, JOINTS, MOCHLICON」＋INTRODUCTION），为外科三篇共同导论，不入任一单元；块 3327「APPENDIX NOTES ON JOINTS LXXX」起为编者附录（论关节论第八十章等）与图版说明，不入单元。"
+      ]
+    },
+    "t8def151e77": {
+      "short": "Adams 英译卷一（Gutenberg）",
+      "role": "译文",
+      "lang": "en",
+      "group": "Adams 英译",
+      "canBase": true,
+      "year": 1849,
+      "dateText": "Francis Adams 英译 The Genuine Works of Hippocrates, Vol. I，London: Sydenham Society 1849（Project Gutenberg #72583，据 1886 年 New York: William Wood 版）",
+      "desc": "Francis Adams 英译卷一（Gutenberg 电子本），收 6 篇：论古代医学、论风水地方、预后论、急性病摄生法（含伪篇附录）、流行病第一三卷、头部创伤论；覆盖 6/24 篇。",
+      "caveat": "Gutenberg 电子本，公有领域；卷首题页、目录、长篇 Preliminary Discourse（块 0–558）与卷末 FOOTNOTES（块 1092–2026，全书脚注按 [1]…[808] 编号集中排于书末，不随正文分篇）不入单元。",
+      "align": "marker",
+      "notes": [
+        "2027 块（h1×1 库内标题、p×1588、li×423、hr×15）。块 558「THE WORKS OF HIPPOCRATES.」为卷一正文部分总题；各篇起止块（[起,止)）：论古代医学 [559,600)、论风水地方 [600,650)、预后论 [650,751)、急性病摄生法（含附录）[751,845)、流行病第一三卷 [845,983)、头部创伤论 [983,1092)。",
+        "块 784–844 为「APPENDIX TO THE WORK ON REGIMEN IN ACUTE DISEASES」（伪篇 De diaeta acutorum 英译），并入单元 4；块 845–847 为「FIRST AND THIRD BOOKS OF THE EPIDEMICS.」题行，归单元 5 起。",
+        "块 1092「FOOTNOTES:」起为全书脚注与索引等（至 2026），不入单元。"
+      ]
+    },
+    "td51804e324": {
+      "short": "Adams 英译（archive 扫描本）",
+      "role": "译文",
+      "lang": "en",
+      "group": "Adams 英译",
+      "canBase": false,
+      "year": 1886,
+      "dateText": "Francis Adams 英译 The Genuine Works of Hippocrates（1886 年 New York: William Wood 版，archive.org 扫描本 OCR）",
+      "desc": "Francis Adams 英译第二种入库扫描本（archive.org Google 扫描 OCR），2027 块 Gutenberg 本以外的扫描件（3636 块）；经量化确认为 Adams 同一英译的另一扫描（题页自记 VOL. I、卷末「EXPLANATION OF THE PLATES TO VOL. I.」），收同样的 6 篇；覆盖 6/24 篇。",
+      "caveat": "OCR 质量很差（如「ON mJUEEES OF. THE HEAD.」「THE AROUMENT」），页眉页码、脚注与讹字均照录不改；卷首 Google 数字化声明、Translator's Preface、Contents of Vol. I、Preliminary Discourse（块 0–1616）与卷末图版说明、图书馆藏印（块 3590–3635）不入单元。",
+      "align": "marker",
+      "notes": [
+        "3636 块（h1×1、p×3229、li×393、q×13）。与 Gutenberg 本（t8def151e77，去非字母 5-gram 单向覆盖 77.90%、反向 27.19%；反向低因本扫描本脚注随页混排而入正文范围，Gutenberg 本脚注集中于卷末）为同一 Adams 英译的两份 OCR 扫描，故并收作互校，不判重。",
+        "六篇起止块（[起,止)）：论古代医学 [1617,1733)、论风水地方 [1733,2067)、预后论 [2067,2397)、急性病摄生法（含附录）[2397,2736)、流行病第一三卷 [2736,3319)、头部创伤论 [3319,3590)；块 1616「THE WORKS OF HIPPOCRATES.」为部分总题，块 2549「APPENDIX TO THE WORK」为伪篇附录并入单元 4，块 3590「EXPLANATION OF THE PLATES TO VOL. I.」起图版说明不入单元。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "Ancient Medicine（De prisca medicina 论古代医学）",
+      "refs": {
+        "t334d14cb83": [
+          1,
+          28
+        ],
+        "t8def151e77": [
+          559,
+          600
+        ],
+        "td51804e324": [
+          1617,
+          1733
+        ],
+        "td23fa20bb6": [
+          648,
+          1044
+        ]
+      },
+      "note": "本单元覆盖（4 本）：Perseus 希腊文本、Adams 英译卷一（Gutenberg）、Adams 英译（archive 扫描本）、Loeb 卷一（Jones）。其余 2 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Airs, Waters, Places（De aere aquis locis 论风、水与地方）",
+      "refs": {
+        "t334d14cb83": [
+          28,
+          56
+        ],
+        "t8def151e77": [
+          600,
+          650
+        ],
+        "td51804e324": [
+          1733,
+          2067
+        ],
+        "td23fa20bb6": [
+          1044,
+          1523
+        ]
+      },
+      "note": "本单元覆盖（4 本）：Perseus 希腊文本、Adams 英译卷一（Gutenberg）、Adams 英译（archive 扫描本）、Loeb 卷一（Jones）。其余 2 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Prognostic（Prognosticon 预后论）",
+      "refs": {
+        "t334d14cb83": [
+          56,
+          108
+        ],
+        "t8def151e77": [
+          650,
+          751
+        ],
+        "td51804e324": [
+          2067,
+          2397
+        ],
+        "t7ff142943f": [
+          890,
+          1282
+        ]
+      },
+      "note": "本单元覆盖（4 本）：Perseus 希腊文本、Adams 英译卷一（Gutenberg）、Adams 英译（archive 扫描本）、Loeb 卷二（Jones）。其余 2 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Regimen in Acute Diseases（De diaeta in morbis acutis 急性病摄生法）",
+      "refs": {
+        "t334d14cb83": [
+          108,
+          224
+        ],
+        "t8def151e77": [
+          751,
+          845
+        ],
+        "td51804e324": [
+          2397,
+          2736
+        ],
+        "t7ff142943f": [
+          1282,
+          1809
+        ]
+      },
+      "note": "本单元覆盖（4 本）：Perseus 希腊文本、Adams 英译卷一（Gutenberg）、Adams 英译（archive 扫描本）、Loeb 卷二（Jones）。其余 2 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。 注：Perseus 本将伪篇 De diaeta acutorum（ΠΕΡΙ ΔΙΑΙΤΗΣ ΟΞΕΩΝ ΝΟΘΑ，块 146–223）另立 h1 标题，Adams 本作「APPENDIX TO THE WORK ON REGIMEN IN ACUTE DISEASES」并入本篇；本对读将真篇与伪附录统一并入本单元（Perseus 取 [108,224) 整段），不另立单元。"
+    },
+    {
+      "title": "Epidemics I & III（De morbis popularibus 流行病第一、三卷）",
+      "refs": {
+        "t334d14cb83": [
+          224,
+          322
+        ],
+        "t8def151e77": [
+          845,
+          983
+        ],
+        "td51804e324": [
+          2736,
+          3319
+        ],
+        "td23fa20bb6": [
+          1523,
+          2851
+        ]
+      },
+      "note": "本单元覆盖（4 本）：Perseus 希腊文本、Adams 英译卷一（Gutenberg）、Adams 英译（archive 扫描本）、Loeb 卷一（Jones）。其余 2 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Injuries of the Head（De capitis vulneribus 头部创伤论）",
+      "refs": {
+        "t334d14cb83": [
+          322,
+          366
+        ],
+        "t8def151e77": [
+          983,
+          1092
+        ],
+        "td51804e324": [
+          3319,
+          3590
+        ],
+        "tf36895ccac": [
+          162,
+          515
+        ]
+      },
+      "note": "本单元覆盖（4 本）：Perseus 希腊文本、Adams 英译卷一（Gutenberg）、Adams 英译（archive 扫描本）、Loeb 卷三（Withington）。其余 2 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。 注：Loeb 卷三块 514 为 OCR 残块，收在本单元末（止于 515「IN THE SURGERY」之前）。"
+    },
+    {
+      "title": "In the Surgery（De officina medici 外科论）",
+      "refs": {
+        "t334d14cb83": [
+          366,
+          418
+        ],
+        "tf36895ccac": [
+          515,
+          774
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷三（Withington）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Fractures（De fracturis 骨折论）",
+      "refs": {
+        "t334d14cb83": [
+          418,
+          516
+        ],
+        "tf36895ccac": [
+          856,
+          1599
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷三（Withington）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Joints（De articulis 关节论）",
+      "refs": {
+        "t334d14cb83": [
+          516,
+          692
+        ],
+        "tf36895ccac": [
+          1599,
+          2941
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷三（Withington）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。 注：Loeb 卷三块 1599 为希腊篇题「ΠΕΡΙ ΑΡΘΡΩΝ」（OCR 作 TIEPI APOPON）＋希腊正文起块，1603 为英文篇题「ON JOINTS」。"
+    },
+    {
+      "title": "Instruments of Reduction（Mochlicon / Vectiarius 复位器械论）",
+      "refs": {
+        "t334d14cb83": [
+          692,
+          778
+        ],
+        "tf36895ccac": [
+          2941,
+          3327
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷三（Withington）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。 注：Loeb 卷三块 2941「MOXAIKON」＋希腊正文起，2946 为英文篇题「INSTRUMENTS OF REDUCTION」；卷三块 774–855 为骨折/关节/复位三篇合序（FRACTURES, JOINTS, MOCHLICON）不入单元。"
+    },
+    {
+      "title": "Aphorisms（Aphorismi 箴言）",
+      "refs": {
+        "t334d14cb83": [
+          778,
+          1613
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Perseus 希腊文本。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Oath（Jusjurandum 誓词）",
+      "refs": {
+        "t334d14cb83": [
+          1613,
+          1615
+        ],
+        "td23fa20bb6": [
+          2851,
+          2931
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷一（Jones）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Sacred Disease（De morbo sacro 神圣病论）",
+      "refs": {
+        "t334d14cb83": [
+          1615,
+          1653
+        ],
+        "t7ff142943f": [
+          1809,
+          2289
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷二（Jones）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。 注：Loeb 卷二）块 2271–2288 为神圣病末页与 The Art 题页 OCR 残块，随本单元收（止于 2289「INTRODUCTION」之前）。"
+    },
+    {
+      "title": "The Art（De arte 论医术）",
+      "refs": {
+        "t7ff142943f": [
+          2289,
+          2522
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Loeb 卷二（Jones）。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Breaths（De flatibus 论气息）",
+      "refs": {
+        "t7ff142943f": [
+          2522,
+          2783
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Loeb 卷二（Jones）。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Law（Lex / Nomos 论法）",
+      "refs": {
+        "t7ff142943f": [
+          2783,
+          2866
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Loeb 卷二（Jones）。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Decorum（De decenti ornatu 论医者仪范）",
+      "refs": {
+        "t7ff142943f": [
+          2866,
+          3186
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Loeb 卷二（Jones）。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Physician（De medico 论医师）",
+      "refs": {
+        "t7ff142943f": [
+          3186,
+          3256
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Loeb 卷二（Jones）。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Dentition（De dentitione 出齿论）",
+      "refs": {
+        "t7ff142943f": [
+          3256,
+          3428
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Loeb 卷二（Jones）。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。 注：Loeb 卷二出齿论后块 3428–3491「POSTSCRIPT」为编者校勘附记（非希波克拉底篇目），不入单元。"
+    },
+    {
+      "title": "Ulcers（De ulceribus 溃疡论）",
+      "refs": {
+        "t334d14cb83": [
+          1653,
+          1709
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Perseus 希腊文本。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Haemorrhoids（De haemorrhoidibus 痔论）",
+      "refs": {
+        "t334d14cb83": [
+          1709,
+          1729
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Perseus 希腊文本。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Fistulas（De fistulis 瘘管论）",
+      "refs": {
+        "t334d14cb83": [
+          1729,
+          1751
+        ]
+      },
+      "note": "本单元覆盖（1 本）：Perseus 希腊文本。其余 5 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Nutriment（De alimento 营养论）",
+      "refs": {
+        "t334d14cb83": [
+          1751,
+          1807
+        ],
+        "td23fa20bb6": [
+          3218,
+          3496
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷一（Jones）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    },
+    {
+      "title": "Precepts（Praeceptiones 医诫）",
+      "refs": {
+        "t334d14cb83": [
+          1807,
+          1822
+        ],
+        "td23fa20bb6": [
+          2931,
+          3218
+        ]
+      },
+      "note": "本单元覆盖（2 本）：Perseus 希腊文本、Loeb 卷一（Jones）。其余 4 个版本缺此单元（原因：各本均为选集而非全集——Perseus 仅收 19 篇，缺论医术/论气息/论法/论医者仪范/论医师/出齿论六篇；Adams 两本仅收六篇；Loeb 卷一收六篇、卷二收九篇、卷三收五篇，第四卷未入库，详见书级 note）。"
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "book": "03_希腊罗马基督教/希腊悲剧",
+  "unitLabel": "部",
+  "base": "t8e0cf73948",
+  "align": "manual",
+  "groups": [
+    "埃斯库罗斯",
+    "索福克勒斯",
+    "欧里庇得斯",
+    "阿里斯托芬"
+  ],
+  "note": "本书为希腊悲剧（及阿里斯托芬喜剧）存世剧作多译本合辑，本库收 12 种文本，分属四位剧作家：埃斯库罗斯（Plumptre 诗体英译 tce41a5a8c6、Morshead 诗体英译 t46b8f200a8、Perseus 希腊文原文 ta7828cd96c）、索福克勒斯（Campbell 诗体英译 tda69911fdc、Storr 英译 t7fd20856d8、Perseus 希腊文原文 t721b5c5f90）、欧里庇得斯（Buckley 英译 tcf28ae7028、Wodhull 诗体英译 t23af135970、Perseus 希腊文原文 t8e0cf73948）、阿里斯托芬（Athenian Society 英译卷一 t797c2c779d／卷二 t964b19f5f3、Perseus 希腊文原文 t8ee3c2c653）。因四家互为不同剧作、各译本所收剧目亦各不相同，故按「剧作」立单元，共 44 部（埃斯库罗斯 7、索福克勒斯 7、欧里庇得斯 19、阿里斯托芬 11），unitLabel「部」，每个版本只对自己所收各剧引用其连续区间，未收者缺此单元。\n\n单位边界：各本均以剧题块起、止于下一剧题块（或该册正文/脚注终点）。同一译本内各剧区间连续、不重叠；各剧所含注释/脚注（如 Buckley「NOTES ON HECUBA」、Althenian「FINIS OF THE CLOUDS」后 Footnotes）随剧照录，册末索引（卷一本 3517「INDEX」、卷二本 4624「INDEX[*]」）不入单元。\n\n各本卷首与单元外内容：Plumptre 1–81 卷首（1–16 书名、出版说明、17–29 目录；82 起正文）、3261「FRAGMENTS」起残篇、3324「RHYMED CHORUSES」起押韵合唱段、3486 起转录者说明不入单元；Morshead 1–24 卷首（3–8 书名与目录、9–24 导言「INTRODUCTION」）不入单元，所收仅四剧（乞援人、波斯人、七将、被缚的普罗米修斯），缺《阿伽门农》《奠酒人》《报仇神》；希腊 Perseus 各本块 0 为库内 h1 题，正文自块 1 起；Campbell 1–82 卷首（2–16 书名、目录、17 起 PREFACE 等）、2927「NOTES」至 2986 校注与版权行不入单元，所收 7 剧完整；Storr 1–4 卷首（书名、目录），所收仅俄狄浦斯三部曲（《俄狄浦斯王》《俄狄浦斯在科罗诺斯》《安提戈涅》），缺其余四剧；Buckley 1–41 卷首（书名、PREFACE 9、INTRODUCTION 15 等），所收 10 剧（Hecuba、Orestes、Phoenissae、Medea、Hippolytus、Alcestis、Bacchae、Heraclidae、Iphigenia in Aulis、Iphigenia in Tauris），缺 Cyclops、Andromache、Suppliants、Heracles、Ion、Trojan Women、Electra、Helen、Rhesus；Wodhull 1–90 卷首（含 71「INTRODUCTION.」、85「TO THE READERS OF THE UNIVERSAL LIBRARY.」与 90「EURIPIDES.」），所收 8 剧（Hecuba、Hercules Distracted、Children of Hercules、Rhesus、Trojan Captives、Cyclops、Helen、Andromache）；希腊 Perseus 欧里庇得斯收 19 剧（含 Cyclops、Rhesus）；Athenian Society 卷二 1–16 卷首（9「CONTENTS OF THE SECOND VOLUME」）不入单元，卷一收 5 剧（Knights、Acharnians、Peace、Lysistrata、Clouds），卷二收 6 剧（Wasps、Birds、Frogs、Thesmophoriazusae、Ecclesiazusae、Plutus），合计 11 剧，卷末 3517／4624 起索引不入单元。\n\n版本排除：无额外排除版本（本库 12 种文本全部入配置，按剧作分别引用）。\n\n照录不改：各英译本均为 Project Gutenberg 录入本，对白块以「角色名. 台词」形式、含断行与注号；各 Perseus 希腊文本为校勘本（licenseClass=sa，CC BY-SA 3.0，许可已在文本元数据与本条标注），逐行诗体 p 块照录。跨语言（希腊文与英译）仅保证剧级对应，不做字级异文比对；同一剧的不同英译之间可做字级比对但文体差异大。",
+  "versions": {
+    "tce41a5a8c6": {
+      "short": "Plumptre 英译（埃斯库罗斯）",
+      "role": "译文",
+      "group": "埃斯库罗斯",
+      "canBase": false,
+      "lang": "en",
+      "year": 1901,
+      "dateText": "1901（E. H. Plumptre 诗体译；Project Gutenberg #53174）",
+      "desc": "《Æschylos Tragedies and Fragments》Plumptre 诗体英译（1901），含埃斯库罗斯存世七剧及残篇、押韵合唱段。",
+      "caveat": "Project Gutenberg #53174；卷末 3261 起 FRAGMENTS、3324 起 RHYMED CHORUSES、3486 起转录者说明不入单元；仅覆盖 7 部单元。",
+      "notes": [
+        "3492 块。块 0 库内 h1 题；1–81 卷首；剧题块 82（Persians）、512（Seven）、927（Prometheus）、1314（Suppliants）、1764（Agamemnon）、2401（Libation-Pourers）、2851（Eumenides）；3261 起残篇/押韵合唱不入单元。覆盖 7/44。"
+      ]
+    },
+    "t46b8f200a8": {
+      "short": "Morshead 英译（埃斯库罗斯）",
+      "role": "译文",
+      "group": "埃斯库罗斯",
+      "canBase": false,
+      "lang": "en",
+      "year": 1908,
+      "dateText": "Four Plays of Aeschylus（E. D. A. Morshead 诗体译；Project Gutenberg #8714）",
+      "desc": "《Four Plays of Aeschylus》Morshead 诗体英译，收乞援人、波斯人、七将攻忒拜、被缚的普罗米修斯四剧。",
+      "caveat": "Project Gutenberg #8714；仅四剧，缺阿伽门农、奠酒人、报仇神；覆盖 4/44。",
+      "notes": [
+        "844 块。块 0 库内 h1 题；1–24 卷首（导言 9–24）；剧题块 25（Suppliant Maidens）、247（Persians）、470（Seven Against Thebes）、620（Prometheus Bound）；末块 843。"
+      ]
+    },
+    "ta7828cd96c": {
+      "short": "希腊文原文（埃斯库罗斯，Perseus）",
+      "role": "对读",
+      "group": "埃斯库罗斯",
+      "canBase": false,
+      "lang": "el",
+      "dateText": "Perseus Digital Library canonical-greekLit tlg0085",
+      "desc": "埃斯库罗斯存世七剧希腊文原文（Perseus 校本），七剧完整。",
+      "caveat": "licenseClass=sa（CC BY-SA 3.0，Perseus 校本），许可已在文本元数据标注；正文逐行诗体 p 块照录。",
+      "notes": [
+        "9589 块；块 0 库内 h1 题；h1 剧题块 1「Supplices」、1310「Persians」、2587「Prometheus Bound」、3904「Seven Against Thebes」、5168「Agamemnon」、7051「Libation Bearers」、8358「Eumenides」；覆盖 7/44。"
+      ]
+    },
+    "tda69911fdc": {
+      "short": "Campbell 英译（索福克勒斯）",
+      "role": "译文",
+      "group": "索福克勒斯",
+      "canBase": false,
+      "lang": "en",
+      "year": 1906,
+      "dateText": "1906（Lewis Campbell 诗体译，The Seven Plays in English Verse；Project Gutenberg #14484）",
+      "desc": "索福克勒斯七剧 Campbell 诗体英译（1906），七剧完整。",
+      "caveat": "Project Gutenberg #14484；卷末 2927「NOTES」与索引不入单元；覆盖 7/44。",
+      "notes": [
+        "2987 块。块 0 库内 h1 题；1–82 卷首；剧题块 83（Antigone）、401（Aias）、738（King Oedipus）、1222（Electra）、1659（Trachinian Maidens）、1945（Philoctetes）、2374（Oedipus at Colonos）；2927 起 NOTES 不入单元。"
+      ]
+    },
+    "t7fd20856d8": {
+      "short": "Storr 英译（索福克勒斯）",
+      "role": "译文",
+      "group": "索福克勒斯",
+      "canBase": false,
+      "lang": "en",
+      "year": 1912,
+      "dateText": "The Oedipus Trilogy（F. Storr 译；Project Gutenberg #31）",
+      "desc": "索福克勒斯《俄狄浦斯三部曲》Storr 英译，收《俄狄浦斯王》《俄狄浦斯在科罗诺斯》《安提戈涅》三剧。",
+      "caveat": "Project Gutenberg #31；仅三部曲三剧，缺 Ajax、Electra、Trachiniae、Philoctetes；覆盖 3/44。",
+      "notes": [
+        "1344 块。块 0 库内 h1 题；1–4 卷首；剧题块 5（Oedipus the King）、470（Oedipus at Colonus）、1035（Antigone）；末块 1343。"
+      ]
+    },
+    "t721b5c5f90": {
+      "short": "希腊文原文（索福克勒斯，Perseus）",
+      "role": "对读",
+      "group": "索福克勒斯",
+      "canBase": false,
+      "lang": "el",
+      "dateText": "Perseus Digital Library canonical-greekLit tlg0011",
+      "desc": "索福克勒斯存世七剧希腊文原文（Perseus 校本）。",
+      "caveat": "licenseClass=sa（CC BY-SA 3.0），许可已在文本元数据标注；逐行诗体 p 块照录。",
+      "notes": [
+        "12845 块；块 0 库内 h1 题；h1 剧题块 1「Trachiniae」、1517「Antigone」、3074「Ajax」、4761「Oedipus Tyrannus」、6701「Electra」、8609「Philoctetes」、10489「Oedipus at Colonus」；覆盖 7/44。"
+      ]
+    },
+    "tcf28ae7028": {
+      "short": "Buckley 英译（欧里庇得斯）",
+      "role": "译文",
+      "group": "欧里庇得斯",
+      "canBase": false,
+      "lang": "en",
+      "year": 1892,
+      "dateText": "1892（T. A. Buckley 译；Project Gutenberg #15081）",
+      "desc": "欧里庇得斯悲剧集卷一 Buckley 英译（1892），收 10 剧。",
+      "caveat": "Project Gutenberg #15081；仅覆盖 10 剧（Hecuba、Orestes、Phoenissae、Medea、Hippolytus、Alcestis、Bacchae、Heraclidae、Iphigenia in Aulis、Iphigenia in Tauris）；各剧后附 NOTES 随剧照录。",
+      "notes": [
+        "4435 块。块 0 库内 h1 题；1–41 卷首（PREFACE 9、INTRODUCTION 15）；剧题块 42（Hecuba）、358（Orestes）、991（Phoenician Virgins）、1518（Medea）、1848（Hippolytus）、2220（Alcestis）、2633（Bacchae）、3032（Heraclidae）、3288（Iphigenia in Aulis）、3828（Iphigenia in Tauris）；末块 4434（Iphigenia in Tauris 注释）。覆盖 10/44。"
+      ]
+    },
+    "t23af135970": {
+      "short": "Wodhull 英译（欧里庇得斯）",
+      "role": "译文",
+      "group": "欧里庇得斯",
+      "canBase": false,
+      "lang": "en",
+      "year": 1888,
+      "dateText": "1888（Michael Wodhull 诗体译，Morley's Universal Library；Project Gutenberg #77336）",
+      "desc": "《Hecuba and Other Plays》Wodhull 诗体英译，收 8 剧。",
+      "caveat": "Project Gutenberg #77336；仅覆盖 8 剧（Hecuba、Hercules Distracted、Children of Hercules、Rhesus、Trojan Captives、Cyclops、Helen、Andromache）。",
+      "notes": [
+        "2604 块。块 0 库内 h1 题；1–90 卷首（71「INTRODUCTION.」、85「TO THE READERS OF THE UNIVERSAL LIBRARY.」、90「EURIPIDES.」）；剧题块 91（Hecuba）、391（Hercules Distracted）、705（Children of Hercules）、957（Rhesus）、1251（Trojan Captives）、1508（Cyclops）、1787（Helen）、2333（Andromache）；末块 2603。覆盖 8/44。"
+      ]
+    },
+    "t8e0cf73948": {
+      "short": "希腊文原文（欧里庇得斯，Perseus）",
+      "role": "底本",
+      "group": "欧里庇得斯",
+      "canBase": true,
+      "lang": "el",
+      "dateText": "Perseus Digital Library canonical-greekLit tlg0006",
+      "desc": "欧里庇得斯存世剧本希腊文原文（Perseus 校本），收 19 剧（Cyclops、Alcestis、Medea、Heracleidae、Hippolytus、Andromache、Hecuba、Suppliants、Heracles、Ion、Trojan Women、Electra、Iphigenia in Tauris、Helen、Phoenissae、Orestes、Bacchae、Iphigenia in Aulis、Rhesus），覆盖 19/44 单元（全书各本中覆盖最多者）。",
+      "caveat": "licenseClass=sa（CC BY-SA 3.0），许可已在文本元数据标注；逐行诗体 p 块照录。",
+      "notes": [
+        "32745 块；块 0 库内 h1 题；h1 剧题块 1／1002／2497／4155／5423／7181／8679／10220／11724／13474／15724／17303／19045／20951／23170／25405／27701／29438／31532；覆盖 19/44（本对读底本）。"
+      ]
+    },
+    "t797c2c779d": {
+      "short": "Athenian Society 英译卷（阿里斯托芬）",
+      "role": "译文",
+      "group": "阿里斯托芬",
+      "canBase": false,
+      "lang": "en",
+      "year": 1912,
+      "dateText": "1912（The Athenian Society 译，The Eleven Comedies 卷一；Project Gutenberg #8688）",
+      "desc": "阿里斯托芬喜剧十一种卷一 Athenian Society 英译，收 5 剧（Knights、Acharnians、Peace、Lysistrata、Clouds）。",
+      "caveat": "Project Gutenberg #8688；仅卷一 5 剧；卷末 3517「INDEX」不入单元。",
+      "notes": [
+        "3566 块。块 0 库内 h1 题；1–81 卷首（译者前言等）；剧题块 82（Knights）、791（Acharnians）、1398（Peace）、2100（Lysistrata）、2748（Clouds）；Clouds 止于 3516（含 Footnotes），3517 起 INDEX 不入单元。覆盖 5/44。"
+      ]
+    },
+    "t964b19f5f3": {
+      "short": "Athenian Society 英译卷二（阿里斯托芬）",
+      "role": "译文",
+      "group": "阿里斯托芬",
+      "canBase": false,
+      "lang": "en",
+      "year": 1912,
+      "dateText": "1912（The Athenian Society 译，The Eleven Comedies 卷二；Project Gutenberg #8689）",
+      "desc": "阿里斯托芬喜剧十一种卷二 Athenian Society 英译，收 6 剧（Wasps、Birds、Frogs、Thesmophoriazusae、Ecclesiazusae、Plutus）。",
+      "caveat": "Project Gutenberg #8689；仅卷二 6 剧；卷末 4624「INDEX[*]」不入单元。",
+      "notes": [
+        "4676 块。块 0 库内 h1 题；1–16 卷首（9「CONTENTS OF THE SECOND VOLUME」）；剧题块 17（Wasps）、723（Birds）、1689（Frogs）、2599（Thesmophoriazusae）、3241（Ecclesiazusae）、3870（Plutus）；4624 起 INDEX 不入单元。覆盖 6/44。"
+      ]
+    },
+    "t8ee3c2c653": {
+      "short": "希腊文原文（阿里斯托芬，Perseus）",
+      "role": "对读",
+      "group": "阿里斯托芬",
+      "canBase": false,
+      "lang": "el",
+      "dateText": "Perseus Digital Library canonical-greekLit tlg0019",
+      "desc": "阿里斯托芬喜剧十一种希腊文原文（Perseus 校本），十一剧完整。",
+      "caveat": "licenseClass=sa（CC BY-SA 3.0），许可已在文本元数据标注；逐行诗体 p 块照录。",
+      "notes": [
+        "23771 块；块 0 库内 h1 题；h1 剧题块 1「Acharnians」、1800「Knights」、3868「Clouds」、6196「Wasps」、8423「Peace」、10485「Birds」、13213「Lysistrata」、15231「Thesmophoriazusae」、17174「Frogs」、19757「Ecclesiazusae」、21709「Wealth」；覆盖 11/44。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《波斯人》（Persians／Πέρσαι，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          82,
+          512
+        ],
+        "t46b8f200a8": [
+          247,
+          470
+        ],
+        "ta7828cd96c": [
+          1310,
+          2587
+        ]
+      },
+      "note": "Aeschylus 第 2 剧。Plumptre 82「THE PERSIANS」–511；Morshead 247「THE PERSIANS」–469；希腊 Perseus 1310「Persians」–2586。"
+    },
+    {
+      "title": "《七将攻忒拜》（Seven Against Thebes／Ἑπτὰ ἐπὶ Θήβας，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          512,
+          927
+        ],
+        "t46b8f200a8": [
+          470,
+          620
+        ],
+        "ta7828cd96c": [
+          3904,
+          5168
+        ]
+      },
+      "note": "Plumptre 512「THE SEVEN WHO FOUGHT AGAINST THEBES」（517 同题重复行）–926；Morshead 470「THE SEVEN AGAINST THEBES」–619；希腊 3904「Seven Against Thebes」–5167。"
+    },
+    {
+      "title": "《被缚的普罗米修斯》（Prometheus Bound／Προμηθεὺς Δεσμώτης，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          927,
+          1314
+        ],
+        "t46b8f200a8": [
+          620,
+          844
+        ],
+        "ta7828cd96c": [
+          2587,
+          3904
+        ]
+      },
+      "note": "Plumptre 927「PROMETHEUS BOUND」（933 同题重复行）–1313；Morshead 620「PROMETHEUS BOUND」–843（该册末）；希腊 2587「Prometheus Bound」–3903。"
+    },
+    {
+      "title": "《乞援人》（Suppliants／Supplices／Ἱκέτιδες，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          1314,
+          1764
+        ],
+        "t46b8f200a8": [
+          25,
+          247
+        ],
+        "ta7828cd96c": [
+          1,
+          1310
+        ]
+      },
+      "note": "Plumptre 1314「THE SUPPLIANTS」–1763；Morshead 25「THE SUPPLIANT MAIDENS」（30 同题重复行）–246；希腊 1「Supplices」–1309。"
+    },
+    {
+      "title": "《阿伽门农》（Agamemnon／Ἀγαμέμνων，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          1764,
+          2401
+        ],
+        "ta7828cd96c": [
+          5168,
+          7051
+        ]
+      },
+      "note": "Plumptre 1764「AGAMEMNON」–2400；希腊 5168「Agamemnon」–7050；Morshead 四剧选本无此剧（缺）。"
+    },
+    {
+      "title": "《奠酒人》（Libation Bearers／Choephoroe／Χοηφόροι，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          2401,
+          2851
+        ],
+        "ta7828cd96c": [
+          7051,
+          8358
+        ]
+      },
+      "note": "Plumptre 2401「THE LIBATION-POURERS」（2405 同题重复行）–2850；希腊 7051「Libation Bearers」–8357；Morshead 缺。"
+    },
+    {
+      "title": "《报仇神》（Eumenides／Εὐμενίδες，Aeschylus）",
+      "refs": {
+        "tce41a5a8c6": [
+          2851,
+          3261
+        ],
+        "ta7828cd96c": [
+          8358,
+          9589
+        ]
+      },
+      "note": "Plumptre 2851「EUMENIDES」（2855 同题重复行）–3260（3261 起 FRAGMENTS 残篇与 3324 起 RHYMED CHORUSES 不入单元）；希腊 8358「Eumenides」–9588；Morshead 缺。"
+    },
+    {
+      "title": "《埃阿斯》（Ajax／Aias／Αἴας，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          401,
+          738
+        ],
+        "t721b5c5f90": [
+          3074,
+          4761
+        ]
+      },
+      "note": "Campbell 401「AIAS」–737；希腊 3074「Ajax」–4760；Storr 三部曲选本缺。"
+    },
+    {
+      "title": "《安提戈涅》（Antigone／Ἀντιγόνη，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          83,
+          401
+        ],
+        "t7fd20856d8": [
+          1035,
+          1344
+        ],
+        "t721b5c5f90": [
+          1517,
+          3074
+        ]
+      },
+      "note": "Campbell 83「ANTIGONE」（89 同题重复行）–400；Storr 1035「ANTIGONE」–1343；希腊 1517「Antigone」–3073。"
+    },
+    {
+      "title": "《俄狄浦斯王》（Oedipus Tyrannus／King Oedipus／Οἰδίπους Τύραννος，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          738,
+          1222
+        ],
+        "t7fd20856d8": [
+          5,
+          470
+        ],
+        "t721b5c5f90": [
+          4761,
+          6701
+        ]
+      },
+      "note": "Campbell 738「KING OEDIPUS」–1221；Storr 5「OEDIPUS THE KING」（12 同题重复行）–469；希腊 4761「Oedipus Tyrannus」–6700。"
+    },
+    {
+      "title": "《厄勒克特拉》（Electra／Ἠλέκτρα，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          1222,
+          1659
+        ],
+        "t721b5c5f90": [
+          6701,
+          8609
+        ]
+      },
+      "note": "Campbell 1222「ELECTRA」（1229 同题重复行）–1658；希腊 6701「Electra」–8608；Storr 缺。"
+    },
+    {
+      "title": "《特拉基斯妇女》（Trachiniae／The Trachinian Maidens／Τραχίνιαι，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          1659,
+          1945
+        ],
+        "t721b5c5f90": [
+          1,
+          1517
+        ]
+      },
+      "note": "Campbell 1659「THE TRACHINIAN MAIDENS」（1665 同题重复行）–1944；希腊 1「Trachiniae」–1516；Storr 缺。"
+    },
+    {
+      "title": "《菲罗克忒忒斯》（Philoctetes／Φιλοκτήτης，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          1945,
+          2374
+        ],
+        "t721b5c5f90": [
+          8609,
+          10489
+        ]
+      },
+      "note": "Campbell 1945「PHILOCTETES」（1955 同题重复行）–2373；希腊 8609「Philoctetes」–10488；Storr 缺。"
+    },
+    {
+      "title": "《俄狄浦斯在科罗诺斯》（Oedipus at Colonus／Οἰδίπους ἐπὶ Κολωνῷ，Sophocles）",
+      "refs": {
+        "tda69911fdc": [
+          2374,
+          2927
+        ],
+        "t7fd20856d8": [
+          470,
+          1035
+        ],
+        "t721b5c5f90": [
+          10489,
+          12845
+        ]
+      },
+      "note": "Campbell 2374「OEDIPUS AT COLONOS」（2385 同题重复行）–2926（2927 起 NOTES）；Storr 470「OEDIPUS AT COLONUS」–1034；希腊 10489「Oedipus at Colonus」–12844。"
+    },
+    {
+      "title": "《独眼巨人》（Cyclops／Κύκλωψ，Euripides）",
+      "refs": {
+        "t23af135970": [
+          1508,
+          1787
+        ],
+        "t8e0cf73948": [
+          1,
+          1002
+        ]
+      },
+      "note": "Wodhull 1508「THE CYCLOPS」–1786；希腊 1「Cyclops」–1001；Buckley 卷一未收此剧。"
+    },
+    {
+      "title": "《阿尔刻提斯》（Alcestis／Ἄλκηστις，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          2220,
+          2633
+        ],
+        "t8e0cf73948": [
+          1002,
+          2497
+        ]
+      },
+      "note": "Buckley 2220「ALCESTIS.」–2632（含 NOTES ON ALCESTIS）；希腊 1002「Alcestis」–2496；Wodhull 缺。"
+    },
+    {
+      "title": "《美狄亚》（Medea／Μήδεια，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          1518,
+          1848
+        ],
+        "t8e0cf73948": [
+          2497,
+          4155
+        ]
+      },
+      "note": "Buckley 1518「MEDEA.」–1847；希腊 2497「Medea」–4154；Wodhull 缺。"
+    },
+    {
+      "title": "《赫拉克勒斯的儿女》（Heracleidae／Children of Hercules／Ἡρακλεῖδαι，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          3032,
+          3288
+        ],
+        "t23af135970": [
+          705,
+          957
+        ],
+        "t8e0cf73948": [
+          4155,
+          5423
+        ]
+      },
+      "note": "Buckley 3032「THE HERACLIDÆ.」–3287；Wodhull 705「THE CHILDREN OF HERCULES.」–956；希腊 4155「Heracleidae」–5422。"
+    },
+    {
+      "title": "《希波吕托斯》（Hippolytus／Ἱππόλυτος，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          1848,
+          2220
+        ],
+        "t8e0cf73948": [
+          5423,
+          7181
+        ]
+      },
+      "note": "Buckley 1848「HIPPOLYTUS.」–2219；希腊 5423「Hippolytus」–7180；Wodhull 缺。"
+    },
+    {
+      "title": "《安德洛玛刻》（Andromache／Ἀνδρομάχη，Euripides）",
+      "refs": {
+        "t23af135970": [
+          2333,
+          2604
+        ],
+        "t8e0cf73948": [
+          7181,
+          8679
+        ]
+      },
+      "note": "Wodhull 2333「ANDROMACHE.」–2603（该册末）；希腊 7181「Andromache」–8678；Buckley 缺。"
+    },
+    {
+      "title": "《赫卡柏》（Hecuba／Ἑκάβη，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          42,
+          358
+        ],
+        "t23af135970": [
+          91,
+          391
+        ],
+        "t8e0cf73948": [
+          8679,
+          10220
+        ]
+      },
+      "note": "Buckley 42「HECUBA.」–357（含 NOTES ON HECUBA 与 ADDITIONAL NOTES）；Wodhull 91「HECUBA.」–390（其前 71–90 为导言）；希腊 8679「Hecuba」–10219。"
+    },
+    {
+      "title": "《乞援女》（Suppliants／Ἱκέτιδες，Euripides）",
+      "refs": {
+        "t8e0cf73948": [
+          10220,
+          11724
+        ]
+      },
+      "note": "仅希腊 Perseus 10220「Suppliants」–11723；Buckley／Wodhull 均未收。"
+    },
+    {
+      "title": "《赫拉克勒斯》（Heracles／Ἡρακλῆς μαινόμενος，Euripides）",
+      "refs": {
+        "t23af135970": [
+          391,
+          705
+        ],
+        "t8e0cf73948": [
+          11724,
+          13474
+        ]
+      },
+      "note": "Wodhull 391「HERCULES DISTRACTED.」–704；希腊 11724「Heracles」–13473；Buckley 缺。"
+    },
+    {
+      "title": "《伊翁》（Ion／Ἴων，Euripides）",
+      "refs": {
+        "t8e0cf73948": [
+          13474,
+          15724
+        ]
+      },
+      "note": "仅希腊 Perseus 13474「Ion」–15723；英译两本均未收。"
+    },
+    {
+      "title": "《特洛亚妇女》（Trojan Women／Troades／The Trojan Captives／Τρῳάδες，Euripides）",
+      "refs": {
+        "t23af135970": [
+          1251,
+          1508
+        ],
+        "t8e0cf73948": [
+          15724,
+          17303
+        ]
+      },
+      "note": "Wodhull 1251「THE TROJAN CAPTIVES.」–1507；希腊 15724「The Trojan Women」–17302；Buckley 缺。"
+    },
+    {
+      "title": "《厄勒克特拉》（Electra／Ἠλέκτρα，Euripides）",
+      "refs": {
+        "t8e0cf73948": [
+          17303,
+          19045
+        ]
+      },
+      "note": "仅希腊 Perseus 17303「Electra」–19044；Buckley 卷一未收《厄勒克特拉》（其「ELECTRA」为《俄瑞斯忒斯》中人物）。"
+    },
+    {
+      "title": "《伊菲革涅亚在陶洛斯》（Iphigenia in Tauris／Ἰφιγένεια ἐν Ταύροις，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          3828,
+          4435
+        ],
+        "t8e0cf73948": [
+          19045,
+          20951
+        ]
+      },
+      "note": "Buckley 3828「IPHIGENIA IN TAURIS.」–4434（含 NOTES ON IPHIGENIA IN TAURIS）；希腊 19045「Iphigenia in Tauris」–20950。"
+    },
+    {
+      "title": "《海伦》（Helen／Ἑλένη，Euripides）",
+      "refs": {
+        "t23af135970": [
+          1787,
+          2333
+        ],
+        "t8e0cf73948": [
+          20951,
+          23170
+        ]
+      },
+      "note": "Wodhull 1787「HELEN.」–2332；希腊 20951「Helen」–23169；Buckley 缺。"
+    },
+    {
+      "title": "《腓尼基妇女》（Phoenissae／The Phoenician Virgins／Φοίνισσαι，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          991,
+          1518
+        ],
+        "t8e0cf73948": [
+          23170,
+          25405
+        ]
+      },
+      "note": "Buckley 991「THE PHŒNICIAN VIRGINS.」–1517；希腊 23170「Phoenissae」–25404。"
+    },
+    {
+      "title": "《俄瑞斯忒斯》（Orestes／Ὀρέστης，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          358,
+          991
+        ],
+        "t8e0cf73948": [
+          25405,
+          27701
+        ]
+      },
+      "note": "Buckley 358「ORESTES.」–990（含 NOTES ON ORESTES 与 ADDITIONAL NOTES）；希腊 25405「Orestes」–27700。"
+    },
+    {
+      "title": "《酒神的伴侣》（Bacchae／Βάκχαι，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          2633,
+          3032
+        ],
+        "t8e0cf73948": [
+          27701,
+          29438
+        ]
+      },
+      "note": "Buckley 2633「THE BACCHÆ.」–3031；希腊 27701「Bacchae」–29437。"
+    },
+    {
+      "title": "《伊菲革涅亚在奥利斯》（Iphigenia in Aulis／Ἰφιγένεια ἐν Αὐλίδι，Euripides）",
+      "refs": {
+        "tcf28ae7028": [
+          3288,
+          3828
+        ],
+        "t8e0cf73948": [
+          29438,
+          31532
+        ]
+      },
+      "note": "Buckley 3288「IPHIGENIA IN AULIS.」–3827；希腊 29438「Iphigenia in Aulis」–31531。"
+    },
+    {
+      "title": "《瑞索斯》（Rhesus／Ῥῆσος，Euripides）",
+      "refs": {
+        "t23af135970": [
+          957,
+          1251
+        ],
+        "t8e0cf73948": [
+          31532,
+          32745
+        ]
+      },
+      "note": "Wodhull 957「RHESUS.」–1250；希腊 31532「Rhesus」–32744；Buckley 缺。"
+    },
+    {
+      "title": "《阿卡奈人》（Acharnians／Ἀχαρνῆς，Aristophanes）",
+      "refs": {
+        "t797c2c779d": [
+          791,
+          1398
+        ],
+        "t8ee3c2c653": [
+          1,
+          1800
+        ]
+      },
+      "note": "Athenian Society 译卷一 791「THE ACHARNIANS」–1397；希腊 1「Acharnians」–1799；卷二未收。"
+    },
+    {
+      "title": "《骑士》（Knights／Ἱππεῖς，Aristophanes）",
+      "refs": {
+        "t797c2c779d": [
+          82,
+          791
+        ],
+        "t8ee3c2c653": [
+          1800,
+          3868
+        ]
+      },
+      "note": "卷一 82「THE KNIGHTS」–790；希腊 1800「Knights」–3867。"
+    },
+    {
+      "title": "《云》（Clouds／Νεφέλαι，Aristophanes）",
+      "refs": {
+        "t797c2c779d": [
+          2748,
+          3517
+        ],
+        "t8ee3c2c653": [
+          3868,
+          6196
+        ]
+      },
+      "note": "卷一 2748「THE CLOUDS」–3516（3409「FINIS OF \"THE CLOUDS\"」，其后脚注至 3516；3517 起 INDEX 不入单元）；希腊 3868「Clouds」–6195。"
+    },
+    {
+      "title": "《马蜂》（Wasps／Σφῆκες，Aristophanes）",
+      "refs": {
+        "t964b19f5f3": [
+          17,
+          723
+        ],
+        "t8ee3c2c653": [
+          6196,
+          8423
+        ]
+      },
+      "note": "卷二 17「THE WASPS」–722；希腊 6196「Wasps」–8422。"
+    },
+    {
+      "title": "《和平》（Peace／Εἰρήνη，Aristophanes）",
+      "refs": {
+        "t797c2c779d": [
+          1398,
+          2100
+        ],
+        "t8ee3c2c653": [
+          8423,
+          10485
+        ]
+      },
+      "note": "卷一 1398「PEACE」–2099；希腊 8423「Peace」–10484。"
+    },
+    {
+      "title": "《鸟》（Birds／Ὄρνιθες，Aristophanes）",
+      "refs": {
+        "t964b19f5f3": [
+          723,
+          1689
+        ],
+        "t8ee3c2c653": [
+          10485,
+          13213
+        ]
+      },
+      "note": "卷二 723「THE BIRDS」–1688；希腊 10485「Birds」–13212。"
+    },
+    {
+      "title": "《吕西斯特拉特》（Lysistrata／Λυσιστράτη，Aristophanes）",
+      "refs": {
+        "t797c2c779d": [
+          2100,
+          2748
+        ],
+        "t8ee3c2c653": [
+          13213,
+          15231
+        ]
+      },
+      "note": "卷一 2100「LYSISTRATA」–2747；希腊 13213「Lysistrata」–15230。"
+    },
+    {
+      "title": "《地母节妇女》（Thesmophoriazusae／Θεσμοφοριάζουσαι，Aristophanes）",
+      "refs": {
+        "t964b19f5f3": [
+          2599,
+          3241
+        ],
+        "t8ee3c2c653": [
+          15231,
+          17174
+        ]
+      },
+      "note": "卷二 2599「THE THESMOPHORIAZUSAE」–3240；希腊 15231「Thesmophoriazusae」–17173。"
+    },
+    {
+      "title": "《蛙》（Frogs／Βάτραχοι，Aristophanes）",
+      "refs": {
+        "t964b19f5f3": [
+          1689,
+          2599
+        ],
+        "t8ee3c2c653": [
+          17174,
+          19757
+        ]
+      },
+      "note": "卷二 1689「THE FROGS」–2598；希腊 17174「Frogs」–19756。"
+    },
+    {
+      "title": "《公民大会妇女》（Ecclesiazusae／Ἐκκλησιάζουσαι，Aristophanes）",
+      "refs": {
+        "t964b19f5f3": [
+          3241,
+          3870
+        ],
+        "t8ee3c2c653": [
+          19757,
+          21709
+        ]
+      },
+      "note": "卷二 3241「THE ECCLESIAZUSAE」–3869；希腊 19757「Ecclesiazusae」–21708。"
+    },
+    {
+      "title": "《财神》（Plutus／Wealth／Πλοῦτος，Aristophanes）",
+      "refs": {
+        "t964b19f5f3": [
+          3870,
+          4624
+        ],
+        "t8ee3c2c653": [
+          21709,
+          23771
+        ]
+      },
+      "note": "卷二 3870「PLUTUS[*]」（3877／3882 同题重复行）–4623；4624「INDEX[*]」起不入单元；希腊 21709「Wealth」–23770。"
+    }
+  ]
+}

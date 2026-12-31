@@ -1,0 +1,52 @@
+{
+  "book": "08_汉译名著/经济/003_配第经济著作选集",
+  "unitLabel": "篇",
+  "base": "petty-en",
+  "align": "manual",
+  "title": "配第经济著作两种（《课税与捐献论》《人类与政治算术论集》）",
+  "note": "本库收威廉·配第（William Petty，1623–1687）英文经济著作 2 种（均 Project Gutenberg，PD）：《课税与捐献论》A Treatise of Taxes and Contributions（t1f2cb0b4f4，558 块：p 296、li 261、h 1，内含 SCHEME/CHAP. I–XV 等标题为 p 块）与《人类与政治算术论集》Essays on Mankind and Political Arithmetic（tf00e179de7，527 块：p 357、li 164、hr 5、h 1，Morley 编）。二者为不同著作，非同一书异本，按 BRIEFING 4.1 用单一 kind:\"texts\" 版本「petty-en」按序拼接、单栏通读；按每部著作立 1 单元（共 2 单元，unitLabel「篇」），区间为拼接序列中该集全文（自卷首 H1 标题块起、止于下一集首块之前）。第一集卷首 TRANSCRIBER’S NOTE 与目录、CHAP. I–XV 与卷末 FINIS/TRANSCRIBER’S NOTE 均在单元内；第二集 INTRODUCTION、THE STATIONER TO THE READER、各部分标题及卷末 FOOTNOTES 均在单元内，均照录不改；第二集含 5 个 hr 块，物化时按规则丢弃。本库无汉译本或另一版本，单版本单栏通读。",
+  "groups": [
+    "英文原本（单一版本单栏通读）"
+  ],
+  "versions": {
+    "petty-en": {
+      "kind": "texts",
+      "textIds": [
+        "t1f2cb0b4f4",
+        "tf00e179de7"
+      ],
+      "name": "配第经济著作两种（Project Gutenberg 英文原本，合为一条序列）",
+      "short": "配第两种",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文原本（单一版本单栏通读）",
+      "canBase": true,
+      "desc": "配第《课税与捐献论》《人类与政治算术论集》两种 Project Gutenberg 英文原本，按序拼接。",
+      "notes": [
+        "各册块数：t1f2cb0b4f4=558，tf00e179de7=527；拼接后总块数 1085。",
+        "单元区间（拼接序列，[起,止)）：1 [0,558]；2 [558,1085]。",
+        "两集为独立著作，无对读版本；本库书名为「配第经济著作选集」，实收此两种英文原著。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《课税与捐献论》（A Treatise of Taxes and Contributions）",
+      "refs": {
+        "petty-en": [
+          0,
+          558
+        ]
+      }
+    },
+    {
+      "title": "《人类与政治算术论集》（Essays on Mankind and Political Arithmetic）",
+      "refs": {
+        "petty-en": [
+          558,
+          1085
+        ]
+      }
+    }
+  ]
+}

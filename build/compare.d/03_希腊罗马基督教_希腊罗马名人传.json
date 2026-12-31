@@ -1,0 +1,1181 @@
+{
+  "book": "03_希腊罗马基督教/希腊罗马名人传",
+  "title": "希腊罗马名人传（普鲁塔克）",
+  "unitLabel": "篇",
+  "base": "dryden-en",
+  "align": "manual",
+  "note": "按普鲁塔克《希腊罗马名人传》通行篇目立 68 个单元（50 篇传记＋18 篇合论），unitLabel「篇」，单元序号 1–68；单元 title 为通行中译名（附英文篇名），原文字样见各版本篇题块（Dryden 全大写篇题、Long–Stewart「LIFE OF …」/「COMPARISON OF …」、希腊文本英文篇名 h 块＋希腊文篇名 h 块）。三版本均以「[起始块, 结束块)」整块区间定位：Dryden 与 Long–Stewart 为 kind:\"texts\"（后者四卷合刊），希腊文为 kind:\"text\"，均不切分正文。\n\n版本与实测结构（2026-12-31 逐块核对 site/data/texts）：\n① Dryden 英译（Clough 编校，t74291b3757，Project Gutenberg #674，3080 块：h×1、p×3078、hr×1）——底本：块 0 库内标题；块 1「Plutarch's Lives」；块 2 编辑说明（「These names, in all capitals, are found only once in the text, at the start of the chapter.」）；块 3 全大写篇名总目录（一行）；块 4 录入者（Tom Trent）说明；正文自块 5「THESEUS」起，67 个全大写篇题块依次对应单元 1–54、56–68（Dryden 无单元 55 的合论）；末篇 OTHO（块 3054）至册末 3079。\n② Long–Stewart 英译四卷（kind:\"texts\" 版本「long-stewart-en」，textIds＝[td8c09c9de9, tb2db1c230a, t511eebf47e, t85fa4dd530]，George Bell & Sons 1894／1899／1892／1892，共 1173＋1164＋1709＋5870＝9916 块：h×4、p×9860、li×50、hr×2）——对读，按册次拼接（第 2 册起块号＝册内块号＋前序册块数：1173、2337、4046）。各卷正文自「LIFE OF …」「COMPARISON OF …」篇题块起：卷一册内块 86–1167（20 题，单元 1–20，末及卷末 1173 含印刷行）、卷二册内块 18–1157（16 题，单元 21–22、24–37，末及卷末 1164，缺单元 23 合论）、卷三册内块 20–1500（13 题，单元 38–50，末及卷末 1709 含印刷行）、卷四册内块 35–748（18 题，单元 51–68；其中册内块 600「LIFE OF ARTAXERXES.」→单元 66、册内块 635「LIFE OF ARATUS.」→单元 65，即卷四次序阿尔塔薛西斯在前、阿拉图斯在后，与 Dryden 本相反；末篇 OTHO 册内块 748–1554，止于册内块 1555「INDEX.」之前）。\n③ 希腊文原文（Perseus 校本，tcd336512eb，12205 块：h×127、p×12078）——对读：块 0 库内 h1 标题；块 1 起 62 篇题块，每篇先英文篇名 h 块、次行希腊文篇名 h 块（如块 1「Theseus」、块 2「Θησεύς」；块 12166「Comparison of Dion and Brutus」、块 12167「Δίωνος καὶ Βρούτου σύγκρισις」），单元自英文篇名 h 块起、止于下篇英文篇名块前，末篇止于册末 12204。次序与英译本差异：(a) 块 6382「Eumenes」先于块 6510「Sertorius」（英译本为塞多留在前、欧墨涅斯在后），按篇名实指映射（单元 41 塞多留←[6510,6648)，单元 42 欧墨涅斯←[6382,6510)）；(b)「Agis and Cleomenes」合为一篇（块 9303–9634），对应单元 51（整篇，含克勒奥墨涅斯传正文），单元 52 无独立篇界；(c)「Tiberius and Caius Gracchus」合为一篇（块 9635–9847），对应单元 53（整篇，含盖乌斯传正文），单元 54 无独立篇界；(d) 无 Aratus／Artaxerxes／Galba／Otho 四篇（止于 Comparison of Dion and Brutus），单元 65–68 缺。希腊文本覆盖 62 单元，缺 52、54、65、66、67、68；Dryden 覆盖 67 单元（缺 55）；Long–Stewart 覆盖 67 单元（缺 23）。\n\n三版本同一著作对读依据：Dryden 英译（1683，Clough 编校）、Long–Stewart 英译（19 世纪，据 Sintenis 校本）与 Perseus 希腊文校本同为普鲁塔克《希腊罗马名人传》通行篇目（22 对＋4 单篇及所附合论），篇名一一对应；原文拼写照录（如 Dryden 块 1005「COMPARISION」、块 1350「SYLLA」）。本书 6 个 textId 全部收录（Long 四卷合为 1 个 texts 版本），无排除版本。\n\n块型与引法：Dryden h×1／p×3078／hr×1；Long–Stewart 合计 h×4／p×9860／li×50／hr×2；希腊文本 h×127／p×12078。三版本一律保持整块区间，文本照录不改（含源数据印刷/OCR 讹形与拼写），不物化 inline（Dryden、希腊文保持 kind:text；Long 四卷因 kind:texts 按规范物化为 inline）。\n\n单元外内容：Dryden 块 0–4（库内标题、书名页「Plutarch's Lives」、编辑说明、全大写篇名总目录、录入者致谢）；Long–Stewart 卷一册内块 0–85（库内标题；1–11 书名页「PLUTARCH'S LIVES, VOLUME I…1894」；12–40 两篇译者序「PREFACE.」与「PREFACE TO THE CIVIL WARS OF ROME.」；41–62 CONTENTS 目录含各篇页码；63–84「LIFE OF PLUTARCH.」译者所撰普鲁塔克生平；85「PLUTARCH'S LIVES.」卷首大题），卷二册内块 0–17（库内标题；1–14 书名页「VOL. II. 1899」；15–16 CONTENTS 目录），卷三册内块 0–19（库内标题；1–16 书名页「VOL. III. 1892」；17–18 CONTENTS 目录），卷四册内块 0–34（库内标题；1–2 录入者说明「Transcriber's note」；3–12 书名页「VOL. IV. 1892」；13–33 CONTENTS 目录含「INDEX 573」条；34「PLUTARCH'S LIVES.」卷首大题），卷四册内块 1555–5869「INDEX.」专名索引（条目式如「Otho, Marcus Salvius, the emperor, iv. Life; Galba, chs. 19, 20, 23-28.」，标注卷次与传文章节，至册末 5869 含印刷行）；希腊文本块 0 库内 h1 标题，无卷首尾附件，末篇止于册末 12204。\n\n许可：Dryden（PG #674，公有领域 pd）、Long–Stewart（PG #14033／#14114／#14140／#44315，公有领域 pd）；希腊文 Perseus 校本为 CC BY-SA 3.0（开放授权，licenseClass＝sa，署名 Perseus Digital Library，非 restricted）。三本均照录不改；本书无 restricted 文本。",
+  "versions": {
+    "dryden-en": {
+      "kind": "texts",
+      "textIds": [
+        "t74291b3757"
+      ],
+      "name": "普鲁塔克《希腊罗马名人传》（Dryden 英译，Clough 编校，单册）",
+      "short": "Dryden 英译（Clough 编）",
+      "role": "底本",
+      "lang": "en",
+      "align": "manual",
+      "group": "英译"
+    },
+    "long-stewart-en": {
+      "kind": "texts",
+      "textIds": [
+        "td8c09c9de9",
+        "tb2db1c230a",
+        "t511eebf47e",
+        "t85fa4dd530"
+      ],
+      "name": "普鲁塔克《希腊罗马名人传》（Long、Stewart 英译，四卷）",
+      "short": "Long–Stewart 英译（四卷）",
+      "role": "对读",
+      "lang": "en",
+      "align": "manual",
+      "group": "英译"
+    },
+    "tcd336512eb": {
+      "short": "希腊文原文（Perseus 校本）",
+      "role": "对读",
+      "lang": "el",
+      "group": "希腊文原文"
+    }
+  },
+  "groups": [
+    "英译",
+    "希腊文原文"
+  ],
+  "units": [
+    {
+      "title": "提修斯（Theseus）",
+      "refs": {
+        "dryden-en": [
+          5,
+          80
+        ],
+        "long-stewart-en": [
+          86,
+          169
+        ],
+        "tcd336512eb": [
+          1,
+          168
+        ]
+      }
+    },
+    {
+      "title": "罗慕洛（Romulus）",
+      "refs": {
+        "dryden-en": [
+          80,
+          128
+        ],
+        "long-stewart-en": [
+          169,
+          232
+        ],
+        "tcd336512eb": [
+          168,
+          347
+        ]
+      }
+    },
+    {
+      "title": "提修斯与罗慕洛合论（Comparison of Theseus and Romulus）",
+      "refs": {
+        "dryden-en": [
+          128,
+          134
+        ],
+        "tcd336512eb": [
+          347,
+          367
+        ]
+      }
+    },
+    {
+      "title": "吕库古（Lycurgus）",
+      "refs": {
+        "dryden-en": [
+          134,
+          208
+        ],
+        "long-stewart-en": [
+          232,
+          241
+        ],
+        "tcd336512eb": [
+          367,
+          557
+        ]
+      }
+    },
+    {
+      "title": "努马·庞皮利乌斯（Numa Pompilius）",
+      "refs": {
+        "dryden-en": [
+          208,
+          248
+        ],
+        "long-stewart-en": [
+          241,
+          324
+        ],
+        "tcd336512eb": [
+          557,
+          717
+        ]
+      }
+    },
+    {
+      "title": "吕库古与努马合论（Comparison of Lycurgus and Numa）",
+      "refs": {
+        "dryden-en": [
+          248,
+          259
+        ],
+        "long-stewart-en": [
+          324,
+          377
+        ],
+        "tcd336512eb": [
+          717,
+          750
+        ]
+      }
+    },
+    {
+      "title": "梭伦（Solon）",
+      "refs": {
+        "dryden-en": [
+          259,
+          359
+        ],
+        "long-stewart-en": [
+          377,
+          391
+        ],
+        "tcd336512eb": [
+          750,
+          954
+        ]
+      }
+    },
+    {
+      "title": "普布利科拉（Poplicola）",
+      "refs": {
+        "dryden-en": [
+          359,
+          384
+        ],
+        "long-stewart-en": [
+          391,
+          507
+        ],
+        "tcd336512eb": [
+          954,
+          1115
+        ]
+      }
+    },
+    {
+      "title": "梭伦与普布利科拉合论（Comparison of Solon and Poplicola）",
+      "refs": {
+        "dryden-en": [
+          384,
+          392
+        ],
+        "long-stewart-en": [
+          507,
+          542
+        ],
+        "tcd336512eb": [
+          1115,
+          1137
+        ]
+      }
+    },
+    {
+      "title": "地米斯托克利（Themistocles）",
+      "refs": {
+        "dryden-en": [
+          392,
+          468
+        ],
+        "long-stewart-en": [
+          542,
+          556
+        ],
+        "tcd336512eb": [
+          1137,
+          1344
+        ]
+      }
+    },
+    {
+      "title": "卡米卢斯（Camillus）",
+      "refs": {
+        "dryden-en": [
+          468,
+          515
+        ],
+        "long-stewart-en": [
+          556,
+          628
+        ],
+        "tcd336512eb": [
+          1344,
+          1555
+        ]
+      }
+    },
+    {
+      "title": "伯里克利（Pericles）",
+      "refs": {
+        "dryden-en": [
+          515,
+          622
+        ],
+        "long-stewart-en": [
+          628,
+          698
+        ],
+        "tcd336512eb": [
+          1555,
+          1793
+        ]
+      }
+    },
+    {
+      "title": "费边·马克西穆斯（Fabius Maximus）",
+      "refs": {
+        "dryden-en": [
+          622,
+          666
+        ],
+        "long-stewart-en": [
+          698,
+          787
+        ],
+        "tcd336512eb": [
+          1793,
+          1987
+        ]
+      }
+    },
+    {
+      "title": "伯里克利与费边合论（Comparison of Pericles and Fabius Maximus）",
+      "refs": {
+        "dryden-en": [
+          666,
+          671
+        ],
+        "long-stewart-en": [
+          787,
+          833
+        ],
+        "tcd336512eb": [
+          1987,
+          2003
+        ]
+      }
+    },
+    {
+      "title": "阿尔西比亚德斯（Alcibiades）",
+      "refs": {
+        "dryden-en": [
+          671,
+          746
+        ],
+        "long-stewart-en": [
+          833,
+          838
+        ],
+        "tcd336512eb": [
+          2003,
+          2264
+        ]
+      }
+    },
+    {
+      "title": "科利奥拉努斯（Coriolanus）",
+      "refs": {
+        "dryden-en": [
+          746,
+          815
+        ],
+        "long-stewart-en": [
+          838,
+          939
+        ],
+        "tcd336512eb": [
+          2264,
+          2483
+        ]
+      }
+    },
+    {
+      "title": "阿尔西比亚德斯与科利奥拉努斯合论（Comparison of Alcibiades and Coriolanus）",
+      "refs": {
+        "dryden-en": [
+          815,
+          822
+        ],
+        "long-stewart-en": [
+          939,
+          1015
+        ],
+        "tcd336512eb": [
+          2483,
+          2511
+        ]
+      }
+    },
+    {
+      "title": "提摩勒翁（Timoleon）",
+      "refs": {
+        "dryden-en": [
+          822,
+          873
+        ],
+        "long-stewart-en": [
+          1015,
+          1025
+        ],
+        "tcd336512eb": [
+          2511,
+          2821
+        ]
+      }
+    },
+    {
+      "title": "埃米利乌斯·保卢斯（Aemilius Paulus）",
+      "refs": {
+        "dryden-en": [
+          873,
+          922
+        ],
+        "long-stewart-en": [
+          1025,
+          1111
+        ],
+        "tcd336512eb": [
+          2821,
+          3173
+        ]
+      }
+    },
+    {
+      "title": "提摩勒翁与埃米利乌斯合论（Comparison of Timoleon and Aemilius Paulus）",
+      "refs": {
+        "dryden-en": [
+          922,
+          926
+        ],
+        "long-stewart-en": [
+          1111,
+          1167
+        ],
+        "tcd336512eb": [
+          3173,
+          3192
+        ]
+      }
+    },
+    {
+      "title": "佩洛皮达斯（Pelopidas）",
+      "refs": {
+        "dryden-en": [
+          926,
+          967
+        ],
+        "long-stewart-en": [
+          1191,
+          1271
+        ],
+        "tcd336512eb": [
+          3192,
+          3423
+        ]
+      }
+    },
+    {
+      "title": "马塞卢斯（Marcellus）",
+      "refs": {
+        "dryden-en": [
+          967,
+          1005
+        ],
+        "long-stewart-en": [
+          1271,
+          1335
+        ],
+        "tcd336512eb": [
+          3423,
+          3607
+        ]
+      }
+    },
+    {
+      "title": "佩洛皮达斯与马塞卢斯合论（Comparison of Pelopidas and Marcellus）",
+      "note": "Long–Stewart 本卷二缺此单元（卷二块 98「LIFE OF MARCELLUS.」之后直接为块 162「LIFE OF ARISTEIDES.」，无该合论）；Dryden 本（块 1005「COMPARISION OF PELOPIDAS WITH MARCELLUS」，原文如此拼写）与希腊文本（块 3607「Comparison of Pelopidas and Marcellus」）有。",
+      "refs": {
+        "dryden-en": [
+          1005,
+          1012
+        ],
+        "tcd336512eb": [
+          3607,
+          3626
+        ]
+      }
+    },
+    {
+      "title": "阿里斯提德斯（Aristides）",
+      "refs": {
+        "dryden-en": [
+          1012,
+          1055
+        ],
+        "long-stewart-en": [
+          1335,
+          1399
+        ],
+        "tcd336512eb": [
+          3626,
+          3809
+        ]
+      }
+    },
+    {
+      "title": "老加图（Marcus Cato）",
+      "refs": {
+        "dryden-en": [
+          1055,
+          1096
+        ],
+        "long-stewart-en": [
+          1399,
+          1455
+        ],
+        "tcd336512eb": [
+          3809,
+          4037
+        ]
+      }
+    },
+    {
+      "title": "阿里斯提德斯与老加图合论（Comparison of Aristides and Marcus Cato）",
+      "refs": {
+        "dryden-en": [
+          1096,
+          1105
+        ],
+        "long-stewart-en": [
+          1455,
+          1468
+        ],
+        "tcd336512eb": [
+          4037,
+          4065
+        ]
+      }
+    },
+    {
+      "title": "菲洛波门（Philopoemen）",
+      "refs": {
+        "dryden-en": [
+          1105,
+          1136
+        ],
+        "long-stewart-en": [
+          1468,
+          1497
+        ],
+        "tcd336512eb": [
+          4065,
+          4202
+        ]
+      }
+    },
+    {
+      "title": "弗拉米尼努斯（Flamininus）",
+      "refs": {
+        "dryden-en": [
+          1136,
+          1174
+        ],
+        "long-stewart-en": [
+          1497,
+          1550
+        ],
+        "tcd336512eb": [
+          4202,
+          4332
+        ]
+      }
+    },
+    {
+      "title": "菲洛波门与弗拉米尼努斯合论（Comparison of Philopoemen and Flamininus）",
+      "refs": {
+        "dryden-en": [
+          1174,
+          1178
+        ],
+        "long-stewart-en": [
+          1550,
+          1554
+        ],
+        "tcd336512eb": [
+          4332,
+          4343
+        ]
+      }
+    },
+    {
+      "title": "皮洛士（Pyrrhus）",
+      "refs": {
+        "dryden-en": [
+          1178,
+          1219
+        ],
+        "long-stewart-en": [
+          1554,
+          1621
+        ],
+        "tcd336512eb": [
+          4343,
+          4628
+        ]
+      }
+    },
+    {
+      "title": "盖乌斯·马略（Caius Marius）",
+      "refs": {
+        "dryden-en": [
+          1219,
+          1301
+        ],
+        "long-stewart-en": [
+          1621,
+          1775
+        ],
+        "tcd336512eb": [
+          4628,
+          4910
+        ]
+      }
+    },
+    {
+      "title": "吕山德（Lysander）",
+      "refs": {
+        "dryden-en": [
+          1301,
+          1350
+        ],
+        "long-stewart-en": [
+          1775,
+          1844
+        ],
+        "tcd336512eb": [
+          4910,
+          5111
+        ]
+      }
+    },
+    {
+      "title": "苏拉（Sylla）",
+      "refs": {
+        "dryden-en": [
+          1350,
+          1415
+        ],
+        "long-stewart-en": [
+          1844,
+          2055
+        ],
+        "tcd336512eb": [
+          5111,
+          5358
+        ]
+      }
+    },
+    {
+      "title": "吕山德与苏拉合论（Comparison of Lysander and Sylla）",
+      "refs": {
+        "dryden-en": [
+          1415,
+          1427
+        ],
+        "long-stewart-en": [
+          2055,
+          2072
+        ],
+        "tcd336512eb": [
+          5358,
+          5388
+        ]
+      }
+    },
+    {
+      "title": "客蒙（Cimon）",
+      "refs": {
+        "dryden-en": [
+          1427,
+          1475
+        ],
+        "long-stewart-en": [
+          2072,
+          2133
+        ],
+        "tcd336512eb": [
+          5388,
+          5555
+        ]
+      }
+    },
+    {
+      "title": "卢库卢斯（Lucullus）",
+      "refs": {
+        "dryden-en": [
+          1475,
+          1534
+        ],
+        "long-stewart-en": [
+          2133,
+          2330
+        ],
+        "tcd336512eb": [
+          5555,
+          5881
+        ]
+      }
+    },
+    {
+      "title": "客蒙与卢库卢斯合论（Comparison of Cimon and Lucullus）",
+      "refs": {
+        "dryden-en": [
+          1534,
+          1538
+        ],
+        "long-stewart-en": [
+          2330,
+          2337
+        ],
+        "tcd336512eb": [
+          5881,
+          5901
+        ]
+      }
+    },
+    {
+      "title": "尼基亚斯（Nicias）",
+      "refs": {
+        "dryden-en": [
+          1538,
+          1619
+        ],
+        "long-stewart-en": [
+          2357,
+          2434
+        ],
+        "tcd336512eb": [
+          5901,
+          6109
+        ]
+      }
+    },
+    {
+      "title": "克拉苏（Crassus）",
+      "refs": {
+        "dryden-en": [
+          1619,
+          1656
+        ],
+        "long-stewart-en": [
+          2434,
+          2599
+        ],
+        "tcd336512eb": [
+          6109,
+          6351
+        ]
+      }
+    },
+    {
+      "title": "尼基亚斯与克拉苏合论（Comparison of Nicias and Crassus）",
+      "refs": {
+        "dryden-en": [
+          1656,
+          1666
+        ],
+        "long-stewart-en": [
+          2599,
+          2611
+        ],
+        "tcd336512eb": [
+          6351,
+          6382
+        ]
+      }
+    },
+    {
+      "title": "塞多留（Sertorius）",
+      "note": "希腊文本此篇在欧墨涅斯之后（块 6510「Sertorius」，块 6382–6509 为「Eumenes」），与英译本次序（塞多留在前、欧墨涅斯在后）相反；本单元在希腊文本取 [6510,6648)，单元 42 取 [6382,6510)，按篇名实指对应，非错位。",
+      "refs": {
+        "dryden-en": [
+          1666,
+          1701
+        ],
+        "long-stewart-en": [
+          2611,
+          2722
+        ],
+        "tcd336512eb": [
+          6510,
+          6648
+        ]
+      }
+    },
+    {
+      "title": "欧墨涅斯（Eumenes）",
+      "note": "希腊文本此篇（块 6382「Eumenes」–6509）排在塞多留（单元 41，块 6510 起）之前，次序与英译本相反；按篇名实指对应，非错位。",
+      "refs": {
+        "dryden-en": [
+          1701,
+          1724
+        ],
+        "long-stewart-en": [
+          2722,
+          2754
+        ],
+        "tcd336512eb": [
+          6382,
+          6510
+        ]
+      }
+    },
+    {
+      "title": "塞多留与欧墨涅斯合论（Comparison of Sertorius and Eumenes）",
+      "refs": {
+        "dryden-en": [
+          1724,
+          1728
+        ],
+        "long-stewart-en": [
+          2754,
+          2759
+        ],
+        "tcd336512eb": [
+          6648,
+          6657
+        ]
+      }
+    },
+    {
+      "title": "阿革西拉乌斯（Agesilaus）",
+      "refs": {
+        "dryden-en": [
+          1728,
+          1793
+        ],
+        "long-stewart-en": [
+          2759,
+          2858
+        ],
+        "tcd336512eb": [
+          6657,
+          6948
+        ]
+      }
+    },
+    {
+      "title": "庞培（Pompey）",
+      "refs": {
+        "dryden-en": [
+          1793,
+          1913
+        ],
+        "long-stewart-en": [
+          2858,
+          3192
+        ],
+        "tcd336512eb": [
+          6948,
+          7443
+        ]
+      }
+    },
+    {
+      "title": "阿革西拉乌斯与庞培合论（Comparison of Agesilaus and Pompey）",
+      "refs": {
+        "dryden-en": [
+          1913,
+          1919
+        ],
+        "long-stewart-en": [
+          3192,
+          3201
+        ],
+        "tcd336512eb": [
+          7443,
+          7465
+        ]
+      }
+    },
+    {
+      "title": "亚历山大（Alexander）",
+      "refs": {
+        "dryden-en": [
+          1919,
+          2025
+        ],
+        "long-stewart-en": [
+          3201,
+          3415
+        ],
+        "tcd336512eb": [
+          7465,
+          8119
+        ]
+      }
+    },
+    {
+      "title": "恺撒（Caesar）",
+      "refs": {
+        "dryden-en": [
+          2025,
+          2099
+        ],
+        "long-stewart-en": [
+          3415,
+          3745
+        ],
+        "tcd336512eb": [
+          8119,
+          8518
+        ]
+      }
+    },
+    {
+      "title": "福基翁（Phocion）",
+      "refs": {
+        "dryden-en": [
+          2099,
+          2158
+        ],
+        "long-stewart-en": [
+          3745,
+          3837
+        ],
+        "tcd336512eb": [
+          8518,
+          8871
+        ]
+      }
+    },
+    {
+      "title": "小加图（Cato the Younger）",
+      "refs": {
+        "dryden-en": [
+          2158,
+          2264
+        ],
+        "long-stewart-en": [
+          3837,
+          4046
+        ],
+        "tcd336512eb": [
+          8871,
+          9303
+        ]
+      }
+    },
+    {
+      "title": "阿基斯（Agis）",
+      "note": "希腊文本「Agis and Cleomenes」合为一篇（块 9303「Agis and Cleomenes」–9634），本单元取整篇 [9303,9635)，其中含克勒奥墨涅斯传正文；单元 52（克勒奥墨涅斯）在希腊文本无独立篇界，故希腊文本缺该单元。",
+      "refs": {
+        "dryden-en": [
+          2264,
+          2298
+        ],
+        "long-stewart-en": [
+          4081,
+          4106
+        ],
+        "tcd336512eb": [
+          9303,
+          9635
+        ]
+      }
+    },
+    {
+      "title": "克勒奥墨涅斯（Cleomenes）",
+      "note": "希腊文本「Agis and Cleomenes」合为一篇（块 9303–9634），无独立克勒奥墨涅斯篇题块，无法不臆测切分，故希腊文本缺此单元；Dryden 本（块 2298「CLEOMENES」）与 Long–Stewart 本（卷四块 60「LIFE OF KLEOMENES.」）有。",
+      "refs": {
+        "dryden-en": [
+          2298,
+          2344
+        ],
+        "long-stewart-en": [
+          4106,
+          4162
+        ]
+      }
+    },
+    {
+      "title": "提比略·格拉古（Tiberius Gracchus）",
+      "note": "希腊文本「Tiberius and Caius Gracchus」合为一篇（块 9635「Tiberius and Caius Gracchus」–9847），本单元取整篇 [9635,9848)，其中含盖乌斯·格拉古传正文；单元 54 在希腊文本无独立篇界，故希腊文本缺该单元。",
+      "refs": {
+        "dryden-en": [
+          2344,
+          2375
+        ],
+        "long-stewart-en": [
+          4162,
+          4186
+        ],
+        "tcd336512eb": [
+          9635,
+          9848
+        ]
+      }
+    },
+    {
+      "title": "盖乌斯·格拉古（Caius Gracchus）",
+      "note": "希腊文本「Tiberius and Caius Gracchus」合为一篇（块 9635–9847），无独立盖乌斯篇题块，无法不臆测切分，故希腊文本缺此单元；Dryden 本（块 2375「CAIUS GRACCHUS」）与 Long–Stewart 本（卷四块 140「LIFE OF CAIUS GRACCHUS.」）有。",
+      "refs": {
+        "dryden-en": [
+          2375,
+          2416
+        ],
+        "long-stewart-en": [
+          4186,
+          4207
+        ]
+      }
+    },
+    {
+      "title": "提比略与盖乌斯·格拉古及阿基斯、克勒奥墨涅斯合论（Comparison of Tiberius and Caius Gracchus with Agis and Cleomenes）",
+      "note": "Dryden 本缺此合论（块 2375「CAIUS GRACCHUS」后直接为块 2416「DEMOSTHENES」，无该合论篇题）；Long–Stewart 本（卷四块 161「COMPARISON OF TIBERIUS AND CAIUS GRACCHUS WITH AGIS AND KLEOMENES」，即虚拟块 4207）与希腊文本（块 9848「Comparison of Agis and Cleomenes and the Gracchi」）有。",
+      "refs": {
+        "long-stewart-en": [
+          4207,
+          4213
+        ],
+        "tcd336512eb": [
+          9848,
+          9869
+        ]
+      }
+    },
+    {
+      "title": "德摩斯梯尼（Demosthenes）",
+      "refs": {
+        "dryden-en": [
+          2416,
+          2471
+        ],
+        "long-stewart-en": [
+          4213,
+          4260
+        ],
+        "tcd336512eb": [
+          9869,
+          10060
+        ]
+      }
+    },
+    {
+      "title": "西塞罗（Cicero）",
+      "refs": {
+        "dryden-en": [
+          2471,
+          2547
+        ],
+        "long-stewart-en": [
+          4260,
+          4312
+        ],
+        "tcd336512eb": [
+          10060,
+          10398
+        ]
+      }
+    },
+    {
+      "title": "德摩斯梯尼与西塞罗合论（Comparison of Demosthenes and Cicero）",
+      "refs": {
+        "dryden-en": [
+          2547,
+          2557
+        ],
+        "long-stewart-en": [
+          4312,
+          4320
+        ],
+        "tcd336512eb": [
+          10398,
+          10420
+        ]
+      }
+    },
+    {
+      "title": "德米特里乌斯（Demetrius）",
+      "refs": {
+        "dryden-en": [
+          2557,
+          2640
+        ],
+        "long-stewart-en": [
+          4320,
+          4410
+        ],
+        "tcd336512eb": [
+          10420,
+          10761
+        ]
+      }
+    },
+    {
+      "title": "安东尼（Antony）",
+      "refs": {
+        "dryden-en": [
+          2640,
+          2743
+        ],
+        "long-stewart-en": [
+          4410,
+          4505
+        ],
+        "tcd336512eb": [
+          10761,
+          11222
+        ]
+      }
+    },
+    {
+      "title": "德米特里乌斯与安东尼合论（Comparison of Demetrius and Antony）",
+      "refs": {
+        "dryden-en": [
+          2743,
+          2750
+        ],
+        "long-stewart-en": [
+          4505,
+          4512
+        ],
+        "tcd336512eb": [
+          11222,
+          11241
+        ]
+      }
+    },
+    {
+      "title": "狄翁（Dion）",
+      "refs": {
+        "dryden-en": [
+          2750,
+          2831
+        ],
+        "long-stewart-en": [
+          4512,
+          4576
+        ],
+        "tcd336512eb": [
+          11241,
+          11656
+        ]
+      }
+    },
+    {
+      "title": "马尔库斯·布鲁图斯（Marcus Brutus）",
+      "refs": {
+        "dryden-en": [
+          2831,
+          2907
+        ],
+        "long-stewart-en": [
+          4576,
+          4640
+        ],
+        "tcd336512eb": [
+          11656,
+          12166
+        ]
+      }
+    },
+    {
+      "title": "狄翁与布鲁图斯合论（Comparison of Dion and Brutus）",
+      "refs": {
+        "dryden-en": [
+          2907,
+          2914
+        ],
+        "long-stewart-en": [
+          4640,
+          4646
+        ],
+        "tcd336512eb": [
+          12166,
+          12205
+        ]
+      }
+    },
+    {
+      "title": "阿拉图斯（Aratus）",
+      "note": "希腊文本缺此篇（Perseus 校本无 Aratus／Artaxerxes／Galba／Otho 四篇，见单元 67 说明）。Long–Stewart 本卷四此篇（册内块 635「LIFE OF ARATUS.」，虚拟块 4681）排在阿尔塔薛西斯（册内块 600，单元 66）之后，与 Dryden 本次序（单元 65 阿拉图斯 → 单元 66 阿尔塔薛西斯）相反；按篇名实指对应，非错位。",
+      "refs": {
+        "dryden-en": [
+          2914,
+          2982
+        ],
+        "long-stewart-en": [
+          4681,
+          4755
+        ]
+      }
+    },
+    {
+      "title": "阿尔塔薛西斯（Artaxerxes）",
+      "note": "希腊文本缺此篇（见单元 67 说明）。Long–Stewart 本卷四此篇（册内块 600「LIFE OF ARTAXERXES.」，虚拟块 4646）排在阿拉图斯（册内块 635，单元 65）之前，次序与 Dryden 本相反；按篇名实指对应，非错位。",
+      "refs": {
+        "dryden-en": [
+          2982,
+          3016
+        ],
+        "long-stewart-en": [
+          4646,
+          4681
+        ]
+      }
+    },
+    {
+      "title": "伽尔巴（Galba）",
+      "note": "希腊文本无 Aratus／Artaxerxes／Galba／Otho 四篇（Perseus 校本 62 篇止于块 12166「Comparison of Dion and Brutus」–12204），故单元 65–68 希腊文本缺；Dryden 本（块 3016「GALBA」）与 Long–Stewart 本（卷四册内块 709「LIFE OF GALBA.」，虚拟块 4755）有。",
+      "refs": {
+        "dryden-en": [
+          3016,
+          3054
+        ],
+        "long-stewart-en": [
+          4755,
+          4794
+        ]
+      }
+    },
+    {
+      "title": "奥托（Otho）",
+      "note": "希腊文本缺此篇（见单元 67 说明）；Long–Stewart 本卷四此篇 [4794,5601)（册内块 748–1554），止于册内块 1555「INDEX.」之前（其后为专名索引至册末 5869）；Dryden 本块 [3054,3080) 至册末。",
+      "refs": {
+        "dryden-en": [
+          3054,
+          3080
+        ],
+        "long-stewart-en": [
+          4794,
+          5601
+        ]
+      }
+    }
+  ]
+}

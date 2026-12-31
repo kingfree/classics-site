@@ -1,0 +1,73 @@
+{
+  "book": "07_艾德勒书单/105_狄更斯_著作匹克威克外传·大卫·科波菲尔·艰难时世",
+  "unitLabel": "种",
+  "base": "ted09fa1407",
+  "note": "本书三册各为一部独立长篇小说（不是同一著作的不同译本），故不按章对读：以三部作品为单元（共三单元），每部作品只在自己那一单元出现，另两部作品在其余单元标「缺此单元」。三部均为英文原著、Project Gutenberg 公有领域本。卷首 Gutenberg 版权声明与目录、卷末 Gutenberg 授权声明及广告页均照录在各自单元内，未另拆。",
+  "units": [
+    {
+      "title": "匹克威克外传（The Pickwick Papers）",
+      "note": "仅 ted09fa1407（本版本）收此部；其余两版缺此单元（各为另一部作品）。",
+      "refs": {
+        "ted09fa1407": [
+          0,
+          8117
+        ]
+      }
+    },
+    {
+      "title": "大卫·科波菲尔（David Copperfield）",
+      "note": "仅 t44b5b6a89f 收此部；其余两版缺此单元。",
+      "refs": {
+        "t44b5b6a89f": [
+          0,
+          7193
+        ]
+      }
+    },
+    {
+      "title": "艰难时世（Hard Times）",
+      "note": "仅 ta1a4b4b4ba 收此部；其余两版缺此单元。",
+      "refs": {
+        "ta1a4b4b4ba": [
+          0,
+          2279
+        ]
+      }
+    }
+  ],
+  "versions": {
+    "ted09fa1407": {
+      "kind": "text",
+      "name": "狄更斯：匹克威克外传（The Pickwick Papers，PG #580）",
+      "short": "匹克威克外传",
+      "role": "底本",
+      "lang": "en",
+      "group": "匹克威克外传",
+      "notes": [
+        "共 8117 块；PG #580 录入本，卷首版权声明与卷末 Gutenberg 授权声明照录。"
+      ]
+    },
+    "t44b5b6a89f": {
+      "kind": "text",
+      "name": "狄更斯：大卫·科波菲尔（David Copperfield，PG #766）",
+      "short": "大卫·科波菲尔",
+      "role": "对读",
+      "lang": "en",
+      "group": "大卫·科波菲尔",
+      "notes": [
+        "共 7193 块；PG #766 录入本。"
+      ]
+    },
+    "ta1a4b4b4ba": {
+      "kind": "text",
+      "name": "狄更斯：艰难时世（Hard Times，PG #786）",
+      "short": "艰难时世",
+      "role": "对读",
+      "lang": "en",
+      "group": "艰难时世",
+      "notes": [
+        "共 2279 块；PG #786 录入本。"
+      ]
+    }
+  }
+}

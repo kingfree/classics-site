@@ -1,0 +1,74 @@
+{
+  "book": "08_汉译名著/历史地理/049_喀提林阴谋朱古达战争",
+  "unitLabel": "篇",
+  "base": "t01d1dbe2d3",
+  "align": "manual",
+  "title": "喀提林阴谋 朱古达战争（Watson 英译对拉丁原文）",
+  "note": "按撒路斯提乌斯两部著作立 2 单元（unitLabel「篇」）：《喀提林阴谋》（Bellum Catilinae）与《朱古达战争》（Bellum Jugurthinum）。两本实测（2026-12-31 逐块核对）：① 英译本（t01d1dbe2d3，J. S. Watson 译，Project Gutenberg #7990，1070 块：h 1、p 1063、hr 4、li 2）：块 0 库内标题、1 PG 制作声明、2–4 书名页与译者署名不入单元；块 5「CONSPIRACY OF CATILINE.」为《喀提林阴谋》篇题（块 6「THE ARGUMENT.」为内容提要 p 块，块 8 hr），正文自块 9「I. It becomes all men…」起（章号 I–LXI 嵌于各段段首，非独立块），正文与随文注释（[1]–[303]，块 455–462 等）至块 462 止，故第一篇为 [5,463)；块 463「CHRONOLOGY OF THE CONSPIRACY OF CATILINE.」至块 480（含 De Brosses 年表、块 474–480 译者补叙与拉丁诗句）属附录与补叙，不入单元；块 481「THE JUGURTHINE WAR」为《朱古达战争》篇题（块 482「THE ARGUMENT.」提要），正文自块 484「I. Mankind unreasonably complain…」起至全书末块 1069（含 [1]–[329] 随文注释），第二篇为 [481,1070)。② 拉丁原文（tf18262b803，L. Schmitz 编注，Project Gutenberg #7402，388 块：h 1、p 203、hr 7、li 177）：块 0 库内标题、1 PG 制作声明、2–3 丛书题名与 hr、4–5 书题「C SALLUSTII CRISPI / DE BELLO CATILINARIO et JUGURTHINO.」、7–10 Zumpt 的 PREFACE、12–25 INTRODUCTION（块 26 hr）均不入单元；块 27–28「C. SALLUSTII CRISPI / BELLUM CATILINARIUM.」为《喀提林阴谋》篇题，正文自块 30「Omnes homines…」起（拉丁正文 li 块与随文注 p 块交替），至块 152 hr 止，故第一篇为 [27,153)；块 153–154「C. SALLUSTII CRISPI / BELLUM JUGURTHINUM.」为《朱古达战争》篇题，正文自块 156「Falso queritur de natura sua genus humanum…」起至末块 387 止，第二篇为 [153,388)。拉丁本正文与注释交替混排（li 正文、p 注释），篇内分段连续，无独立章题块；英译本章号 I–LXI／I–CXIV 嵌于段首，两本统一对齐到「篇」层级（二篇），不臆测切章。跨语言仅并排显示，不做字级异文比对。",
+  "groups": [
+    "英译",
+    "拉丁原文"
+  ],
+  "versions": {
+    "t01d1dbe2d3": {
+      "short": "Watson 英译",
+      "role": "底本",
+      "lang": "en",
+      "group": "英译",
+      "canBase": true,
+      "year": 1852,
+      "dateText": "Rev. John Selby Watson 英译并注，Project Gutenberg #7990",
+      "desc": "《Conspiracy of Catiline and the Jugurthine War》Watson 英译本（含译者注释），1070 块。",
+      "notes": [
+        "《喀提林阴谋》[5,463)（篇题 5，内容提要 6–7，正文 9 起，注释随文）；《朱古达战争》[481,1070)（篇题 481，提要 482–483，正文 484 起）。",
+        "块 0–4 书名页不入单元；块 463–480 CHRONOLOGY 与译者补叙不入单元。",
+        "篇内 4 个 hr 块（8、473 等在单元外或篇内）按规则照录（kind:text 保留）。"
+      ]
+    },
+    "tf18262b803": {
+      "short": "拉丁原文（Schmitz 编）",
+      "role": "对读",
+      "lang": "la",
+      "group": "拉丁原文",
+      "canBase": false,
+      "year": 1848,
+      "dateText": "C. Sallusti Crispi De Bello Catilinario et Jugurthino；Drs. Schmitz & Zumpt 编，Project Gutenberg #7402",
+      "desc": "撒路斯提乌斯两部著作拉丁原文（含编注），388 块；正文 li 块与注释 p 块交替。",
+      "notes": [
+        "《喀提林阴谋》[27,153)（篇题 27–28，正文 30 起，至块 152 hr 前）；《朱古达战争》[153,388)（篇题 153–154，正文 156 起至末块 387）。",
+        "块 0–26 书名页、Zumpt PREFACE（7–10）与 INTRODUCTION（12–25）不入单元。",
+        "含 7 个 hr 块（3、6、11、26、29、152、155）与 177 个 li 正文块、随文注释 p 块，照录不改。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "喀提林阴谋（Bellum Catilinae / Conspiracy of Catiline）",
+      "refs": {
+        "t01d1dbe2d3": [
+          5,
+          463
+        ],
+        "tf18262b803": [
+          27,
+          153
+        ]
+      },
+      "note": "英译本篇题 5、正文 9 起（章号 I–LXI 嵌段首）；拉丁本篇题 27–28、正文 30 起，至 152 hr 止。英译块 463–480 年表与补叙、拉丁块 0–26 卷首不入单元。"
+    },
+    {
+      "title": "朱古达战争（Bellum Jugurthinum / The Jugurthine War）",
+      "refs": {
+        "t01d1dbe2d3": [
+          481,
+          1070
+        ],
+        "tf18262b803": [
+          153,
+          388
+        ]
+      },
+      "note": "英译本篇题 481、正文 484 起至末块 1069；拉丁本篇题 153–154、正文 156 起至末块 387。"
+    }
+  ]
+}

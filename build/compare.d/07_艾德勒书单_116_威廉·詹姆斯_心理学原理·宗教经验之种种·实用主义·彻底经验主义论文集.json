@@ -1,0 +1,121 @@
+{
+  "book": "07_艾德勒书单/116_威廉·詹姆斯_心理学原理·宗教经验之种种·实用主义·彻底经验主义论文集",
+  "unitLabel": "部",
+  "base": "james-psychology",
+  "align": "manual",
+  "groups": [
+    "心理学原理（两卷）",
+    "宗教经验之种种",
+    "实用主义",
+    "彻底经验主义论文集"
+  ],
+  "note": "本书为威廉·詹姆斯四种著作合辑，本库收五种文本：①《心理学原理》卷一 t76d6351caf（Project Gutenberg #57628）与卷二 t4850c8f5e7（#57634）为同一著作分两册，按册序拼合为一个版本「心理学原理（两卷）」；②《宗教经验之种种》t0fcd4d14bc（#621）；③《实用主义》t7b475010af（#5116）；④《彻底经验主义论文集》t7c3e1317e9（#32547）。四者为不同著作而非同一著作的异译本，无法逐章平行对读；故按「著作」立 4 个单元，unitLabel「部」，每个版本只覆盖其对应的一部，其余单元显示「缺此单元」。\n\n单元对应：第一部《心理学原理》← james-psychology（两卷）；第二部《宗教经验之种种》← t0fcd4d14bc；第三部《实用主义》← t7b475010af；第四部《彻底经验主义论文集》← t7c3e1317e9。各版本均取该文本全篇（含其卷首/卷末题例），不做内部切分。\n\n照录不改：五种文本均为 Project Gutenberg 录入本，含断行、页码标记与注号，照录保留原块位。",
+  "versions": {
+    "james-psychology": {
+      "kind": "texts",
+      "textIds": [
+        "t76d6351caf",
+        "t4850c8f5e7"
+      ],
+      "name": "威廉·詹姆斯：心理学原理（The Principles of Psychology，卷一+卷二，英文）",
+      "short": "心理学原理",
+      "role": "底本",
+      "group": "心理学原理（两卷）",
+      "canBase": true,
+      "lang": "en",
+      "year": 1890,
+      "dateText": "1890（Project Gutenberg #57628／#57634，卷一+卷二）",
+      "desc": "威廉·詹姆斯《The Principles of Psychology》英文，Project Gutenberg 分两卷，按卷序拼合为一个版本；两卷共 28 章（卷一 16 章、卷二 12 章）。",
+      "caveat": "两卷合并版本（kind:texts）：卷一 t76d6351caf 2646 块、卷二 t4850c8f5e7 2475 块，拼接总块数 5121；卷二块号为册内块号 +2646。",
+      "notes": [
+        "卷一 2646 块：0 库内 h1 题；10「PREFACE.」；18 起 CONTENTS；正文 CHAPTER I–XVI（70、103、348、462、546、594、733…）。",
+        "卷二 2475 块：11 起 CONTENTS；正文 CHAPTER XVII–XXVIII（52、205、374、595、1137、1300、1443、1489、1665、1806、2143、2205）。",
+        "单元区间（拼接序列）：[0,5121)，覆盖 4 部中的第 1 部。"
+      ]
+    },
+    "t0fcd4d14bc": {
+      "short": "宗教经验之种种",
+      "role": "对读",
+      "group": "宗教经验之种种",
+      "canBase": false,
+      "lang": "en",
+      "year": 1902,
+      "dateText": "1902（The Varieties of Religious Experience；Project Gutenberg #621）",
+      "desc": "威廉·詹姆斯《The Varieties of Religious Experience》（1902），20 讲（Lecture I–XX）。",
+      "caveat": "Project Gutenberg #621 录入本，卷首 CONTENTS 与 PREFACE 照录；仅覆盖第 2 部。",
+      "notes": [
+        "2242 块；正文标题为 LECTURE I–XX（20「LECTURE I. RELIGION AND NEUROLOGY.」等）；单元区间 [0,2242)。"
+      ]
+    },
+    "t7b475010af": {
+      "short": "实用主义",
+      "role": "对读",
+      "group": "实用主义",
+      "canBase": false,
+      "lang": "en",
+      "year": 1907,
+      "dateText": "1907（Pragmatism: A New Name for Some Old Ways of Thinking；Project Gutenberg #5116）",
+      "desc": "威廉·詹姆斯《Pragmatism》（1907），8 讲（Lecture I–VIII）。",
+      "caveat": "Project Gutenberg #5116 录入本，仅覆盖第 3 部。",
+      "notes": [
+        "482 块；Preface、Contents 与 Lecture I–VIII（41、95、152、200、242、291、363、420）；单元区间 [0,482)。"
+      ]
+    },
+    "t7c3e1317e9": {
+      "short": "彻底经验主义论文集",
+      "role": "对读",
+      "group": "彻底经验主义论文集",
+      "canBase": false,
+      "lang": "en",
+      "year": 1912,
+      "dateText": "1912（Essays in Radical Empiricism；Project Gutenberg #32547）",
+      "desc": "威廉·詹姆斯《Essays in Radical Empiricism》（1912），论文集。",
+      "caveat": "Project Gutenberg #32547 录入本，仅覆盖第 4 部。",
+      "notes": [
+        "727 块；5「ESSAYS IN RADICAL EMPIRICISM」、33「CONTENTS」；单元区间 [0,727)。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "心理学原理（The Principles of Psychology）",
+      "refs": {
+        "james-psychology": [
+          0,
+          5121
+        ]
+      },
+      "note": "版本 james-psychology（卷一 t76d6351caf + 卷二 t4850c8f5e7 拼合，拼接序列 [0,5121)）。其余三部无此单元。"
+    },
+    {
+      "title": "宗教经验之种种（The Varieties of Religious Experience）",
+      "refs": {
+        "t0fcd4d14bc": [
+          0,
+          2242
+        ]
+      },
+      "note": "t0fcd4d14bc 全 2242 块。其余版本缺此单元。"
+    },
+    {
+      "title": "实用主义（Pragmatism）",
+      "refs": {
+        "t7b475010af": [
+          0,
+          482
+        ]
+      },
+      "note": "t7b475010af 全 482 块。其余版本缺此单元。"
+    },
+    {
+      "title": "彻底经验主义论文集（Essays in Radical Empiricism）",
+      "refs": {
+        "t7c3e1317e9": [
+          0,
+          727
+        ]
+      },
+      "note": "t7c3e1317e9 全 727 块。其余版本缺此单元。"
+    }
+  ]
+}

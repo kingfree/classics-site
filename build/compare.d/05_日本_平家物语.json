@@ -1,0 +1,206 @@
+{
+  "book": "05_日本/平家物语",
+  "unitLabel": "巻",
+  "base": "heike-ja-oza",
+  "note": "以《平家物語》原书各「巻」为单元，共十三巻（第一～第十二巻 + 灌頂の巻）。尾崎士郎现代语译本分上下两册（青空文庫）：上册收第一～第六巻，下册收第七～第十二巻及灌頂の巻，各巻以 h2「01 第一巻」式标题块起。Sadler 英译本（1928 年刊本扫描 OCR）以「VOLUME I..XII」分部，无独立灌頂巻（其第十二巻已含建礼門院往生之事），且第十二巻后附有「THE BOOK OF SWORDS（剣巻）」非正编，不入单元。未入单元的还有：各册卷首标题与卷末「底本」出版后记、Sadler 卷首导言（INTRODUCTION）与书末 ERRATA、APPENDIX、索引（OCR 质量差，含 Cinese references 等）。",
+  "units": [
+    {
+      "title": "第一巻",
+      "refs": {
+        "heike-ja-oza": [
+          1,
+          47
+        ],
+        "t2e91e54980": [
+          135,
+          458
+        ]
+      }
+    },
+    {
+      "title": "第二巻",
+      "refs": {
+        "heike-ja-oza": [
+          47,
+          90
+        ],
+        "t2e91e54980": [
+          458,
+          733
+        ]
+      }
+    },
+    {
+      "title": "第三巻",
+      "refs": {
+        "heike-ja-oza": [
+          90,
+          132
+        ],
+        "t2e91e54980": [
+          733,
+          987
+        ]
+      }
+    },
+    {
+      "title": "第四巻",
+      "refs": {
+        "heike-ja-oza": [
+          132,
+          188
+        ],
+        "t2e91e54980": [
+          987,
+          1202
+        ]
+      }
+    },
+    {
+      "title": "第五巻",
+      "refs": {
+        "heike-ja-oza": [
+          188,
+          242
+        ],
+        "t2e91e54980": [
+          1202,
+          1443
+        ]
+      }
+    },
+    {
+      "title": "第六巻",
+      "refs": {
+        "heike-ja-oza": [
+          242,
+          287
+        ],
+        "t2e91e54980": [
+          1443,
+          1656
+        ]
+      }
+    },
+    {
+      "title": "第七巻",
+      "refs": {
+        "heike-ja-oza": [
+          290,
+          338
+        ],
+        "t2e91e54980": [
+          1656,
+          1870
+        ]
+      }
+    },
+    {
+      "title": "第八巻",
+      "refs": {
+        "heike-ja-oza": [
+          338,
+          375
+        ],
+        "t2e91e54980": [
+          1870,
+          2050
+        ]
+      }
+    },
+    {
+      "title": "第九巻",
+      "refs": {
+        "heike-ja-oza": [
+          375,
+          426
+        ],
+        "t2e91e54980": [
+          2050,
+          2284
+        ]
+      }
+    },
+    {
+      "title": "第十巻",
+      "refs": {
+        "heike-ja-oza": [
+          426,
+          489
+        ],
+        "t2e91e54980": [
+          2284,
+          2499
+        ]
+      }
+    },
+    {
+      "title": "第十一巻",
+      "refs": {
+        "heike-ja-oza": [
+          489,
+          531
+        ],
+        "t2e91e54980": [
+          2499,
+          2722
+        ]
+      }
+    },
+    {
+      "title": "第十二巻",
+      "note": "Sadler 译本第十二巻正文止于「CHAPTER V. THE PASSING AWAY OF THE FORMER EMPRESS.」一段，其后「THE BOOK OF SWORDS.」（剣巻）为后人附加別巻，不入单元。",
+      "refs": {
+        "heike-ja-oza": [
+          531,
+          551
+        ],
+        "t2e91e54980": [
+          2722,
+          2954
+        ]
+      }
+    },
+    {
+      "title": "灌頂の巻",
+      "note": "Sadler 英译本无独立灌頂巻（建礼門院往生事已并入其第十二巻末）。",
+      "refs": {
+        "heike-ja-oza": [
+          551,
+          571
+        ]
+      }
+    }
+  ],
+  "versions": {
+    "heike-ja-oza": {
+      "kind": "texts",
+      "textIds": [
+        "t21110a95a7",
+        "tc14d0d8c37"
+      ],
+      "name": "現代語訳 平家物語（上下，尾崎士郎訳）",
+      "short": "尾崎士郎現代語訳",
+      "role": "底本",
+      "lang": "ja",
+      "group": "日本語",
+      "notes": [
+        "上下两册按册序拼成一条虚拟块序列：下册块号 = 册内块号 + 289（上册总块数）。",
+        "上册收第一～第六巻，下册收第七～第十二巻及灌頂の巻；上册卷末「底本」（册内 287–289 块）与下册卷末「底本」（册内 282 块起）为底本出版后记，不入单元。"
+      ]
+    },
+    "t2e91e54980": {
+      "name": "The Heike Monogatari（A. L. Sadler 英译，1928）",
+      "short": "Sadler 英译",
+      "role": "对读",
+      "lang": "en",
+      "group": "英译",
+      "caveat": "ocr 扫描本，章题含 OCR 讹形（如「VOLUME IL.」「VOLUME xX.」「CHAPTER IL.」「VIL.」等），照录不改；缺独立的灌頂巻（其第十二巻含建礼門院往生事），第十二巻后附「THE BOOK OF SWORDS（剣巻）」。",
+      "notes": [
+        "各巻以「VOLUME I..XII」块起，巻内以「CHAPTER I...」分章（章题 OCR 多次讹为 IL/VIL/NXIII 等）。",
+        "卷首有 INTRODUCTION（第 20 块起）与出版信息；卷末有 ERRATA、APPENDIX、CORRIGENDA 及索引，均不入单元。",
+        "卷间所附 NOTES 页码仍保留在卷内，未另拆。"
+      ]
+    }
+  }
+}

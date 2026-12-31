@@ -1,0 +1,62 @@
+{
+  "book": "07_艾德勒书单/129_罗素_哲学问题·心的分析·意义与真理的探究·人类的知识",
+  "unitLabel": "篇",
+  "base": "russell-en",
+  "align": "manual",
+  "title": "罗素哲学论著三种（《哲学问题》《心的分析》《神秘主义与逻辑及其他论文》）",
+  "note": "本库实际入库罗素英文论著 3 种（均 Project Gutenberg，PD）：《哲学问题》The Problems of Philosophy（td4231c2c84，PG #5827，299 块）、《心的分析》The Analysis of Mind（t32e4af473f，PG #2529，710 块）、《神秘主义与逻辑及其他论文》Mysticism and Logic and Other Essays（t1dc23182d8，PG #25447，682 块）。注意：书目 path 与题名写作「哲学问题·心的分析·意义与真理的探究·人类的知识」，但目录 texts 仅此 3 个文本，第三种实为《神秘主义与逻辑及其他论文》，并无《意义与真理的探究》《人类的知识》两书入库，元数据与内容不符，照录并以本注留痕。三种为不同著作，非同一书异本，故按 BRIEFING 4.1 用单一 kind:\"texts\" 版本「russell-en」按序拼接、单栏通读，按每种著作立 1 单元（共 3 单元，unitLabel「篇」），区间为拼接序列中各书全文（自卷首 H1 标题块起、止于下一书首块之前）。各书卷首 PG 声明与卷末许可声明随文保留；书内 CHAPTER/LECTURE 标题均为 p 块，照录不改。",
+  "groups": [
+    "英文原本（单一版本单栏通读）"
+  ],
+  "versions": {
+    "russell-en": {
+      "kind": "texts",
+      "textIds": [
+        "td4231c2c84",
+        "t32e4af473f",
+        "t1dc23182d8"
+      ],
+      "name": "罗素哲学论著三种（Project Gutenberg 英文原本，合为一条序列）",
+      "short": "罗素三种",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文原本（单一版本单栏通读）",
+      "canBase": true,
+      "desc": "罗素《哲学问题》《心的分析》《神秘主义与逻辑及其他论文》三种 Project Gutenberg 英文原本，按序拼接。",
+      "notes": [
+        "各册块数：td4231c2c84=299，t32e4af473f=710，t1dc23182d8=682；拼接后总块数 1691。",
+        "单元区间（拼接序列，[起,止)）：1 [0,299]；2 [299,1009]；3 [1009,1691]。",
+        "三种为独立著作，无对读版本；书目题名中的《意义与真理的探究》《人类的知识》两书本库未收。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《哲学问题》（The Problems of Philosophy）",
+      "refs": {
+        "russell-en": [
+          0,
+          299
+        ]
+      }
+    },
+    {
+      "title": "《心的分析》（The Analysis of Mind）",
+      "refs": {
+        "russell-en": [
+          299,
+          1009
+        ]
+      }
+    },
+    {
+      "title": "《神秘主义与逻辑及其他论文》（Mysticism and Logic and Other Essays）",
+      "refs": {
+        "russell-en": [
+          1009,
+          1691
+        ]
+      }
+    }
+  ]
+}

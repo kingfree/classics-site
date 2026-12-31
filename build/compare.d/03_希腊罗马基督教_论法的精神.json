@@ -1,0 +1,399 @@
+{
+  "book": "03_希腊罗马基督教/论法的精神",
+  "unitLabel": "卷",
+  "base": "t2efa99f658",
+  "align": "manual",
+  "groups": [
+    "法文全本（1849）",
+    "法文 PG #27573"
+  ],
+  "note": "以孟德斯鸠《论法的精神》法文全本（t2efa99f658，1849 年巴黎 Firmin Didot 印本，archive.org 扫描）为底本，与法文 Project Gutenberg #27573（tf919214256，Paul Janet 编，实际正文含第一至八卷及第十一、十五、十九卷）按原书三十一卷（LIVRE I–XXXI）对读，unitLabel「卷」，共 31 单元。\n\n底本 t2efa99f658（9743 块）卷题块：54「LIVRE PREMIER.」、119「LIVRE DEUXIEME.」、273「LIVRE TROISIEME.」、429「LIVRE QUATRIÈME.」、589「LIVRE CINQUIÈME.」、1001「LIVRE SIXIEME.」、1312「LIVRE SEPTIÈME.」、1504「LIVRE HUITIEME.」、1710「LIVRE NEUVIÈME.」、1789「LIVRE DIXIÈME.」、1977「LIVRE ONZIEME.」、2380「LIVRE DOUZIEME.」、2714「LIVRE TREIZIÈME.」、2864「LIVRE QUATORZIÈME1.」、3070「LIVRE QUINZIÈME.」、3308「LIVRE SEIZIEME.」、3516「LIVRE DIX-SEPTIEME.」、3605「LIVRE DIX-HUITIEME.」、3919「LIVRE DIX-NEUVIEME.」、4193「LIVRE VINGTIEME «.」、4395「LIVRE VINGT ET UNIÈME.」、4898「LIVRE VINGT-DEUXIÈME.」、5207「LIVRE VINGT-TROISIÈME.」、5582「LIVRE VINGT-QUATRIÈME.」、5843「LIVRE VINGT-CINQUIÈME.」、6019「LIVRE VINGT-SIXIEME.」、6273「LIVRE VINGT-SEPTIEME.」、6383「LIVRE VINGT-HUITIÈME K」、7262「LIVRE VINGT-NEUVIEME.」、7461「LIVRE TRENTIÈME.」、8139「LIVRE TRENTE-UNIÈME.」；正文止于 8858，8859「FIN DE L'ESPRIT DES LOIS.」不入单元。卷首 0–53（图书馆藏印、书名页、24–47 PRÉFACE、50–53 AVERTISSEMENT）不入单元；卷末 8860「TABLE.」至 9742 为全书标题目录，不入单元。\n\nPG #27573（tf919214256，2314 块）：卷首 0–327（5「LIVRES I-V」、19 起 INTRODUCTION、304「PRÉFACE」、324「AVERTISSEMENT」等）不入单元；实测正文卷题：328「LIVRE PREMIER」、378「LIVRE DEUXIÈME」、468「LIVRE TROISIÈME」、566「LIVRE QUATRIÈME」、677「LIVRE CINQUIÈME」、964「LIVRE SIXIÈME」、1200「LIVRE SEPTIÈME」、1350「LIVRE HUITIÈME」、1521「LIVRE ONZIÈME」、1823「LIVRE QUINZIÈME」、1874「LIVRE DIX-NEUVIÈME」；第九、十、十二、十三、十四、十六、十七、十八、二十至三十一卷缺（源本如此，照录不改；书目标题「LIVRES I-V」与实测正文覆盖不全相符应属选本/残本）。卷末 2156「NOTES EXPLICATIVES」、2299「TABLE DES MATIÈRES」等不入单元。故 PG 本只覆盖 31 卷中的 11 卷（1–8、11、15、19）。\n\n排除版本及依据：tda17d46389《论法的精神 卷一（The Spirit of Laws，18 世纪英译，1770，99155 词）》与 t59627aa89d《卷二（同译，1770，108564 词）》两册为 1770 年伦敦英译扫描本，OCR 讹变极严重：卷一 5528 块中可辨认的 BOOK 卷题仅 9 处且多为残形（520「BOOK'D,」、987「BOOK Tv.」、2000「BOOK vx, |」、2278「BOOK vf.」、2589「BOOK vn.」、3099「Book: VIII.」、4553「BOOK XI.」等），卷二甲编 6289 块中仅 5 处（1731「Book XVII. c. 3.」、2668「BOOK XIX.」、3529「BOOK xxx.」、3708「book Xxx;」、4594「BOOK. XXII.」等，且多数实为脚注/页眉引书），多数卷题与章题已损毁，无法在不臆测的前提下定位各卷卷界；故不将英译两册列入对读版本（照录留档，可人工复核）。\n\n照录不改：底本 1849 年扫描本含 OCR 讹字、断行、页眉页码（如「LIVRE IV, CHAPITBE IT. 27」等夹于正文，实为页眉残块）；PG 本含脚注标记「[n]」与附录；均照录保留原块位。两法文本同为法文（OCR 噪声程度不同），可做字级比对。",
+  "versions": {
+    "t2efa99f658": {
+      "short": "法文全本（1849）",
+      "role": "底本",
+      "group": "法文全本（1849）",
+      "canBase": true,
+      "lang": "fr",
+      "year": 1849,
+      "dateText": "1849（Paris: Librairie de Firmin Didot Frères；含作者注与 Dupin、Crevier、Voltaire 等观察选；archive.org 扫描本）",
+      "desc": "孟德斯鸠《De l'Esprit des Lois》法文全本（1849 年印本，附作者注及诸家评注选），三十一卷。",
+      "caveat": "1849 年 archive.org 扫描本 OCR，含断行、页眉页码与讹字，照录不改；卷首 Preface/Avertissement 与卷末 TABLE 不入单元。",
+      "notes": [
+        "9743 块（h 1、p 9600、li 132、q 10）。块 0 库内 h1 题；0–53 卷首（书名页、PRÉFACE 24–47、AVERTISSEMENT 50–53）；54 起卷一正文至 8858；8859「FIN DE L'ESPRIT DES LOIS.」；8860–9742 TABLE（全书标题目录）。",
+        "三十一卷卷题见书级 note；覆盖 31/31；单元外 0–53 与 8859–9742。"
+      ]
+    },
+    "tf919214256": {
+      "short": "法文 PG #27573",
+      "role": "对读",
+      "group": "法文 PG #27573",
+      "canBase": false,
+      "lang": "fr",
+      "year": 1887,
+      "dateText": "Project Gutenberg #27573（Paul Janet 编，1887；正文含第一至八卷及第十一、十五、十九卷）",
+      "desc": "孟德斯鸠《Esprit des lois》法文 Project Gutenberg #27573（Paul Janet 编），实测正文含第一至八卷与第十一、十五、19 卷，附编者导论、序言、注释与目录。",
+      "caveat": "书目标题「第一至五卷（livres I à V）」与实测正文不符：正文还含第六至八、十一、十五、十九卷（其余卷缺），照录不改；仅覆盖 11/31 单元。含脚注标记「[n]」与 APPENDICE。",
+      "notes": [
+        "2314 块（h 1、p 2313）。块 0 库内 h1 题；卷首 1–327（5「LIVRES I-V」、19 起 INTRODUCTION、304「PRÉFACE」、324「AVERTISSEMENT」）；正文卷题 328/378/468/566/677/964/1200/1350/1521/1823/1874；963「APPENDICE[90]」随第五卷；2156「NOTES EXPLICATIVES」、2299「TABLE DES MATIÈRES」至 2313 不入单元。",
+        "覆盖 11/31（第 1–8、11、15、19 卷）；其余 20 卷缺，各单元 note 已逐条注明。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一卷（Livre I）",
+      "refs": {
+        "t2efa99f658": [
+          54,
+          119
+        ],
+        "tf919214256": [
+          328,
+          378
+        ]
+      },
+      "note": "全本（t2efa99f658）54「LIVRE PREMIER.」至 118。 PG 本（tf919214256）328「LIVRE I」至 377。"
+    },
+    {
+      "title": "第二卷（Livre II）",
+      "refs": {
+        "t2efa99f658": [
+          119,
+          273
+        ],
+        "tf919214256": [
+          378,
+          468
+        ]
+      },
+      "note": "全本（t2efa99f658）119「LIVRE II」至 272。 PG 本（tf919214256）378「LIVRE II」至 467。"
+    },
+    {
+      "title": "第三卷（Livre III）",
+      "refs": {
+        "t2efa99f658": [
+          273,
+          429
+        ],
+        "tf919214256": [
+          468,
+          566
+        ]
+      },
+      "note": "全本（t2efa99f658）273「LIVRE III」至 428。 PG 本（tf919214256）468「LIVRE III」至 565。"
+    },
+    {
+      "title": "第四卷（Livre IV）",
+      "refs": {
+        "t2efa99f658": [
+          429,
+          589
+        ],
+        "tf919214256": [
+          566,
+          677
+        ]
+      },
+      "note": "全本（t2efa99f658）429「LIVRE IV」至 588。 PG 本（tf919214256）566「LIVRE IV」至 676。"
+    },
+    {
+      "title": "第五卷（Livre V）",
+      "refs": {
+        "t2efa99f658": [
+          589,
+          1001
+        ],
+        "tf919214256": [
+          677,
+          964
+        ]
+      },
+      "note": "全本（t2efa99f658）589「LIVRE V」至 1000。 PG 本（tf919214256）677「LIVRE V」至 963。"
+    },
+    {
+      "title": "第六卷（Livre VI）",
+      "refs": {
+        "t2efa99f658": [
+          1001,
+          1312
+        ],
+        "tf919214256": [
+          964,
+          1200
+        ]
+      },
+      "note": "全本（t2efa99f658）1001「LIVRE VI」至 1311。 PG 本（tf919214256）964「LIVRE VI」至 1199。"
+    },
+    {
+      "title": "第七卷（Livre VII）",
+      "refs": {
+        "t2efa99f658": [
+          1312,
+          1504
+        ],
+        "tf919214256": [
+          1200,
+          1350
+        ]
+      },
+      "note": "全本（t2efa99f658）1312「LIVRE VII」至 1503。 PG 本（tf919214256）1200「LIVRE VII」至 1349。"
+    },
+    {
+      "title": "第八卷（Livre VIII）",
+      "refs": {
+        "t2efa99f658": [
+          1504,
+          1710
+        ],
+        "tf919214256": [
+          1350,
+          1521
+        ]
+      },
+      "note": "全本（t2efa99f658）1504「LIVRE VIII」至 1709。 PG 本（tf919214256）1350「LIVRE VIII」至 1520。"
+    },
+    {
+      "title": "第九卷（Livre IX）",
+      "refs": {
+        "t2efa99f658": [
+          1710,
+          1789
+        ]
+      },
+      "note": "全本（t2efa99f658）1710「LIVRE IX」至 1788。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十卷（Livre X）",
+      "refs": {
+        "t2efa99f658": [
+          1789,
+          1977
+        ]
+      },
+      "note": "全本（t2efa99f658）1789「LIVRE X」至 1976。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十一卷（Livre XI）",
+      "refs": {
+        "t2efa99f658": [
+          1977,
+          2380
+        ],
+        "tf919214256": [
+          1521,
+          1823
+        ]
+      },
+      "note": "全本（t2efa99f658）1977「LIVRE XI」至 2379。 PG 本（tf919214256）1521「LIVRE XI」至 1822。"
+    },
+    {
+      "title": "第十二卷（Livre XII）",
+      "refs": {
+        "t2efa99f658": [
+          2380,
+          2714
+        ]
+      },
+      "note": "全本（t2efa99f658）2380「LIVRE XII」至 2713。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十三卷（Livre XIII）",
+      "refs": {
+        "t2efa99f658": [
+          2714,
+          2864
+        ]
+      },
+      "note": "全本（t2efa99f658）2714「LIVRE XIII」至 2863。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十四卷（Livre XIV）",
+      "refs": {
+        "t2efa99f658": [
+          2864,
+          3070
+        ]
+      },
+      "note": "全本（t2efa99f658）2864「LIVRE XIV」至 3069。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十五卷（Livre XV）",
+      "refs": {
+        "t2efa99f658": [
+          3070,
+          3308
+        ],
+        "tf919214256": [
+          1823,
+          1874
+        ]
+      },
+      "note": "全本（t2efa99f658）3070「LIVRE XV」至 3307。 PG 本（tf919214256）1823「LIVRE XV」至 1873。"
+    },
+    {
+      "title": "第十六卷（Livre XVI）",
+      "refs": {
+        "t2efa99f658": [
+          3308,
+          3516
+        ]
+      },
+      "note": "全本（t2efa99f658）3308「LIVRE XVI」至 3515。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十七卷（Livre XVII）",
+      "refs": {
+        "t2efa99f658": [
+          3516,
+          3605
+        ]
+      },
+      "note": "全本（t2efa99f658）3516「LIVRE XVII」至 3604。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十八卷（Livre XVIII）",
+      "refs": {
+        "t2efa99f658": [
+          3605,
+          3919
+        ]
+      },
+      "note": "全本（t2efa99f658）3605「LIVRE XVIII」至 3918。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第十九卷（Livre XIX）",
+      "refs": {
+        "t2efa99f658": [
+          3919,
+          4193
+        ],
+        "tf919214256": [
+          1874,
+          2156
+        ]
+      },
+      "note": "全本（t2efa99f658）3919「LIVRE XIX」至 4192。 PG 本（tf919214256）1874「LIVRE XIX」至 2155。"
+    },
+    {
+      "title": "第二十卷（Livre XX）",
+      "refs": {
+        "t2efa99f658": [
+          4193,
+          4395
+        ]
+      },
+      "note": "全本（t2efa99f658）4193「LIVRE XX」至 4394。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十一卷（Livre XXI）",
+      "refs": {
+        "t2efa99f658": [
+          4395,
+          4898
+        ]
+      },
+      "note": "全本（t2efa99f658）4395「LIVRE XXI」至 4897。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十二卷（Livre XXII）",
+      "refs": {
+        "t2efa99f658": [
+          4898,
+          5207
+        ]
+      },
+      "note": "全本（t2efa99f658）4898「LIVRE XXII」至 5206。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十三卷（Livre XXIII）",
+      "refs": {
+        "t2efa99f658": [
+          5207,
+          5582
+        ]
+      },
+      "note": "全本（t2efa99f658）5207「LIVRE XXIII」至 5581。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十四卷（Livre XXIV）",
+      "refs": {
+        "t2efa99f658": [
+          5582,
+          5843
+        ]
+      },
+      "note": "全本（t2efa99f658）5582「LIVRE XXIV」至 5842。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十五卷（Livre XXV）",
+      "refs": {
+        "t2efa99f658": [
+          5843,
+          6019
+        ]
+      },
+      "note": "全本（t2efa99f658）5843「LIVRE XXV」至 6018。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十六卷（Livre XXVI）",
+      "refs": {
+        "t2efa99f658": [
+          6019,
+          6273
+        ]
+      },
+      "note": "全本（t2efa99f658）6019「LIVRE XXVI」至 6272。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十七卷（Livre XXVII）",
+      "refs": {
+        "t2efa99f658": [
+          6273,
+          6383
+        ]
+      },
+      "note": "全本（t2efa99f658）6273「LIVRE XXVII」至 6382。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十八卷（Livre XXVIII）",
+      "refs": {
+        "t2efa99f658": [
+          6383,
+          7262
+        ]
+      },
+      "note": "全本（t2efa99f658）6383「LIVRE XXVIII」至 7261。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第二十九卷（Livre XXIX）",
+      "refs": {
+        "t2efa99f658": [
+          7262,
+          7461
+        ]
+      },
+      "note": "全本（t2efa99f658）7262「LIVRE XXIX」至 7460。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第三十卷（Livre XXX）",
+      "refs": {
+        "t2efa99f658": [
+          7461,
+          8139
+        ]
+      },
+      "note": "全本（t2efa99f658）7461「LIVRE XXX」至 8138。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    },
+    {
+      "title": "第三十一卷（Livre XXXI）",
+      "refs": {
+        "t2efa99f658": [
+          8139,
+          8859
+        ]
+      },
+      "note": "全本（t2efa99f658）8139「LIVRE XXXI」至 8858。 PG 本缺此卷（该本正文仅存第一至八卷及第十一、十五、十九卷）。"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "book": "03_希腊罗马基督教/审判",
+  "unitLabel": "章",
+  "base": "tbf0ecfce66",
+  "align": "manual",
+  "groups": [
+    "德文原文",
+    "英译（Muir）",
+    "西译"
+  ],
+  "note": "以卡夫卡《审判》德文原文（tbf0ecfce66，1925 年 Berlin: Die Schmiede，Max Brod 编订；Project Gutenberg #69327）为底本，与 Willa & Edwin Muir 英译本（ta361e77aa2，1935 年 London: Martin Secker）及西班牙文译本（t6f9f2409d0，1925 年 Buenos Aires: El Cid；Project Gutenberg #77334）按小说十章（Erstes–Zehntes Kapitel／Chapter One–Ten／=LA DETENCIÓN=…=EL FINAL=）对读，unitLabel「章」。三本均为同一著作的译本，章序与章首内容一一对应（德文本「ERSTES KAPITEL」4「Verhaftet. Gespräch mit Frau Grubach. Dann Fräulein Bürstner.」／英译 1「CHAPTER ONE」2「ARREST CONVERSATION WITH Mrs. GRUBACH THEN MISS BÜRSTNER」／西译 19「=LA DETENCIÓN=」，下同）。\n\n各本章界（均以章题块起，止于下一章题块前）：德文本章题块 4／26／56／69／79／84／90／120／132／152，末章止于 163，块 164 起为 Max Brod 附录「NACHWORT」不入单元；卷首块 0–3 为库内 h1 题与书名页（1「FRANZ KAFKA」、2「DER PROZESS ROMAN」、3「VERLAG DIE SCHMIEDE BERLIN 1925」）不入单元。英译本章题块 1／78／136／189／211／227／268／390／461／522，末章止于 541，块 0 为库内 h1 题不入单元。西译本章题块 19／138／269／351／519／561／744／1003／1291／1420，末章止于 1448；卷首 0–18（1 起为转录者说明 NOTAS DEL TRANSCRIPTOR、7–13 出版信息、16「ÍNDICE」、18「=EL PROCESO=[1]」书名题）不入单元；卷末 1449 起「=FRAGMENTOS=」及其后各残篇（=LA AMIGA DE B=、=EL FISCAL= 等）与 1530 起「=ANOTACIONES EN LOS DIARIOS DE KAFKA…=」不入单元。\n\n照录不改：三本均为扫描/录入本，含 OCR 讹字、断行、页眉页码（如英译「270 THE TRIAL」539）与注号，照录保留在原块位。西译第 4 章标题与德/英略异（=EN LA SALA DE SESIONES EL ESTUDIANTE LAS OFICINAS DEL JUZGADO= 对应德「DRITTES KAPITEL／IM LEEREN SITZUNGSSAAL · DER STUDENT · DIE KANZLEIEN」），章序一致。跨语言仅保证章级对应，不做字级异文比对。",
+  "versions": {
+    "tbf0ecfce66": {
+      "short": "德文原文",
+      "role": "底本",
+      "group": "德文原文",
+      "canBase": true,
+      "year": 1925,
+      "dateText": "1925（Berlin: Die Schmiede，Max Brod 编订；Project Gutenberg #69327）",
+      "lang": "de",
+      "desc": "卡夫卡《Der Prozess》德文原文（1925 年首版，Max Brod 编订），十章附 Brod 后记。",
+      "caveat": "Project Gutenberg #69327 录入本含 OCR 讹字与断行，照录不改；卷末 164–187 为 Max Brod 附录 NACHWORT，不入单元。",
+      "notes": [
+        "188 块。块 0 库内 h1 题；1–3 书名页；章题块 4「ERSTES KAPITEL」、26「ZWEITES KAPITEL」、56「DRITTES KAPITEL」、69「VIERTES KAPITEL」、79「FÜNFTES KAPITEL」、84「SECHSTES KAPITEL」、90「SIEBENTES KAPITEL」、120「ACHTES KAPITEL」、132「NEUNTES KAPITEL」、152「ZEHNTES KAPITEL」（各章题后紧接章副题块，如 27「ERSTE UNTERSUCHUNG」、57「IM LEEREN SITZUNGSSAAL…」、70「DIE FREUNDIN DES FRÄULEIN BÜRSTNER」、80「DER PRÜGLER」、85「DER ONKEL · LENI」、91「ADVOKAT · FABRIKANT · MALER」、121「KAUFMANN BLOCK · KÜNDIGUNG DES ADVOKATEN」、133「IM DOM」、153「ENDE」）。",
+        "章区间：[4,26)／[26,56)／[56,69)／[69,79)／[79,84)／[84,90)／[90,120)／[120,132)／[132,152)／[152,164)，覆盖 10/10。卷末 164「NACHWORT」至 187 为 Max Brod 后记（164「NACHWORT」、187 署「Max Brod.」），不入单元。188 = 单元内 160 + 单元外 28（0–3、164–187）。"
+      ]
+    },
+    "ta361e77aa2": {
+      "short": "Muir 英译",
+      "role": "译文",
+      "group": "英译（Muir）",
+      "canBase": false,
+      "year": 1935,
+      "dateText": "1935（Willa & Edwin Muir 译，London: Martin Secker；archive.org 公开文本 Planet eBook 转录）",
+      "lang": "en",
+      "desc": "卡夫卡《The Trial》Willa & Edwin Muir 英译本（1935），十章。",
+      "caveat": "archive.org 公开文本为 OCR 录入本，含断行、页眉页码与讹字，照录不改；据出版信息，译者 Muir 夫妇著作权在部分法域（英/欧至 2030/2041、美国至 2030 年底）尚未届满，本库按公有领域开放文本收录并照录（licenseClass=pd，法域差异已在文本元数据注明）。",
+      "notes": [
+        "542 块。块 0 库内 h1 题；章题块 1「CHAPTER ONE」、78「CHAPTER [wo FIRST CROSS-EXAMINATION」、136「CHAPTER THREE IN THE EMPTY COURTROOM THE STUDENT THE OFFICES」、189「CHAPTER FOUR Miss BURSTNER'S FRIEND」、211「CHAPTER FIVE THE WHIP-MAN」、227「CHAPTER SIX K.'s UNCLE LENI」、268「CHAPTER SEVEN LAWYER MANUFACTURER PAINTER」、390「CHAPTER EIGHT BLOCK, THE BUSINESSMAN DISMISSING THE LAWYER」、461「CHAPTER NINE IN THE CATHEDRAL」、522「CHAPTER TEN END」；章副题与章题合在同一个 p 块。",
+        "章区间：[1,78)／[78,136)／[136,189)／[189,211)／[211,227)／[227,268)／[268,390)／[390,461)／[461,522)／[522,542)，覆盖 10/10。OCR 讹字照录（如块 78「CHAPTER [wo」应为 TWO）。"
+      ]
+    },
+    "t6f9f2409d0": {
+      "short": "西译",
+      "role": "译文",
+      "group": "西译",
+      "canBase": false,
+      "year": 1925,
+      "dateText": "1925（Buenos Aires: El Cid；Project Gutenberg #77334 据 El Cid Editor 电子版转录）",
+      "lang": "es",
+      "desc": "卡夫卡《El proceso》西班牙文译本（1925 年 El Cid 版），十章，附遗稿片段与日记摘录。",
+      "caveat": "章题以「=…=」标记照录；卷末 =FRAGMENTOS= 各残篇与 =ANOTACIONES…= 日记摘录不入单元。",
+      "notes": [
+        "1553 块。卷首 0–18：块 0 库内 h1 题，1–6 转录者说明（NOTAS DEL TRANSCRIPTOR），7–13 出版信息，16「ÍNDICE」，17 目录条目（题名被并入），18「=EL PROCESO=[1]」书名题；均不入单元。",
+        "章题块：19「=LA DETENCIÓN=」、138「=CONVERSACIÓN CON LA SEÑORA GRUBACH LA SEÑORITA BÜRSTNER=[13]」、269「=PRIMERA CITACIÓN JUDICIAL=」、351「=EN LA SALA DE SESIONES EL ESTUDIANTE LAS OFICINAS DEL JUZGADO=」、519「=EL AZOTADOR=[22]」、561「=EL TÍO LENI=」、744「=EL ABOGADO EL FABRICANTE EL PINTOR=」、1003「=EL COMERCIANTE BLOCK K RENUNCIA AL ABOGADO=」、1291「=EN LA CATEDRAL=」、1420「=EL FINAL=」。",
+        "章区间：[19,138)／[138,269)／[269,351)／[351,519)／[519,561)／[561,744)／[744,1003)／[1003,1291)／[1291,1420)／[1420,1449)，覆盖 10/10。",
+        "卷末不入单元：1449「=FRAGMENTOS=」及其下 1450「=LA AMIGA DE B=」、1495「=EL FISCAL=」、1503「=HACIA LA CASA DE ELSA=」、1513「=LUCHA CON EL SUBDIRECTOR=」、1517「=LA CASA=」、1522「=VISITA A LA MADRE=」、1528「NOTAS:」；1530「=ANOTACIONES EN LOS DIARIOS DE KAFKA REFERENTES A EL PROCESO=」至 1552 为卡夫卡日记摘录。1533?否，1530–1552 共 23 块。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一章（Erstes Kapitel／Chapter One／=LA DETENCIÓN=）",
+      "refs": {
+        "tbf0ecfce66": [
+          4,
+          26
+        ],
+        "ta361e77aa2": [
+          1,
+          78
+        ],
+        "t6f9f2409d0": [
+          19,
+          138
+        ]
+      },
+      "note": "德文本 4「ERSTES KAPITEL」至 25；英译 1「CHAPTER ONE」至 77；西译 19「=LA DETENCIÓN=」至 137。"
+    },
+    {
+      "title": "第二章（Zweites Kapitel／Chapter Two）",
+      "refs": {
+        "tbf0ecfce66": [
+          26,
+          56
+        ],
+        "ta361e77aa2": [
+          78,
+          136
+        ],
+        "t6f9f2409d0": [
+          138,
+          269
+        ]
+      },
+      "note": "德文本 26「ZWEITES KAPITEL」（27「ERSTE UNTERSUCHUNG」）至 55；英译 78「CHAPTER [wo FIRST CROSS-EXAMINATION」至 135；西译 138「=CONVERSACIÓN CON LA SEÑORA GRUBACH LA SEÑORITA BÜRSTNER=[13]」至 268。"
+    },
+    {
+      "title": "第三章（Drittes Kapitel／Chapter Three）",
+      "refs": {
+        "tbf0ecfce66": [
+          56,
+          69
+        ],
+        "ta361e77aa2": [
+          136,
+          189
+        ],
+        "t6f9f2409d0": [
+          269,
+          351
+        ]
+      },
+      "note": "德文本 56「DRITTES KAPITEL」（57「IM LEEREN SITZUNGSSAAL · DER STUDENT · DIE KANZLEIEN」）至 68；英译 136「CHAPTER THREE IN THE EMPTY COURTROOM THE STUDENT THE OFFICES」至 188；西译 269「=PRIMERA CITACIÓN JUDICIAL=」至 350。"
+    },
+    {
+      "title": "第四章（Viertes Kapitel／Chapter Four）",
+      "refs": {
+        "tbf0ecfce66": [
+          69,
+          79
+        ],
+        "ta361e77aa2": [
+          189,
+          211
+        ],
+        "t6f9f2409d0": [
+          351,
+          519
+        ]
+      },
+      "note": "德文本 69「VIERTES KAPITEL」（70「DIE FREUNDIN DES FRÄULEIN BÜRSTNER」）至 78；英译 189「CHAPTER FOUR Miss BURSTNER'S FRIEND」至 210；西译 351「=EN LA SALA DE SESIONES EL ESTUDIANTE LAS OFICINAS DEL JUZGADO=」至 518。"
+    },
+    {
+      "title": "第五章（Fünftes Kapitel／Chapter Five）",
+      "refs": {
+        "tbf0ecfce66": [
+          79,
+          84
+        ],
+        "ta361e77aa2": [
+          211,
+          227
+        ],
+        "t6f9f2409d0": [
+          519,
+          561
+        ]
+      },
+      "note": "德文本 79「FÜNFTES KAPITEL」（80「DER PRÜGLER」）至 83；英译 211「CHAPTER FIVE THE WHIP-MAN」至 226；西译 519「=EL AZOTADOR=[22]」至 560。"
+    },
+    {
+      "title": "第六章（Sechstes Kapitel／Chapter Six）",
+      "refs": {
+        "tbf0ecfce66": [
+          84,
+          90
+        ],
+        "ta361e77aa2": [
+          227,
+          268
+        ],
+        "t6f9f2409d0": [
+          561,
+          744
+        ]
+      },
+      "note": "德文本 84「SECHSTES KAPITEL」（85「DER ONKEL · LENI」）至 89；英译 227「CHAPTER SIX K.'s UNCLE LENI」至 267；西译 561「=EL TÍO LENI=」至 743。"
+    },
+    {
+      "title": "第七章（Siebtes Kapitel／Chapter Seven）",
+      "refs": {
+        "tbf0ecfce66": [
+          90,
+          120
+        ],
+        "ta361e77aa2": [
+          268,
+          390
+        ],
+        "t6f9f2409d0": [
+          744,
+          1003
+        ]
+      },
+      "note": "德文本 90「SIEBENTES KAPITEL」（91「ADVOKAT · FABRIKANT · MALER」）至 119；英译 268「CHAPTER SEVEN LAWYER MANUFACTURER PAINTER」至 389；西译 744「=EL ABOGADO EL FABRICANTE EL PINTOR=」至 1002。"
+    },
+    {
+      "title": "第八章（Achtes Kapitel／Chapter Eight）",
+      "refs": {
+        "tbf0ecfce66": [
+          120,
+          132
+        ],
+        "ta361e77aa2": [
+          390,
+          461
+        ],
+        "t6f9f2409d0": [
+          1003,
+          1291
+        ]
+      },
+      "note": "德文本 120「ACHTES KAPITEL」（121「KAUFMANN BLOCK · KÜNDIGUNG DES ADVOKATEN」）至 131；英译 390「CHAPTER EIGHT BLOCK, THE BUSINESSMAN DISMISSING THE LAWYER」至 460；西译 1003「=EL COMERCIANTE BLOCK K RENUNCIA AL ABOGADO=」至 1290。"
+    },
+    {
+      "title": "第九章（Neuntes Kapitel／Chapter Nine）",
+      "refs": {
+        "tbf0ecfce66": [
+          132,
+          152
+        ],
+        "ta361e77aa2": [
+          461,
+          522
+        ],
+        "t6f9f2409d0": [
+          1291,
+          1420
+        ]
+      },
+      "note": "德文本 132「NEUNTES KAPITEL」（133「IM DOM」）至 151；英译 461「CHAPTER NINE IN THE CATHEDRAL」至 521；西译 1291「=EN LA CATEDRAL=」至 1419。"
+    },
+    {
+      "title": "第十章（Zehntes Kapitel／Chapter Ten／=EL FINAL=）",
+      "refs": {
+        "tbf0ecfce66": [
+          152,
+          164
+        ],
+        "ta361e77aa2": [
+          522,
+          542
+        ],
+        "t6f9f2409d0": [
+          1420,
+          1449
+        ]
+      },
+      "note": "德文本 152「ZEHNTES KAPITEL」（153「ENDE」）至 163（末块 163 为德文正文终点，164 起为 Brod 后记）；英译 522「CHAPTER TEN END」至 541；西译 1420「=EL FINAL=」至 1448（1449 起 =FRAGMENTOS=）。"
+    }
+  ]
+}
