@@ -1,0 +1,2301 @@
+{
+ "book": "01_华夏/史记",
+ "unitLabel": "篇",
+ "base": "tea4baf3aa9",
+ "align": "manual",
+ "note": "以維基文庫點校本白文本《史記（白文·維基文庫點校本）》（tea4baf3aa9，8048塊，21 parts）為底本，按通行《史記》一百三十篇分立一百三十個單元（unitLabel「篇」）：十二本紀（單元1～12）、十表（13～22）、八書（23～30）、三十世家（31～60）、七十列傳（61～130），末篇為《太史公自序》第七十（單元130）。底本結構：block 0 為 h1 書名，其後為 130 個 h2「卷001」～「卷130」（連續無缺，卷序＝通行篇序；卷內另有 h3 小題如「黃帝」「帝顓頊」等，隨卷保留）。底本無「五帝本紀第一」式篇題行，故單元標題採通行篇題；底本單元邊界用該本原文卷題錨定：from「卷NNN」、toBefore「卷(N+1)」（每條全書各僅1見，occurrence 1），末篇卷130以 to 收到全書末句「太史公曰：余述歷黃帝以來至太初而訖，百三十篇。」（全書1見）。底本含維基文庫點校者夾注〔〕校勘記（張文虎札記、阮元校勘記、出土器物考證等）與少數簡體校記，照錄不改；缺字「□」3處。注本取維基文庫標點本《史記三家註（裴駰集解·司馬貞索隱·張守節正義）》（t93fe553496，9198塊，23 parts，去標點漢字1,037,826，缺字「□」6處）為唯一對讀注疏版本：130卷 h2「卷001」～「卷130」連續無缺，130篇齊全。其中120卷有 h3 篇題（卷001～012 本紀、卷023～130 書/世家/列傳，篇題與通行篇序一致；卷130「太史公自序第七十」）；卷013～022 表十篇無 h3 篇題（卷首直接為索隱/正義注與表文），該10單元改以該本卷題「卷013」～「卷022」h2 為 from、下一篇卷題為 toBefore。其餘單元 from 篇題 h3、toBefore 下一篇題 h3，末篇卷130以 to 收到全書末句「非才妄續！」（block 9197 索隱述贊末句，全書1見）。錨點逐條核驗：篇題錨點全書均1見取 occurrence 1；例外「五帝本紀第一」全書2見（第1見 h3 block 2 篇題，第2見 block 3 注文引「故曰《五帝本紀第一》」）取1；「陳涉世家第十八」全書2見（第1見 block 6568 維基 header 模板殘塊，第2見 h3 block 6569 篇題）取2；單元47為避開該模板塊，toBefore 改收於「卷048」h2；單元22 toBefore「卷023」、單元23起於「禮書第一」h3。三家註本單元邊界已精校為「起於本卷卷題 h2、止於下一卷卷題 h2 之前」（卷末有殘塊者止於殘塊之前），單元末尾不再夾下一卷卷題；單元48 因卷048 h2 與維基模板殘塊相鄰，仍自篇題 h3 起。版本取捨（8文本逐對核查，去標點異體歸一 5-gram 互覆蓋率與缺字統計）：①底本白文 tea4baf3aa9（597,632 去標點漢字，缺字□3，130卷完整）唯一無注本，作底本。②《史記三家註》t93fe553496（1,037,826字，缺字□6，130卷130篇完整，有句讀、120卷有篇題 h3）作唯一注疏版本。③《史記（四庫全書本·三家注附考證）》t20488e0d20（2,613塊，1,146,427字，缺字□380，130卷正文＋130篇考證，無句讀、正文每卷僅數個巨型 p 塊、無篇題 h3）：與 t93fe 同為三家注合刻本，實質重複——全書 5-gram t93fe→t20488 76.9%（739,719/962,099）、t20488→t93fe 70.6%（739,719/1,047,347）；逐篇（四庫取卷正文去考證）t93fe→t20488 平均76.6%、t20488→t93fe 平均75.8%，最低第21篇 54.5%/36.1%；與底本白文覆蓋 t93fe 86.2% vs t20488 75.9%；近似白文字數 t93fe 654,195（63.0%）vs t20488 653,902（57.0%），近似注文 383,631 vs 492,525（含考證）；缺字 t93fe 6 vs t20488 380。留 t93fe（缺字更少、篇題清楚、覆蓋更完整），t20488 不列入 versions。④《史記（武英殿本·三家注附考證）》tee94f4b3b7（787塊，2 parts，160,027字，缺字□5）：源數據僅存卷001～卷007（7卷/130篇，卷007後即止，無卷008以下；每卷含正文＋考證），為三家注附考證本前7卷，與 t93fe 前7篇 5-gram tee94→t93fe 83.5/86.2/84.4/83.2/81.8/87.2/89.3%、t93fe→tee94 88.5/90.3/95.3/91.0/94.3/91.7/93.4%；與四庫本前7篇 tee94→t20488 72.8～82.9%、反向81.5～88.7%，判為同書前三家注系統之殘存前7卷；覆蓋僅7/130且 t93fe 已全收，不留。⑤《史記集解（四庫全書本）》t76c05c3093（1,225塊，624,797字，缺字□222，130卷）：三家註單注分冊（僅裴駰集解），內容已被三家註覆蓋——全書 5-gram 集解→三家註 76.9%（458,973/596,730）、三家註→集解 47.7%，逐篇 集解→三家註 平均75.8%；近似白文 505,808字（81.0%）、注文 118,989；源數據缺：表十篇（卷013～022）僅存序/論與注，該十卷去標點漢字 1,343/633/981/371/839/452/251/3,686/89/55（底本同篇 2,060/16,726/9,043/3,721/5,888/13,154/4,953/6,775/4,764/4,682），底本→集解 表篇 5-gram 僅 0～43%，卷027天官書僅 9,938字（底本 25,950，底本→集解 5%）；缺字222 vs 三家註6，無句讀、無篇題 h3，不留。⑥《史記索隱（四庫全書本）》tb58225e865（396塊，211,249字，缺字□63，僅30卷）：司馬貞索隱單注本，卷01～卷30（非130篇分卷；卷29～30為七十列傳述贊、補史記序、三皇本紀、後序），無完整白文（近似白文僅40,935字/19.4%，其餘170,314字為注/述贊）；130篇題按異體歸一僅113篇能在該本定位（缺17篇，卷29～30無篇題），無法在130篇框架內逐篇不臆測對齊；其索隱注已見於三家註（全書 索隱→t93fe 53.0%），不留。⑦《史記正義（四庫全書本）》t5ebebba809（1,302塊，667,505字，缺字□475，130卷）：三家註單注分冊（僅張守節正義）——全書 5-gram 正義→三家註 73.9%（467,966/633,001）、三家註→正義 48.6%；近似白文 510,472字、注文 157,033；表十篇同樣僅存序/論與注（字數 1,473/592/954/323/645/460/176/3,517/90/44），缺字475（全庫最高）vs 三家註6，無句讀、無篇題 h3，內容已含於三家註，不留。⑧《史記卷十三·三代世表第一（Z盤docx節錄）》te550d82718（69塊，1,233去標點漢字，缺字□0，1卷）：僅卷十三三代世表一書錄，非130篇全本，僅能對應單元13；內容為節錄且夾漢語拼音（如「zhuān顓xū頊屬kù俈屬」「jiǎo蟜極」）、重句（「皇帝生玄囂」重出）、與底本/三家註文字有異（5-gram te550→底本76.5%、→t93fe 78.0%；底本卷013 2,060字 vs te550 1,233字）；依「寧可少收一個版本，也不要錯位」排除，不入版本表。引用顯著提示：三家註本 role=注疏、canBase=false——經文（白文）與〔集解〕〔索隱〕〔正義〕三家注合編混排於同一塊，經注不可按塊分離，依 README 前端只並排對照、不做字級異文比對。對齊方式 align=manual，兩本各單元邊界全用原文錨點字符級定位（構建器物化為 inline），逐條核驗出現次數並以 occurrence／toOccurrence 消歧。源數據問題與殘留（照錄不改）：①底本含維基文庫點校者夾注〔〕校勘記（如卷001張文虎札記、卷002阮元校勘記、卷035/038出土器物考證）與簡體校記（卷021「制诏御史」、卷098「傅寬卒于前年…」），三家註本無。②底本4-gram 連續缺段≥30字對三家註共19段：14段為底本夾注校勘記/簡體校記（卷1×1、卷2×4、卷35×1、卷38×1、卷98×1等，另有卷2/卷1短段），5段為表篇差異（卷016缺索隱述贊60字、卷017缺索隱述贊31字、卷020表文9段共約431字，如「平恩許廣漢家昌邑…」「博成張章…」等褚補侯者表文）。③三家註本卷048 block 6568 為維基 header 模板殘塊「〔header／title=史記卷四十八／section=陳涉世家第十八〔【索隱】…〕〕」，與 block 6570 索隱注重出，不入單元（單元47止於卷048 h2 前、單元48自 block 6569 h3 起）。④維基導航殘塊：底本13處（卷018/019/020/021/024/026/036/047/049/050/051/052末，p 塊「Mémoires historiques/N」；卷065末 p 塊「Shiji/LXV」）與三家註10處（卷001～006/013/015/045末，p 塊「Mémoires historiques/01～06/13/15/45」；卷065末 p 塊「Shiji/LXV」），及僅標題無正文之空「斠勘」7處（底本卷018/019/044/092，h3/h5；三家註卷019/033/044，h5/h4），均為維基文庫導航殘塊，不入單元：相關卷末 toBefore 改收於該殘塊或空標題前（全書各1見），使其落入單元間空隙（audit 記為模板/卷題）。⑤底本卷013～022 表文為無句讀行列式錄文、部分簡繁混雜，卷027 天官書含「〔【索隱】…【正義】…〕」校注樣式，照錄。⑤源數據無缺卷：底本130卷、三家註130卷連續無缺；四庫三家注130卷、集解130卷、正義130卷卷序亦連續（但集解/正義表十篇缺表體正文、索隱僅30卷、武英殿僅前7卷、docx僅卷13節錄）。",
+ "groups": [
+  "白文",
+  "古注"
+ ],
+ "versions": {
+  "tea4baf3aa9": {
+   "short": "白文",
+   "role": "底本",
+   "group": "白文",
+   "notes": [
+    "維基文庫點校本白文本《史記（白文·維基文庫點校本）》8048塊（21 parts），去標點漢字597,632，缺字「□」3處。卷首 block 0 為 h1 書名；其後 h2「卷001」～「卷130」連續130卷（卷序＝通行130篇序），無「五帝本紀第一」式篇題行；卷內另有 h3 小題（如卷001「黃帝」「帝顓頊」）與夾注〔〕校勘記。",
+    "單元邊界：from「卷NNN」、toBefore「卷(N+1)」（全書各1見，取 occurrence 1／toOccurrence 1）；末篇卷130 to 收於全書末句「太史公曰：余述歷黃帝以來至太初而訖，百三十篇。」（全書1見）。單元1自 block 1「卷001」起，不含 block 0 書名。",
+    "底本含維基文庫點校者校勘記（〔張文虎札記…〕、〔避漢景帝諱啓，改啓爲開〕等）與少數簡體錄文（卷021「制诏御史」、卷098「傅寬卒于前年…」），皆照錄不改；對三家註本作4-gram核對，底本有19段≥30字連續缺段，主要即這類校勘注文與表篇述贊/表文差異（詳書級 note 與單元16、17、20 note）。底本13處維基導航殘塊：卷018/019/020/021/024/026/036/047/049/050/051/052末「Mémoires historiques/N」及卷065末「Shiji/LXV」與4處空「斠勘」標題（卷018/019/044/092）不入單元：對應卷末 toBefore 改收於該殘塊/空標題前（全書各1見），使其落入單元間空隙。"
+   ]
+  },
+  "t93fe553496": {
+   "short": "三家註",
+   "role": "注疏",
+   "group": "古注",
+   "canBase": false,
+   "edition": "維基文庫標點三家注合刻本",
+   "dateText": "南朝宋·裴駰集解，唐·司馬貞索隱、張守節正義（三家注合刻）；維基文庫標點本",
+   "caveat": "經文（白文）與裴駰集解、司馬貞索隱、張守節正義合編混排於同塊（注以〔集解〕〔索隱〕〔正義〕起首），經注不可按塊分離，role=注疏、canBase=false：依 README 只並排對照，不參與字級異文比對。全書130單元統一以卷題「卷NNN」h2 起訖（各卷題全書1見）：單元首塊為本卷卷題、末塊為本卷正文末，不再把下一卷卷題併入上一單元；卷013～022表十篇無篇題行，篇題由單元標題承擔；卷048 h2 與其後維基 header 模板殘塊 block 6568 不入單元（單元48 改自篇題 h3 起）；卷末維基導航殘塊10處與空「斠勘」標題3處不入單元；缺字「□」6處。",
+   "notes": [
+    "維基文庫《史記三家註（裴駰集解·司馬貞索隱·張守節正義）》9198塊（23 parts），去標點漢字1,037,826，缺字「□」6處；卷首 block 0 h1 書名，無目錄/序；h2「卷001」～「卷130」連續無缺，130篇齊全。",
+    "篇題：120卷有 h3 篇題（卷001～012 本紀、卷023～130 書/世家/列傳；例：卷001「五帝本紀第一」block 2、卷023「禮書第一」、卷031「吳太伯世家第一」、卷061「伯夷列傳第一」、卷130「太史公自序第七十」）；卷013～022 表十篇無 h3 篇題（卷首直接為索隱/正義注與表文）。單元邊界不依篇題而一律依卷題 h2（見下條），篇題 h3 隨單元收入。",
+    "單元邊界（2026 精校後）：除單元48外，from 一律取本卷卷題「卷NNN」h2（全書各1見，occurrence 1），故單元首塊即本卷卷題；toBefore 取下一卷卷題「卷(N+1)」h2（全書各1見），故單元末塊為本卷正文末，下一卷卷題不再併入本單元。卷末有殘塊者（卷001～006、013、015、045 維基導航殘塊；卷019、033、044 空「斠勘」標題；卷065「Shiji/LXV」）改用 to=[殘塊塊號,0] 止於殘塊之前，使殘塊落入單元間空隙。單元48 因卷048 h2（block 6567）與維基 header 模板殘塊 block 6568 相鄰，無法自卷題起而不併入殘塊，故仍自篇題 h3「陳涉世家第十八」（block 6569，全書2見取第2見）起、止於「卷049」h2 之前。末篇卷130 from「卷130」、to「非才妄續！」（block 9197 索隱述贊末句，全書1見）。",
+    "源數據殘塊（不入單元）：①卷048 h2「卷048」（block 6567）後有 block 6568 維基 header 模板殘塊「〔header／title=史記卷四十八／section=陳涉世家第十八〔【索隱】…〕〕」，內含篇題與索隱注，與 block 6570 注文重出；卷048 h2 與該殘塊均不入單元（單元47止於卷048 h2 前、單元48自 h3 篇題起）。②維基導航殘塊10處「Mémoires historiques/01、02、03、04、05、06、13、15、45」（分別在卷001～006、013、015、045末，各1見）與卷065末「Shiji/LXV」1處。③空「斠勘」標題3處（block 4013 卷019末、5602 卷033末、6379 卷044末，各1見）。以上殘塊所在單元以 to=[殘塊塊號,0] 收於殘塊之前，使其落入單元間空隙（audit 記為模板/卷題）。",
+    "與底本5-gram（去標點異體歸一）：全書底本→三家註86.2%（484,025/561,498）、三家註→底本50.3%（注文佔多）；逐篇底本→三家註平均86.0%，最低第2篇54.3%（底本夾有校勘記），其餘多>75%。底本4-gram連續缺段≥30字共19段：14段為底本夾注校勘記/簡體校記，卷016缺索隱述贊60字、卷017缺索隱述贊31字、卷020表文缺9段約431字（褚補侯者表文），卷098底本簡體校記37字；三家註本白文基本完整。",
+    "版本取捨：與《史記（四庫全書本·三家注附考證）》t20488e0d20 為實質重複（全書5-gram t93fe→t20488 76.9%、反向70.6%；逐篇平均76.6%/75.8%；四庫本缺字380 vs 本本6，無句讀、無篇題h3、每卷巨型p塊），只留本本；《史記（武英殿本·三家注附考證）》tee94f4b3b7 僅存卷001～007（7/130篇），與本本前7篇5-gram 83.5～89.3%/88.5～95.3%，同書殘卷不留；《史記集解（四庫全書本）》t76c05c3093（130卷、缺字222、表十篇缺表體正文、天官書僅9,938字）、《史記正義（四庫全書本）》t5ebebba809（130卷、缺字475、表十篇缺表體正文）、《史記索隱（四庫全書本）》tb58225e865（僅30卷、無完整白文、篇題僅113/130可定位）皆三家注單注分冊，內容已含於三家註（集解→本本76.9%、正義→本本73.9%、索隱→本本53.0%），不留；docx節錄 te550d82718 僅卷13節錄1,233字，不留。數據詳書級 note。"
+   ]
+  }
+ },
+ "units": [
+  {
+   "title": "五帝本紀第一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷001",
+     "occurrence": 1,
+     "toBefore": "卷002",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷001",
+     "occurrence": 1,
+     "to": [
+      39,
+      0
+     ]
+    }
+   },
+   "note": "底本卷001夾有張文虎札記等〔〕校勘記（4-gram 連續缺段64字），三家註本無此點校注文。三家註本單元起於卷題「卷001」h2（block 1），止於本卷末維基導航殘塊 p「Mémoires historiques/01」（block 39）之前。"
+  },
+  {
+   "title": "夏本紀第二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷002",
+     "occurrence": 1,
+     "toBefore": "卷003",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷002",
+     "occurrence": 1,
+     "to": [
+      78,
+      0
+     ]
+    }
+   },
+   "note": "底本卷002夾有阮元校勘記等〔〕校記多段（4-gram 連續缺段4段共156字），三家註本無此點校注文。"
+  },
+  {
+   "title": "殷本紀第三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷003",
+     "occurrence": 1,
+     "toBefore": "卷004",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷003",
+     "occurrence": 1,
+     "to": [
+      117,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷003」h2（block 79），止於本卷末維基導航殘塊 p「Mémoires historiques/03」（block 117）之前。該導航殘塊不入單元。"
+  },
+  {
+   "title": "周本紀第四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷004",
+     "occurrence": 1,
+     "toBefore": "卷005",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷004",
+     "occurrence": 1,
+     "to": [
+      203,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷004」h2（block 118），止於本卷末維基導航殘塊 p「Mémoires historiques/04」（block 203）之前。該導航殘塊不入單元。"
+  },
+  {
+   "title": "秦本紀第五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷005",
+     "occurrence": 1,
+     "toBefore": "卷006",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷005",
+     "occurrence": 1,
+     "to": [
+      279,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷005」h2（block 204），止於本卷末維基導航殘塊 p「Mémoires historiques/05」（block 279）之前。該導航殘塊不入單元。"
+  },
+  {
+   "title": "秦始皇本紀第六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷006",
+     "occurrence": 1,
+     "toBefore": "卷007",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷006",
+     "occurrence": 1,
+     "to": [
+      458,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷006」h2（block 280），止於本卷末維基導航殘塊 p「Mémoires historiques/06」（block 458）之前。該導航殘塊不入單元。"
+  },
+  {
+   "title": "項羽本紀第七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷007",
+     "occurrence": 1,
+     "toBefore": "卷008",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷007",
+     "occurrence": 1,
+     "toBefore": "卷008",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "高祖本紀第八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷008",
+     "occurrence": 1,
+     "toBefore": "卷009",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷008",
+     "occurrence": 1,
+     "toBefore": "卷009",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "呂太后本紀第九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷009",
+     "occurrence": 1,
+     "toBefore": "卷010",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷009",
+     "occurrence": 1,
+     "toBefore": "卷010",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孝文本紀第十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷010",
+     "occurrence": 1,
+     "toBefore": "卷011",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷010",
+     "occurrence": 1,
+     "toBefore": "卷011",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孝景本紀第十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷011",
+     "occurrence": 1,
+     "toBefore": "卷012",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷011",
+     "occurrence": 1,
+     "toBefore": "卷012",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孝武本紀第十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷012",
+     "occurrence": 1,
+     "toBefore": "卷013",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷012",
+     "occurrence": 1,
+     "toBefore": "卷013",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "三代世表第一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷013",
+     "occurrence": 1,
+     "toBefore": "卷014",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷013",
+     "occurrence": 1,
+     "to": [
+      871,
+      0
+     ]
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷013」h2（block 798），止於本卷末維基導航殘塊 p「Mémoires historiques/13」（block 871）之前。"
+  },
+  {
+   "title": "十二諸侯年表第二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷014",
+     "occurrence": 1,
+     "toBefore": "卷015",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷014",
+     "occurrence": 1,
+     "toBefore": "卷015",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷014」h2（block 872），止於下一卷題「卷015」h2（block 2415）之前。"
+  },
+  {
+   "title": "六國年表第三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷015",
+     "occurrence": 1,
+     "toBefore": "卷016",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷015",
+     "occurrence": 1,
+     "to": [
+      3102,
+      0
+     ]
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷015」h2（block 2415），止於本卷末維基導航殘塊 p「Mémoires historiques/15」（block 3102）之前。"
+  },
+  {
+   "title": "秦楚之際月表第四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷016",
+     "occurrence": 1,
+     "toBefore": "卷017",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷016",
+     "occurrence": 1,
+     "toBefore": "卷017",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本此卷無索隱述贊；底本卷末有「羣雄競逐…」60字述贊（4-gram 連續缺段），照錄差異。 三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷016」h2（block 3103），止於下一卷題「卷017」h2（block 3421）之前。"
+  },
+  {
+   "title": "漢興以來諸侯王年表第五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷017",
+     "occurrence": 1,
+     "toBefore": "卷018",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷017",
+     "occurrence": 1,
+     "toBefore": "卷018",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本此卷無索隱述贊；底本卷末有「有天下爰览兴亡…」31字（簡體）述贊。 三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷017」h2（block 3421），止於下一卷題「卷018」h2（block 3846）之前。"
+  },
+  {
+   "title": "高祖功臣侯者年表第六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷018",
+     "occurrence": 1,
+     "toBefore": "斠勘",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷018",
+     "occurrence": 1,
+     "toBefore": "卷019",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷018」h2（block 3846），止於下一卷題「卷019」h2（block 3926）之前。"
+  },
+  {
+   "title": "惠景間侯者年表第七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷019",
+     "occurrence": 1,
+     "toBefore": "斠勘",
+     "toOccurrence": 2
+    },
+    "t93fe553496": {
+     "from": "卷019",
+     "occurrence": 1,
+     "to": [
+      4013,
+      0
+     ]
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷019」h2（block 3926），止於本卷末空「斠勘」標題 h（block 4013）之前。"
+  },
+  {
+   "title": "建元以來侯者年表第八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷020",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/20",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷020",
+     "occurrence": 1,
+     "toBefore": "卷021",
+     "toOccurrence": 1
+    }
+   },
+   "note": "底本卷020表文較三家註本多9段≥30字（約431字，如「平恩許廣漢家昌邑…」「博成張章…」等褚補侯者表文），三家註本至「右孝宣時所封」及陽平王稚君、索隱述贊止。 三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷020」h2（block 4014），止於下一卷題「卷021」h2（block 4137）之前。"
+  },
+  {
+   "title": "建元以來王子侯者年表第九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷021",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/21",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷021",
+     "occurrence": 1,
+     "toBefore": "卷022",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷021」h2（block 4137），止於下一卷題「卷022」h2（block 4386）之前。"
+  },
+  {
+   "title": "漢興以來將相名臣年表第十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷022",
+     "occurrence": 1,
+     "toBefore": "卷023",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷022",
+     "occurrence": 1,
+     "toBefore": "卷023",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本表十篇無 h3 篇題行，單元標題採通行目錄篇題。三家註本單元起於卷題「卷022」h2（block 4386），止於下一卷題「卷023」h2（block 4629）之前。"
+  },
+  {
+   "title": "禮書第一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷023",
+     "occurrence": 1,
+     "toBefore": "卷024",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷023",
+     "occurrence": 1,
+     "toBefore": "卷024",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "樂書第二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷024",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/24",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷024",
+     "occurrence": 1,
+     "toBefore": "卷025",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "律書第三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷025",
+     "occurrence": 1,
+     "toBefore": "卷026",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷025",
+     "occurrence": 1,
+     "toBefore": "卷026",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "曆書第四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷026",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/26",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷026",
+     "occurrence": 1,
+     "toBefore": "卷027",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "天官書第五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷027",
+     "occurrence": 1,
+     "toBefore": "卷028",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷027",
+     "occurrence": 1,
+     "toBefore": "卷028",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "封禪書第六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷028",
+     "occurrence": 1,
+     "toBefore": "卷029",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷028",
+     "occurrence": 1,
+     "toBefore": "卷029",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "河渠書第七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷029",
+     "occurrence": 1,
+     "toBefore": "卷030",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷029",
+     "occurrence": 1,
+     "toBefore": "卷030",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "平準書第八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷030",
+     "occurrence": 1,
+     "toBefore": "卷031",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷030",
+     "occurrence": 1,
+     "toBefore": "卷031",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "吳太伯世家第一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷031",
+     "occurrence": 1,
+     "toBefore": "卷032",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷031",
+     "occurrence": 1,
+     "toBefore": "卷032",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "齊太公世家第二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷032",
+     "occurrence": 1,
+     "toBefore": "卷033",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷032",
+     "occurrence": 1,
+     "toBefore": "卷033",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "魯周公世家第三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷033",
+     "occurrence": 1,
+     "toBefore": "卷034",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷033",
+     "occurrence": 1,
+     "to": [
+      5602,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷033」h2（block 5517），止於本卷末空「斠勘」標題 h（block 5602）之前。該空標題不入單元。"
+  },
+  {
+   "title": "燕召公世家第四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷034",
+     "occurrence": 1,
+     "toBefore": "卷035",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷034",
+     "occurrence": 1,
+     "toBefore": "卷035",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "管蔡世家第五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷035",
+     "occurrence": 1,
+     "toBefore": "卷036",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷035",
+     "occurrence": 1,
+     "toBefore": "卷036",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "陳杞世家第六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷036",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/36",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷036",
+     "occurrence": 1,
+     "toBefore": "卷037",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "衞康叔世家第七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷037",
+     "occurrence": 1,
+     "toBefore": "卷038",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷037",
+     "occurrence": 1,
+     "toBefore": "卷038",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "宋微子世家第八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷038",
+     "occurrence": 1,
+     "toBefore": "卷039",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷038",
+     "occurrence": 1,
+     "toBefore": "卷039",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "晉世家第九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷039",
+     "occurrence": 1,
+     "toBefore": "卷040",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷039",
+     "occurrence": 1,
+     "toBefore": "卷040",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "楚世家第十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷040",
+     "occurrence": 1,
+     "toBefore": "卷041",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷040",
+     "occurrence": 1,
+     "toBefore": "卷041",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "越王句踐世家第十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷041",
+     "occurrence": 1,
+     "toBefore": "卷042",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷041",
+     "occurrence": 1,
+     "toBefore": "卷042",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "鄭世家第十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷042",
+     "occurrence": 1,
+     "toBefore": "卷043",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷042",
+     "occurrence": 1,
+     "toBefore": "卷043",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "趙世家第十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷043",
+     "occurrence": 1,
+     "toBefore": "卷044",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷043",
+     "occurrence": 1,
+     "toBefore": "卷044",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "魏世家第十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷044",
+     "occurrence": 1,
+     "toBefore": "斠勘",
+     "toOccurrence": 3
+    },
+    "t93fe553496": {
+     "from": "卷044",
+     "occurrence": 1,
+     "to": [
+      6379,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷044」h2（block 6301），止於本卷末空「斠勘」標題 h（block 6379）之前。該空標題不入單元。"
+  },
+  {
+   "title": "韓世家第十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷045",
+     "occurrence": 1,
+     "toBefore": "卷046",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷045",
+     "occurrence": 1,
+     "to": [
+      6418,
+      0
+     ]
+    }
+   },
+   "note": "三家註本單元起於卷題「卷045」h2（block 6380），止於本卷末維基導航殘塊 p「Mémoires historiques/45」（block 6418）之前。該導航殘塊不入單元。"
+  },
+  {
+   "title": "田敬仲完世家第十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷046",
+     "occurrence": 1,
+     "toBefore": "卷047",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷046",
+     "occurrence": 1,
+     "toBefore": "卷047",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孔子世家第十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷047",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/47",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷047",
+     "occurrence": 1,
+     "toBefore": "卷048",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本單元起於卷題「卷047」h2（block 6478），止於下一卷題「卷048」h2（block 6567）之前。卷048 h2（block 6567）與其篇題 h3（block 6569）之間夾有維基 header 模板殘塊 block 6568（「〔header…section=陳涉世家第十八…〕」），該殘塊與卷048 h2 均不入任何單元（詳單元48 note、版本 notes）。"
+  },
+  {
+   "title": "陳涉世家第十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷048",
+     "occurrence": 1,
+     "toBefore": "卷049",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "陳涉世家第十八",
+     "occurrence": 2,
+     "toBefore": "卷049",
+     "toOccurrence": 1
+    }
+   },
+   "note": "三家註本單元自篇題 h3「陳涉世家第十八」（block 6569，occurrence 2）起，止於下一卷題「卷049」h2（block 6599）之前。本單元為全書唯一不以卷題 h2 起頭的單元：卷048 h2（block 6567）與維基 header 模板殘塊 block 6568 相鄰，若自卷題起則該殘塊（含與 block 6570 重出的索隱注）必併入本單元，故卷048 h2 與模板殘塊均不入任何單元。"
+  },
+  {
+   "title": "外戚世家第十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷049",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/49",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷049",
+     "occurrence": 1,
+     "toBefore": "卷050",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "楚元王世家第二十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷050",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/50",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷050",
+     "occurrence": 1,
+     "toBefore": "卷051",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "荊燕世家第二十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷051",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/51",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷051",
+     "occurrence": 1,
+     "toBefore": "卷052",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "齊悼惠王世家第二十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷052",
+     "occurrence": 1,
+     "toBefore": "Mémoires historiques/52",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷052",
+     "occurrence": 1,
+     "toBefore": "卷053",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "蕭相國世家第二十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷053",
+     "occurrence": 1,
+     "toBefore": "卷054",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷053",
+     "occurrence": 1,
+     "toBefore": "卷054",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "曹相國世家第二十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷054",
+     "occurrence": 1,
+     "toBefore": "卷055",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷054",
+     "occurrence": 1,
+     "toBefore": "卷055",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "留侯世家第二十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷055",
+     "occurrence": 1,
+     "toBefore": "卷056",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷055",
+     "occurrence": 1,
+     "toBefore": "卷056",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "陳丞相世家第二十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷056",
+     "occurrence": 1,
+     "toBefore": "卷057",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷056",
+     "occurrence": 1,
+     "toBefore": "卷057",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "絳侯周勃世家第二十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷057",
+     "occurrence": 1,
+     "toBefore": "卷058",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷057",
+     "occurrence": 1,
+     "toBefore": "卷058",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "梁孝王世家第二十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷058",
+     "occurrence": 1,
+     "toBefore": "卷059",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷058",
+     "occurrence": 1,
+     "toBefore": "卷059",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "五宗世家第二十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷059",
+     "occurrence": 1,
+     "toBefore": "卷060",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷059",
+     "occurrence": 1,
+     "toBefore": "卷060",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "三王世家第三十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷060",
+     "occurrence": 1,
+     "toBefore": "卷061",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷060",
+     "occurrence": 1,
+     "toBefore": "卷061",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "伯夷列傳第一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷061",
+     "occurrence": 1,
+     "toBefore": "卷062",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷061",
+     "occurrence": 1,
+     "toBefore": "卷062",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "管晏列傳第二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷062",
+     "occurrence": 1,
+     "toBefore": "卷063",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷062",
+     "occurrence": 1,
+     "toBefore": "卷063",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "老子韓非列傳第三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷063",
+     "occurrence": 1,
+     "toBefore": "卷064",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷063",
+     "occurrence": 1,
+     "toBefore": "卷064",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "司馬穰苴列傳第四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷064",
+     "occurrence": 1,
+     "toBefore": "卷065",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷064",
+     "occurrence": 1,
+     "toBefore": "卷065",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孫子吳起列傳第五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷065",
+     "occurrence": 1,
+     "toBefore": "Shiji/LXV",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷065",
+     "occurrence": 1,
+     "to": [
+      7042,
+      0
+     ]
+    }
+   },
+   "note": "底本與三家註本卷065（孫子吳起列傳）末均有維基導航殘塊 p「Shiji/LXV」（底本 block 5669、三家註 block 7042，全書各1見），不入單元；三家註本篇索隱述贊「孫子兵法，一十三篇…」在該殘塊前，照錄。三家註本單元起於卷題「卷065」h2（block 7024），止於本卷末維基導航殘塊 p「Shiji/LXV」（block 7042）之前。"
+  },
+  {
+   "title": "伍子胥列傳第六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷066",
+     "occurrence": 1,
+     "toBefore": "卷067",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷066",
+     "occurrence": 1,
+     "toBefore": "卷067",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "仲尼弟子列傳第七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷067",
+     "occurrence": 1,
+     "toBefore": "卷068",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷067",
+     "occurrence": 1,
+     "toBefore": "卷068",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "商君列傳第八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷068",
+     "occurrence": 1,
+     "toBefore": "卷069",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷068",
+     "occurrence": 1,
+     "toBefore": "卷069",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "蘇秦列傳第九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷069",
+     "occurrence": 1,
+     "toBefore": "卷070",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷069",
+     "occurrence": 1,
+     "toBefore": "卷070",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "張儀列傳第十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷070",
+     "occurrence": 1,
+     "toBefore": "卷071",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷070",
+     "occurrence": 1,
+     "toBefore": "卷071",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "樗里子甘茂列傳第十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷071",
+     "occurrence": 1,
+     "toBefore": "卷072",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷071",
+     "occurrence": 1,
+     "toBefore": "卷072",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "穰侯列傳第十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷072",
+     "occurrence": 1,
+     "toBefore": "卷073",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷072",
+     "occurrence": 1,
+     "toBefore": "卷073",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "白起王翦列傳第十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷073",
+     "occurrence": 1,
+     "toBefore": "卷074",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷073",
+     "occurrence": 1,
+     "toBefore": "卷074",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孟子荀卿列傳第十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷074",
+     "occurrence": 1,
+     "toBefore": "卷075",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷074",
+     "occurrence": 1,
+     "toBefore": "卷075",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "孟嘗君列傳第十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷075",
+     "occurrence": 1,
+     "toBefore": "卷076",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷075",
+     "occurrence": 1,
+     "toBefore": "卷076",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "平原君虞卿列傳第十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷076",
+     "occurrence": 1,
+     "toBefore": "卷077",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷076",
+     "occurrence": 1,
+     "toBefore": "卷077",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "魏公子列傳第十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷077",
+     "occurrence": 1,
+     "toBefore": "卷078",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷077",
+     "occurrence": 1,
+     "toBefore": "卷078",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "春申君列傳第十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷078",
+     "occurrence": 1,
+     "toBefore": "卷079",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷078",
+     "occurrence": 1,
+     "toBefore": "卷079",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "范睢蔡澤列傳第十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷079",
+     "occurrence": 1,
+     "toBefore": "卷080",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷079",
+     "occurrence": 1,
+     "toBefore": "卷080",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "樂毅列傳第二十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷080",
+     "occurrence": 1,
+     "toBefore": "卷081",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷080",
+     "occurrence": 1,
+     "toBefore": "卷081",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "廉頗藺相如列傳第二十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷081",
+     "occurrence": 1,
+     "toBefore": "卷082",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷081",
+     "occurrence": 1,
+     "toBefore": "卷082",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "田單列傳第二十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷082",
+     "occurrence": 1,
+     "toBefore": "卷083",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷082",
+     "occurrence": 1,
+     "toBefore": "卷083",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "魯仲連鄒陽列傳第二十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷083",
+     "occurrence": 1,
+     "toBefore": "卷084",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷083",
+     "occurrence": 1,
+     "toBefore": "卷084",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "屈原賈生列傳第二十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷084",
+     "occurrence": 1,
+     "toBefore": "卷085",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷084",
+     "occurrence": 1,
+     "toBefore": "卷085",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "呂不韋列傳第二十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷085",
+     "occurrence": 1,
+     "toBefore": "卷086",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷085",
+     "occurrence": 1,
+     "toBefore": "卷086",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "刺客列傳第二十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷086",
+     "occurrence": 1,
+     "toBefore": "卷087",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷086",
+     "occurrence": 1,
+     "toBefore": "卷087",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "李斯列傳第二十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷087",
+     "occurrence": 1,
+     "toBefore": "卷088",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷087",
+     "occurrence": 1,
+     "toBefore": "卷088",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "蒙恬列傳第二十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷088",
+     "occurrence": 1,
+     "toBefore": "卷089",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷088",
+     "occurrence": 1,
+     "toBefore": "卷089",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "張耳陳餘列傳第二十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷089",
+     "occurrence": 1,
+     "toBefore": "卷090",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷089",
+     "occurrence": 1,
+     "toBefore": "卷090",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "魏豹彭越列傳第三十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷090",
+     "occurrence": 1,
+     "toBefore": "卷091",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷090",
+     "occurrence": 1,
+     "toBefore": "卷091",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "黥布列傳第三十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷091",
+     "occurrence": 1,
+     "toBefore": "卷092",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷091",
+     "occurrence": 1,
+     "toBefore": "卷092",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "淮陰侯列傳第三十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷092",
+     "occurrence": 1,
+     "toBefore": "斠勘",
+     "toOccurrence": 4
+    },
+    "t93fe553496": {
+     "from": "卷092",
+     "occurrence": 1,
+     "toBefore": "卷093",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "韓信盧綰列傳第三十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷093",
+     "occurrence": 1,
+     "toBefore": "卷094",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷093",
+     "occurrence": 1,
+     "toBefore": "卷094",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "田儋列傳第三十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷094",
+     "occurrence": 1,
+     "toBefore": "卷095",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷094",
+     "occurrence": 1,
+     "toBefore": "卷095",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "樊酈滕灌列傳第三十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷095",
+     "occurrence": 1,
+     "toBefore": "卷096",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷095",
+     "occurrence": 1,
+     "toBefore": "卷096",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "張丞相列傳第三十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷096",
+     "occurrence": 1,
+     "toBefore": "卷097",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷096",
+     "occurrence": 1,
+     "toBefore": "卷097",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "酈生陸賈列傳第三十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷097",
+     "occurrence": 1,
+     "toBefore": "卷098",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷097",
+     "occurrence": 1,
+     "toBefore": "卷098",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "傅靳蒯成列傳第三十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷098",
+     "occurrence": 1,
+     "toBefore": "卷099",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷098",
+     "occurrence": 1,
+     "toBefore": "卷099",
+     "toOccurrence": 1
+    }
+   },
+   "note": "底本卷098含簡體校記（「傅寬卒于前年…」等，4-gram 連續缺段37字），三家註本無；兩本卷末均有索隱述贊。"
+  },
+  {
+   "title": "劉敬叔孫通列傳第三十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷099",
+     "occurrence": 1,
+     "toBefore": "卷100",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷099",
+     "occurrence": 1,
+     "toBefore": "卷100",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "季布欒布列傳第四十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷100",
+     "occurrence": 1,
+     "toBefore": "卷101",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷100",
+     "occurrence": 1,
+     "toBefore": "卷101",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "袁盎鼂錯列傳第四十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷101",
+     "occurrence": 1,
+     "toBefore": "卷102",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷101",
+     "occurrence": 1,
+     "toBefore": "卷102",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "張釋之馮唐列傳第四十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷102",
+     "occurrence": 1,
+     "toBefore": "卷103",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷102",
+     "occurrence": 1,
+     "toBefore": "卷103",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "萬石張叔列傳第四十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷103",
+     "occurrence": 1,
+     "toBefore": "卷104",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷103",
+     "occurrence": 1,
+     "toBefore": "卷104",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "田叔列傳第四十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷104",
+     "occurrence": 1,
+     "toBefore": "卷105",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷104",
+     "occurrence": 1,
+     "toBefore": "卷105",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "扁鵲倉公列傳第四十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷105",
+     "occurrence": 1,
+     "toBefore": "卷106",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷105",
+     "occurrence": 1,
+     "toBefore": "卷106",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "吳王濞列傳第四十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷106",
+     "occurrence": 1,
+     "toBefore": "卷107",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷106",
+     "occurrence": 1,
+     "toBefore": "卷107",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "魏其武安侯列傳第四十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷107",
+     "occurrence": 1,
+     "toBefore": "卷108",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷107",
+     "occurrence": 1,
+     "toBefore": "卷108",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "韓長孺列傳第四十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷108",
+     "occurrence": 1,
+     "toBefore": "卷109",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷108",
+     "occurrence": 1,
+     "toBefore": "卷109",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "李將軍列傳第四十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷109",
+     "occurrence": 1,
+     "toBefore": "卷110",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷109",
+     "occurrence": 1,
+     "toBefore": "卷110",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "匈奴列傳第五十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷110",
+     "occurrence": 1,
+     "toBefore": "卷111",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷110",
+     "occurrence": 1,
+     "toBefore": "卷111",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "衞將軍驃騎列傳第五十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷111",
+     "occurrence": 1,
+     "toBefore": "卷112",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷111",
+     "occurrence": 1,
+     "toBefore": "卷112",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "平津侯主父列傳第五十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷112",
+     "occurrence": 1,
+     "toBefore": "卷113",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷112",
+     "occurrence": 1,
+     "toBefore": "卷113",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "南越列傳第五十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷113",
+     "occurrence": 1,
+     "toBefore": "卷114",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷113",
+     "occurrence": 1,
+     "toBefore": "卷114",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "東越列傳第五十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷114",
+     "occurrence": 1,
+     "toBefore": "卷115",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷114",
+     "occurrence": 1,
+     "toBefore": "卷115",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "朝鮮列傳第五十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷115",
+     "occurrence": 1,
+     "toBefore": "卷116",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷115",
+     "occurrence": 1,
+     "toBefore": "卷116",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "西南夷列傳第五十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷116",
+     "occurrence": 1,
+     "toBefore": "卷117",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷116",
+     "occurrence": 1,
+     "toBefore": "卷117",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "司馬相如列傳第五十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷117",
+     "occurrence": 1,
+     "toBefore": "卷118",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷117",
+     "occurrence": 1,
+     "toBefore": "卷118",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "淮南衡山列傳第五十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷118",
+     "occurrence": 1,
+     "toBefore": "卷119",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷118",
+     "occurrence": 1,
+     "toBefore": "卷119",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "循吏列傳第五十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷119",
+     "occurrence": 1,
+     "toBefore": "卷120",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷119",
+     "occurrence": 1,
+     "toBefore": "卷120",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "汲鄭列傳第六十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷120",
+     "occurrence": 1,
+     "toBefore": "卷121",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷120",
+     "occurrence": 1,
+     "toBefore": "卷121",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "儒林列傳第六十一",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷121",
+     "occurrence": 1,
+     "toBefore": "卷122",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷121",
+     "occurrence": 1,
+     "toBefore": "卷122",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "酷吏列傳第六十二",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷122",
+     "occurrence": 1,
+     "toBefore": "卷123",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷122",
+     "occurrence": 1,
+     "toBefore": "卷123",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "大宛列傳第六十三",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷123",
+     "occurrence": 1,
+     "toBefore": "卷124",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷123",
+     "occurrence": 1,
+     "toBefore": "卷124",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "游俠列傳第六十四",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷124",
+     "occurrence": 1,
+     "toBefore": "卷125",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷124",
+     "occurrence": 1,
+     "toBefore": "卷125",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "佞幸列傳第六十五",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷125",
+     "occurrence": 1,
+     "toBefore": "卷126",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷125",
+     "occurrence": 1,
+     "toBefore": "卷126",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "滑稽列傳第六十六",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷126",
+     "occurrence": 1,
+     "toBefore": "卷127",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷126",
+     "occurrence": 1,
+     "toBefore": "卷127",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "日者列傳第六十七",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷127",
+     "occurrence": 1,
+     "toBefore": "卷128",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷127",
+     "occurrence": 1,
+     "toBefore": "卷128",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "龜策列傳第六十八",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷128",
+     "occurrence": 1,
+     "toBefore": "卷129",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷128",
+     "occurrence": 1,
+     "toBefore": "卷129",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "貨殖列傳第六十九",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷129",
+     "occurrence": 1,
+     "toBefore": "卷130",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷129",
+     "occurrence": 1,
+     "toBefore": "卷130",
+     "toOccurrence": 1
+    }
+   }
+  },
+  {
+   "title": "太史公自序第七十",
+   "refs": {
+    "tea4baf3aa9": {
+     "from": "卷130",
+     "occurrence": 1,
+     "to": "太史公曰：余述歷黃帝以來至太初而訖，百三十篇。",
+     "toOccurrence": 1
+    },
+    "t93fe553496": {
+     "from": "卷130",
+     "occurrence": 1,
+     "to": "非才妄續！",
+     "toOccurrence": 1
+    }
+   }
+  }
+ ]
+}

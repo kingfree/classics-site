@@ -1,0 +1,3636 @@
+{
+  "book": "02_印度佛教/巴利三藏",
+  "title": "巴利三藏（長部・中部・法句經）",
+  "unitLabel": "單元",
+  "base": "t05a337013b",
+  "align": "manual",
+  "note": "本配置为《漢譯南傳大藏經》（元亨寺版，CBETA）与 GRETIL 巴利原文、两部英译《法句经》的三向对读，覆盖《長部》34經、《中部》152經、《法句經》26品，共212个单元，unitLabel 统一用「單元」（長部、中部按「經」，法句經按「品」，异质粒度由 part 分组并注明）。未覆盖部分见书级 note。\n\n单元粒度与取舍（数据依据）：①《長部》：中译3个按卷拆分文件（t59375f71e9第1–14經、tafc50b122c第15–23經、t9150c75f22第24–34經）各有连续经题h lv2共34个，巴利Dīgha(Gretil)有34个经题（个别与PTS页标/卷首同块）——两本均能逐經不臆测定位，立34单元；②《中部》：中译4个按卷文件经题h lv2共40+36+34+42=152个（第1–152經连续），巴利Majjhima经题块152个（含8处混在正文/卷界块的经题，以块内原文串锚定）——两本均能逐經定位，立152单元；③《法句經》：中译悟醒译本26品、巴利Khuddaka(一)内Dhammapada(PTS/GRETIL「上」本)26品、Max Müller英译26章、Woodward英译26章，四本目录26对26一一对应，立26单元。共212单元。\n\n未覆盖（不在本配置内，非漏收）：④巴利Saṃyutta Nikāya（相應部，t78488df1da）的56相應起题大量缺标题或混入前文块（如Diṭṭhisaṃyutta、Saṃyutta 1 of Saḷāyatana、Vedanā、Magga、Iddhipāda 等起点无独立题块，另多处以「4. Okkantisaṃyuttaṃ 1. Cakkhuvaggo…」与品题/经题同块），中译相應部6文件亦按卷拆且相應起题与品/经题混为h lv2、编号每卷重置；无法在不臆测的前提下给56相應逐一划界，故整部相應部未纳入。⑤巴利Aṅguttara Nikāya（增支部，t53a723dcdc）的11集起题同样缺/混（Ekakanipāto、Dukanipāto与卷首或品题同块，Catukkanipāto、Chakkanipāto起题未见独立题块，Pañcakanipāto、Sattakanipāto等亦与品题/卷界混排），中译增支部7文件按卷拆且「一集」「二　集」「三　集」等集题散见p/h块、无统一标题层级，故整部增支部未纳入。⑥Khuddaka Nikāya（一）内小誦經（9篇题名多与正文同块嵌在块14/18/22/23/25…）、自說經（8品品题与前品末题/后品首经同块，如块1195「Mucalindavaggo dutiyo 2. 1. Mucalindasuttaṃ.」）、如是語經（4集23品题与末题混排如块2034「(Pāṭibhegavaggo paṭhamo. ) Tassuddānaṃ:」）、經集、天宮事、餓鬼事：中译只有小誦經、法句經、自說經、如是語經四種，且中译自說經/如是語經按品与单经两层h lv2，与巴利题块错杂无可靠一一对应，未纳入。⑦Khuddaka Nikāya（二）長老偈・長老尼偈・譬喻・佛種姓・所行藏（t0a2c11e374）、Jātaka本生經（tcd6d40e05f，本生故事多仅存故事名/偈颂且中译无对应）、Khuddaka Nikāya（四）大義釋・小義釋・無礙解道（t2dad48c458）：库内无任何中译或英译对应，单边不对读，未纳入。\n\n跨语言说明：底本取巴利《中部》（t05a337013b，152单元，是单一文本中覆盖单元最多者，占212之152）；長部34单元与法句經26单元不屬中部文本，底本栏在这60单元前端会显示「缺此单元」，可切换该组版本（長部巴利/tf091320f7e、中译三卷；法句經中译t00a7f60116、巴利t642656cc19、英译两本）。中译与英译均标 role 对读/译文，跨語言组合前端只并排显示、不做字级异文比对。\n\n源数据完整性核查：三组中译经题序列连续、无缺卷无重复（長部1–34經：第1–14經在t59375f71e9、15–23在tafc50b122c、24–34在t9150c75f22；中部1–40在t7d4f63a184、41–76在t7419364fe2、77–110在t293dfa63fb、111–152在t164c02ef2e），与原始语料 text/ 目录文件名所列卷次一致；巴利Dīgha 34經、Majjhima 152經、Dhammapada 26品均首尾完整（Majjhima末經Indriyabhāvanā、Dīgha末經Dasuttara、Dhammapada有uddāna与niṭṭhitā）；法句經四本26品齐。源数据问题（照录不改）：巴利Khuddaka(一)同文本重复收录 Dhammapada 两遍（「上」PTS/GRETIL本与「下」John Richards本），本配置只取「上」本；巴利本有笔误/异写（MN第125經题「Dantabhūmi sutraya」、MN经题多处与脚注数字粘连、Digha若干经题与PTS/BJT页标同块、Dhammapada第5品编号误作4与第6品缺第5号、Woodward偈号重号）；中译长部第1/18/27經题重复两遍照录为锚点。\n\n块型与构建方式：中译8个文本全部为 h/p 块，巴利Dīgha/Majjhima/Khuddaka选段亦纯 p 块，均用原文标题字级锚点（构建器自动物化为 inline）；Max Müller、Woodward两英译因源含 li/hr 块，保留 kind:text 整块区间（逐章块号见版本notes）。\n\n中译题行体例与切分：元亨寺本CBETA录文每经/每品题名在源中连续出现两次（先 p 题行，后 h lv2 题行；长部/中部第1–9經两行同形，中部第10經起 p 行数字省写、h 行全写），故各单元一律以第一次出现的 p 题行作起点锚点，两行题名同留本单元，避免上一单元末尾残留下一经题行；中部各卷内「第N篇/第N品」题行（p+h 成对，共3处/文件，另各文件卷首篇品题与卷首题名在首經之前不入单元）不入单元，作为上一经终点锚点，审计记为模板/卷题（每文件3处），端末无残留。巴利Dīgha/Majjhima卷首版权说明/题名/hr 不入单元（审计4处，均卷首前言）。各单元锚点原文、全文出现总次数、所取 occurrence 与块号逐条写入该单元 note 与各版本 notes。",
+  "groups": [
+    "巴利原文",
+    "中译",
+    "英译"
+  ],
+  "versions": {
+    "t05a337013b": {
+      "short": "中部·巴利原文",
+      "role": "底本",
+      "group": "巴利原文",
+      "canBase": true,
+      "year": -89,
+      "dateText": "约前1世纪写定（PTS 本，GRETIL 电子文本）",
+      "desc": "Majjhima Nikāya（中部，巴利原文），GRETIL 电子文本，全本152經；本对读底本（覆盖第1–152单元，即全部中部单元）。",
+      "align": "manual",
+      "notes": [
+        "本本结构：GRETIL 本分「中部（一）（二）（三）」三卷，卷界块（h lv2 块4110「中部（二）」、块6091「中部（三）」）及各卷卷首 GRETIL 说明/分隔线不入单元；152經的经题绝大多数为独立 p 块，8 处经题混在正文/卷界块中（第32經块1972「Mahāgosiṅgasuttaṃ dutiyaṃ.」、第45經块2799「Cūḷadhammasamādāna suttaṃ」、第90經块4981「2.4.10 Kaṇṇakatthala suttaṃ」、第96經块5398「2.5.6. Phasukārīsuttaṃ」、第104經块5970「Sāmagāma suttaṃ」、第107經块6103「3.1.7 Gaṇakamoggallāna suttaṃ」、第125經块6910「Dantabhūmi sutraya」（原文如此，sutraya 为 sutraṃ 误写）、第128經块7033「Upakkilesa suttaṃ」），以该原文串为字符锚点起点，逐条校验唯一并记录出现次数。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u1「Mūlapariyāyasuttaṃ」全文3次取occ1(块18)；u2「Sabbāsavasuttaṃ」全文1次取occ1(块233)；u3「Dhammadāyādasuttaṃ」全文2次取occ1(块270)；u4「1.1.4.\nBhayabheravasuttaṃ」全文1次取occ1(块301)；u5「Anaṅgaṇasuttaṃ.」全文1次取occ1(块350)；u6「Ākaṅkheyyasuttaṃ」全文2次取occ1(块405)；u7「Vatthūpamasuttaṃ」全文2次取occ1(块437)；u8「Sallekha suttaṃ」全文1次取occ1(块467)；u9「Sammādiṭṭhisuttaṃ.」全文1次取occ1(块598)；u10「Satipaṭṭhānasuttaṃ.」全文1次取occ1(块710)；u11「Cūḷasīhanādasuttaṃ.」全文1次取occ1(块807)；u12「Mahāsīhanādasuttaṃ」全文2次取occ1(块844)；u13「1.2.3.\nMahādukkhakkhandha suttaṃ.」全文1次取occ1(块950)；u14「Cūḷadukkhakkhandha suttaṃ」全文1次取occ1(块1005)；u15「Anumānasuttaṃ」全文2次取occ1(块1046)；u16「Cetokhilasuttaṃ」全文2次取occ1(块1136)；u17「Vanapatthasuttaṃ」全文2次取occ1(块1185)；u18「Madhupiṇḍikasuttaṃ」全文2次取occ1(块1226)；u19「Dvedhāvitakkasuttaṃ」全文2次取occ1(块1275)；u20「1.2.10\nVitakkasaṇṭhānasuttaṃ」全文1次取occ1(块1310)；u21「Kakacūpamasuttaṃ」全文2次取occ1(块1339)；u22「Alagaddūpamasuttaṃ」全文2次取occ1(块1382)；u23「Vammikasuttaṃ *」全文1次取occ1(块1480)；u24「Rathavinīta suttaṃ」全文1次取occ1(块1512)；u25「Nivāpasuttaṃ.」全文1次取occ1(块1547)；u26「Ariyapariyesanasuttaṃ.*」全文1次取occ1(块1599)；u27「Cūḷahatthipadopamasuttaṃ」全文2次取occ1(块1701)；u28「Mahāhatthipadopamasuttaṃ」全文2次取occ1(块1765)；u29「Mahāsāropamasuttaṃ」全文2次取occ1(块1817)；u30「Cūḷasāropamasuttaṃ」全文2次取occ1(块1851)；u31「Cūḷagosiṅgasuttaṃ」全文2次取occ1(块1901)；u32「Mahāgosiṅgasuttaṃ dutiyaṃ.」全文2次取occ1(块1972)；u33「Mahāgopālakasuttaṃ」全文2次取occ1(块2033)；u34「Cūḷagopālakasuttaṃ」全文2次取occ1(块2077)；u35「Cūḷasaccakasuttaṃ.」全文1次取occ1(块2097)；u36「Mahāsaccakasuttaṃ」全文2次取occ1(块2165)；u37「Cūḷataṇhāsaṅkhayasuttaṃ.」全文1次取occ1(块2263)；u38「Mahātaṇhāsaṅkhayasuttaṃ」全文2次取occ1(块2294)；u39「Mahāassapurasuttaṃ.」全文1次取occ1(块2414)；u40「Cūḷaassapurasuttaṃ」全文2次取occ1(块2484)；u41「Sāleyyakasuttaṃ」全文2次取occ1(块2519)；u42「Verañjaka suttaṃ」全文1次取occ1(块2572)；u43「Mahāvedalla suttaṃ」全文1次取occ1(块2631)；u44「Cūḷavedalla suttaṃ」全文1次取occ1(块2721)；u45「Cūḷadhammasamādāna suttaṃ」全文1次取occ1(块2799)；u46「Mahādhammasamādānasuttaṃ」全文1次取occ1(块2833)；u47「Vīmaṃsakasuttaṃ」全文2次取occ1(块2880)；u48「Kosambiyasuttaṃ」全文2次取occ1(块2912)；u49「1.5.9\nBrahmanimantanikasuttaṃ」全文1次取occ1(块2954)；u50「Māratajjaniyasuttaṃ.」全文1次取occ1(块3006)；u51「Kandaraka suttaṃ」全文2次取occ1(块3080)；u52「2.1.2.\nAṭṭhakanāgara suttaṃ.」全文1次取occ1(块3127)；u53「2.1.3.\nSekha suttaṃ.」全文1次取occ1(块3149)；u54「2.1.4\nPotaliya suttaṃ.」全文1次取occ1(块3180)；u55「2.1.5\nJīvaka suttaṃ」全文1次取occ1(块3224)；u56「2.1.6.\nUpāli suttaṃ」全文1次取occ1(块3240)；u57「2.1.7\nKukkuravatiya* suttaṃ」全文1次取occ1(块3304)；u58「2.1.8.\nAbhayarājakumāra suttaṃ.」全文1次取occ1(块3331)；u59「Bahuvedaniya1 suttaṃ.」全文1次取occ1(块3351)；u60「Apaṇṇaka suttaṃ.」全文1次取occ1(块3379)；u61「Ambalaṭṭhika1 rāhulovāda suttaṃ」全文1次取occ1(块3448)；u62「Mahārāhulovāda suttaṃ.」全文1次取occ1(块3485)；u63「Cūḷamāluṅkya suttaṃ.」全文1次取occ1(块3517)；u64「Mahāmāluṅkyasuttaṃ」全文2次取occ1(块3556)；u65「Bhaddālisuttaṃ.」全文1次取occ1(块3592)；u66「2.2.6\nLaṭukikopama suttaṃ」全文1次取occ1(块3650)；u67「Cātuma suttaṃ」全文2次取occ1(块3696)；u68「Naḷakapāna suttaṃ」全文2次取occ1(块3726)；u69「Gulissāni suttaṃ」全文2次取occ1(块3765)；u70「Kīṭāgiri suttaṃ」全文1次取occ1(块3794)；u71「2.3.1\nTevijjavacchagotta suttaṃ」全文1次取occ1(块3837)；u72「2.3.2\nAggivacchagotta suttaṃ.」全文1次取occ1(块3853)；u73「Mahāvacchagotta suttaṃ」全文1次取occ1(块3897)；u74「Dīghanakha suttaṃ」全文1次取occ1(块3948)；u75「Māgandiya suttaṃ」全文2次取occ1(块3971)；u76「Sandaka suttaṃ」全文1次取occ1(块4043)；u77「Mahāsakuludāyi suttaṃ」全文2次取occ1(块4124)；u78「Samaṇamaṇḍikā suttaṃ.」全文1次取occ1(块4216)；u79「2.3.9\nCūḷasakuludāyi suttaṃ」全文1次取occ1(块4247)；u80「Vekhanassa suttaṃ.」全文1次取occ1(块4341)；u81「Ghaṭīkārasuttaṃ」全文2次取occ1(块4383)；u82「2.4.2\nRaṭṭhapālasuttaṃ.」全文1次取occ1(块4431)；u83「2.4.3.\nMakhādevasuttaṃ」全文1次取occ1(块4575)；u84「Madhurasuttaṃ」全文2次取occ1(块4614)；u85「2.4.5\nBodhirājakumārasuttaṃ.」全文1次取occ1(块4681)；u86「Aṅgulimāla suttaṃ.」全文1次取occ1(块4806)；u87「Piyajātika suttaṃ」全文1次取occ1(块4851)；u88「Bāhitika suttaṃ.」全文1次取occ1(块4911)；u89「Dhammacetiya suttaṃ」全文2次取occ1(块4951)；u90「Kaṇṇakatthala suttaṃ」全文2次取occ1(块4981)；u91「Brahmāyusuttaṃ.」全文1次取occ1(块5043)；u92「Sela suttaṃ.」全文1次取occ1(块5129)；u93「2.5.3.\nAssalāyanasuttaṃ」全文1次取occ1(块5177)；u94「Ghoṭamukhasuttaṃ.」全文1次取occ1(块5256)；u95「2.5.5.\nCaṅkīsuttaṃ.」全文1次取occ1(块5306)；u96「Phasukārīsuttaṃ.」全文1次取occ1(块5398)；u97「2.5.7\nDhanañjānisuttaṃ」全文1次取occ1(块5436)；u98「2.5.8.\nVāseṭṭhasuttaṃ」全文1次取occ1(块5537)；u99「Subhasuttaṃ」全文2次取occ1(块5610)；u100「2.5.10\nSaṅgāravasuttaṃ.」全文1次取occ1(块5714)；u101「Devadaha suttaṃ」全文1次取occ1(块5803)；u102「Pañcattaya suttaṃ」全文1次取occ1(块5904)；u103「Kinti suttaṃ」全文2次取occ1(块5940)；u104「Sāmagāma suttaṃ」全文2次取occ1(块5970)；u105「Sunakkhatta suttaṃ」全文2次取occ1(块6015)；u106「Āneñjasappāya suttaṃ」全文2次取occ1(块6064)；u107「Gaṇakamoggallāna suttaṃ」全文1次取occ1(块6103)；u108「Gopakamoggallāna suttaṃ」全文1次取occ1(块6135)；u109「Mahāpuṇṇama suttaṃ」全文2次取occ1(块6193)；u110「Cūḷapuṇṇama suttaṃ」全文2次取occ1(块6268)；u111「Anupada suttaṃ」全文2次取occ1(块6312)；u112「Chabbisodhana suttaṃ」全文1次取occ1(块6335)；u113「Sappurisa suttaṃ」全文2次取occ1(块6365)；u114「Sevitabbāsevitabba suttaṃ」全文1次取occ1(块6401)；u115「Bahudhātuka suttaṃ」全文1次取occ1(块6487)；u116「Isigili suttaṃ」全文1次取occ1(块6540)；u117「Mahācattārīsaka suttaṃ」全文2次取occ1(块6575)；u118「Ānāpānasati suttaṃ」全文2次取occ1(块6632)；u119「Kāyagatāsati suttaṃ」全文2次取occ1(块6678)；u120「Saṅkhāruppatti suttaṃ」全文2次取occ1(块6743)；u121「Cūḷasuññata suttaṃ」全文1次取occ1(块6773)；u122「Mahāsuññata suttaṃ」全文2次取occ1(块6794)；u123「Acchariyabbhuta suttaṃ」全文2次取occ1(块6836)；u124「Bakkula suttaṃ」全文1次取occ1(块6869)；u125「Dantabhūmi sutraya」全文1次取occ1(块6910)；u126「Bhūmija suttaṃ」全文1次取occ1(块6960)；u127「Anuruddha suttaṃ」全文2次取occ1(块6993)；u128「Upakkilesa suttaṃ」全文1次取occ1(块7033)；u129「Bālapaṇḍita suttaṃ」全文1次取occ1(块7098)；u130「Devadūta suttaṃ」全文1次取occ1(块7188)；u131「Bhaddekaratta suttaṃ」全文2次取occ1(块7237)；u132「Ānanda bhaddekaratta suttaṃ」全文2次取occ1(块7258)；u133「Mahakaccānabhaddekaratta suttaṃ」全文1次取occ1(块7291)；u134「Lomasakaṅgiya bhaddekaratta suttaṃ」全文2次取occ1(块7382)；u135「Cūḷakammavibhaṅga suttaṃ」全文2次取occ1(块7427)；u136「Mahākammavibhaṅga suttaṃ」全文2次取occ1(块7455)；u137「Saḷāyatanavibhaṅga suttaṃ」全文1次取occ1(块7502)；u138「Uddesavibhaṅga suttaṃ」全文2次取occ1(块7534)；u139「Araṇavibhaṅga suttaṃ」全文1次取occ1(块7575)；u140「Dhātuvibhaṅga suttaṃ」全文1次取occ1(块7630)；u141「Saccavibhaṅga suttaṃ」全文2次取occ1(块7692)；u142「Dakkhiṇāvibhaṅga suttaṃ」全文2次取occ1(块7731)；u143「Anāthapiṇḍikovāda suttaṃ」全文2次取occ1(块7765)；u144「Channovāda suttaṃ」全文2次取occ1(块7814)；u145「Puṇṇovāda suttaṃ」全文2次取occ1(块7840)；u146「Nandakovāda suttaṃ」全文1次取occ1(块7868)；u147「Cūḷarāhulovāda suttaṃ」全文2次取occ1(块8138)；u148「Cha chakka suttaṃ」全文2次取occ1(块8234)；u149「Mahāsaḷāyatanika suttaṃ」全文2次取occ1(块8272)；u150「Nagaravindeyya suttaṃ」全文2次取occ1(块8305)；u151「Piṇḍapātapārisuddhi suttaṃ」全文2次取occ1(块8320)；u152「Indriyabhāvanā suttaṃ」全文2次取occ1(块8350)",
+        "卷界处理：第76經（Sandaka）止于toBefore「中部（二）」（块4110，occ 1），第106經（Āneñjasappāya）止于toBefore「中部（三）」（块6091，occ 1），卷首说明与 hr 块不入单元。第152經（Indriyabhāvanā）只写 from，止于文本末尾（含末后脚注块8379–8386）。其余单元止于下一单元起点锚点之前。"
+      ]
+    },
+    "t7d4f63a184": {
+      "short": "中部經典（1-4卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《中部經典》第1–4卷（通妙譯，CBETA 南傳 N09n0005），含第1–40經；本本无第41–152經（第41經起屬其他卷文件），故仅在1–40单元列refs。",
+      "align": "manual",
+      "notes": [
+        "本本结构：按卷拆分的CBETA文本，h lv2 标题含「第N經」共40个（第1「第一　根本法門經」至第40「第四十　馬邑小經」连续），篇/品标题（「第一篇　根本五十經篇」「初品　根本法門品」等）与卷首题名不入单元；末经止于toBefore「校注」（块5021），其后CBETA校注/漢譯南傳大藏經校注/新增校注不入单元。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u1「第一　根本法門經」全文2次取occ1(块7)；u2「第二　一切漏經」全文2次取occ1(块75)；u3「第三　法嗣經」全文2次取occ1(块171)；u4「第四　怖駭經」全文2次取occ1(块244)；u5「第五　無穢經」全文2次取occ1(块381)；u6「第六　願經」全文2次取occ1(块522)；u7「第七　布喻經」全文2次取occ1(块578)；u8「第八　削減經」全文2次取occ1(块650)；u9「第九　正見經」全文2次取occ1(块767)；u10「第一〇　念處經」全文1次取occ1(块939)；u11「第一一　獅子吼小經」全文1次取occ1(块1064)；u12「第一二　師子吼大經」全文1次取occ1(块1149)；u13「第一三　苦蘊大經」全文1次取occ1(块1426)；u14「第一四　苦蘊小經」全文1次取occ1(块1538)；u15「第一五　思量經」全文1次取occ1(块1644)；u16「第一六　心荒蕪經」全文1次取occ1(块1804)；u17「第一七　林藪經」全文1次取occ1(块1889)；u18「第一八　蜜丸經」全文1次取occ1(块1961)；u19「第一九　雙想經」全文1次取occ1(块2094)；u20「第二〇　想念止息經」全文1次取occ1(块2203)；u21「第二一　鋸喻經」全文1次取occ1(块2271)；u22「第二二　蛇喻經」全文1次取occ1(块2411)；u23「第二三　蟻垤經」全文1次取occ1(块2655)；u24「第二四　傳車經」全文1次取occ1(块2704)；u25「第二五　撒餌經」全文1次取occ1(块2802)；u26「第二六　聖求經」全文1次取occ1(块2951)；u27「第二七　象跡喻小經」全文1次取occ1(块3205)；u28「第二八　象跡喻大經」全文1次取occ1(块3353)；u29「第二九　心材喻大經」全文1次取occ1(块3469)；u30「第三〇　心材喻小經」全文1次取occ1(块3568)；u31「第三一　牛角林小經」全文1次取occ1(块3685)；u32「第三二　牛角林大經」全文1次取occ1(块3788)；u33「第三三　牧牛者大經」全文1次取occ1(块3908)；u34「第三四　牧牛者小經」全文1次取occ1(块3984)；u35「第三五　薩遮迦小經」全文1次取occ1(块4027)；u36「第三六　薩遮迦大經」全文1次取occ1(块4185)；u37「第三七　愛盡小經」全文1次取occ1(块4467)；u38「第三八　愛盡大經」全文1次取occ1(块4542)；u39「第三九　馬邑大經」全文1次取occ1(块4793)；u40「第四〇　馬邑小經」全文1次取occ1(块4956)",
+        "篇/品题排除（源中 p 题行+h lv2 题行成对，不入单元，作上一经终点锚点）：块1062「第二品　獅子吼品」全文2次取occ1；块2269「第三品　譬喻法品」全文2次取occ1；块3683「第四品　雙大品」全文2次取occ1",
+        "起锚点说明：本本每经经题在源中连续出现两次——先 p 题行（数字省写，如「第四一」/「第十一」），后 h lv2 题行（数字全写，如「第四十一」/「第十一」）；单元以第一次出现的 p 题行为起点锚点，两行经题同留本单元（第1–9經两行数字同形）。"
+      ]
+    },
+    "t7419364fe2": {
+      "short": "中部經典（5-8卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《中部經典》第5–8卷（通妙譯，CBETA 南傳 N10n0005），含第41–76經。",
+      "align": "manual",
+      "notes": [
+        "本本结构：h lv2 经题从第41「第四十一　薩羅村婆羅門經」至第76「第七十六　刪陀迦經」连续（36經），篇题「第二篇　中分五十經篇」、品题「第五品　雙小品」等不入单元；末经止于toBefore「校注」（块4167）。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u41「第四一　薩羅村婆羅門經」全文1次取occ1(块3)；u42「第四二　鞞蘭若村婆羅門經」全文1次取occ1(块92)；u43「第四三　有明大經」全文1次取occ1(块116)；u44「第四四　有明小經」全文1次取occ1(块234)；u45「第四五　得法小經」全文1次取occ1(块333)；u46「第四六　得法大經」全文1次取occ1(块409)；u47「第四七　思察經」全文1次取occ1(块533)；u48「第四八　憍賞彌經」全文1次取occ1(块591)；u49「第四九　梵天請經」全文1次取occ1(块681)；u50「第五〇　魔訶責經」全文1次取occ1(块796)；u51「第五一　乾達羅迦經」全文1次取occ1(块944)；u52「第五二　八城經」全文1次取occ1(块1121)；u53「第五三　有學經」全文1次取occ1(块1192)；u54「第五四　哺多利經」全文1次取occ1(块1283)；u55「第五五　耆婆迦經」全文1次取occ1(块1442)；u56「第五六　優波離經」全文1次取occ1(块1498)；u57「第五七　狗行者經」全文1次取occ1(块1770)；u58「第五八　無畏王子經」全文1次取occ1(块1849)；u59「第五九　多受經」全文1次取occ1(块1924)；u60「第六〇　無戲論經」全文1次取occ1(块1996)；u61「第六一　菴婆蘖林教誡羅睺羅經」全文1次取occ1(块2236)；u62「第六二　教誡羅睺羅大經」全文1次取occ1(块2340)；u63「第六三　摩羅迦小經」全文1次取occ1(块2443)；u64「第六四　摩羅迦大經」全文1次取occ1(块2542)；u65「第六五　跋陀利經」全文1次取occ1(块2625)；u66「第六六　鶉喻經」全文1次取occ1(块2795)；u67「第六七　車頭聚落經」全文1次取occ1(块2953)；u68「第六八　那羅伽波寧村經」全文1次取occ1(块3051)；u69「第六九　瞿尼師經」全文1次取occ1(块3171)；u70「第七〇　枳吒山邑經」全文1次取occ1(块3244)；u71「第七一　婆蹉衢多三明經」全文1次取occ1(块3388)；u72「第七二　婆蹉衢多火〔喻〕經」全文1次取occ1(块3428)；u73「第七三　婆蹉衢多大經」全文1次取occ1(块3539)；u74「第七四　長爪經」全文1次取occ1(块3689)；u75「第七五　摩犍提經」全文1次取occ1(块3763)；u76「第七六　刪陀迦經」全文1次取occ1(块3966)",
+        "篇/品题排除（源中 p 题行+h lv2 题行成对，不入单元，作上一经终点锚点）：块940「第二篇上　中分五十經篇上」全文1次取occ1；块2234「第二品　比丘品」全文2次取occ1；块3386「第三品上　普行者品上」全文1次取occ1",
+        "起锚点说明：本本每经经题在源中连续出现两次——先 p 题行（数字省写，如「第四一」/「第十一」），后 h lv2 题行（数字全写，如「第四十一」/「第十一」）；单元以第一次出现的 p 题行为起点锚点，两行经题同留本单元（第1–9經两行数字同形）。"
+      ]
+    },
+    "t293dfa63fb": {
+      "short": "中部經典（9-12卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《中部經典》第9–12卷（通妙譯，CBETA 南傳 N11n0005），含第77–110經。",
+      "align": "manual",
+      "notes": [
+        "本本结构：h lv2 经题从第77「第七七　善生優陀夷大經」至第110「第一一〇　滿月小經」连续（34經），品题「第四品　王品」「第五品　婆羅門品」「初品　天臂品」等不入单元；末经止于toBefore「校注」（块4099）。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u77「第七七　善生優陀夷大經」全文2次取occ1(块2)；u78「第七八　沙門文祁子經」全文2次取occ1(块288)；u79「第七九　善生優陀夷小經」全文2次取occ1(块379)；u80「第八〇　鞞摩那修經」全文2次取occ1(块545)；u81「第八一　陶師經」全文2次取occ1(块625)；u82「第八二　賴吒惒羅經」全文2次取occ1(块758)；u83「第八三　大天㮈林經」全文2次取occ1(块1060)；u84「第八四　摩偷羅經」全文2次取occ1(块1179)；u85「第八五　菩提王子經」全文2次取occ1(块1299)；u86「第八六　鴦掘摩經」全文2次取occ1(块1384)；u87「第八七　愛生經」全文2次取occ1(块1527)；u88「第八八　鞞訶提經」全文2次取occ1(块1617)；u89「第八九　法莊嚴經」全文2次取occ1(块1692)；u90「第九〇　普棘刺林經」全文2次取occ1(块1785)；u91「第九一　梵摩經」全文2次取occ1(块1911)；u92「第九二　施羅經」全文2次取occ1(块2089)；u93「第九三　阿攝惒經〔阿攝羅耶那〕」全文2次取occ1(块2092)；u94「第九四　瞿哆牟伽經」全文2次取occ1(块2259)；u95「第九五　商伽經」全文2次取occ1(块2345)；u96「第九六　鬱瘦歌邏經」全文2次取occ1(块2522)；u97「第九七　陀然經」全文2次取occ1(块2624)；u98「第九八　婆私吒經」全文2次取occ1(块2769)；u99「第九九　須婆經」全文2次取occ1(块2772)；u100「第一〇〇　傷歌邏經」全文2次取occ1(块2968)；u101「第一〇一　天臂經」全文2次取occ1(块3032)；u102「第一〇二　五三經」全文2次取occ1(块3218)；u103「第一〇三　如何經」全文2次取occ1(块3340)；u104「第一〇四　舍彌村經」全文2次取occ1(块3405)；u105「第一〇五　善星經」全文2次取occ1(块3520)；u106「第一〇六　不動利益經」全文2次取occ1(块3642)；u107「第一〇七　算數家目犍連經」全文2次取occ1(块3707)；u108「第一〇八　瞿默目犍連經」全文2次取occ1(块3804)；u109「第一〇九　滿月大經」全文2次取occ1(块3942)；u110「第一一〇　滿月小經」全文2次取occ1(块4028)",
+        "篇/品题排除（源中 p 题行+h lv2 题行成对，不入单元，作上一经终点锚点）：块623「第四品　王品」全文2次取occ1；块1909「第五品　婆羅門品」全文2次取occ1；块3028「第三篇上　後分五十經篇上」全文1次取occ1",
+        "起锚点说明：本本每经经题在源中连续出现两次——先 p 题行（数字省写，如「第四一」/「第十一」），后 h lv2 题行（数字全写，如「第四十一」/「第十一」）；单元以第一次出现的 p 题行为起点锚点，两行经题同留本单元（第1–9經两行数字同形）。"
+      ]
+    },
+    "t164c02ef2e": {
+      "short": "中部經典（13-16卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《中部經典》第13–16卷（通妙譯，CBETA 南傳 N12n0005），含第111–152經。",
+      "align": "manual",
+      "notes": [
+        "本本结构：h lv2 经题从第111「第一一一　不斷經」至第152「第一五二　根修習經」连续（42經），品题「第二品　不斷品」「第三品　空　品」「第四品　分別品」「第五品　六處品」不入单元；末经止于toBefore「校注」（块4368）。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u111「第一一一　不斷經」全文2次取occ1(块3)；u112「第一一二　六淨經」全文2次取occ1(块76)；u113「第一一三　善士經」全文2次取occ1(块183)；u114「第一一四　應習不應習經」全文2次取occ1(块305)；u115「第一一五　多界經」全文2次取occ1(块533)；u116「第一一六　仙吞經」全文2次取occ1(块633)；u117「第一一七　大四十經」全文2次取occ1(块712)；u118「第一一八　入出息念經」全文2次取occ1(块818)；u119「第一一九　身行念經」全文2次取occ1(块954)；u120「第一二〇　行生經」全文2次取occ1(块1108)；u121「第一二一　空小經」全文2次取occ1(块1175)；u122「第一二二　空大經」全文2次取occ1(块1253)；u123「第一二三　希有未曾有法經」全文2次取occ1(块1378)；u124「第一二四　薄拘羅經」全文2次取occ1(块1476)；u125「第一二五　調御地經」全文2次取occ1(块1537)；u126「第一二六　浮彌經」全文2次取occ1(块1676)；u127「第一二七　阿那律經」全文2次取occ1(块1782)；u128「第一二八　隨煩惱經」全文2次取occ1(块1901)；u129「第一二九　賢愚經」全文2次取occ1(块2057)；u130「第一三〇　天使經」全文2次取occ1(块2290)；u131「第一三一　一夜賢者經」全文2次取occ1(块2425)；u132「第一三二　阿難一夜賢者經」全文2次取occ1(块2469)；u133「第一三三　大迦旃延一夜賢者經」全文2次取occ1(块2515)；u134「第一三四　盧夷強耆一夜賢者經」全文2次取occ1(块2650)；u135「第一三五　小業分別經」全文2次取occ1(块2705)；u136「第一三六　大業分別經」全文2次取occ1(块2782)；u137「第一三七　六處分別經」全文2次取occ1(块2920)；u138「第一三八　總說分別經」全文2次取occ1(块3034)；u139「第一三九　無諍分別經」全文2次取occ1(块3150)；u140「第一四〇　界分別經」全文2次取occ1(块3275)；u141「第一四一　諦分別經」全文2次取occ1(块3430)；u142「第一四二　施分別經」全文2次取occ1(块3510)；u143「第一四三　教給孤獨經」全文2次取occ1(块3599)；u144「第一四四　教闡陀經」全文2次取occ1(块3689)；u145「第一四五　教富樓那經」全文2次取occ1(块3748)；u146「第一四六　教難陀迦經」全文2次取occ1(块3810)；u147「第一四七　教羅睺羅小經」全文2次取occ1(块3964)；u148「第一四八　六六經」全文2次取occ1(块4015)；u149「第一四九　大六處經」全文2次取occ1(块4121)；u150「第一五〇　頻頭城經」全文2次取occ1(块4174)；u151「第一五一　乞食清淨經」全文2次取occ1(块4229)；u152「第一五二　根修習經」全文2次取occ1(块4296)",
+        "篇/品题排除（源中 p 题行+h lv2 题行成对，不入单元，作上一经终点锚点）：块1173「第三品　空　品」全文2次取occ1；块2423「第四品　分別品」全文2次取occ1；块3597「第五品　六處品」全文2次取occ1",
+        "起锚点说明：本本每经经题在源中连续出现两次——先 p 题行（数字省写，如「第四一」/「第十一」），后 h lv2 题行（数字全写，如「第四十一」/「第十一」）；单元以第一次出现的 p 题行为起点锚点，两行经题同留本单元（第1–9經两行数字同形）。"
+      ]
+    },
+    "t59375f71e9": {
+      "short": "長部經典（1-14卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《長部經典》第1–14卷（通妙譯，CBETA 南傳 N06n0004），含第1–14經（梵網經至大本經）；本本无第15–34經（屬其他卷文件），仅在第153–166单元（長部1–14）列refs。",
+      "align": "manual",
+      "notes": [
+        "本本结构：h lv2 经题从第1「一　梵網經」至第14「一四　大本經」连续（14經），诵品标题（「第一　誦品」「小　戒」等）与卷首题名不入单元；末经止于toBefore「校注」（块5037）。经题「一　梵網經一　梵網經」原文重复两遍（块1），照录为锚点原文。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u1「一　梵網經一　梵網經」全文1次取occ1(块1)；u2「二　沙門果經」全文2次取occ1(块845)；u3「三　阿摩晝經」全文2次取occ1(块1539)；u4「四　種德經」全文2次取occ1(块1952)；u5「五　究羅檀頭經」全文2次取occ1(块2216)；u6「六　摩訶梨經」全文2次取occ1(块2539)；u7「七　闍利經」全文2次取occ1(块2693)；u8「八　迦葉師子吼經」全文2次取occ1(块2706)；u9「九　布吒婆樓經」全文2次取occ1(块2983)；u10「一〇　須婆經」全文2次取occ1(块3377)；u11「一一　堅固經」全文2次取occ1(块3487)；u12「一二　露遮經」全文2次取occ1(块3678)；u13「一三　三明經」全文2次取occ1(块3853)；u14「一四　大本經」全文2次取occ1(块4194)",
+        "起锚点说明：本本每经经题多数连续出现两次（p 题行与 h lv2 题行同文），单元以紧邻 h 前、同文的 p 题行为起点，两行经题同留本单元；第1經（块1 h，无前置 p 题行）、第18經（块2423 h 题「一八　闍尼沙經一八　闍尼沙經」重复两遍，无 p 题行）、第27經（块1094 h 題重复两遍，无 p 题行）以 h 题块为锚点。誦品等小标题位于各經内部，随所在单元保留。"
+      ]
+    },
+    "tafc50b122c": {
+      "short": "長部經典（15-23卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《長部經典》第15–23卷（通妙譯，CBETA 南傳 N07n0004），含第15–23經。",
+      "align": "manual",
+      "notes": [
+        "本本结构：h lv2 经题从第15「一五　大緣經」至第23「二三　弊宿經」连续（9經），诵品标题不入单元；末经止于toBefore「校注」（块4975）。第18經题原文「一八　闍尼沙經一八　闍尼沙經」重复两遍，照录为锚点。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u15「一五　大緣經」全文2次取occ1(块1)；u16「一六　大般涅槃經」全文2次取occ1(块294)；u17「一七　大善見王經」全文2次取occ1(块1952)；u18「一八　闍尼沙經一八　闍尼沙經」全文1次取occ1(块2423)；u19「一九　大典尊經」全文2次取occ1(块2692)；u20「二〇　大會經」全文2次取occ1(块3203)；u21「二一　帝釋所問經」全文2次取occ1(块3639)；u22「二二　大念處經」全文2次取occ1(块4109)；u23「二三　弊宿經」全文2次取occ1(块4463)",
+        "起锚点说明：本本每经经题多数连续出现两次（p 题行与 h lv2 题行同文），单元以紧邻 h 前、同文的 p 题行为起点，两行经题同留本单元；第1經（块1 h，无前置 p 题行）、第18經（块2423 h 题「一八　闍尼沙經一八　闍尼沙經」重复两遍，无 p 题行）、第27經（块1094 h 題重复两遍，无 p 题行）以 h 题块为锚点。誦品等小标题位于各經内部，随所在单元保留。"
+      ]
+    },
+    "t9150c75f22": {
+      "short": "長部經典（24-34卷）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《長部經典》第24–34卷（通妙譯，CBETA 南傳 N08n0004），含第24–34經。",
+      "align": "manual",
+      "notes": [
+        "本本结构：h lv2 经题从第24「二四　波梨經」至第34「三四　十上經」连续（11經），诵品标题不入单元；末经止于toBefore「校注」（块4301）。第27經題原文「二七　起世因本經二七　起世因本經」重复两遍，照录为锚点。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u24「二四　波梨經」全文2次取occ1(块1)；u25「二五　優曇婆邏師子吼經」全文2次取occ1(块514)；u26「二六　轉輪聖王師子吼經」全文2次取occ1(块799)；u27「二七　起世因本經二七　起世因本經」全文1次取occ1(块1094)；u28「二八　自歡喜經」全文2次取occ1(块1350)；u29「二九　清淨經」全文2次取occ1(块1598)；u30「三〇　三十二相經」全文2次取occ1(块1994)；u31「三一　教授尸伽羅越經」全文2次取occ1(块2621)；u32「三二　阿吒曩胝經」全文2次取occ1(块2909)；u33「三三　等誦經」全文2次取occ1(块3235)；u34「三四　十上經」全文2次取occ1(块4001)",
+        "起锚点说明：本本每经经题多数连续出现两次（p 题行与 h lv2 题行同文），单元以紧邻 h 前、同文的 p 题行为起点，两行经题同留本单元；第1經（块1 h，无前置 p 题行）、第18經（块2423 h 题「一八　闍尼沙經一八　闍尼沙經」重复两遍，无 p 题行）、第27經（块1094 h 題重复两遍，无 p 题行）以 h 题块为锚点。誦品等小标题位于各經内部，随所在单元保留。"
+      ]
+    },
+    "tf091320f7e": {
+      "short": "長部·巴利原文",
+      "role": "对读",
+      "group": "巴利原文",
+      "canBase": true,
+      "year": -89,
+      "dateText": "约前1世纪写定（PTS 本，GRETIL 电子文本）",
+      "desc": "Dīgha Nikāya（長部，巴利原文），GRETIL 电子文本，全本34經；覆盖第153–186单元（長部1–34）。",
+      "align": "manual",
+      "notes": [
+        "本本结构：GRETIL 本分「長部（一）（二）（三）」，卷首题名/版权说明/hr 块（块0–16 首段、块2604–2617 卷二卷首、块4473–4489 卷三卷首）不入单元。34經经题块：1块17、2块288、3块517、4块820、5块1050、6块1323、7块1495、8块1618、9块1774、10块1998、11块2119、12块2255、13块2408、14块2618、15块2846、16块2991、17块3530、18块3629、19块3713、20块3867、21块3949、22块4104、23块4322、24块4490、25块4669、26块4824、27块5077、28块5161、29块5251、30块5367、31块5551、32块5655、33块5821、34块6243。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u1「Brahmajālasuttaṃ」全文2次取occ1(块17)；u2「Sāmaññaphalasuttaṃ」全文2次取occ1(块288)；u3「Ambaṭṭhasuttaṃ」全文2次取occ1(块517)；u4「soṇadaṇḍasuttaṃ」全文1次取occ1(块820)；u5「Kūṭadantasuttaṃ」全文2次取occ1(块1050)；u6「mahālisuttaṃ」全文1次取occ1(块1323)；u7「jāliya suttaṃ」全文1次取occ1(块1495)；u8「sīhanādasuttaṃ」全文3次取occ1(块1618)；u9「poṭṭhapādasuttaṃ」全文1次取occ1(块1774)；u10「subhasuttaṃ」全文1次取occ1(块1998)；u11「kevaḍḍha suttaṃ」全文1次取occ1(块2119)；u12「lohiccasuttaṃ」全文1次取occ1(块2255)；u13「tevijjasuttaṃ」全文1次取occ1(块2408)；u14「Mahāpadānasuttaṃ」全文2次取occ1(块2618)；u15「2 Mahānidānasuttaṃ」全文1次取occ1(块2846)；u16「mahāparinibbānasuttaṃ」全文1次取occ1(块2991)；u17「mahāsudassanasuttaṃ」全文1次取occ1(块3530)；u18「Janavasabhasuttaṃ」全文2次取occ1(块3629)；u19「mahāgovindasuttaṃ」全文1次取occ1(块3713)；u20「mahāsamayasuttaṃ」全文1次取occ1(块3867)；u21「sakkapañha suttaṃ」全文1次取occ1(块3949)；u22「mahāsatipaṭṭhānasuttaṃ」全文1次取occ1(块4104)；u23「pāyāsisuttaṃ」全文1次取occ1(块4322)；u24「Pāthikasuttaṃ」全文2次取occ1(块4490)；u25「Udumbarikasuttaṃ」全文2次取occ1(块4669)；u26「Cakkavattisuttaṃ」全文1次取occ1(块4824)；u27「Aggaññasuttaṃ」全文2次取occ1(块5077)；u28「sampasādaniya suttaṃ」全文1次取occ1(块5161)；u29「pāsādikasuttaṃ」全文1次取occ1(块5251)；u30「Lakkhaṇasuttaṃ」全文3次取occ1(块5367)；u31「Sīgālasuttaṃ」全文1次取occ1(块5551)；u32「Āṭānāṭiyasuttaṃ」全文2次取occ1(块5655)；u33「saṅgītisuttaṃ」全文1次取occ1(块5821)；u34「dasuttarasuttaṃ」全文1次取occ1(块6243)",
+        "边界与卷界：第13經（Tevijjasuttaṃ）止于toBefore「長部（二）」（块2604，occ 1）；第23經（Pāyāsisuttaṃ）止于toBefore「長部（三）」（块4473，occ 1）。第14經起点「1. Mahāpadānasuttaṃ」在块2618块内（其前「Namo tassa…」一并留在卷首不入单元），第27經起点「Aggaññasuttaṃ」在块5077块尾（同块前半为第26經末题与脚注，已随第26經收尾），第34經（Dasuttarasuttaṃ）只写 from，止于文本末尾（块6540）。"
+      ]
+    },
+    "t00a7f60116": {
+      "short": "法句經（悟醒譯）",
+      "role": "对读",
+      "group": "中译",
+      "canBase": true,
+      "desc": "漢譯南傳大藏經《法句經》（悟醒譯，CBETA 南傳 N26n0009），全本26品；覆盖第187–212单元。",
+      "align": "manual",
+      "notes": [
+        "本本结构：26品。第1品「一　雙品」的题名同时出现在块1(p)与块4(p)两次（块2(h)为「法句經」、块3为「歸命彼世尊應供等覺者」），故第1单元以「一　雙品」第2次出现（块4）为起点，块0–3（书题、重复品题、归敬句）不入单元。第2–26品在源中每品品题连续出现两次：先 p 行（块54、81、105、140、177、210、234、271、301、340、365、389、415、455、482、508、540、585、623、660、697、728、759、817、866）后 h lv2 行（块55、82、106、141、178、211、235、272、302、341、366、390、416、456、483、509、541、586、624、661、698、729、760、818、867）；各单元以品题第一次出现（p 行）为起点，两行品题同留本单元，避免上一单元末尾残留下一品题行。第26品止于toBefore「校注」（块958，occ 1）。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u1「一　雙品」全文2次取occ2(块4)；u2「二　不放逸品」全文2次取occ1(块54)；u3「三　心品」全文2次取occ1(块81)；u4「四　華品」全文2次取occ1(块105)；u5「五　愚品」全文2次取occ1(块140)；u6「六　賢品」全文2次取occ1(块177)；u7「七　阿羅漢品」全文2次取occ1(块210)；u8「八　千品」全文2次取occ1(块234)；u9「九　惡品」全文2次取occ1(块271)；u10「一〇　刀杖品」全文2次取occ1(块301)；u11「一一　老品」全文2次取occ1(块340)；u12「一二　自己品」全文2次取occ1(块365)；u13「一三　世品」全文2次取occ1(块389)；u14「一四　佛陀品」全文2次取occ1(块415)；u15「一五　安樂品」全文2次取occ1(块455)；u16「一六　愛好品」全文2次取occ1(块482)；u17「一七　忿怒品」全文2次取occ1(块508)；u18「一八　垢穢品」全文2次取occ1(块540)；u19「一九　法住品」全文2次取occ1(块585)；u20「二〇　道品」全文2次取occ1(块623)；u21「二一　雜品」全文2次取occ1(块660)；u22「二二　地獄品」全文2次取occ1(块697)；u23「二三　象品」全文2次取occ1(块728)；u24「二四　愛欲品」全文2次取occ1(块759)；u25「二五　比丘品」全文2次取occ1(块817)；u26「二六　婆羅門品」全文2次取occ1(块866)",
+        "起锚点说明：第2–26品品题连续两次出现（先 p 行后 h lv2 行），单元以 p 行为起点，两行品题同留本单元；第1品以块4「一　雙品」第2次出现为起点。"
+      ]
+    },
+    "t642656cc19": {
+      "short": "法句經·巴利原文",
+      "role": "对读",
+      "group": "巴利原文",
+      "canBase": true,
+      "year": -89,
+      "dateText": "约前1世纪写定（PTS 本，GRETIL 电子文本）",
+      "desc": "Khuddaka Nikāya（一）所含 Dhammapada 巴利原文（PTS/GRETIL 本，块125–649「法句經（Dhammapada）上」），全本26品；覆盖第187–212单元。同一文本块650–1100另收 John Richards 本 Dhammapada（「下」），为重复副本，本配置只用「上」本，未收「下」本。",
+      "align": "manual",
+      "notes": [
+        "本本结构：file 内含 小誦經(块1–124)、法句經上(PTS/GRETIL，块125–649)、法句經下(John Richards，块650–1100)、自說經(块1101–1961)、如是語經(块1962–3071)、經集、天宮事、餓鬼事；本配置只取「法句經上」26品，块138「1. Yamakavaggo.」至块636「Brāhmaṇavaggo chabbīsatimo.」，第26品止于toBefore「Vagguddānaṃ.」（块637，occ 1）；块637–649（Vagguddānaṃ、Gāthuddānaṃ、Dhammapada pāḷi niṭṭhitā.）与「下」本均不入单元。",
+        "源本次第与笔误：第5品题「4. Bālavaggo.」（块207，编号误作4，应为5），第6品题「6. Paṇḍitavaggo.」（块225，缺第5号直接跳6，原文如此）；第4品题块190无编号「Pupphavaggo.」，第11品块311无编号「Jarāvaggo.」，第23品题「23. Nāgavaggo.」嵌在块521块内（同块前半「Nirayavaggo dvāvīsatimo.」为第22品末题），故这两处用字符锚点精确切分（第22品收至「23. Nāgavaggo.」前，第23品自「23. Nāgavaggo.」起）。",
+        "锚点核验（锚点原文｜全文出现总次数｜所取 occurrence｜所在块）：u1「1. Yamakavaggo.」全文1次取occ1(块138)；u2「2. Appamādavaggo.」全文1次取occ1(块161)；u3「3. Cittavaggo.」全文1次取occ1(块176)；u4「Pupphavaggo.」全文1次取occ1(块190)；u5「4. Bālavaggo.」全文1次取occ1(块207)；u6「6. Paṇḍitavaggo.」全文1次取occ1(块225)；u7「7. Arahantavaggo.」全文1次取occ1(块243)；u8「8. Sahassavaggo.」全文1次取occ1(块255)；u9「9. Pāpavaggo.」全文1次取occ1(块275)；u10「10. Daṇaḍavaggo.」全文1次取occ1(块292)；u11「Jarāvaggo.」全文1次取occ1(块311)；u12「12. Attavaggo.」全文1次取occ1(块326)；u13「13. Lokavaggo.」全文1次取occ1(块339)；u14「14. Buddhavaggo.」全文1次取occ1(块353)；u15「15. Sukhavaggo.」全文1次取occ1(块376)；u16「16. Piyavaggo.」全文1次取occ1(块392)；u17「17. Kodhavaggo.」全文1次取occ1(块406)；u18「18. Malavaggo.」全文1次取occ1(块423)；u19「19. Dhammaṭṭhavaggo.」全文1次取occ1(块446)；u20「20. Maggavaggo.」全文1次取occ1(块466)；u21「21. Pakiṇṇakavaggo.」全文1次取occ1(块487)；u22「22. Niraya vaggo.」全文1次取occ1(块504)；u23「23. Nāgavaggo.」全文1次取occ1(块521)；u24「24. Taṇhāvaggo.」全文1次取occ1(块538)；u25「25. Bhikkhuvaggo.」全文1次取occ1(块568)；u26「26. Brāhmaṇavaggo.」全文1次取occ1(块593)"
+      ]
+    },
+    "td431d5e044": {
+      "short": "Max Müller 英译",
+      "role": "译文",
+      "group": "英译",
+      "canBase": true,
+      "year": 1881,
+      "dateText": "1881（F. Max Müller 译，Sacred Books of the East, Vol. X）",
+      "desc": "The Dhammapada（Max Müller 英译，SBE 第十卷，Project Gutenberg #2017），26章全；覆盖第187–212单元。",
+      "align": "manual",
+      "notes": [
+        "本本为 kind:text 整块区间：源含 405 个 t=li 列表块（经文逐偈为 li），构建器 inline 只接受 h/p，故保留整块区间。各章区间 [起,止)：第1章 [10,31)、第2章 [31,44)、第3章 [44,56)、第4章 [56,72)、第5章 [72,89)、第6章 [89,103)、第7章 [103,114)、第8章 [114,130)、第9章 [130,144)、第10章 [144,162)、第11章 [162,173)、第12章 [173,184)、第13章 [184,197)、第14章 [197,215)、第15章 [215,228)、第16章 [228,241)、第17章 [241,255)、第18章 [255,277)、第19章 [277,292)、第20章 [292,310)、第21章 [310,327)、第22章 [327,342)、第23章 [342,357)、第24章 [357,384)、第25章 [384,408)、第26章 [408,450)（文本末尾）。起点均为该本章题块「Chapter I. …」至「Chapter XXVI. The Brahmana (Arhat)」块首。",
+        "块0–9（书名页、Contents 目录块8、块9「DHAMMAPADA」）不入单元；块8目录块中含全部章名但非正文，未作锚点。区间首尾相接、无空洞无重叠，末章收到文本末尾（块449为末块）。"
+      ]
+    },
+    "tafd67d7067": {
+      "short": "Woodward 英译",
+      "role": "译文",
+      "group": "英译",
+      "canBase": true,
+      "year": 1921,
+      "dateText": "1921（F. L. Woodward 译，Theosophical Publishing House）",
+      "desc": "The Buddha's Path of Virtue: A Translation of the Dhammapada（Woodward 英译，Project Gutenberg #35185），26章全；覆盖第187–212单元。",
+      "align": "manual",
+      "notes": [
+        "本本为 kind:text 整块区间：源含 5 个 t=li 块与 2 个 t=hr 块，构建器 inline 只接受 h/p，故保留整块区间。各章区间 [起,止)：第1章 [51,77)、第2章 [77,97)、第3章 [97,113)、第4章 [113,135)、第5章 [135,154)、第6章 [154,171)、第7章 [171,187)、第8章 [187,211)、第9章 [211,226)、第10章 [226,245)、第11章 [245,258)、第12章 [258,273)、第13章 [273,291)、第14章 [291,315)、第15章 [315,332)、第16章 [332,349)、第17章 [349,370)、第18章 [370,399)、第19章 [399,423)、第20章 [423,449)、第21章 [449,473)、第22章 [473,490)、第23章 [490,510)、第24章 [510,548)、第25章 [548,586)、第26章 [586,641)（文本末尾）。起点均为该本章题块「CHAPTER ONE.」至「CHAPTER TWENTY-SIX.」块首（各章次块为章名，如块587「THE BRAHMANA.」）。",
+        "块0–50（书名页、献词、CONTENTS、Foreword、Translator's Preface）不入单元；第26章含章末脚注块628–640，止于文本末尾（块640为末块）。区间首尾相接、无空洞无重叠。源第26章正文偈号有重号/跳号（块594起出现390、块622作415等），原文照录未改。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一　根本法門經",
+      "part": "中部",
+      "note": "中译锚点「第一　根本法門經」（t7d4f63a184 全文 2 次，取 occ 1，块 7）；巴利锚点「Mūlapariyāyasuttaṃ」（t05a337013b 全文 3 次，取 occ 1，块 18）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mūlapariyāyasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一　根本法門經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二　一切漏經",
+      "part": "中部",
+      "note": "中译锚点「第二　一切漏經」（t7d4f63a184 全文 2 次，取 occ 1，块 75）；巴利锚点「Sabbāsavasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 233）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sabbāsavasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二　一切漏經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三　法嗣經",
+      "part": "中部",
+      "note": "中译锚点「第三　法嗣經」（t7d4f63a184 全文 2 次，取 occ 1，块 171）；巴利锚点「Dhammadāyādasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 270）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dhammadāyādasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三　法嗣經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四　怖駭經",
+      "part": "中部",
+      "note": "中译锚点「第四　怖駭經」（t7d4f63a184 全文 2 次，取 occ 1，块 244）；巴利锚点「1.1.4.\nBhayabheravasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 301）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "1.1.4.\nBhayabheravasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第四　怖駭經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五　無穢經",
+      "part": "中部",
+      "note": "中译锚点「第五　無穢經」（t7d4f63a184 全文 2 次，取 occ 1，块 381）；巴利锚点「Anaṅgaṇasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 350）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Anaṅgaṇasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第五　無穢經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六　願經",
+      "part": "中部",
+      "note": "中译锚点「第六　願經」（t7d4f63a184 全文 2 次，取 occ 1，块 522）；巴利锚点「Ākaṅkheyyasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 405）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ākaṅkheyyasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第六　願經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七　布喻經",
+      "part": "中部",
+      "note": "中译锚点「第七　布喻經」（t7d4f63a184 全文 2 次，取 occ 1，块 578）；巴利锚点「Vatthūpamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 437）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Vatthūpamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第七　布喻經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八　削減經",
+      "part": "中部",
+      "note": "中译锚点「第八　削減經」（t7d4f63a184 全文 2 次，取 occ 1，块 650）；巴利锚点「Sallekha suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 467）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sallekha suttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第八　削減經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九　正見經",
+      "part": "中部",
+      "note": "中译锚点「第九　正見經」（t7d4f63a184 全文 2 次，取 occ 1，块 767）；巴利锚点「Sammādiṭṭhisuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 598）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sammādiṭṭhisuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第九　正見經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十　念處經",
+      "part": "中部",
+      "note": "中译锚点「第一〇　念處經」（t7d4f63a184 全文 1 次，取 occ 1，块 939）；止于篇/品题「第二品　獅子吼品」前（块1062，全文2次取occ1）；巴利锚点「Satipaṭṭhānasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 710）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Satipaṭṭhānasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一〇　念處經",
+          "occurrence": 1,
+          "toBefore": "第二品　獅子吼品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十一　獅子吼小經",
+      "part": "中部",
+      "note": "中译锚点「第一一　獅子吼小經」（t7d4f63a184 全文 1 次，取 occ 1，块 1064）；巴利锚点「Cūḷasīhanādasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 807）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷasīhanādasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一一　獅子吼小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十二　師子吼大經",
+      "part": "中部",
+      "note": "中译锚点「第一二　師子吼大經」（t7d4f63a184 全文 1 次，取 occ 1，块 1149）；巴利锚点「Mahāsīhanādasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 844）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāsīhanādasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一二　師子吼大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十三　苦蘊大經",
+      "part": "中部",
+      "note": "中译锚点「第一三　苦蘊大經」（t7d4f63a184 全文 1 次，取 occ 1，块 1426）；巴利锚点「1.2.3.\nMahādukkhakkhandha suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 950）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "1.2.3.\nMahādukkhakkhandha suttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一三　苦蘊大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十四　苦蘊小經",
+      "part": "中部",
+      "note": "中译锚点「第一四　苦蘊小經」（t7d4f63a184 全文 1 次，取 occ 1，块 1538）；巴利锚点「Cūḷadukkhakkhandha suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 1005）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷadukkhakkhandha suttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一四　苦蘊小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十五　思量經",
+      "part": "中部",
+      "note": "中译锚点「第一五　思量經」（t7d4f63a184 全文 1 次，取 occ 1，块 1644）；巴利锚点「Anumānasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1046）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Anumānasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一五　思量經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十六　心荒蕪經",
+      "part": "中部",
+      "note": "中译锚点「第一六　心荒蕪經」（t7d4f63a184 全文 1 次，取 occ 1，块 1804）；巴利锚点「Cetokhilasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1136）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cetokhilasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一六　心荒蕪經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十七　林藪經",
+      "part": "中部",
+      "note": "中译锚点「第一七　林藪經」（t7d4f63a184 全文 1 次，取 occ 1，块 1889）；巴利锚点「Vanapatthasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1185）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Vanapatthasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一七　林藪經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十八　蜜丸經",
+      "part": "中部",
+      "note": "中译锚点「第一八　蜜丸經」（t7d4f63a184 全文 1 次，取 occ 1，块 1961）；巴利锚点「Madhupiṇḍikasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1226）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Madhupiṇḍikasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一八　蜜丸經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第十九　雙想經",
+      "part": "中部",
+      "note": "中译锚点「第一九　雙想經」（t7d4f63a184 全文 1 次，取 occ 1，块 2094）；巴利锚点「Dvedhāvitakkasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1275）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dvedhāvitakkasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第一九　雙想經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十　想念止息經",
+      "part": "中部",
+      "note": "中译锚点「第二〇　想念止息經」（t7d4f63a184 全文 1 次，取 occ 1，块 2203）；止于篇/品题「第三品　譬喻法品」前（块2269，全文2次取occ1）；巴利锚点「1.2.10\nVitakkasaṇṭhānasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 1310）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "1.2.10\nVitakkasaṇṭhānasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二〇　想念止息經",
+          "occurrence": 1,
+          "toBefore": "第三品　譬喻法品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十一　鋸喻經",
+      "part": "中部",
+      "note": "中译锚点「第二一　鋸喻經」（t7d4f63a184 全文 1 次，取 occ 1，块 2271）；巴利锚点「Kakacūpamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1339）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kakacūpamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二一　鋸喻經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十二　蛇喻經",
+      "part": "中部",
+      "note": "中译锚点「第二二　蛇喻經」（t7d4f63a184 全文 1 次，取 occ 1，块 2411）；巴利锚点「Alagaddūpamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1382）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Alagaddūpamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二二　蛇喻經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十三　蟻垤經",
+      "part": "中部",
+      "note": "中译锚点「第二三　蟻垤經」（t7d4f63a184 全文 1 次，取 occ 1，块 2655）；巴利锚点「Vammikasuttaṃ *」（t05a337013b 全文 1 次，取 occ 1，块 1480）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Vammikasuttaṃ *",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二三　蟻垤經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十四　傳車經",
+      "part": "中部",
+      "note": "中译锚点「第二四　傳車經」（t7d4f63a184 全文 1 次，取 occ 1，块 2704）；巴利锚点「Rathavinīta suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 1512）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Rathavinīta suttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二四　傳車經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十五　撒餌經",
+      "part": "中部",
+      "note": "中译锚点「第二五　撒餌經」（t7d4f63a184 全文 1 次，取 occ 1，块 2802）；巴利锚点「Nivāpasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 1547）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Nivāpasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二五　撒餌經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十六　聖求經",
+      "part": "中部",
+      "note": "中译锚点「第二六　聖求經」（t7d4f63a184 全文 1 次，取 occ 1，块 2951）；巴利锚点「Ariyapariyesanasuttaṃ.*」（t05a337013b 全文 1 次，取 occ 1，块 1599）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ariyapariyesanasuttaṃ.*",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二六　聖求經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十七　象跡喻小經",
+      "part": "中部",
+      "note": "中译锚点「第二七　象跡喻小經」（t7d4f63a184 全文 1 次，取 occ 1，块 3205）；巴利锚点「Cūḷahatthipadopamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1701）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷahatthipadopamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二七　象跡喻小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十八　象跡喻大經",
+      "part": "中部",
+      "note": "中译锚点「第二八　象跡喻大經」（t7d4f63a184 全文 1 次，取 occ 1，块 3353）；巴利锚点「Mahāhatthipadopamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1765）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāhatthipadopamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二八　象跡喻大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第二十九　心材喻大經",
+      "part": "中部",
+      "note": "中译锚点「第二九　心材喻大經」（t7d4f63a184 全文 1 次，取 occ 1，块 3469）；巴利锚点「Mahāsāropamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1817）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāsāropamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第二九　心材喻大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十　心材喻小經",
+      "part": "中部",
+      "note": "中译锚点「第三〇　心材喻小經」（t7d4f63a184 全文 1 次，取 occ 1，块 3568）；止于篇/品题「第四品　雙大品」前（块3683，全文2次取occ1）；巴利锚点「Cūḷasāropamasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1851）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷasāropamasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三〇　心材喻小經",
+          "occurrence": 1,
+          "toBefore": "第四品　雙大品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十一　牛角林小經",
+      "part": "中部",
+      "note": "中译锚点「第三一　牛角林小經」（t7d4f63a184 全文 1 次，取 occ 1，块 3685）；巴利锚点「Cūḷagosiṅgasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 1901）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷagosiṅgasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三一　牛角林小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十二　牛角林大經",
+      "part": "中部",
+      "note": "中译锚点「第三二　牛角林大經」（t7d4f63a184 全文 1 次，取 occ 1，块 3788）；巴利锚点「Mahāgosiṅgasuttaṃ dutiyaṃ.」（t05a337013b 全文 2 次，取 occ 1，块 1972）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāgosiṅgasuttaṃ dutiyaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三二　牛角林大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十三　牧牛者大經",
+      "part": "中部",
+      "note": "中译锚点「第三三　牧牛者大經」（t7d4f63a184 全文 1 次，取 occ 1，块 3908）；巴利锚点「Mahāgopālakasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2033）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāgopālakasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三三　牧牛者大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十四　牧牛者小經",
+      "part": "中部",
+      "note": "中译锚点「第三四　牧牛者小經」（t7d4f63a184 全文 1 次，取 occ 1，块 3984）；巴利锚点「Cūḷagopālakasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2077）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷagopālakasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三四　牧牛者小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十五　薩遮迦小經",
+      "part": "中部",
+      "note": "中译锚点「第三五　薩遮迦小經」（t7d4f63a184 全文 1 次，取 occ 1，块 4027）；巴利锚点「Cūḷasaccakasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 2097）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷasaccakasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三五　薩遮迦小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十六　薩遮迦大經",
+      "part": "中部",
+      "note": "中译锚点「第三六　薩遮迦大經」（t7d4f63a184 全文 1 次，取 occ 1，块 4185）；巴利锚点「Mahāsaccakasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2165）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāsaccakasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三六　薩遮迦大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十七　愛盡小經",
+      "part": "中部",
+      "note": "中译锚点「第三七　愛盡小經」（t7d4f63a184 全文 1 次，取 occ 1，块 4467）；巴利锚点「Cūḷataṇhāsaṅkhayasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 2263）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷataṇhāsaṅkhayasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三七　愛盡小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十八　愛盡大經",
+      "part": "中部",
+      "note": "中译锚点「第三八　愛盡大經」（t7d4f63a184 全文 1 次，取 occ 1，块 4542）；巴利锚点「Mahātaṇhāsaṅkhayasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2294）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahātaṇhāsaṅkhayasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三八　愛盡大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第三十九　馬邑大經",
+      "part": "中部",
+      "note": "中译锚点「第三九　馬邑大經」（t7d4f63a184 全文 1 次，取 occ 1，块 4793）；巴利锚点「Mahāassapurasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 2414）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāassapurasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第三九　馬邑大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十　馬邑小經",
+      "part": "中部",
+      "note": "中译锚点「第四〇　馬邑小經」（t7d4f63a184 全文 1 次，取 occ 1，块 4956）；巴利锚点「Cūḷaassapurasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2484）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷaassapurasuttaṃ",
+          "occurrence": 1
+        },
+        "t7d4f63a184": {
+          "from": "第四〇　馬邑小經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十一　薩羅村婆羅門經",
+      "part": "中部",
+      "note": "中译锚点「第四一　薩羅村婆羅門經」（t7419364fe2 全文 1 次，取 occ 1，块 3）；巴利锚点「Sāleyyakasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2519）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sāleyyakasuttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四一　薩羅村婆羅門經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十二　鞞蘭若村婆羅門經",
+      "part": "中部",
+      "note": "中译锚点「第四二　鞞蘭若村婆羅門經」（t7419364fe2 全文 1 次，取 occ 1，块 92）；巴利锚点「Verañjaka suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 2572）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Verañjaka suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四二　鞞蘭若村婆羅門經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十三　有明大經",
+      "part": "中部",
+      "note": "中译锚点「第四三　有明大經」（t7419364fe2 全文 1 次，取 occ 1，块 116）；巴利锚点「Mahāvedalla suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 2631）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāvedalla suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四三　有明大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十四　有明小經",
+      "part": "中部",
+      "note": "中译锚点「第四四　有明小經」（t7419364fe2 全文 1 次，取 occ 1，块 234）；巴利锚点「Cūḷavedalla suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 2721）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷavedalla suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四四　有明小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十五　得法小經",
+      "part": "中部",
+      "note": "中译锚点「第四五　得法小經」（t7419364fe2 全文 1 次，取 occ 1，块 333）；巴利锚点「Cūḷadhammasamādāna suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 2799）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷadhammasamādāna suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四五　得法小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十六　得法大經",
+      "part": "中部",
+      "note": "中译锚点「第四六　得法大經」（t7419364fe2 全文 1 次，取 occ 1，块 409）；巴利锚点「Mahādhammasamādānasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 2833）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahādhammasamādānasuttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四六　得法大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十七　思察經",
+      "part": "中部",
+      "note": "中译锚点「第四七　思察經」（t7419364fe2 全文 1 次，取 occ 1，块 533）；巴利锚点「Vīmaṃsakasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2880）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Vīmaṃsakasuttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四七　思察經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十八　憍賞彌經",
+      "part": "中部",
+      "note": "中译锚点「第四八　憍賞彌經」（t7419364fe2 全文 1 次，取 occ 1，块 591）；巴利锚点「Kosambiyasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 2912）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kosambiyasuttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四八　憍賞彌經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第四十九　梵天請經",
+      "part": "中部",
+      "note": "中译锚点「第四九　梵天請經」（t7419364fe2 全文 1 次，取 occ 1，块 681）；巴利锚点「1.5.9\nBrahmanimantanikasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 2954）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "1.5.9\nBrahmanimantanikasuttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第四九　梵天請經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十　魔訶責經",
+      "part": "中部",
+      "note": "中译锚点「第五〇　魔訶責經」（t7419364fe2 全文 1 次，取 occ 1，块 796）；止于篇/品题「第二篇上　中分五十經篇上」前（块940，全文1次取occ1）；巴利锚点「Māratajjaniyasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3006）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Māratajjaniyasuttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五〇　魔訶責經",
+          "occurrence": 1,
+          "toBefore": "第二篇上　中分五十經篇上",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十一　乾達羅迦經",
+      "part": "中部",
+      "note": "中译锚点「第五一　乾達羅迦經」（t7419364fe2 全文 1 次，取 occ 1，块 944）；巴利锚点「Kandaraka suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 3080）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kandaraka suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五一　乾達羅迦經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十二　八城經",
+      "part": "中部",
+      "note": "中译锚点「第五二　八城經」（t7419364fe2 全文 1 次，取 occ 1，块 1121）；巴利锚点「2.1.2.\nAṭṭhakanāgara suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3127）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.2.\nAṭṭhakanāgara suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五二　八城經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十三　有學經",
+      "part": "中部",
+      "note": "中译锚点「第五三　有學經」（t7419364fe2 全文 1 次，取 occ 1，块 1192）；巴利锚点「2.1.3.\nSekha suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3149）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.3.\nSekha suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五三　有學經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十四　哺多利經",
+      "part": "中部",
+      "note": "中译锚点「第五四　哺多利經」（t7419364fe2 全文 1 次，取 occ 1，块 1283）；巴利锚点「2.1.4\nPotaliya suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3180）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.4\nPotaliya suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五四　哺多利經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十五　耆婆迦經",
+      "part": "中部",
+      "note": "中译锚点「第五五　耆婆迦經」（t7419364fe2 全文 1 次，取 occ 1，块 1442）；巴利锚点「2.1.5\nJīvaka suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3224）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.5\nJīvaka suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五五　耆婆迦經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十六　優波離經",
+      "part": "中部",
+      "note": "中译锚点「第五六　優波離經」（t7419364fe2 全文 1 次，取 occ 1，块 1498）；巴利锚点「2.1.6.\nUpāli suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3240）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.6.\nUpāli suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五六　優波離經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十七　狗行者經",
+      "part": "中部",
+      "note": "中译锚点「第五七　狗行者經」（t7419364fe2 全文 1 次，取 occ 1，块 1770）；巴利锚点「2.1.7\nKukkuravatiya* suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3304）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.7\nKukkuravatiya* suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五七　狗行者經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十八　無畏王子經",
+      "part": "中部",
+      "note": "中译锚点「第五八　無畏王子經」（t7419364fe2 全文 1 次，取 occ 1，块 1849）；巴利锚点「2.1.8.\nAbhayarājakumāra suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3331）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.1.8.\nAbhayarājakumāra suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五八　無畏王子經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第五十九　多受經",
+      "part": "中部",
+      "note": "中译锚点「第五九　多受經」（t7419364fe2 全文 1 次，取 occ 1，块 1924）；巴利锚点「Bahuvedaniya1 suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3351）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bahuvedaniya1 suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第五九　多受經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十　無戲論經",
+      "part": "中部",
+      "note": "中译锚点「第六〇　無戲論經」（t7419364fe2 全文 1 次，取 occ 1，块 1996）；止于篇/品题「第二品　比丘品」前（块2234，全文2次取occ1）；巴利锚点「Apaṇṇaka suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3379）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Apaṇṇaka suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六〇　無戲論經",
+          "occurrence": 1,
+          "toBefore": "第二品　比丘品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十一　菴婆蘖林教誡羅睺羅經",
+      "part": "中部",
+      "note": "中译锚点「第六一　菴婆蘖林教誡羅睺羅經」（t7419364fe2 全文 1 次，取 occ 1，块 2236）；巴利锚点「Ambalaṭṭhika1 rāhulovāda suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3448）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ambalaṭṭhika1 rāhulovāda suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六一　菴婆蘖林教誡羅睺羅經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十二　教誡羅睺羅大經",
+      "part": "中部",
+      "note": "中译锚点「第六二　教誡羅睺羅大經」（t7419364fe2 全文 1 次，取 occ 1，块 2340）；巴利锚点「Mahārāhulovāda suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3485）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahārāhulovāda suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六二　教誡羅睺羅大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十三　摩羅迦小經",
+      "part": "中部",
+      "note": "中译锚点「第六三　摩羅迦小經」（t7419364fe2 全文 1 次，取 occ 1，块 2443）；巴利锚点「Cūḷamāluṅkya suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3517）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷamāluṅkya suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六三　摩羅迦小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十四　摩羅迦大經",
+      "part": "中部",
+      "note": "中译锚点「第六四　摩羅迦大經」（t7419364fe2 全文 1 次，取 occ 1，块 2542）；巴利锚点「Mahāmāluṅkyasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 3556）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāmāluṅkyasuttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六四　摩羅迦大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十五　跋陀利經",
+      "part": "中部",
+      "note": "中译锚点「第六五　跋陀利經」（t7419364fe2 全文 1 次，取 occ 1，块 2625）；巴利锚点「Bhaddālisuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3592）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bhaddālisuttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六五　跋陀利經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十六　鶉喻經",
+      "part": "中部",
+      "note": "中译锚点「第六六　鶉喻經」（t7419364fe2 全文 1 次，取 occ 1，块 2795）；巴利锚点「2.2.6\nLaṭukikopama suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3650）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.2.6\nLaṭukikopama suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六六　鶉喻經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十七　車頭聚落經",
+      "part": "中部",
+      "note": "中译锚点「第六七　車頭聚落經」（t7419364fe2 全文 1 次，取 occ 1，块 2953）；巴利锚点「Cātuma suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 3696）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cātuma suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六七　車頭聚落經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十八　那羅伽波寧村經",
+      "part": "中部",
+      "note": "中译锚点「第六八　那羅伽波寧村經」（t7419364fe2 全文 1 次，取 occ 1，块 3051）；巴利锚点「Naḷakapāna suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 3726）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Naḷakapāna suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六八　那羅伽波寧村經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第六十九　瞿尼師經",
+      "part": "中部",
+      "note": "中译锚点「第六九　瞿尼師經」（t7419364fe2 全文 1 次，取 occ 1，块 3171）；巴利锚点「Gulissāni suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 3765）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Gulissāni suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第六九　瞿尼師經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十　枳吒山邑經",
+      "part": "中部",
+      "note": "中译锚点「第七〇　枳吒山邑經」（t7419364fe2 全文 1 次，取 occ 1，块 3244）；止于篇/品题「第三品上　普行者品上」前（块3386，全文1次取occ1）；巴利锚点「Kīṭāgiri suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3794）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kīṭāgiri suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七〇　枳吒山邑經",
+          "occurrence": 1,
+          "toBefore": "第三品上　普行者品上",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十一　婆蹉衢多三明經",
+      "part": "中部",
+      "note": "中译锚点「第七一　婆蹉衢多三明經」（t7419364fe2 全文 1 次，取 occ 1，块 3388）；巴利锚点「2.3.1\nTevijjavacchagotta suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3837）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.3.1\nTevijjavacchagotta suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七一　婆蹉衢多三明經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十二　婆蹉衢多火〔喻〕經",
+      "part": "中部",
+      "note": "中译锚点「第七二　婆蹉衢多火〔喻〕經」（t7419364fe2 全文 1 次，取 occ 1，块 3428）；巴利锚点「2.3.2\nAggivacchagotta suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 3853）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.3.2\nAggivacchagotta suttaṃ.",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七二　婆蹉衢多火〔喻〕經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十三　婆蹉衢多大經",
+      "part": "中部",
+      "note": "中译锚点「第七三　婆蹉衢多大經」（t7419364fe2 全文 1 次，取 occ 1，块 3539）；巴利锚点「Mahāvacchagotta suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3897）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāvacchagotta suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七三　婆蹉衢多大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十四　長爪經",
+      "part": "中部",
+      "note": "中译锚点「第七四　長爪經」（t7419364fe2 全文 1 次，取 occ 1，块 3689）；巴利锚点「Dīghanakha suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 3948）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dīghanakha suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七四　長爪經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十五　摩犍提經",
+      "part": "中部",
+      "note": "中译锚点「第七五　摩犍提經」（t7419364fe2 全文 1 次，取 occ 1，块 3763）；巴利锚点「Māgandiya suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 3971）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Māgandiya suttaṃ",
+          "occurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七五　摩犍提經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七十六　刪陀迦經",
+      "part": "中部",
+      "note": "中译锚点「第七六　刪陀迦經」（t7419364fe2 全文 1 次，取 occ 1，块 3966）；巴利锚点「Sandaka suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 4043）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sandaka suttaṃ",
+          "occurrence": 1,
+          "toBefore": "中部（二）",
+          "toOccurrence": 1
+        },
+        "t7419364fe2": {
+          "from": "第七六　刪陀迦經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七七　善生優陀夷大經",
+      "part": "中部",
+      "note": "中译锚点「第七七　善生優陀夷大經」（t293dfa63fb 全文 2 次，取 occ 1，块 2）；巴利锚点「Mahāsakuludāyi suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 4124）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāsakuludāyi suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第七七　善生優陀夷大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七八　沙門文祁子經",
+      "part": "中部",
+      "note": "中译锚点「第七八　沙門文祁子經」（t293dfa63fb 全文 2 次，取 occ 1，块 288）；巴利锚点「Samaṇamaṇḍikā suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 4216）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Samaṇamaṇḍikā suttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第七八　沙門文祁子經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第七九　善生優陀夷小經",
+      "part": "中部",
+      "note": "中译锚点「第七九　善生優陀夷小經」（t293dfa63fb 全文 2 次，取 occ 1，块 379）；巴利锚点「2.3.9\nCūḷasakuludāyi suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 4247）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.3.9\nCūḷasakuludāyi suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第七九　善生優陀夷小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八〇　鞞摩那修經",
+      "part": "中部",
+      "note": "中译锚点「第八〇　鞞摩那修經」（t293dfa63fb 全文 2 次，取 occ 1，块 545）；止于篇/品题「第四品　王品」前（块623，全文2次取occ1）；巴利锚点「Vekhanassa suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 4341）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Vekhanassa suttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八〇　鞞摩那修經",
+          "occurrence": 1,
+          "toBefore": "第四品　王品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八一　陶師經",
+      "part": "中部",
+      "note": "中译锚点「第八一　陶師經」（t293dfa63fb 全文 2 次，取 occ 1，块 625）；巴利锚点「Ghaṭīkārasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 4383）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ghaṭīkārasuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八一　陶師經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八二　賴吒惒羅經",
+      "part": "中部",
+      "note": "中译锚点「第八二　賴吒惒羅經」（t293dfa63fb 全文 2 次，取 occ 1，块 758）；巴利锚点「2.4.2\nRaṭṭhapālasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 4431）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.4.2\nRaṭṭhapālasuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八二　賴吒惒羅經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八三　大天㮈林經",
+      "part": "中部",
+      "note": "中译锚点「第八三　大天㮈林經」（t293dfa63fb 全文 2 次，取 occ 1，块 1060）；巴利锚点「2.4.3.\nMakhādevasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 4575）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.4.3.\nMakhādevasuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八三　大天㮈林經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八四　摩偷羅經",
+      "part": "中部",
+      "note": "中译锚点「第八四　摩偷羅經」（t293dfa63fb 全文 2 次，取 occ 1，块 1179）；巴利锚点「Madhurasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 4614）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Madhurasuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八四　摩偷羅經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八五　菩提王子經",
+      "part": "中部",
+      "note": "中译锚点「第八五　菩提王子經」（t293dfa63fb 全文 2 次，取 occ 1，块 1299）；巴利锚点「2.4.5\nBodhirājakumārasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 4681）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.4.5\nBodhirājakumārasuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八五　菩提王子經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八六　鴦掘摩經",
+      "part": "中部",
+      "note": "中译锚点「第八六　鴦掘摩經」（t293dfa63fb 全文 2 次，取 occ 1，块 1384）；巴利锚点「Aṅgulimāla suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 4806）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Aṅgulimāla suttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八六　鴦掘摩經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八七　愛生經",
+      "part": "中部",
+      "note": "中译锚点「第八七　愛生經」（t293dfa63fb 全文 2 次，取 occ 1，块 1527）；巴利锚点「Piyajātika suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 4851）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Piyajātika suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八七　愛生經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八八　鞞訶提經",
+      "part": "中部",
+      "note": "中译锚点「第八八　鞞訶提經」（t293dfa63fb 全文 2 次，取 occ 1，块 1617）；巴利锚点「Bāhitika suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 4911）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bāhitika suttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八八　鞞訶提經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第八九　法莊嚴經",
+      "part": "中部",
+      "note": "中译锚点「第八九　法莊嚴經」（t293dfa63fb 全文 2 次，取 occ 1，块 1692）；巴利锚点「Dhammacetiya suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 4951）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dhammacetiya suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第八九　法莊嚴經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九〇　普棘刺林經",
+      "part": "中部",
+      "note": "中译锚点「第九〇　普棘刺林經」（t293dfa63fb 全文 2 次，取 occ 1，块 1785）；止于篇/品题「第五品　婆羅門品」前（块1909，全文2次取occ1）；巴利锚点「Kaṇṇakatthala suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 4981）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kaṇṇakatthala suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九〇　普棘刺林經",
+          "occurrence": 1,
+          "toBefore": "第五品　婆羅門品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九一　梵摩經",
+      "part": "中部",
+      "note": "中译锚点「第九一　梵摩經」（t293dfa63fb 全文 2 次，取 occ 1，块 1911）；巴利锚点「Brahmāyusuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 5043）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Brahmāyusuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九一　梵摩經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九二　施羅經",
+      "part": "中部",
+      "note": "中译锚点「第九二　施羅經」（t293dfa63fb 全文 2 次，取 occ 1，块 2089）；巴利锚点「Sela suttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 5129）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sela suttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九二　施羅經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九三　阿攝惒經〔阿攝羅耶那〕",
+      "part": "中部",
+      "note": "中译锚点「第九三　阿攝惒經〔阿攝羅耶那〕」（t293dfa63fb 全文 2 次，取 occ 1，块 2092）；巴利锚点「2.5.3.\nAssalāyanasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 5177）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.5.3.\nAssalāyanasuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九三　阿攝惒經〔阿攝羅耶那〕",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九四　瞿哆牟伽經",
+      "part": "中部",
+      "note": "中译锚点「第九四　瞿哆牟伽經」（t293dfa63fb 全文 2 次，取 occ 1，块 2259）；巴利锚点「Ghoṭamukhasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 5256）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ghoṭamukhasuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九四　瞿哆牟伽經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九五　商伽經",
+      "part": "中部",
+      "note": "中译锚点「第九五　商伽經」（t293dfa63fb 全文 2 次，取 occ 1，块 2345）；巴利锚点「2.5.5.\nCaṅkīsuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 5306）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.5.5.\nCaṅkīsuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九五　商伽經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九六　鬱瘦歌邏經",
+      "part": "中部",
+      "note": "中译锚点「第九六　鬱瘦歌邏經」（t293dfa63fb 全文 2 次，取 occ 1，块 2522）；巴利锚点「Phasukārīsuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 5398）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Phasukārīsuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九六　鬱瘦歌邏經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九七　陀然經",
+      "part": "中部",
+      "note": "中译锚点「第九七　陀然經」（t293dfa63fb 全文 2 次，取 occ 1，块 2624）；巴利锚点「2.5.7\nDhanañjānisuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 5436）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.5.7\nDhanañjānisuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九七　陀然經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九八　婆私吒經",
+      "part": "中部",
+      "note": "中译锚点「第九八　婆私吒經」（t293dfa63fb 全文 2 次，取 occ 1，块 2769）；巴利锚点「2.5.8.\nVāseṭṭhasuttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 5537）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.5.8.\nVāseṭṭhasuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九八　婆私吒經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第九九　須婆經",
+      "part": "中部",
+      "note": "中译锚点「第九九　須婆經」（t293dfa63fb 全文 2 次，取 occ 1，块 2772）；巴利锚点「Subhasuttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 5610）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Subhasuttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第九九　須婆經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇〇　傷歌邏經",
+      "part": "中部",
+      "note": "中译锚点「第一〇〇　傷歌邏經」（t293dfa63fb 全文 2 次，取 occ 1，块 2968）；止于篇/品题「第三篇上　後分五十經篇上」前（块3028，全文1次取occ1）；巴利锚点「2.5.10\nSaṅgāravasuttaṃ.」（t05a337013b 全文 1 次，取 occ 1，块 5714）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "2.5.10\nSaṅgāravasuttaṃ.",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇〇　傷歌邏經",
+          "occurrence": 1,
+          "toBefore": "第三篇上　後分五十經篇上",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇一　天臂經",
+      "part": "中部",
+      "note": "中译锚点「第一〇一　天臂經」（t293dfa63fb 全文 2 次，取 occ 1，块 3032）；巴利锚点「Devadaha suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 5803）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Devadaha suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇一　天臂經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇二　五三經",
+      "part": "中部",
+      "note": "中译锚点「第一〇二　五三經」（t293dfa63fb 全文 2 次，取 occ 1，块 3218）；巴利锚点「Pañcattaya suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 5904）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Pañcattaya suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇二　五三經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇三　如何經",
+      "part": "中部",
+      "note": "中译锚点「第一〇三　如何經」（t293dfa63fb 全文 2 次，取 occ 1，块 3340）；巴利锚点「Kinti suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 5940）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kinti suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇三　如何經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇四　舍彌村經",
+      "part": "中部",
+      "note": "中译锚点「第一〇四　舍彌村經」（t293dfa63fb 全文 2 次，取 occ 1，块 3405）；巴利锚点「Sāmagāma suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 5970）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sāmagāma suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇四　舍彌村經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇五　善星經",
+      "part": "中部",
+      "note": "中译锚点「第一〇五　善星經」（t293dfa63fb 全文 2 次，取 occ 1，块 3520）；巴利锚点「Sunakkhatta suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6015）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sunakkhatta suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇五　善星經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇六　不動利益經",
+      "part": "中部",
+      "note": "中译锚点「第一〇六　不動利益經」（t293dfa63fb 全文 2 次，取 occ 1，块 3642）；巴利锚点「Āneñjasappāya suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6064）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Āneñjasappāya suttaṃ",
+          "occurrence": 1,
+          "toBefore": "中部（三）",
+          "toOccurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇六　不動利益經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇七　算數家目犍連經",
+      "part": "中部",
+      "note": "中译锚点「第一〇七　算數家目犍連經」（t293dfa63fb 全文 2 次，取 occ 1，块 3707）；巴利锚点「Gaṇakamoggallāna suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6103）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Gaṇakamoggallāna suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇七　算數家目犍連經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇八　瞿默目犍連經",
+      "part": "中部",
+      "note": "中译锚点「第一〇八　瞿默目犍連經」（t293dfa63fb 全文 2 次，取 occ 1，块 3804）；巴利锚点「Gopakamoggallāna suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6135）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Gopakamoggallāna suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇八　瞿默目犍連經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一〇九　滿月大經",
+      "part": "中部",
+      "note": "中译锚点「第一〇九　滿月大經」（t293dfa63fb 全文 2 次，取 occ 1，块 3942）；巴利锚点「Mahāpuṇṇama suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6193）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāpuṇṇama suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一〇九　滿月大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一〇　滿月小經",
+      "part": "中部",
+      "note": "中译锚点「第一一〇　滿月小經」（t293dfa63fb 全文 2 次，取 occ 1，块 4028）；巴利锚点「Cūḷapuṇṇama suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6268）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷapuṇṇama suttaṃ",
+          "occurrence": 1
+        },
+        "t293dfa63fb": {
+          "from": "第一一〇　滿月小經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一一　不斷經",
+      "part": "中部",
+      "note": "中译锚点「第一一一　不斷經」（t164c02ef2e 全文 2 次，取 occ 1，块 3）；巴利锚点「Anupada suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6312）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Anupada suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一一　不斷經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一二　六淨經",
+      "part": "中部",
+      "note": "中译锚点「第一一二　六淨經」（t164c02ef2e 全文 2 次，取 occ 1，块 76）；巴利锚点「Chabbisodhana suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6335）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Chabbisodhana suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一二　六淨經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一三　善士經",
+      "part": "中部",
+      "note": "中译锚点「第一一三　善士經」（t164c02ef2e 全文 2 次，取 occ 1，块 183）；巴利锚点「Sappurisa suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6365）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sappurisa suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一三　善士經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一四　應習不應習經",
+      "part": "中部",
+      "note": "中译锚点「第一一四　應習不應習經」（t164c02ef2e 全文 2 次，取 occ 1，块 305）；巴利锚点「Sevitabbāsevitabba suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6401）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Sevitabbāsevitabba suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一四　應習不應習經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一五　多界經",
+      "part": "中部",
+      "note": "中译锚点「第一一五　多界經」（t164c02ef2e 全文 2 次，取 occ 1，块 533）；巴利锚点「Bahudhātuka suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6487）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bahudhātuka suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一五　多界經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一六　仙吞經",
+      "part": "中部",
+      "note": "中译锚点「第一一六　仙吞經」（t164c02ef2e 全文 2 次，取 occ 1，块 633）；巴利锚点「Isigili suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6540）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Isigili suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一六　仙吞經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一七　大四十經",
+      "part": "中部",
+      "note": "中译锚点「第一一七　大四十經」（t164c02ef2e 全文 2 次，取 occ 1，块 712）；巴利锚点「Mahācattārīsaka suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6575）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahācattārīsaka suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一七　大四十經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一八　入出息念經",
+      "part": "中部",
+      "note": "中译锚点「第一一八　入出息念經」（t164c02ef2e 全文 2 次，取 occ 1，块 818）；巴利锚点「Ānāpānasati suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6632）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ānāpānasati suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一八　入出息念經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一一九　身行念經",
+      "part": "中部",
+      "note": "中译锚点「第一一九　身行念經」（t164c02ef2e 全文 2 次，取 occ 1，块 954）；巴利锚点「Kāyagatāsati suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6678）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Kāyagatāsati suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一一九　身行念經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二〇　行生經",
+      "part": "中部",
+      "note": "中译锚点「第一二〇　行生經」（t164c02ef2e 全文 2 次，取 occ 1，块 1108）；止于篇/品题「第三品　空　品」前（块1173，全文2次取occ1）；巴利锚点「Saṅkhāruppatti suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6743）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Saṅkhāruppatti suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二〇　行生經",
+          "occurrence": 1,
+          "toBefore": "第三品　空　品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二一　空小經",
+      "part": "中部",
+      "note": "中译锚点「第一二一　空小經」（t164c02ef2e 全文 2 次，取 occ 1，块 1175）；巴利锚点「Cūḷasuññata suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6773）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷasuññata suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二一　空小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二二　空大經",
+      "part": "中部",
+      "note": "中译锚点「第一二二　空大經」（t164c02ef2e 全文 2 次，取 occ 1，块 1253）；巴利锚点「Mahāsuññata suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6794）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāsuññata suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二二　空大經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二三　希有未曾有法經",
+      "part": "中部",
+      "note": "中译锚点「第一二三　希有未曾有法經」（t164c02ef2e 全文 2 次，取 occ 1，块 1378）；巴利锚点「Acchariyabbhuta suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6836）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Acchariyabbhuta suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二三　希有未曾有法經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二四　薄拘羅經",
+      "part": "中部",
+      "note": "中译锚点「第一二四　薄拘羅經」（t164c02ef2e 全文 2 次，取 occ 1，块 1476）；巴利锚点「Bakkula suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6869）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bakkula suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二四　薄拘羅經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二五　調御地經",
+      "part": "中部",
+      "note": "中译锚点「第一二五　調御地經」（t164c02ef2e 全文 2 次，取 occ 1，块 1537）；巴利锚点「Dantabhūmi sutraya」（t05a337013b 全文 1 次，取 occ 1，块 6910）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dantabhūmi sutraya",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二五　調御地經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二六　浮彌經",
+      "part": "中部",
+      "note": "中译锚点「第一二六　浮彌經」（t164c02ef2e 全文 2 次，取 occ 1，块 1676）；巴利锚点「Bhūmija suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 6960）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bhūmija suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二六　浮彌經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二七　阿那律經",
+      "part": "中部",
+      "note": "中译锚点「第一二七　阿那律經」（t164c02ef2e 全文 2 次，取 occ 1，块 1782）；巴利锚点「Anuruddha suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 6993）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Anuruddha suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二七　阿那律經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二八　隨煩惱經",
+      "part": "中部",
+      "note": "中译锚点「第一二八　隨煩惱經」（t164c02ef2e 全文 2 次，取 occ 1，块 1901）；巴利锚点「Upakkilesa suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7033）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Upakkilesa suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二八　隨煩惱經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一二九　賢愚經",
+      "part": "中部",
+      "note": "中译锚点「第一二九　賢愚經」（t164c02ef2e 全文 2 次，取 occ 1，块 2057）；巴利锚点「Bālapaṇḍita suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7098）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bālapaṇḍita suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一二九　賢愚經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三〇　天使經",
+      "part": "中部",
+      "note": "中译锚点「第一三〇　天使經」（t164c02ef2e 全文 2 次，取 occ 1，块 2290）；止于篇/品题「第四品　分別品」前（块2423，全文2次取occ1）；巴利锚点「Devadūta suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7188）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Devadūta suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三〇　天使經",
+          "occurrence": 1,
+          "toBefore": "第四品　分別品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三一　一夜賢者經",
+      "part": "中部",
+      "note": "中译锚点「第一三一　一夜賢者經」（t164c02ef2e 全文 2 次，取 occ 1，块 2425）；巴利锚点「Bhaddekaratta suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7237）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Bhaddekaratta suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三一　一夜賢者經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三二　阿難一夜賢者經",
+      "part": "中部",
+      "note": "中译锚点「第一三二　阿難一夜賢者經」（t164c02ef2e 全文 2 次，取 occ 1，块 2469）；巴利锚点「Ānanda bhaddekaratta suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7258）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Ānanda bhaddekaratta suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三二　阿難一夜賢者經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三三　大迦旃延一夜賢者經",
+      "part": "中部",
+      "note": "中译锚点「第一三三　大迦旃延一夜賢者經」（t164c02ef2e 全文 2 次，取 occ 1，块 2515）；巴利锚点「Mahakaccānabhaddekaratta suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7291）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahakaccānabhaddekaratta suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三三　大迦旃延一夜賢者經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三四　盧夷強耆一夜賢者經",
+      "part": "中部",
+      "note": "中译锚点「第一三四　盧夷強耆一夜賢者經」（t164c02ef2e 全文 2 次，取 occ 1，块 2650）；巴利锚点「Lomasakaṅgiya bhaddekaratta suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7382）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Lomasakaṅgiya bhaddekaratta suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三四　盧夷強耆一夜賢者經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三五　小業分別經",
+      "part": "中部",
+      "note": "中译锚点「第一三五　小業分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 2705）；巴利锚点「Cūḷakammavibhaṅga suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7427）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷakammavibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三五　小業分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三六　大業分別經",
+      "part": "中部",
+      "note": "中译锚点「第一三六　大業分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 2782）；巴利锚点「Mahākammavibhaṅga suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7455）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahākammavibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三六　大業分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三七　六處分別經",
+      "part": "中部",
+      "note": "中译锚点「第一三七　六處分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 2920）；巴利锚点「Saḷāyatanavibhaṅga suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7502）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Saḷāyatanavibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三七　六處分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三八　總說分別經",
+      "part": "中部",
+      "note": "中译锚点「第一三八　總說分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 3034）；巴利锚点「Uddesavibhaṅga suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7534）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Uddesavibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三八　總說分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一三九　無諍分別經",
+      "part": "中部",
+      "note": "中译锚点「第一三九　無諍分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 3150）；巴利锚点「Araṇavibhaṅga suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7575）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Araṇavibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一三九　無諍分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四〇　界分別經",
+      "part": "中部",
+      "note": "中译锚点「第一四〇　界分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 3275）；巴利锚点「Dhātuvibhaṅga suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7630）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dhātuvibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四〇　界分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四一　諦分別經",
+      "part": "中部",
+      "note": "中译锚点「第一四一　諦分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 3430）；巴利锚点「Saccavibhaṅga suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7692）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Saccavibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四一　諦分別經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四二　施分別經",
+      "part": "中部",
+      "note": "中译锚点「第一四二　施分別經」（t164c02ef2e 全文 2 次，取 occ 1，块 3510）；止于篇/品题「第五品　六處品」前（块3597，全文2次取occ1）；巴利锚点「Dakkhiṇāvibhaṅga suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7731）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Dakkhiṇāvibhaṅga suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四二　施分別經",
+          "occurrence": 1,
+          "toBefore": "第五品　六處品",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四三　教給孤獨經",
+      "part": "中部",
+      "note": "中译锚点「第一四三　教給孤獨經」（t164c02ef2e 全文 2 次，取 occ 1，块 3599）；巴利锚点「Anāthapiṇḍikovāda suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7765）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Anāthapiṇḍikovāda suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四三　教給孤獨經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四四　教闡陀經",
+      "part": "中部",
+      "note": "中译锚点「第一四四　教闡陀經」（t164c02ef2e 全文 2 次，取 occ 1，块 3689）；巴利锚点「Channovāda suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7814）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Channovāda suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四四　教闡陀經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四五　教富樓那經",
+      "part": "中部",
+      "note": "中译锚点「第一四五　教富樓那經」（t164c02ef2e 全文 2 次，取 occ 1，块 3748）；巴利锚点「Puṇṇovāda suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 7840）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Puṇṇovāda suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四五　教富樓那經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四六　教難陀迦經",
+      "part": "中部",
+      "note": "中译锚点「第一四六　教難陀迦經」（t164c02ef2e 全文 2 次，取 occ 1，块 3810）；巴利锚点「Nandakovāda suttaṃ」（t05a337013b 全文 1 次，取 occ 1，块 7868）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Nandakovāda suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四六　教難陀迦經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四七　教羅睺羅小經",
+      "part": "中部",
+      "note": "中译锚点「第一四七　教羅睺羅小經」（t164c02ef2e 全文 2 次，取 occ 1，块 3964）；巴利锚点「Cūḷarāhulovāda suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 8138）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cūḷarāhulovāda suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四七　教羅睺羅小經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四八　六六經",
+      "part": "中部",
+      "note": "中译锚点「第一四八　六六經」（t164c02ef2e 全文 2 次，取 occ 1，块 4015）；巴利锚点「Cha chakka suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 8234）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Cha chakka suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四八　六六經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一四九　大六處經",
+      "part": "中部",
+      "note": "中译锚点「第一四九　大六處經」（t164c02ef2e 全文 2 次，取 occ 1，块 4121）；巴利锚点「Mahāsaḷāyatanika suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 8272）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Mahāsaḷāyatanika suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一四九　大六處經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一五〇　頻頭城經",
+      "part": "中部",
+      "note": "中译锚点「第一五〇　頻頭城經」（t164c02ef2e 全文 2 次，取 occ 1，块 4174）；巴利锚点「Nagaravindeyya suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 8305）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Nagaravindeyya suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一五〇　頻頭城經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一五一　乞食清淨經",
+      "part": "中部",
+      "note": "中译锚点「第一五一　乞食清淨經」（t164c02ef2e 全文 2 次，取 occ 1，块 4229）；巴利锚点「Piṇḍapātapārisuddhi suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 8320）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Piṇḍapātapārisuddhi suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一五一　乞食清淨經",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "第一五二　根修習經",
+      "part": "中部",
+      "note": "中译锚点「第一五二　根修習經」（t164c02ef2e 全文 2 次，取 occ 1，块 4296）；巴利锚点「Indriyabhāvanā suttaṃ」（t05a337013b 全文 2 次，取 occ 1，块 8350）。",
+      "refs": {
+        "t05a337013b": {
+          "from": "Indriyabhāvanā suttaṃ",
+          "occurrence": 1
+        },
+        "t164c02ef2e": {
+          "from": "第一五二　根修習經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一　梵網經",
+      "part": "長部",
+      "note": "中译锚点「一　梵網經一　梵網經」（t59375f71e9 全文 1 次，取 occ 1，块 1）；巴利锚点「Brahmajālasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 17）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "一　梵網經一　梵網經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Brahmajālasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二　沙門果經",
+      "part": "長部",
+      "note": "中译锚点「二　沙門果經」（t59375f71e9 全文 2 次，取 occ 1，块 845）；巴利锚点「Sāmaññaphalasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 288）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "二　沙門果經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Sāmaññaphalasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "三　阿摩晝經",
+      "part": "長部",
+      "note": "中译锚点「三　阿摩晝經」（t59375f71e9 全文 2 次，取 occ 1，块 1539）；巴利锚点「Ambaṭṭhasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 517）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "三　阿摩晝經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Ambaṭṭhasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "四　種德經",
+      "part": "長部",
+      "note": "中译锚点「四　種德經」（t59375f71e9 全文 2 次，取 occ 1，块 1952）；巴利锚点「soṇadaṇḍasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 820）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "四　種德經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "soṇadaṇḍasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "五　究羅檀頭經",
+      "part": "長部",
+      "note": "中译锚点「五　究羅檀頭經」（t59375f71e9 全文 2 次，取 occ 1，块 2216）；巴利锚点「Kūṭadantasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 1050）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "五　究羅檀頭經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Kūṭadantasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "六　摩訶梨經",
+      "part": "長部",
+      "note": "中译锚点「六　摩訶梨經」（t59375f71e9 全文 2 次，取 occ 1，块 2539）；巴利锚点「mahālisuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 1323）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "六　摩訶梨經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "mahālisuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "七　闍利經",
+      "part": "長部",
+      "note": "中译锚点「七　闍利經」（t59375f71e9 全文 2 次，取 occ 1，块 2693）；巴利锚点「jāliya suttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 1495）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "七　闍利經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "jāliya suttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "八　迦葉師子吼經",
+      "part": "長部",
+      "note": "中译锚点「八　迦葉師子吼經」（t59375f71e9 全文 2 次，取 occ 1，块 2706）；巴利锚点「sīhanādasuttaṃ」（tf091320f7e 全文 3 次，取 occ 1，块 1618）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "八　迦葉師子吼經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "sīhanādasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "九　布吒婆樓經",
+      "part": "長部",
+      "note": "中译锚点「九　布吒婆樓經」（t59375f71e9 全文 2 次，取 occ 1，块 2983）；巴利锚点「poṭṭhapādasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 1774）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "九　布吒婆樓經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "poṭṭhapādasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一〇　須婆經",
+      "part": "長部",
+      "note": "中译锚点「一〇　須婆經」（t59375f71e9 全文 2 次，取 occ 1，块 3377）；巴利锚点「subhasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 1998）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "一〇　須婆經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "subhasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一一　堅固經",
+      "part": "長部",
+      "note": "中译锚点「一一　堅固經」（t59375f71e9 全文 2 次，取 occ 1，块 3487）；巴利锚点「kevaḍḍha suttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 2119）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "一一　堅固經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "kevaḍḍha suttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一二　露遮經",
+      "part": "長部",
+      "note": "中译锚点「一二　露遮經」（t59375f71e9 全文 2 次，取 occ 1，块 3678）；巴利锚点「lohiccasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 2255）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "一二　露遮經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "lohiccasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一三　三明經",
+      "part": "長部",
+      "note": "中译锚点「一三　三明經」（t59375f71e9 全文 2 次，取 occ 1，块 3853）；巴利锚点「tevijjasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 2408）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "一三　三明經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "tevijjasuttaṃ",
+          "occurrence": 1,
+          "toBefore": "長部（二）",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一四　大本經",
+      "part": "長部",
+      "note": "中译锚点「一四　大本經」（t59375f71e9 全文 2 次，取 occ 1，块 4194）；巴利锚点「Mahāpadānasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 2618）。",
+      "refs": {
+        "t59375f71e9": {
+          "from": "一四　大本經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Mahāpadānasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一五　大緣經",
+      "part": "長部",
+      "note": "中译锚点「一五　大緣經」（tafc50b122c 全文 2 次，取 occ 1，块 1）；巴利锚点「2 Mahānidānasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 2846）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "一五　大緣經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "2 Mahānidānasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一六　大般涅槃經",
+      "part": "長部",
+      "note": "中译锚点「一六　大般涅槃經」（tafc50b122c 全文 2 次，取 occ 1，块 294）；巴利锚点「mahāparinibbānasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 2991）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "一六　大般涅槃經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "mahāparinibbānasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一七　大善見王經",
+      "part": "長部",
+      "note": "中译锚点「一七　大善見王經」（tafc50b122c 全文 2 次，取 occ 1，块 1952）；巴利锚点「mahāsudassanasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 3530）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "一七　大善見王經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "mahāsudassanasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一八　闍尼沙經",
+      "part": "長部",
+      "note": "中译锚点「一八　闍尼沙經一八　闍尼沙經」（tafc50b122c 全文 1 次，取 occ 1，块 2423）；巴利锚点「Janavasabhasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 3629）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "一八　闍尼沙經一八　闍尼沙經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Janavasabhasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一九　大典尊經",
+      "part": "長部",
+      "note": "中译锚点「一九　大典尊經」（tafc50b122c 全文 2 次，取 occ 1，块 2692）；巴利锚点「mahāgovindasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 3713）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "一九　大典尊經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "mahāgovindasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二〇　大會經",
+      "part": "長部",
+      "note": "中译锚点「二〇　大會經」（tafc50b122c 全文 2 次，取 occ 1，块 3203）；巴利锚点「mahāsamayasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 3867）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "二〇　大會經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "mahāsamayasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二一　帝釋所問經",
+      "part": "長部",
+      "note": "中译锚点「二一　帝釋所問經」（tafc50b122c 全文 2 次，取 occ 1，块 3639）；巴利锚点「sakkapañha suttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 3949）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "二一　帝釋所問經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "sakkapañha suttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二二　大念處經",
+      "part": "長部",
+      "note": "中译锚点「二二　大念處經」（tafc50b122c 全文 2 次，取 occ 1，块 4109）；巴利锚点「mahāsatipaṭṭhānasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 4104）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "二二　大念處經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "mahāsatipaṭṭhānasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二三　弊宿經",
+      "part": "長部",
+      "note": "中译锚点「二三　弊宿經」（tafc50b122c 全文 2 次，取 occ 1，块 4463）；巴利锚点「pāyāsisuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 4322）。",
+      "refs": {
+        "tafc50b122c": {
+          "from": "二三　弊宿經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "pāyāsisuttaṃ",
+          "occurrence": 1,
+          "toBefore": "長部（三）",
+          "toOccurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二四　波梨經",
+      "part": "長部",
+      "note": "中译锚点「二四　波梨經」（t9150c75f22 全文 2 次，取 occ 1，块 1）；巴利锚点「Pāthikasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 4490）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "二四　波梨經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Pāthikasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二五　優曇婆邏師子吼經",
+      "part": "長部",
+      "note": "中译锚点「二五　優曇婆邏師子吼經」（t9150c75f22 全文 2 次，取 occ 1，块 514）；巴利锚点「Udumbarikasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 4669）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "二五　優曇婆邏師子吼經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Udumbarikasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二六　轉輪聖王師子吼經",
+      "part": "長部",
+      "note": "中译锚点「二六　轉輪聖王師子吼經」（t9150c75f22 全文 2 次，取 occ 1，块 799）；巴利锚点「Cakkavattisuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 4824）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "二六　轉輪聖王師子吼經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Cakkavattisuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二七　起世因本經",
+      "part": "長部",
+      "note": "中译锚点「二七　起世因本經二七　起世因本經」（t9150c75f22 全文 1 次，取 occ 1，块 1094）；巴利锚点「Aggaññasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 5077）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "二七　起世因本經二七　起世因本經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Aggaññasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二八　自歡喜經",
+      "part": "長部",
+      "note": "中译锚点「二八　自歡喜經」（t9150c75f22 全文 2 次，取 occ 1，块 1350）；巴利锚点「sampasādaniya suttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 5161）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "二八　自歡喜經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "sampasādaniya suttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "二九　清淨經",
+      "part": "長部",
+      "note": "中译锚点「二九　清淨經」（t9150c75f22 全文 2 次，取 occ 1，块 1598）；巴利锚点「pāsādikasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 5251）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "二九　清淨經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "pāsādikasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "三〇　三十二相經",
+      "part": "長部",
+      "note": "中译锚点「三〇　三十二相經」（t9150c75f22 全文 2 次，取 occ 1，块 1994）；巴利锚点「Lakkhaṇasuttaṃ」（tf091320f7e 全文 3 次，取 occ 1，块 5367）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "三〇　三十二相經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Lakkhaṇasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "三一　教授尸伽羅越經",
+      "part": "長部",
+      "note": "中译锚点「三一　教授尸伽羅越經」（t9150c75f22 全文 2 次，取 occ 1，块 2621）；巴利锚点「Sīgālasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 5551）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "三一　教授尸伽羅越經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Sīgālasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "三二　阿吒曩胝經",
+      "part": "長部",
+      "note": "中译锚点「三二　阿吒曩胝經」（t9150c75f22 全文 2 次，取 occ 1，块 2909）；巴利锚点「Āṭānāṭiyasuttaṃ」（tf091320f7e 全文 2 次，取 occ 1，块 5655）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "三二　阿吒曩胝經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "Āṭānāṭiyasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "三三　等誦經",
+      "part": "長部",
+      "note": "中译锚点「三三　等誦經」（t9150c75f22 全文 2 次，取 occ 1，块 3235）；巴利锚点「saṅgītisuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 5821）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "三三　等誦經",
+          "occurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "saṅgītisuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "三四　十上經",
+      "part": "長部",
+      "note": "中译锚点「三四　十上經」（t9150c75f22 全文 2 次，取 occ 1，块 4001）；巴利锚点「dasuttarasuttaṃ」（tf091320f7e 全文 1 次，取 occ 1，块 6243）。",
+      "refs": {
+        "t9150c75f22": {
+          "from": "三四　十上經",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        },
+        "tf091320f7e": {
+          "from": "dasuttarasuttaṃ",
+          "occurrence": 1
+        }
+      }
+    },
+    {
+      "title": "一　雙品",
+      "part": "法句經",
+      "note": "中译锚点「一　雙品」（t00a7f60116 全文 2 次，取 occ 2，块 4）；巴利锚点「1. Yamakavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 138）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一　雙品",
+          "occurrence": 2
+        },
+        "t642656cc19": {
+          "from": "1. Yamakavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          10,
+          31
+        ],
+        "tafd67d7067": [
+          51,
+          77
+        ]
+      }
+    },
+    {
+      "title": "二　不放逸品",
+      "part": "法句經",
+      "note": "中译锚点「二　不放逸品」（t00a7f60116 全文 2 次，取 occ 1，块 54）；巴利锚点「2. Appamādavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 161）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二　不放逸品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "2. Appamādavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          31,
+          44
+        ],
+        "tafd67d7067": [
+          77,
+          97
+        ]
+      }
+    },
+    {
+      "title": "三　心品",
+      "part": "法句經",
+      "note": "中译锚点「三　心品」（t00a7f60116 全文 2 次，取 occ 1，块 81）；巴利锚点「3. Cittavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 176）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "三　心品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "3. Cittavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          44,
+          56
+        ],
+        "tafd67d7067": [
+          97,
+          113
+        ]
+      }
+    },
+    {
+      "title": "四　華品",
+      "part": "法句經",
+      "note": "中译锚点「四　華品」（t00a7f60116 全文 2 次，取 occ 1，块 105）；巴利锚点「Pupphavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 190）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "四　華品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "Pupphavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          56,
+          72
+        ],
+        "tafd67d7067": [
+          113,
+          135
+        ]
+      }
+    },
+    {
+      "title": "五　愚品",
+      "part": "法句經",
+      "note": "中译锚点「五　愚品」（t00a7f60116 全文 2 次，取 occ 1，块 140）；巴利锚点「4. Bālavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 207）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "五　愚品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "4. Bālavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          72,
+          89
+        ],
+        "tafd67d7067": [
+          135,
+          154
+        ]
+      }
+    },
+    {
+      "title": "六　賢品",
+      "part": "法句經",
+      "note": "中译锚点「六　賢品」（t00a7f60116 全文 2 次，取 occ 1，块 177）；巴利锚点「6. Paṇḍitavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 225）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "六　賢品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "6. Paṇḍitavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          89,
+          103
+        ],
+        "tafd67d7067": [
+          154,
+          171
+        ]
+      }
+    },
+    {
+      "title": "七　阿羅漢品",
+      "part": "法句經",
+      "note": "中译锚点「七　阿羅漢品」（t00a7f60116 全文 2 次，取 occ 1，块 210）；巴利锚点「7. Arahantavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 243）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "七　阿羅漢品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "7. Arahantavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          103,
+          114
+        ],
+        "tafd67d7067": [
+          171,
+          187
+        ]
+      }
+    },
+    {
+      "title": "八　千品",
+      "part": "法句經",
+      "note": "中译锚点「八　千品」（t00a7f60116 全文 2 次，取 occ 1，块 234）；巴利锚点「8. Sahassavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 255）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "八　千品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "8. Sahassavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          114,
+          130
+        ],
+        "tafd67d7067": [
+          187,
+          211
+        ]
+      }
+    },
+    {
+      "title": "九　惡品",
+      "part": "法句經",
+      "note": "中译锚点「九　惡品」（t00a7f60116 全文 2 次，取 occ 1，块 271）；巴利锚点「9. Pāpavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 275）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "九　惡品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "9. Pāpavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          130,
+          144
+        ],
+        "tafd67d7067": [
+          211,
+          226
+        ]
+      }
+    },
+    {
+      "title": "一〇　刀杖品",
+      "part": "法句經",
+      "note": "中译锚点「一〇　刀杖品」（t00a7f60116 全文 2 次，取 occ 1，块 301）；巴利锚点「10. Daṇaḍavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 292）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一〇　刀杖品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "10. Daṇaḍavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          144,
+          162
+        ],
+        "tafd67d7067": [
+          226,
+          245
+        ]
+      }
+    },
+    {
+      "title": "一一　老品",
+      "part": "法句經",
+      "note": "中译锚点「一一　老品」（t00a7f60116 全文 2 次，取 occ 1，块 340）；巴利锚点「Jarāvaggo.」（t642656cc19 全文 1 次，取 occ 1，块 311）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一一　老品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "Jarāvaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          162,
+          173
+        ],
+        "tafd67d7067": [
+          245,
+          258
+        ]
+      }
+    },
+    {
+      "title": "一二　自己品",
+      "part": "法句經",
+      "note": "中译锚点「一二　自己品」（t00a7f60116 全文 2 次，取 occ 1，块 365）；巴利锚点「12. Attavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 326）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一二　自己品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "12. Attavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          173,
+          184
+        ],
+        "tafd67d7067": [
+          258,
+          273
+        ]
+      }
+    },
+    {
+      "title": "一三　世品",
+      "part": "法句經",
+      "note": "中译锚点「一三　世品」（t00a7f60116 全文 2 次，取 occ 1，块 389）；巴利锚点「13. Lokavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 339）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一三　世品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "13. Lokavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          184,
+          197
+        ],
+        "tafd67d7067": [
+          273,
+          291
+        ]
+      }
+    },
+    {
+      "title": "一四　佛陀品",
+      "part": "法句經",
+      "note": "中译锚点「一四　佛陀品」（t00a7f60116 全文 2 次，取 occ 1，块 415）；巴利锚点「14. Buddhavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 353）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一四　佛陀品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "14. Buddhavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          197,
+          215
+        ],
+        "tafd67d7067": [
+          291,
+          315
+        ]
+      }
+    },
+    {
+      "title": "一五　安樂品",
+      "part": "法句經",
+      "note": "中译锚点「一五　安樂品」（t00a7f60116 全文 2 次，取 occ 1，块 455）；巴利锚点「15. Sukhavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 376）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一五　安樂品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "15. Sukhavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          215,
+          228
+        ],
+        "tafd67d7067": [
+          315,
+          332
+        ]
+      }
+    },
+    {
+      "title": "一六　愛好品",
+      "part": "法句經",
+      "note": "中译锚点「一六　愛好品」（t00a7f60116 全文 2 次，取 occ 1，块 482）；巴利锚点「16. Piyavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 392）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一六　愛好品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "16. Piyavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          228,
+          241
+        ],
+        "tafd67d7067": [
+          332,
+          349
+        ]
+      }
+    },
+    {
+      "title": "一七　忿怒品",
+      "part": "法句經",
+      "note": "中译锚点「一七　忿怒品」（t00a7f60116 全文 2 次，取 occ 1，块 508）；巴利锚点「17. Kodhavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 406）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一七　忿怒品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "17. Kodhavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          241,
+          255
+        ],
+        "tafd67d7067": [
+          349,
+          370
+        ]
+      }
+    },
+    {
+      "title": "一八　垢穢品",
+      "part": "法句經",
+      "note": "中译锚点「一八　垢穢品」（t00a7f60116 全文 2 次，取 occ 1，块 540）；巴利锚点「18. Malavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 423）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一八　垢穢品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "18. Malavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          255,
+          277
+        ],
+        "tafd67d7067": [
+          370,
+          399
+        ]
+      }
+    },
+    {
+      "title": "一九　法住品",
+      "part": "法句經",
+      "note": "中译锚点「一九　法住品」（t00a7f60116 全文 2 次，取 occ 1，块 585）；巴利锚点「19. Dhammaṭṭhavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 446）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "一九　法住品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "19. Dhammaṭṭhavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          277,
+          292
+        ],
+        "tafd67d7067": [
+          399,
+          423
+        ]
+      }
+    },
+    {
+      "title": "二〇　道品",
+      "part": "法句經",
+      "note": "中译锚点「二〇　道品」（t00a7f60116 全文 2 次，取 occ 1，块 623）；巴利锚点「20. Maggavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 466）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二〇　道品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "20. Maggavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          292,
+          310
+        ],
+        "tafd67d7067": [
+          423,
+          449
+        ]
+      }
+    },
+    {
+      "title": "二一　雜品",
+      "part": "法句經",
+      "note": "中译锚点「二一　雜品」（t00a7f60116 全文 2 次，取 occ 1，块 660）；巴利锚点「21. Pakiṇṇakavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 487）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二一　雜品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "21. Pakiṇṇakavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          310,
+          327
+        ],
+        "tafd67d7067": [
+          449,
+          473
+        ]
+      }
+    },
+    {
+      "title": "二二　地獄品",
+      "part": "法句經",
+      "note": "中译锚点「二二　地獄品」（t00a7f60116 全文 2 次，取 occ 1，块 697）；巴利锚点「22. Niraya vaggo.」（t642656cc19 全文 1 次，取 occ 1，块 504）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二二　地獄品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "22. Niraya vaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          327,
+          342
+        ],
+        "tafd67d7067": [
+          473,
+          490
+        ]
+      }
+    },
+    {
+      "title": "二三　象品",
+      "part": "法句經",
+      "note": "中译锚点「二三　象品」（t00a7f60116 全文 2 次，取 occ 1，块 728）；巴利锚点「23. Nāgavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 521）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二三　象品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "23. Nāgavaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          342,
+          357
+        ],
+        "tafd67d7067": [
+          490,
+          510
+        ]
+      }
+    },
+    {
+      "title": "二四　愛欲品",
+      "part": "法句經",
+      "note": "中译锚点「二四　愛欲品」（t00a7f60116 全文 2 次，取 occ 1，块 759）；巴利锚点「24. Taṇhāvaggo.」（t642656cc19 全文 1 次，取 occ 1，块 538）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二四　愛欲品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "24. Taṇhāvaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          357,
+          384
+        ],
+        "tafd67d7067": [
+          510,
+          548
+        ]
+      }
+    },
+    {
+      "title": "二五　比丘品",
+      "part": "法句經",
+      "note": "中译锚点「二五　比丘品」（t00a7f60116 全文 2 次，取 occ 1，块 817）；巴利锚点「25. Bhikkhuvaggo.」（t642656cc19 全文 1 次，取 occ 1，块 568）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二五　比丘品",
+          "occurrence": 1
+        },
+        "t642656cc19": {
+          "from": "25. Bhikkhuvaggo.",
+          "occurrence": 1
+        },
+        "td431d5e044": [
+          384,
+          408
+        ],
+        "tafd67d7067": [
+          548,
+          586
+        ]
+      }
+    },
+    {
+      "title": "二六　婆羅門品",
+      "part": "法句經",
+      "note": "中译锚点「二六　婆羅門品」（t00a7f60116 全文 2 次，取 occ 1，块 866）；巴利锚点「26. Brāhmaṇavaggo.」（t642656cc19 全文 1 次，取 occ 1，块 593）；Max Müller、Woodward 两英译本用整块区间（块号见 refs，块型含 li，保留 kind:text）。",
+      "refs": {
+        "t00a7f60116": {
+          "from": "二六　婆羅門品",
+          "occurrence": 1,
+          "toBefore": "校注",
+          "toOccurrence": 1
+        },
+        "t642656cc19": {
+          "from": "26. Brāhmaṇavaggo.",
+          "occurrence": 1,
+          "toBefore": "Vagguddānaṃ.",
+          "toOccurrence": 1
+        },
+        "td431d5e044": [
+          408,
+          450
+        ],
+        "tafd67d7067": [
+          586,
+          641
+        ]
+      }
+    }
+  ]
+}
