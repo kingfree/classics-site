@@ -1,0 +1,300 @@
+{
+  "book": "07_艾德勒书单/090_柯勒律治_诗忽必烈汗·古舟子咏文学传记",
+  "title": "柯勒律治：诗全集（卷一·卷二合刊）·文学传记（英文两册合刊）",
+  "unitLabel": "篇",
+  "base": "coleridge-en",
+  "align": "manual",
+  "note": "本对读覆盖本书目下两册英文著作，均为塞缪尔·泰勒·柯勒律治（Samuel Taylor Coleridge，1834 年卒）相关著作的 Project Gutenberg 公有领域电子本，本库暂无中译。两册是两种不同的著作（不是同一著作的分册）：册一《柯勒律治诗全集》卷一・二卷合刊（The Complete Poetical Works of Samuel Taylor Coleridge, Vols. I–II，Ernest Hartley Coleridge 编，牛津 1912，PG #29090，16876 块；含《古舟子咏》《克里斯塔贝尔》《忽必烈汗》及戏剧作品与附录）；册二《文学传记》（Biographia Literaria，PG #6081，1087 块）。按「同一作者多部著作合刊」用 kind:\"texts\" 串成一个版本（单一版本，单栏通读），拼接后 16876＋1087＝17963 块（第 2 册块号＝册内块号＋16876）。\n\n粒度：unitLabel「篇」，共 26 单元：诗全集卷一《诗》1 单元（6611 块）、卷二《戏剧作品与附录》1 单元（9943 块）、《文学传记》24 单元（第一至二十四章）。\n\n单元外实测：《诗全集》卷一册首 177 块（库内标题 1 块、题名页 10–23、ERNEST HARTLEY COLERIDGE PREFACE 24–64、CONTENTS OF THE TWO VOLUMES 65–140、ABBREVIATIONS 与 ERRATA 141–176） [0,177)（177 块）；《诗全集》卷二题名页与目录 55 块（题名页 6788–6802、CONTENTS OF VOL. II 6803–6839、ERRATA 6840–6842） [6788,6843)（55 块）；《诗全集》卷末 90 块（INDEX OF FIRST LINES 16786–16810、牛津印厂行 16811、TRANSCRIBER’S NOTES 16812–16875） [16786,16876)（90 块）；《文学传记》册首 33 块（库内标题 1 块、题名页 1–2、LIST OF CONTENTS 3–30、BIOGRAPHIA LITERARIA 题头 32） [16876,16909)（33 块）；《文学传记》FOOTNOTES 尾注 180 块（册内块 907–1086，为全书的编号尾注 [Footnote 1]–[Footnote 87]） [17783,17963)（180 块）。单元内 17428 块 ＋ 单元外 535 块 ＝ 总块数 17963 块。\n\n【块型】两册共 h×2、p×17674、li×237、hr×50，合刊物化为 inline 时 hr 丢弃、li 降为 p（文本照录不改）。\n\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC／restricted 文本，故无需授权显著标注。本库暂无中译，当前为单栏通读；中译入库后并排对读。",
+  "groups": [
+    "英文两册合刊（单一版本，单栏通读）"
+  ],
+  "versions": {
+    "coleridge-en": {
+      "kind": "texts",
+      "textIds": [
+        "t68f28ebc7a",
+        "tc659d7c8a0"
+      ],
+      "name": "柯勒律治英文两册合刊：诗全集（一、二卷）·文学传记",
+      "short": "英文两册合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文两册合刊（单一版本，单栏通读）",
+      "canBase": true,
+      "dateText": "Project Gutenberg #29090（Complete Poetical Works, Vols. I–II，Ernest Hartley Coleridge 编，牛津 1912）／#6081（Biographia Literaria）",
+      "desc": "两种英文著作按册次拼接（16876＋1087＝17963 块），覆盖 26/26 单元（unitLabel「篇」：诗全集 2 卷＋文学传记 24 章）。本库暂无中译，单栏通读。",
+      "caveat": "【授权】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC/restricted 限制；来源与版权信息见各册题名页，文本照录不改。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册合刊（两种不同著作，非同一著作分册）：textIds＝[t68f28ebc7a（诗全集卷一・二卷，16876 块）、tc659d7c8a0（文学传记，1087 块）]，拼接后 17963 块；第 2 册块号＝册内块号＋16876。",
+        "册一《柯勒律治诗全集》卷一・二卷合刊（16876 块，块型 h×1、p×16606、li×231、hr×38）：块 0 库内标题；1–176 卷一册首（题名页、编者 PREFACE、两卷总目、ABBREVIATIONS、ERRATA）；177「POETICAL WORKS」至 6787 为卷一《诗》正文（含 250 余首诗题，逐诗带 [页码:行] 校勘标记与 FOOTNOTES／LINENOTES 块）；6788–6842 卷二题名页与目录；6843「DRAMATIC WORKS」至 16785 为卷二正文（戏剧作品、警句、残篇、韵律实验、附录 I–VI、书目与附录书目）；16786–16810「INDEX OF FIRST LINES」；16811 印厂行；16812–16875 TRANSCRIBER’S NOTES。",
+        "册二《文学传记》（1087 块，块型 h×1、p×1068、li×6、hr×12）：块 0 库内标题；1–32 册首（题名页、LIST OF CONTENTS 3–30、BIOGRAPHIA LITERARIA 题头 32）；33「CHAPTER I」至 906 为二十四章正文（章题块 33、61、87、108、130、141、150、161、170、189、254、266、333、358、377、404、410、427、490、511、543、565、784、882；第二十二章内含「SATYRANE’S LETTERS」及 LETTER I–III 于册内块 688–783）；907「FOOTNOTES」至 1086 为全书尾注。",
+        "粒度：unitLabel「篇」。《诗全集》（16876 块）按原书两卷立 2 单元——全卷逐诗细切将得 250 余单元、且诗题体例（[页码:行] 标记、副题、校勘夹注）极不齐，故取「卷」级；《文学传记》按 24 章（Chapter I–XXIV）立 24 单元。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为单元号字符串）；hr 丢弃、li 降为 p（源块型照录，不改文本）。",
+        "【许可与显著标注】本版本两册均为 Project Gutenberg 公有领域电子本（PG #29090／#6081），licenseClass=pd，无 NC／restricted 限制；本库暂无中译。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《诗全集》卷一：诗（Poetical Works, Vol. I — Poems；1787–1834，含《古舟子咏》《克里斯塔贝尔》《忽必烈汗》《沮丧颂》等及校勘异文）",
+      "note": "块 [177,6788)，6611 块；起于块 177「POETICAL WORKS」，止于块 6788（「THE COMPLETE POETICAL WORKS」第二卷题名页）之前。首篇诗题块 179「EASTER HOLIDAYS[1:1]」。《古舟子咏》题块 2780（THE RIME OF THE ANCIENT MARINER）、七部分于 2785–2966；《克里斯塔贝尔》3248；《忽必烈汗》4102／4110；《沮丧颂》5072；册末诗作末篇 6774「EPITAPH」。",
+      "refs": {
+        "coleridge-en": [
+          177,
+          6788
+        ]
+      }
+    },
+    {
+      "title": "《诗全集》卷二：戏剧作品与附录（Vol. II — Dramatic Works and Appendices；含《罗伯斯庇尔的覆灭》《奥索里奥》《皮科洛米尼》《悔恨》《扎波利亚》、警句、残篇、韵律实验、附录 I–VI 与书目）",
+      "note": "块 [6843,16786)，9943 块；起于块 6843「DRAMATIC WORKS」，止于块 16786「INDEX OF FIRST LINES」之前。首篇《罗伯斯庇尔的覆灭》题块 6844；册末 16786 之前为 16778–16785「POEMS FIRST PRINTED OR REPRINTED IN Literary Remains, 1836.」等最后几组目录。",
+      "refs": {
+        "coleridge-en": [
+          6843,
+          16786
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第一章（Chapter I）",
+      "note": "块 [16909,16937)，28 块；起于块 16909「CHAPTER I」，止于块 16937「CHAPTER II」之前。",
+      "refs": {
+        "coleridge-en": [
+          16909,
+          16937
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第二章（Chapter II）",
+      "note": "块 [16937,16963)，26 块；起于块 16937「CHAPTER II」，止于块 16963「CHAPTER III」之前。",
+      "refs": {
+        "coleridge-en": [
+          16937,
+          16963
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第三章（Chapter III）",
+      "note": "块 [16963,16984)，21 块；起于块 16963「CHAPTER III」，止于块 16984「CHAPTER IV」之前。",
+      "refs": {
+        "coleridge-en": [
+          16963,
+          16984
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第四章（Chapter IV）",
+      "note": "块 [16984,17006)，22 块；起于块 16984「CHAPTER IV」，止于块 17006「CHAPTER V」之前。",
+      "refs": {
+        "coleridge-en": [
+          16984,
+          17006
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第五章（Chapter V）",
+      "note": "块 [17006,17017)，11 块；起于块 17006「CHAPTER V」，止于块 17017「CHAPTER VI」之前。",
+      "refs": {
+        "coleridge-en": [
+          17006,
+          17017
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第六章（Chapter VI）",
+      "note": "块 [17017,17026)，9 块；起于块 17017「CHAPTER VI」，止于块 17026「CHAPTER VII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17017,
+          17026
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第七章（Chapter VII）",
+      "note": "块 [17026,17037)，11 块；起于块 17026「CHAPTER VII」，止于块 17037「CHAPTER VIII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17026,
+          17037
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第八章（Chapter VIII）",
+      "note": "块 [17037,17046)，9 块；起于块 17037「CHAPTER VIII」，止于块 17046「CHAPTER IX」之前。",
+      "refs": {
+        "coleridge-en": [
+          17037,
+          17046
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第九章（Chapter IX）",
+      "note": "块 [17046,17065)，19 块；起于块 17046「CHAPTER IX」，止于块 17065「CHAPTER X」之前。",
+      "refs": {
+        "coleridge-en": [
+          17046,
+          17065
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十章（Chapter X）",
+      "note": "块 [17065,17130)，65 块；起于块 17065「CHAPTER X」，止于块 17130「CHAPTER XI」之前。",
+      "refs": {
+        "coleridge-en": [
+          17065,
+          17130
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十一章（Chapter XI）",
+      "note": "块 [17130,17142)，12 块；起于块 17130「CHAPTER XI」，止于块 17142「CHAPTER XII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17130,
+          17142
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十二章（Chapter XII）",
+      "note": "块 [17142,17209)，67 块；起于块 17142「CHAPTER XII」，止于块 17209「CHAPTER XIII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17142,
+          17209
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十三章（Chapter XIII）",
+      "note": "块 [17209,17234)，25 块；起于块 17209「CHAPTER XIII」，止于块 17234「CHAPTER XIV」之前。",
+      "refs": {
+        "coleridge-en": [
+          17209,
+          17234
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十四章（Chapter XIV）",
+      "note": "块 [17234,17253)，19 块；起于块 17234「CHAPTER XIV」，止于块 17253「CHAPTER XV」之前。",
+      "refs": {
+        "coleridge-en": [
+          17234,
+          17253
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十五章（Chapter XV）",
+      "note": "块 [17253,17280)，27 块；起于块 17253「CHAPTER XV」，止于块 17280「CHAPTER XVI」之前。",
+      "refs": {
+        "coleridge-en": [
+          17253,
+          17280
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十六章（Chapter XVI）",
+      "note": "块 [17280,17286)，6 块；起于块 17280「CHAPTER XVI」，止于块 17286「CHAPTER XVII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17280,
+          17286
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十七章（Chapter XVII）",
+      "note": "块 [17286,17303)，17 块；起于块 17286「CHAPTER XVII」，止于块 17303「CHAPTER XVIII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17286,
+          17303
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十八章（Chapter XVIII）",
+      "note": "块 [17303,17366)，63 块；起于块 17303「CHAPTER XVIII」，止于块 17366「CHAPTER XIX」之前。",
+      "refs": {
+        "coleridge-en": [
+          17303,
+          17366
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第十九章（Chapter XIX）",
+      "note": "块 [17366,17387)，21 块；起于块 17366「CHAPTER XIX」，止于块 17387「CHAPTER XX」之前。",
+      "refs": {
+        "coleridge-en": [
+          17366,
+          17387
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第二十章（Chapter XX）",
+      "note": "块 [17387,17419)，32 块；起于块 17387「CHAPTER XX」，止于块 17419「CHAPTER XXI」之前。",
+      "refs": {
+        "coleridge-en": [
+          17387,
+          17419
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第二十一章（Chapter XXI）",
+      "note": "块 [17419,17441)，22 块；起于块 17419「CHAPTER XXI」，止于块 17441「CHAPTER XXII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17419,
+          17441
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第二十二章（Chapter XXII）",
+      "note": "块 [17441,17660)，219 块；起于块 17441「CHAPTER XXII」，止于块 17660「CHAPTER XXIII」之前。",
+      "refs": {
+        "coleridge-en": [
+          17441,
+          17660
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第二十三章（Chapter XXIII）",
+      "note": "块 [17660,17758)，98 块；起于块 17660「CHAPTER XXIII」，止于块 17758「CHAPTER XXIV」之前。",
+      "refs": {
+        "coleridge-en": [
+          17660,
+          17758
+        ]
+      }
+    },
+    {
+      "title": "《文学传记》第二十四章（Chapter XXIV）",
+      "note": "块 [17758,17783)，25 块；起于块 17758「CHAPTER XXIV」，止于块 17783「FOOTNOTES」之前。",
+      "refs": {
+        "coleridge-en": [
+          17758,
+          17783
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "book": "07_艾德勒书单/073_伏尔泰_哲学通信·老实人·哲学辞典",
+  "title": "伏尔泰：哲学通信（英译）・老实人（法文）・哲学辞典（英译）（三书合刊，单栏通读）",
+  "unitLabel": "篇",
+  "base": "voltaire-mix",
+  "align": "manual",
+  "note": "本书为伏尔泰（Voltaire）三部著作、两种语言的合刊：①《哲学通信》（Letters on England，英译，据 1894 年 Cassell & Co. 版，David Price 转录）tc0e2864486，Project Gutenberg #2445，345 块；②《老实人》（Candide, ou l'optimisme，法文原文，收于《伏尔泰全集》第三十三卷「Romans I」，Beuchot 编，Paris: Lefèvre 1829 年版）t97fa53bba6，PG #4650，387 块；③《哲学辞典》（Voltaire's Philosophical Dictionary，英译，New York: Carlton House 版）t8b08234b42，PG #18569，1771 块。三册是三部不同著作、两种语言（《哲学通信》《哲学辞典》英译，《老实人》法文），**互不为同一著作的原文—译文平行本**，无法跨语言逐段对读（《老实人》无英译或中译，《哲学通信》《哲学辞典》无法文原本），故本配置只作单栏通读。本库暂无中译，当前为单栏通读；中译入库后并排对读。\n\n一、版本与拼接：本配置用 kind:\"texts\" 版本「voltaire-mix」跨三册（textIds＝[tc0e2864486, t97fa53bba6, t8b08234b42]，按书目题名次序排列），虚拟块序列＝《哲学通信》0–344（345 块）＋《老实人》345–731（387 块）＋《哲学辞典》732–2502（1771 块），共 2503 块；《老实人》虚拟块号＝册内块号＋345，《哲学辞典》虚拟块号＝册内块号＋732。texts 版本一律物化为 inline，单元 refs 为虚拟块整块区间。\n\n二、单元粒度与边界（共 56 单元，unitLabel「篇」，parts 按三作分）：\n①《哲学通信》24 单元（单元 1–24）：按源本自有「LETTER I–XXIV」题块立 24 单元，题块册内 11／15／17／26／38／45／52／61／71／85／89／103／127／145／176／211／224／250／264／277／285／311／322／332，每单元自本题块起、止于下一信题块之前（末封止于册末块 344）。各信题已逐条与源文核对（LETTER I.--ON THE QUAKERS … LETTER XXIV.--ON THE ROYAL SOCIETY AND OTHER ACADEMIES）。\n②《哲学辞典》2 单元（单元 25–26）：「序言 PREFACE」（册内 7–10）与「正文 ADULTERY–WHY?」（册内 34–1744）。正文为按字母连排的条目体，条目题块（全大写 p 块）与正文段块同为 p 型、无固定分层标记，若逐条目切分易误切，故整册正文立 1 单元，不细切。\n③《老实人》30 单元（单元 27–56）：按源本自有「CHAPITRE I–XXX」题块立 30 单元，题块册内 53／64／67／75／83／93／99／105／112／119／124／134／149／156／164／169／180／193／211／226／237／243／292／299／312／334／354／365／370／374（章次 I–XXX 逐章核对）；每单元自本章题块起（源本将「CHAPITRE X.」与章题合排为一个 p 块，含换行，照录），止于下一章题块之前（第 XXX 章止于册内 385，即 386「FIN DE CANDIDE.」之前）。\n\n三、单元外内容（逐段实测，照录不改，仅不入单元）：\n【《哲学通信》（tc0e2864486，345 块）册内 0–10（虚拟 0–10，11 块）】0 库内 h1 标题；1 转录说明（Transcribed from the 1894 Cassell & Co. edition by David Price）；2「LETTERS ON ENGLAND by Voltaire」；3「INTRODUCTION」；4–8 导言五段（伏尔泰生平：Francois Marie Arouet…、摄政时期、OEdipe 1718、1726 赴英、1731 出版 Lettres sur les Anglais）；9 导言署名「H.M.」；10「LETTERS ON ENGLAND」总题行。单元 1 自 11「LETTER I」起。全册无尾注区，册末块 344 即第 24 封信末段。\n【《老实人》（t97fa53bba6，387 块）册内 0–52（虚拟 345–397，53 块）】0 库内 h1 标题；1–18《伏尔泰全集》卷首（OEUVRES／DE／VOLTAIRE／TOME XXXIII／IMPRIMERIE DE A. FIRMIN DIDOT…／OEUVRES DE VOLTAIRE／PRÉFACES, AVERTISSEMENTS, NOTES, ETC.／PAR M. BEUCHOT／TOME XXXIII／ROMANS. TOME I／A PARIS, CHEZ LEFÈVRE…／MDCCCXXIX = 1829）；19–21 篇名与目录行（19「CANDIDE,」、20「OU L'OPTIMISME」、21 目录行「Préface de l'Éditeur CHAPITRE I. Comment Candide fut élevé…」）；22–43「Préface de l'Éditeur」（22 题块，23–35 编者序正文含注 [1] 26、注 [2] 36 与 37，38「———」，39–41 Beuchot 注例说明，42「BEUCHOT.」，43「4 octobre 1829.」）；44–52 小说题名页（44「CANDIDE,」、45「ou」、46「L'OPTIMISME,」、47「TRADUIT DE L'ALLEMAND」、48「DE M. LE DOCTEUR RALPH,」、49–51「AVEC LES ADDITIONS…À MINDEN, L'AN DE GRÂCE 1759」、52「1759」）。**单元外结尾**：册内 386「FIN DE CANDIDE.」（虚拟 731）1 块。\n【《哲学辞典》（t8b08234b42，1771 块）册内 0–6 与 11–33（虚拟 732–738、743–765，共 30 块）】0 库内 h1 标题；1 PG 制作说明（Produced by Juliet Sutherland, Lisa Reigel and the Online…）；2「[TRANSCRIBER'S NOTE: Greek words in this text have been trans…]」；3–6 书名页（Voltaire's Philosophical Dictionary／New York／CARLTON HOUSE／MANUFACTURED IN THE UNITED STATES OF AMERICA）；7–10「PREFACE」及其 3 段序文**已入单元 25**；11–33「CONTENTS」（11 题块；12–32 为按字母分组的页码目录行；33 末行「DECLARATION OF ADMIRERS, QUESTIONERS AND DOUBTERS 315」）不入单元。\n【《哲学辞典》册内 1745–1770（虚拟 2477–2502，26 块）】1745–1746「FOOTNOTES:」与末段注 [23]（说明《哲学辞典》初版年份）；1747–1769「TRANSCRIBER'S NOTES:」（勘误、oe 连字、希腊字转写等说明 22 条）；1770「End of Project Gutenberg's Voltaire's Philosophical Dictionary, by Voltaire」结尾行。均不入单元。\n以上 单元内 2382 块（哲学通信 334＋老实人 333＋哲学辞典 1715）＋单元外 121 块＝2503 块；分册核：《哲学通信》单元内 334＋单元外 11＝345；《老实人》单元内 333＋单元外 54＝387；《哲学辞典》单元内 1715＋单元外 56＝1771（自洽）。\n\n四、对齐依据：单版本（三册为三部不同著作、两种语言，互不为平行译本；本库亦无任一部著作的第二个版本），故不做版本间对齐；单元边界全部取自各册自身题块（LETTER I–XXIV／PREFACE／ADULTERY…WHY?／CHAPITRE I–XXX），逐条与源文核对，无锚点消歧与跨版本错位风险。\n\n五、源数据实情（照录不改）：《哲学通信》块型 h×1、p×340、hr×4（无 li），题块与正文同为 p 型；《老实人》块型 h×1、p×385、li×1，章题块内含换行（章次＋章题），卷首 Beuchot 编注与编者序照录；《哲学辞典》块型 h×1、p×1754、hr×13、li×3，条目题块为全大写 p 块，长条目末夹「FOOTNOTES:」段与尾注，末附转录说明。经实检，三册正文均无乱码（无私人使用区字符，除块 0 库内标题外无汉字）。\n\n【许可与显著标注】三册均为 Project Gutenberg 公有领域电子本（PG #2445、#4650、#18569），licenseClass=pd，无 NC／SA／restricted 内容；本库暂无中译。",
+  "groups": [
+    "英／法文三书合刊（三册，单一版本，单栏通读）"
+  ],
+  "versions": {
+    "voltaire-mix": {
+      "kind": "texts",
+      "textIds": [
+        "tc0e2864486",
+        "t97fa53bba6",
+        "t8b08234b42"
+      ],
+      "name": "伏尔泰：哲学通信・老实人・哲学辞典（三册合刊）",
+      "short": "三书合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英／法文三书合刊（三册，单一版本，单栏通读）",
+      "canBase": true,
+      "year": 1734,
+      "dateText": "《哲学通信》1734 年法文初版（Lettres philosophiques），本册为英译 Letters on England（据 1894 年 Cassell & Co. 版），PG #2445；《老实人》1759 年初版，本册为法文原文（Beuchot 编《伏尔泰全集》第三十三卷，Paris: Lefèvre 1829 年版），PG #4650；《哲学辞典》1764 年初版（Dictionnaire philosophique），本册为英译 Voltaire's Philosophical Dictionary（New York: Carlton House），PG #18569",
+      "desc": "伏尔泰三部不同著作、两种语言合刊（《哲学通信》英译 345 块＋《老实人》法文 387 块＋《哲学辞典》英译 1771 块＝2503 块）：《哲学通信》24 单元（24 封信）、《哲学辞典》2 单元（序言＋正文）、《老实人》30 单元（30 章），合计 56 单元。本库暂无中译，单栏通读。",
+      "caveat": "单版本（本库暂无中译，中译入库后并排对读）；三册为三部不同著作、两种语言（《哲学通信》《哲学辞典》英译，《老实人》法文原文），非同一著作分册，也不构成原文—译文平行本，不能跨语言逐段对读；《哲学辞典》正文为字母条目连排，源本无章级分层标记，整册正文立 1 单元不逐条目切分；三册均仅库内标题为 h 块，题块与正文同为 p 型；《老实人》章次与章题合排于同一 p 块。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨三册（同一作者三部不同著作、两种语言的合刊，不是同一著作分册）：textIds＝[tc0e2864486（《哲学通信》英译，PG #2445，345 块）, t97fa53bba6（《老实人》法文，PG #4650，387 块）, t8b08234b42（《哲学辞典》英译，PG #18569，1771 块）]，拼接后 2503 块；《老实人》块号＝册内块号＋345，《哲学辞典》块号＝册内块号＋732。",
+        "《哲学通信》（tc0e2864486，块型 h×1、p×340、hr×4）：册内 0–10（库内标题、转录说明、书名行、INTRODUCTION 3–8、署名 H.M. 9、总题行 LETTERS ON ENGLAND 10）不入单元；11–344 入单元 1–24（LETTER I–XXIV，题块 11／15／17／26／38／45／52／61／71／85／89／103／127／145／176／211／224／250／264／277／285／311／322／332）；无尾注区。",
+        "《老实人》（t97fa53bba6，块型 h×1、p×385、li×1）：册内 0–52（库内标题、《伏尔泰全集》卷首 1–18、篇名与目录行 19–21、Préface de l'Éditeur 22–43、小说题名页 44–52）不入单元；53–385 入单元 27–56（CHAPITRE I–XXX，题块 53／64／67／75／83／93／99／105／112／119／124／134／149／156／164／169／180／193／211／226／237／243／292／299／312／334／354／365／370／374）；386「FIN DE CANDIDE.」不入单元。",
+        "《哲学辞典》（t8b08234b42，块型 h×1、p×1754、hr×13、li×3）：册内 0–6（库内标题、PG 制作说明、转录者希腊字说明、书名页 3–6）与 11–33（CONTENTS）不入单元；7–10「PREFACE」入单元 25；34–1744 入单元 26（ADULTERY 至 DECLARATION 与年代换算）；1745–1770（FOOTNOTES:、TRANSCRIBER'S NOTES:、PG 结尾行）不入单元。",
+        "粒度：unitLabel「篇」；《哲学通信》按 LETTER 立 24 单元；《老实人》按 CHAPITRE 立 30 单元；《哲学辞典》按 PREFACE 与正文两段立 2 单元（正文条目题块为全大写 p 块、与正文段同为 p 型无固定分层标记，逐条目切分易误切，故整册正文立 1 单元并留痕说明）。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为虚拟块整块区间）；hr 丢弃、li 降为 p（源块型照录，不改文本）。",
+        "【许可与显著标注】三册均为 Project Gutenberg 公有领域电子本，licenseClass=pd；无 SA／NC／restricted 内容。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第 1 封信 · LETTER I.--ON THE QUAKERS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [11, 15)（《哲学通信》册内 [11, 15)），4 块；起于题块「LETTER I.--ON THE QUAKERS」（册内 11），下接正文与后续各段，止于下一封信题块「LETTER II.--ON THE QUAKERS」（册内 15）之前",
+      "refs": {
+        "voltaire-mix": [
+          11,
+          15
+        ]
+      }
+    },
+    {
+      "title": "第 2 封信 · LETTER II.--ON THE QUAKERS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [15, 17)（《哲学通信》册内 [15, 17)），2 块；起于题块「LETTER II.--ON THE QUAKERS」（册内 15），下接正文与后续各段，止于下一封信题块「LETTER III.--ON THE QUAKERS」（册内 17）之前",
+      "refs": {
+        "voltaire-mix": [
+          15,
+          17
+        ]
+      }
+    },
+    {
+      "title": "第 3 封信 · LETTER III.--ON THE QUAKERS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [17, 26)（《哲学通信》册内 [17, 26)），9 块；起于题块「LETTER III.--ON THE QUAKERS」（册内 17），下接正文与后续各段，止于下一封信题块「LETTER IV.--ON THE QUAKERS」（册内 26）之前",
+      "refs": {
+        "voltaire-mix": [
+          17,
+          26
+        ]
+      }
+    },
+    {
+      "title": "第 4 封信 · LETTER IV.--ON THE QUAKERS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [26, 38)（《哲学通信》册内 [26, 38)），12 块；起于题块「LETTER IV.--ON THE QUAKERS」（册内 26），下接正文与后续各段，止于下一封信题块「LETTER V.--ON THE CHURCH OF ENGLAND」（册内 38）之前",
+      "refs": {
+        "voltaire-mix": [
+          26,
+          38
+        ]
+      }
+    },
+    {
+      "title": "第 5 封信 · LETTER V.--ON THE CHURCH OF ENGLAND",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [38, 45)（《哲学通信》册内 [38, 45)），7 块；起于题块「LETTER V.--ON THE CHURCH OF ENGLAND」（册内 38），下接正文与后续各段，止于下一封信题块「LETTER VI.--ON THE PRESBYTERIANS」（册内 45）之前",
+      "refs": {
+        "voltaire-mix": [
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "title": "第 6 封信 · LETTER VI.--ON THE PRESBYTERIANS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [45, 52)（《哲学通信》册内 [45, 52)），7 块；起于题块「LETTER VI.--ON THE PRESBYTERIANS」（册内 45），下接正文与后续各段，止于下一封信题块「LETTER VII.--ON THE SOCINIANS, OR ARIANS, OR ANTITRINITARIANS」（册内 52）之前",
+      "refs": {
+        "voltaire-mix": [
+          45,
+          52
+        ]
+      }
+    },
+    {
+      "title": "第 7 封信 · LETTER VII.--ON THE SOCINIANS, OR ARIANS, OR ANTITRINITARIANS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [52, 61)（《哲学通信》册内 [52, 61)），9 块；起于题块「LETTER VII.--ON THE SOCINIANS, OR ARIANS, OR ANTITRINITARIANS」（册内 52），下接正文与后续各段，止于下一封信题块「LETTER VIII.--ON THE PARLIAMENT」（册内 61）之前",
+      "refs": {
+        "voltaire-mix": [
+          52,
+          61
+        ]
+      }
+    },
+    {
+      "title": "第 8 封信 · LETTER VIII.--ON THE PARLIAMENT",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [61, 71)（《哲学通信》册内 [61, 71)），10 块；起于题块「LETTER VIII.--ON THE PARLIAMENT」（册内 61），下接正文与后续各段，止于下一封信题块「LETTER IX.--ON THE GOVERNMENT」（册内 71）之前",
+      "refs": {
+        "voltaire-mix": [
+          61,
+          71
+        ]
+      }
+    },
+    {
+      "title": "第 9 封信 · LETTER IX.--ON THE GOVERNMENT",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [71, 85)（《哲学通信》册内 [71, 85)），14 块；起于题块「LETTER IX.--ON THE GOVERNMENT」（册内 71），下接正文与后续各段，止于下一封信题块「LETTER X.--ON TRADE」（册内 85）之前",
+      "refs": {
+        "voltaire-mix": [
+          71,
+          85
+        ]
+      }
+    },
+    {
+      "title": "第 10 封信 · LETTER X.--ON TRADE",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [85, 89)（《哲学通信》册内 [85, 89)），4 块；起于题块「LETTER X.--ON TRADE」（册内 85），下接正文与后续各段，止于下一封信题块「LETTER XI.--ON INOCULATION」（册内 89）之前",
+      "refs": {
+        "voltaire-mix": [
+          85,
+          89
+        ]
+      }
+    },
+    {
+      "title": "第 11 封信 · LETTER XI.--ON INOCULATION",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [89, 103)（《哲学通信》册内 [89, 103)），14 块；起于题块「LETTER XI.--ON INOCULATION」（册内 89），下接正文与后续各段，止于下一封信题块「LETTER XII.--ON THE LORD BACON」（册内 103）之前",
+      "refs": {
+        "voltaire-mix": [
+          89,
+          103
+        ]
+      }
+    },
+    {
+      "title": "第 12 封信 · LETTER XII.--ON THE LORD BACON",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [103, 127)（《哲学通信》册内 [103, 127)），24 块；起于题块「LETTER XII.--ON THE LORD BACON」（册内 103），下接正文与后续各段，止于下一封信题块「LETTER XIII.--ON MR. LOCKE」（册内 127）之前",
+      "refs": {
+        "voltaire-mix": [
+          103,
+          127
+        ]
+      }
+    },
+    {
+      "title": "第 13 封信 · LETTER XIII.--ON MR. LOCKE",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [127, 145)（《哲学通信》册内 [127, 145)），18 块；起于题块「LETTER XIII.--ON MR. LOCKE」（册内 127），下接正文与后续各段，止于下一封信题块「LETTER XIV.--ON DESCARTES AND SIR ISAAC NEWTON」（册内 145）之前",
+      "refs": {
+        "voltaire-mix": [
+          127,
+          145
+        ]
+      }
+    },
+    {
+      "title": "第 14 封信 · LETTER XIV.--ON DESCARTES AND SIR ISAAC NEWTON",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [145, 176)（《哲学通信》册内 [145, 176)），31 块；起于题块「LETTER XIV.--ON DESCARTES AND SIR ISAAC NEWTON」（册内 145），下接正文与后续各段，止于下一封信题块「LETTER XV.--ON ATTRACTION」（册内 176）之前",
+      "refs": {
+        "voltaire-mix": [
+          145,
+          176
+        ]
+      }
+    },
+    {
+      "title": "第 15 封信 · LETTER XV.--ON ATTRACTION",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [176, 211)（《哲学通信》册内 [176, 211)），35 块；起于题块「LETTER XV.--ON ATTRACTION」（册内 176），下接正文与后续各段，止于下一封信题块「LETTER XVI.--ON SIR ISAAC NEWTON'S OPTICS」（册内 211）之前",
+      "refs": {
+        "voltaire-mix": [
+          176,
+          211
+        ]
+      }
+    },
+    {
+      "title": "第 16 封信 · LETTER XVI.--ON SIR ISAAC NEWTON'S OPTICS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [211, 224)（《哲学通信》册内 [211, 224)），13 块；起于题块「LETTER XVI.--ON SIR ISAAC NEWTON'S OPTICS」（册内 211），下接正文与后续各段，止于下一封信题块「LETTER XVII.--ON INFINITES IN GEOMETRY, AND SIR ISAAC NEWTON'S CHRONOLOGY」（册内 224）之前",
+      "refs": {
+        "voltaire-mix": [
+          211,
+          224
+        ]
+      }
+    },
+    {
+      "title": "第 17 封信 · LETTER XVII.--ON INFINITES IN GEOMETRY, AND SIR ISAAC NEWTON'S CHRONOLOGY",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [224, 250)（《哲学通信》册内 [224, 250)），26 块；起于题块「LETTER XVII.--ON INFINITES IN GEOMETRY, AND SIR ISAAC NEWTON'S CHRONOLOGY」（册内 224），下接正文与后续各段，止于下一封信题块「LETTER XVIII.--ON TRAGEDY」（册内 250）之前",
+      "refs": {
+        "voltaire-mix": [
+          224,
+          250
+        ]
+      }
+    },
+    {
+      "title": "第 18 封信 · LETTER XVIII.--ON TRAGEDY",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [250, 264)（《哲学通信》册内 [250, 264)），14 块；起于题块「LETTER XVIII.--ON TRAGEDY」（册内 250），下接正文与后续各段，止于下一封信题块「LETTER XIX.--ON COMEDY」（册内 264）之前",
+      "refs": {
+        "voltaire-mix": [
+          250,
+          264
+        ]
+      }
+    },
+    {
+      "title": "第 19 封信 · LETTER XIX.--ON COMEDY",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [264, 277)（《哲学通信》册内 [264, 277)），13 块；起于题块「LETTER XIX.--ON COMEDY」（册内 264），下接正文与后续各段，止于下一封信题块「LETTER XX.--ON SUCH OF THE NOBILITY AS CULTIVATE THE BELLES LETTRES」（册内 277）之前",
+      "refs": {
+        "voltaire-mix": [
+          264,
+          277
+        ]
+      }
+    },
+    {
+      "title": "第 20 封信 · LETTER XX.--ON SUCH OF THE NOBILITY AS CULTIVATE THE BELLES LETTRES",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [277, 285)（《哲学通信》册内 [277, 285)），8 块；起于题块「LETTER XX.--ON SUCH OF THE NOBILITY AS CULTIVATE THE BELLES LETTRES」（册内 277），下接正文与后续各段，止于下一封信题块「LETTER XXI.--ON THE EARL OF ROCHESTER AND MR. WALLER」（册内 285）之前",
+      "refs": {
+        "voltaire-mix": [
+          277,
+          285
+        ]
+      }
+    },
+    {
+      "title": "第 21 封信 · LETTER XXI.--ON THE EARL OF ROCHESTER AND MR. WALLER",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [285, 311)（《哲学通信》册内 [285, 311)），26 块；起于题块「LETTER XXI.--ON THE EARL OF ROCHESTER AND MR. WALLER」（册内 285），下接正文与后续各段，止于下一封信题块「LETTER XXII.--ON MR. POPE AND SOME OTHER FAMOUS POETS」（册内 311）之前",
+      "refs": {
+        "voltaire-mix": [
+          285,
+          311
+        ]
+      }
+    },
+    {
+      "title": "第 22 封信 · LETTER XXII.--ON MR. POPE AND SOME OTHER FAMOUS POETS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [311, 322)（《哲学通信》册内 [311, 322)），11 块；起于题块「LETTER XXII.--ON MR. POPE AND SOME OTHER FAMOUS POETS」（册内 311），下接正文与后续各段，止于下一封信题块「LETTER XXIII.--ON THE REGARD THAT OUGHT TO BE SHOWN TO MEN OF LETTERS」（册内 322）之前",
+      "refs": {
+        "voltaire-mix": [
+          311,
+          322
+        ]
+      }
+    },
+    {
+      "title": "第 23 封信 · LETTER XXIII.--ON THE REGARD THAT OUGHT TO BE SHOWN TO MEN OF LETTERS",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [322, 332)（《哲学通信》册内 [322, 332)），10 块；起于题块「LETTER XXIII.--ON THE REGARD THAT OUGHT TO BE SHOWN TO MEN OF LETTERS」（册内 322），下接正文与后续各段，止于下一封信题块「LETTER XXIV.--ON THE ROYAL SOCIETY AND OTHER ACADEMIES」（册内 332）之前",
+      "refs": {
+        "voltaire-mix": [
+          322,
+          332
+        ]
+      }
+    },
+    {
+      "title": "第 24 封信 · LETTER XXIV.--ON THE ROYAL SOCIETY AND OTHER ACADEMIES",
+      "part": "《哲学通信》（Letters on England，英译）",
+      "note": "虚拟块 [332, 345)（《哲学通信》册内 [332, 345)），13 块；起于题块「LETTER XXIV.--ON THE ROYAL SOCIETY AND OTHER ACADEMIES」（册内 332），收至册末块（册内 344，全册共 345 块 0–344）",
+      "refs": {
+        "voltaire-mix": [
+          332,
+          345
+        ]
+      }
+    },
+    {
+      "title": "《哲学辞典》序言（PREFACE）",
+      "part": "《哲学辞典》（Voltaire's Philosophical Dictionary，英译）",
+      "note": "虚拟块 [739, 743)（《哲学辞典》册内 [7, 11)），4 块；起于题块「PREFACE」（册内 7），下接序文 3 段（册内 8–10），止于 11「CONTENTS」之前。",
+      "refs": {
+        "voltaire-mix": [
+          739,
+          743
+        ]
+      }
+    },
+    {
+      "title": "《哲学辞典》正文（ADULTERY–WHY? 及结语 DECLARATION）",
+      "part": "《哲学辞典》（Voltaire's Philosophical Dictionary，英译）",
+      "note": "虚拟块 [766, 2477)（《哲学辞典》册内 [34, 1745)），1711 块；起于首个条目题块「ADULTERY」（册内 34），按字母排至「WHY?」（册内 1723）及各问句段，收于 1738「_DECLARATION OF THE ADMIRERS, QUESTIONERS AND DOUBTERS_」至 1744（年代换算两行），止于 1745「FOOTNOTES:」之前。条目题块均为全大写 p 块（如 34、1723），长条目末夹「FOOTNOTES:」段（册内 186、220、698、719、877、905、949、996、1047、1072、1169、1481、1605），随文照录。全册正文按字母条目连排，源本无更细的章级题块分层（条目题块与正文块同为 p 型、无固定标记），故整册立 1 单元，不逐条目切分，避免误切。",
+      "refs": {
+        "voltaire-mix": [
+          766,
+          2477
+        ]
+      }
+    },
+    {
+      "title": "第 1 章 · CHAPITRE I. Comment Candide fut élevé dans un beau château, et comment il fut chassé d’icelui.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [398, 409)（《老实人》册内 [53, 64)），11 块；起于题块「CHAPITRE I. Comment Candide fut élevé dans un beau château, et comment il fut chassé d’icelui.」（册内 53，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE II Ce que devint Candide parmi …」（册内 64）之前",
+      "refs": {
+        "voltaire-mix": [
+          398,
+          409
+        ]
+      }
+    },
+    {
+      "title": "第 2 章 · CHAPITRE II Ce que devint Candide parmi les Bulgares.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [409, 412)（《老实人》册内 [64, 67)），3 块；起于题块「CHAPITRE II Ce que devint Candide parmi les Bulgares.」（册内 64，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE III. Comment Candide se sauva d…」（册内 67）之前",
+      "refs": {
+        "voltaire-mix": [
+          409,
+          412
+        ]
+      }
+    },
+    {
+      "title": "第 3 章 · CHAPITRE III. Comment Candide se sauva d’entre les Bulgares, et ce qu’il devint.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [412, 420)（《老实人》册内 [67, 75)），8 块；起于题块「CHAPITRE III. Comment Candide se sauva d’entre les Bulgares, et ce qu’il devint.」（册内 67，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE IV. Comment Candide rencontra s…」（册内 75）之前",
+      "refs": {
+        "voltaire-mix": [
+          412,
+          420
+        ]
+      }
+    },
+    {
+      "title": "第 4 章 · CHAPITRE IV. Comment Candide rencontra son ancien maître de philosophie, le docteur Pangloss, et ce qui en advint.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [420, 428)（《老实人》册内 [75, 83)），8 块；起于题块「CHAPITRE IV. Comment Candide rencontra son ancien maître de philosophie, le docteur Pangloss, et ce qui en advint.」（册内 75，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE V. Tempête, naufrage, trembleme…」（册内 83）之前",
+      "refs": {
+        "voltaire-mix": [
+          420,
+          428
+        ]
+      }
+    },
+    {
+      "title": "第 5 章 · CHAPITRE V. Tempête, naufrage, tremblement de terre, et ce qui advint du docteur Pangloss, de Candide, et de l’anabaptiste Jacques.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [428, 438)（《老实人》册内 [83, 93)），10 块；起于题块「CHAPITRE V. Tempête, naufrage, tremblement de terre, et ce qui advint du docteur Pangloss, de Candide, et de l’anabaptiste Jacques.」（册内 83，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE VI. Comment on fit un bel auto-…」（册内 93）之前",
+      "refs": {
+        "voltaire-mix": [
+          428,
+          438
+        ]
+      }
+    },
+    {
+      "title": "第 6 章 · CHAPITRE VI. Comment on fit un bel auto-da-fé pour empêcher les tremblements de terre, et comment Candide fut fessé.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [438, 444)（《老实人》册内 [93, 99)），6 块；起于题块「CHAPITRE VI. Comment on fit un bel auto-da-fé pour empêcher les tremblements de terre, et comment Candide fut fessé.」（册内 93，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE VII Comment une vieille prit so…」（册内 99）之前",
+      "refs": {
+        "voltaire-mix": [
+          438,
+          444
+        ]
+      }
+    },
+    {
+      "title": "第 7 章 · CHAPITRE VII Comment une vieille prit soin de Candide, et comment il retrouva ce qu’il aimait.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [444, 450)（《老实人》册内 [99, 105)），6 块；起于题块「CHAPITRE VII Comment une vieille prit soin de Candide, et comment il retrouva ce qu’il aimait.」（册内 99，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE VIII. Histoire de Cunégonde.…」（册内 105）之前",
+      "refs": {
+        "voltaire-mix": [
+          444,
+          450
+        ]
+      }
+    },
+    {
+      "title": "第 8 章 · CHAPITRE VIII. Histoire de Cunégonde.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [450, 457)（《老实人》册内 [105, 112)），7 块；起于题块「CHAPITRE VIII. Histoire de Cunégonde.」（册内 105，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE IX. Ce qui advint de Cunégonde,…」（册内 112）之前",
+      "refs": {
+        "voltaire-mix": [
+          450,
+          457
+        ]
+      }
+    },
+    {
+      "title": "第 9 章 · CHAPITRE IX. Ce qui advint de Cunégonde, de Candide, du grand-inquisiteur, et d’un Juif.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [457, 464)（《老实人》册内 [112, 119)），7 块；起于题块「CHAPITRE IX. Ce qui advint de Cunégonde, de Candide, du grand-inquisiteur, et d’un Juif.」（册内 112，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE X. Dans quelle détresse Candide…」（册内 119）之前",
+      "refs": {
+        "voltaire-mix": [
+          457,
+          464
+        ]
+      }
+    },
+    {
+      "title": "第 10 章 · CHAPITRE X. Dans quelle détresse Candide, Cunégonde, et la vieille, arrivent à Cadix, et leur embarquement.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [464, 469)（《老实人》册内 [119, 124)），5 块；起于题块「CHAPITRE X. Dans quelle détresse Candide, Cunégonde, et la vieille, arrivent à Cadix, et leur embarquement.」（册内 119，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XI. Histoire de la vieille.…」（册内 124）之前",
+      "refs": {
+        "voltaire-mix": [
+          464,
+          469
+        ]
+      }
+    },
+    {
+      "title": "第 11 章 · CHAPITRE XI. Histoire de la vieille.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [469, 479)（《老实人》册内 [124, 134)），10 块；起于题块「CHAPITRE XI. Histoire de la vieille.」（册内 124，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XII. Suite des malheurs de la v…」（册内 134）之前",
+      "refs": {
+        "voltaire-mix": [
+          469,
+          479
+        ]
+      }
+    },
+    {
+      "title": "第 12 章 · CHAPITRE XII. Suite des malheurs de la vieille.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [479, 494)（《老实人》册内 [134, 149)），15 块；起于题块「CHAPITRE XII. Suite des malheurs de la vieille.」（册内 134，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XIII. Comment Candide fut oblig…」（册内 149）之前",
+      "refs": {
+        "voltaire-mix": [
+          479,
+          494
+        ]
+      }
+    },
+    {
+      "title": "第 13 章 · CHAPITRE XIII. Comment Candide fut obligé de se séparer de la belle Cunégonde et de la vieille.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [494, 501)（《老实人》册内 [149, 156)），7 块；起于题块「CHAPITRE XIII. Comment Candide fut obligé de se séparer de la belle Cunégonde et de la vieille.」（册内 149，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XIV. Comment Candide et Cacambo…」（册内 156）之前",
+      "refs": {
+        "voltaire-mix": [
+          494,
+          501
+        ]
+      }
+    },
+    {
+      "title": "第 14 章 · CHAPITRE XIV. Comment Candide et Cacambo furent reçus chez les jésuites du Paraguai.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [501, 509)（《老实人》册内 [156, 164)），8 块；起于题块「CHAPITRE XIV. Comment Candide et Cacambo furent reçus chez les jésuites du Paraguai.」（册内 156，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XV. Comment Candide tua le frèr…」（册内 164）之前",
+      "refs": {
+        "voltaire-mix": [
+          501,
+          509
+        ]
+      }
+    },
+    {
+      "title": "第 15 章 · CHAPITRE XV. Comment Candide tua le frère de sa chère Cunégonde.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [509, 514)（《老实人》册内 [164, 169)），5 块；起于题块「CHAPITRE XV. Comment Candide tua le frère de sa chère Cunégonde.」（册内 164，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XVI. Ce qui advint aux deux voy…」（册内 169）之前",
+      "refs": {
+        "voltaire-mix": [
+          509,
+          514
+        ]
+      }
+    },
+    {
+      "title": "第 16 章 · CHAPITRE XVI. Ce qui advint aux deux voyageurs avec deux filles, deux singes, et les sauvages nommés Oreillons.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [514, 525)（《老实人》册内 [169, 180)），11 块；起于题块「CHAPITRE XVI. Ce qui advint aux deux voyageurs avec deux filles, deux singes, et les sauvages nommés Oreillons.」（册内 169，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XVII. Arrivée de Candide et de …」（册内 180）之前",
+      "refs": {
+        "voltaire-mix": [
+          514,
+          525
+        ]
+      }
+    },
+    {
+      "title": "第 17 章 · CHAPITRE XVII. Arrivée de Candide et de son valet au pays d’Eldorado, et ce qu’ils y virent.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [525, 538)（《老实人》册内 [180, 193)），13 块；起于题块「CHAPITRE XVII. Arrivée de Candide et de son valet au pays d’Eldorado, et ce qu’ils y virent.」（册内 180，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XVIII Ce qu’ils virent dans le …」（册内 193）之前",
+      "refs": {
+        "voltaire-mix": [
+          525,
+          538
+        ]
+      }
+    },
+    {
+      "title": "第 18 章 · CHAPITRE XVIII Ce qu’ils virent dans le pays d’Eldorado[1].",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [538, 556)（《老实人》册内 [193, 211)），18 块；起于题块「CHAPITRE XVIII Ce qu’ils virent dans le pays d’Eldorado[1].」（册内 193，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XIX. Ce qui leur arriva à Surin…」（册内 211）之前",
+      "refs": {
+        "voltaire-mix": [
+          538,
+          556
+        ]
+      }
+    },
+    {
+      "title": "第 19 章 · CHAPITRE XIX. Ce qui leur arriva à Surinam, et comment Candide fit connaissance avec Martin.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [556, 571)（《老实人》册内 [211, 226)），15 块；起于题块「CHAPITRE XIX. Ce qui leur arriva à Surinam, et comment Candide fit connaissance avec Martin.」（册内 211，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XX. Ce qui arriva sur mer à Can…」（册内 226）之前",
+      "refs": {
+        "voltaire-mix": [
+          556,
+          571
+        ]
+      }
+    },
+    {
+      "title": "第 20 章 · CHAPITRE XX. Ce qui arriva sur mer à Candide et à Martin.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [571, 582)（《老实人》册内 [226, 237)），11 块；起于题块「CHAPITRE XX. Ce qui arriva sur mer à Candide et à Martin.」（册内 226，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXI. Candide et Martin approche…」（册内 237）之前",
+      "refs": {
+        "voltaire-mix": [
+          571,
+          582
+        ]
+      }
+    },
+    {
+      "title": "第 21 章 · CHAPITRE XXI. Candide et Martin approchent des côtes de France, et raisonnent.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [582, 588)（《老实人》册内 [237, 243)），6 块；起于题块「CHAPITRE XXI. Candide et Martin approchent des côtes de France, et raisonnent.」（册内 237，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXII[1]. Ce qui arriva en Franc…」（册内 243）之前",
+      "refs": {
+        "voltaire-mix": [
+          582,
+          588
+        ]
+      }
+    },
+    {
+      "title": "第 22 章 · CHAPITRE XXII[1]. Ce qui arriva en France à Candide et à Martin.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [588, 637)（《老实人》册内 [243, 292)），49 块；起于题块「CHAPITRE XXII[1]. Ce qui arriva en France à Candide et à Martin.」（册内 243，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXIII. Candide et Martin vont s…」（册内 292）之前",
+      "refs": {
+        "voltaire-mix": [
+          588,
+          637
+        ]
+      }
+    },
+    {
+      "title": "第 23 章 · CHAPITRE XXIII. Candide et Martin vont sur les côtes d’Angleterre; ce qu’ils y voient.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [637, 644)（《老实人》册内 [292, 299)），7 块；起于题块「CHAPITRE XXIII. Candide et Martin vont sur les côtes d’Angleterre; ce qu’ils y voient.」（册内 292，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXIV. De Paquette, et de frère …」（册内 299）之前",
+      "refs": {
+        "voltaire-mix": [
+          637,
+          644
+        ]
+      }
+    },
+    {
+      "title": "第 24 章 · CHAPITRE XXIV. De Paquette, et de frère Giroflée.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [644, 657)（《老实人》册内 [299, 312)），13 块；起于题块「CHAPITRE XXIV. De Paquette, et de frère Giroflée.」（册内 299，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXV. Visite chez le seigneur Po…」（册内 312）之前",
+      "refs": {
+        "voltaire-mix": [
+          644,
+          657
+        ]
+      }
+    },
+    {
+      "title": "第 25 章 · CHAPITRE XXV. Visite chez le seigneur Pococurante, noble vénitien.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [657, 679)（《老实人》册内 [312, 334)），22 块；起于题块「CHAPITRE XXV. Visite chez le seigneur Pococurante, noble vénitien.」（册内 312，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXVI. D’un souper que Candide e…」（册内 334）之前",
+      "refs": {
+        "voltaire-mix": [
+          657,
+          679
+        ]
+      }
+    },
+    {
+      "title": "第 26 章 · CHAPITRE XXVI. D’un souper que Candide et Martin firent avec six étrangers, et qui ils étaient.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [679, 699)（《老实人》册内 [334, 354)），20 块；起于题块「CHAPITRE XXVI. D’un souper que Candide et Martin firent avec six étrangers, et qui ils étaient.」（册内 334，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXVII. Voyage de Candide à Cons…」（册内 354）之前",
+      "refs": {
+        "voltaire-mix": [
+          679,
+          699
+        ]
+      }
+    },
+    {
+      "title": "第 27 章 · CHAPITRE XXVII. Voyage de Candide à Constantinople.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [699, 710)（《老实人》册内 [354, 365)），11 块；起于题块「CHAPITRE XXVII. Voyage de Candide à Constantinople.」（册内 354，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXVIII. Ce qui arriva à Candide…」（册内 365）之前",
+      "refs": {
+        "voltaire-mix": [
+          699,
+          710
+        ]
+      }
+    },
+    {
+      "title": "第 28 章 · CHAPITRE XXVIII. Ce qui arriva à Candide, à Cunégonde, à Pangloss, à Martin, etc.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [710, 715)（《老实人》册内 [365, 370)），5 块；起于题块「CHAPITRE XXVIII. Ce qui arriva à Candide, à Cunégonde, à Pangloss, à Martin, etc.」（册内 365，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXIX. Comment Candide retrouva …」（册内 370）之前",
+      "refs": {
+        "voltaire-mix": [
+          710,
+          715
+        ]
+      }
+    },
+    {
+      "title": "第 29 章 · CHAPITRE XXIX. Comment Candide retrouva Cunégonde et la vieille.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [715, 719)（《老实人》册内 [370, 374)），4 块；起于题块「CHAPITRE XXIX. Comment Candide retrouva Cunégonde et la vieille.」（册内 370，源本将章次与章题合排为一个 p 块，照录），止于下一章题块「CHAPITRE XXX. Conclusion.…」（册内 374）之前",
+      "refs": {
+        "voltaire-mix": [
+          715,
+          719
+        ]
+      }
+    },
+    {
+      "title": "第 30 章 · CHAPITRE XXX. Conclusion.",
+      "part": "《老实人》（Candide, ou l’optimisme，法文）",
+      "note": "虚拟块 [719, 731)（《老实人》册内 [374, 386)），12 块；起于题块「CHAPITRE XXX. Conclusion.」（册内 374，源本将章次与章题合排为一个 p 块，照录），收至册内 385（[1] 注），止于 386「FIN DE CANDIDE.」之前",
+      "refs": {
+        "voltaire-mix": [
+          719,
+          731
+        ]
+      }
+    }
+  ]
+}

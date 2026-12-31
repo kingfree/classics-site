@@ -1,0 +1,317 @@
+{
+  "book": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙",
+  "title": "弥尔顿：诗集与论出版自由（英文本合刊，单栏通读）",
+  "unitLabel": "篇",
+  "base": "milton-en",
+  "align": "manual",
+  "note": "本书为弥尔顿（John Milton）著作英文本合刊，本库两册被本配置合用（不是同一著作的分册，也不是同一著作的不同译本）：①《论出版自由》（Areopagitica，1644）英文本 t3fdf978fe4，Project Gutenberg #608，107 块；②《诗集》（The Poetical Works of John Milton，Beeching 编，PG #1745）t8d3e2d8781，896 块——内含杂诗与短诗、1645/1673 年诗集诸篇、《科摩斯》（Comus）、十四行诗、《失乐园》（十二卷本）、《复乐园》（四卷）、《力士参孙》与附录。本库另有一册《失乐园》单行英文本 tfd842b8e41（PG #26，37 块）**不入本配置**：实测其正文 12 卷（块 11–34，80581 词）与《诗集》内《失乐园》（t8d3e2d8781 块 628–699，86837 词）为同一部诗，5-gram 双向互覆盖为 100.0%（PG #26 之 5-gram 全见于《诗集》本）／46.7%，3-gram 99.3%／61.8%——即 PG #26 全诗已被《诗集》本完全包含（《诗集》本另含异文校记与各卷 Notes），收之则同一著作在合刊内重复，故只取《诗集》本《失乐园》立单元（PG #26 仍可在阅读页单独阅读）。本库暂无中译，当前为单栏通读；中译入库后并排对读。\n\n一、版本与拼接：本配置用 kind:\"texts\" 版本「milton-en」跨两册（textIds＝[t3fdf978fe4, t8d3e2d8781]），虚拟块序列＝《论出版自由》0–106（107 块）＋《诗集》107–1002（896 块），共 1003 块；《诗集》块号＝册内块号＋107。texts 版本一律物化为 inline，单元 refs 为虚拟块整块区间。两册块型：《论出版自由》h×1（块 0 库内标题）、p×106；《诗集》h×1（块 0 库内标题）、p×855、hr×27、li×13。\n\n二、单元粒度与边界（共 25 单元，unitLabel「篇」，parts 按《论出版自由》与《诗集》内各集/作品分）：\n①《论出版自由》1 单元：起于题块「AREOPAGITICA」（册内 2），收全篇演说至末块 106；册内 0–1（库内标题、制作说明）不入单元。\n②《诗集》24 单元（虚拟块＝册内＋107）：按源本自有的分集与作品题块立单元，依次为：杂诗（MISCELLANEOUS POEMS，册内 157–290，含圣诞晨歌至十四行诗，至 ARCADES 题块前）、阿卡狄斯（291–311）、利西达斯（312–350）、科摩斯（A Mask Presented at Ludlow-Castle, 1634，351–443）、1673 年增补诗篇（444–574）、散文著作中译诗辑录（575–597）、失乐园第一至十二卷（各卷自「BOOK I.」…「BOOK XII.」题块起、止于下一卷卷题块前；第十二卷止于册内 700「Transcriber's Note…」前，含「The End.」699）、复乐园第一至四书（707–710／711–714／715–717／718–720，第四书止于册内 721 转录说明前）、力士参孙（722–889，含 722 作品题块与「The End.」889，止于 890 APPENDIX 前）、附录（890–895，含手稿本《时》与 PG 尾行）。\n以上单元题块程序核对：BOOK I–XII、The First–Fourth Book、ARCADES、LYCIDAS、APPENDIX 等均在对应首块逐一命中；单元不重叠、不越界。\n\n三、单元外内容（实证结论，照录不改，仅不入单元）：\n【《论出版自由》册内 0–1（虚拟 0–1）】0 库内 h1 标题；1「Produced by Judith Boss and David Widger」。\n【《诗集》册内 0–156（虚拟 107–263）】0 库内 h1 标题；1–8 制作说明与转录说明；9–85 Contents 目录（含 12–60 各集细目、61–84《失乐园》《复乐园》《力士参孙》《Appendix》细目）；86–130 编者序「PREFACE by the Rev. H. C. Beeching, M. A.」（附校记，末署 Yattendon Rectory, November 8, 1899）；131–152 1645 年版与 1673 年版书名页影写（含 hr 块 133、135、138、140、144、146、149、151）；153–156「THE STATIONER TO THE READER.」与署名 HUMPH. MOSELEY。\n【《诗集》册内 157 之前无其他题块；册内 598–627（虚拟 705–734）】《失乐园》书名页与卷首：598 十卷本原书名页「Paradise lost. A POEM Written in TEN BOOKS…」、600「Licensed and Entred according to Order」、604 十二卷本书名页「Paradise Lost. A POEM IN TWELVE BOOKS.」、606 作者行、608 第二版题记、611「PARADISE LOST.」、612–620「ON Paradise Lost.」（Andrew Marvell 赞诗）、621 校记、622–624「The Printer to the Reader.」、625–627「THE VERSE.」（无韵诗辨）＋hr 块 599、601、605、607、609。\n【《诗集》册内 700–706（虚拟 807–813）】700 转录说明（初版 Paradise Regain'd 书名页影写提示）、701 七〇年版《复乐园》与《力士参孙》合卷书名页「PARADISE REGAIND. A POEM. In IV BOOKS To which is added SAMSON AGONISTES」、702 hr、703 作者行、704–705 hr、706 出版题记「LONDON. Printed by J.M. for John Starkey… MDCLXXI」。\n【《诗集》册内 721（虚拟 828）】转录说明（Samson Agonistes 初版书名页影写提示）。\n以上《诗集》单元外 157＋30＋7＋1＝195 块（与册内 896－单元内 701 块＝195 一致）；连同《论出版自由》单元外 2 块，全书 单元内 806 块＋单元外 197 块＝1003 块（806＋197＝1003，自洽）。\n\n四、对齐依据：本书只有这一套英文本（本库暂无中译），合刊内各作品互不重复（唯一重复的 PG #26《失乐园》已按 5-gram 实测排除，见上）；单元边界逐篇/卷取自源文本自身题块，不依赖锚点消歧，无跨版本错位风险。\n\n五、源数据实情（照录不改）：两册均仅库内标题为 h 块（块 0），所有作品题、卷题、Argument、Notes 均为 p 块（源本如此）；《诗集》内每首诗的节号「I」「II」等为独立 p 块（如圣诞晨歌 I–XXVII、受难 I–VIII、十四行诗 I–XIX 等）；《诗集》含 li 块 13 个（人物表与演唱提示）、hr 27 个，《论出版自由》无 li/hr；物化时 hr 丢弃、li 降为 p。附注块（「Note: …」「Notes: …」）随所属诗/卷照录。\n\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（作者弥尔顿 1674 年卒；Beeching 编《诗集》1899 年牛津版），licenseClass=pd，无 nc／sa／restricted 内容；两册 license 字段随文本目录带出。",
+  "groups": [
+    "英文本合刊（两册，单一版本，单栏通读）"
+  ],
+  "versions": {
+    "milton-en": {
+      "kind": "texts",
+      "textIds": [
+        "t3fdf978fe4",
+        "t8d3e2d8781"
+      ],
+      "name": "弥尔顿：论出版自由・诗集（The Poetical Works of John Milton，英文本合刊）",
+      "short": "英文本合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文本合刊（两册，单一版本，单栏通读）",
+      "canBase": true,
+      "year": 1644,
+      "dateText": "《论出版自由》1644 年刊（PG #608）；《诗集》据 1645／1673 年诗集与 1674 年十二卷本《失乐园》等，H. C. Beeching 编（1899），PG #1745 电子本",
+      "desc": "弥尔顿英文本两册合刊（《论出版自由》107 块＋《诗集》896 块＝1003 块）：《论出版自由》1 单元，诗集内杂诗、阿卡狄斯、利西达斯、科摩斯、1673 年增补、散文译诗辑录、失乐园十二卷、复乐园四书、力士参孙与附录共 24 单元，合计 25 单元。本库暂无中译，单栏通读。",
+      "caveat": "单版本（本库暂无中译，中译入库后并排对读）；两册为同一作者多部著作（《论出版自由》＋《诗集》内含杂诗/科摩斯/失乐园/复乐园/力士参孙等）的合刊，非同一著作分册；《失乐园》单行本 tfd842b8e41（PG #26）因与《诗集》本完全重复（5-gram 100.0%）已排除；BOOK/作品题/卷题均为 p 块，仅库内标题为 h 块，源本如此；《诗集》卷首编者序、书影、书名页、Notes 与《复乐园》书名页等均不入单元。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册，两册是同一作者多部著作的合刊（不是同一著作分册，也不是同一著作的异译本）：textIds＝[t3fdf978fe4（《论出版自由》英文本，PG #608，107 块）, t8d3e2d8781（《诗集》The Poetical Works，PG #1745，896 块）]，拼接后 1003 块（《诗集》块号＝册内块号＋107）。",
+        "排除 tfd842b8e41（《失乐园》单行英文本，PG #26，37 块）：其 12 卷正文（块 11–34，80581 词）与《诗集》内《失乐园》（块 628–699，86837 词）为同一部诗，5-gram 双向互覆盖 100.0%／46.7%、3-gram 99.3%／61.8%（PG #26 之 5-gram 全见于《诗集》本），收之即重复；《失乐园》单元改取《诗集》本（册内 628–699）。",
+        "《论出版自由》（t3fdf978fe4，107 块，h×1、p×106）：块 0 库内标题、1 制作说明不入单元；2–106 为作品（题块 AREOPAGITICA、副题与引诗、演说全文）。覆盖单元 1。",
+        "《诗集》（t8d3e2d8781，896 块，h×1、p×855、hr×27、li×13）：册内 0–156 卷首（书名页、制作说明、Contents、Beeching 序、1645/1673 书影、The Stationer to the Reader）不入单元；157–597 杂诗/阿卡狄斯/利西达斯/科摩斯/1673 增补/散文译诗辑录；598–627《失乐园》卷首（书名页、ON Paradise Lost、The Printer to the Reader、THE VERSE 等）不入单元；628–699《失乐园》12 卷；700–706 转录说明与《复乐园》卷首书名页不入单元；707–720《复乐园》4 书；721 转录说明不入单元；722–889《力士参孙》；890–895 附录。覆盖单元 2–25。",
+        "粒度：按源本自有分集与作品/卷立 25 单元（unitLabel「篇」）；每单元起于自身题块（Canto/BOOK/作品题），止于下一题块（或卷末）之前；卷首书名页、编者序、Notes 与转录说明归单元外。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为虚拟块整块区间）；源块型 h/p/li/hr，物化时 hr 丢弃、li 降为 p，空块丢弃（构建器自动规范化）。",
+        "【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（作者弥尔顿 1674 年卒），licenseClass=pd；无 sa／nc／restricted 内容。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "论出版自由（Areopagitica）",
+      "part": "《论出版自由》",
+      "note": "虚拟块 [2, 107)（《论出版自由》册内 [2, 107)），共 105 块；起于题块「AREOPAGITICA」（册内 2，次块 3 为副题「A SPEECH FOR THE LIBERTY OF UNLICENSED PRINTING…」，块 4–5 为 Euripides 引诗，块 6 起为正文演说至末块 106），止于文本末。册内块 0–1（库内标题＋制作说明）不入单元。",
+      "refs": {
+        "milton-en": [
+          2,
+          107
+        ]
+      }
+    },
+    {
+      "title": "诗集·杂诗",
+      "part": "《诗集》：杂诗与短诗",
+      "note": "虚拟块 [264, 398)（《诗集》册内 [157, 291)），共 134 块；起于题块「MISCELLANEOUS POEMS.」。",
+      "refs": {
+        "milton-en": [
+          264,
+          398
+        ]
+      }
+    },
+    {
+      "title": "诗集·阿卡狄斯",
+      "part": "《诗集》：杂诗与短诗",
+      "note": "虚拟块 [398, 419)（《诗集》册内 [291, 312)），共 21 块；起于题块「ARCADES.」。",
+      "refs": {
+        "milton-en": [
+          398,
+          419
+        ]
+      }
+    },
+    {
+      "title": "诗集·利西达斯",
+      "part": "《诗集》：杂诗与短诗",
+      "note": "虚拟块 [419, 458)（《诗集》册内 [312, 351)），共 39 块；起于题块「LYCIDAS.」。",
+      "refs": {
+        "milton-en": [
+          419,
+          458
+        ]
+      }
+    },
+    {
+      "title": "诗集·科摩斯",
+      "part": "《诗集》：杂诗与短诗",
+      "note": "虚拟块 [458, 551)（《诗集》册内 [351, 444)），共 93 块；起于题块「A MASK PRESENTED At LUDLOW-Castle, 1634. &c.」。",
+      "refs": {
+        "milton-en": [
+          458,
+          551
+        ]
+      }
+    },
+    {
+      "title": "诗集·1673 年增补诗篇",
+      "part": "《诗集》：杂诗与短诗",
+      "note": "虚拟块 [551, 682)（《诗集》册内 [444, 575)），共 131 块；起于题块「POEMS ADDED IN THE 1673 EDITION.」。",
+      "refs": {
+        "milton-en": [
+          551,
+          682
+        ]
+      }
+    },
+    {
+      "title": "诗集·散文著作中译诗辑录",
+      "part": "《诗集》：杂诗与短诗",
+      "note": "虚拟块 [682, 705)（《诗集》册内 [575, 598)），共 23 块；起于题块「COLLECTION OF PASSAGES TRANSLATED IN THE PROSE WRITINGS.」。",
+      "refs": {
+        "milton-en": [
+          682,
+          705
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第一卷（Book 1）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [735, 741)（《诗集》册内 [628, 634)），共 6 块；起于卷题块「BOOK I.」（册内 628），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The First Book.」。",
+      "refs": {
+        "milton-en": [
+          735,
+          741
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第二卷（Book 2）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [741, 748)（《诗集》册内 [634, 641)），共 7 块；起于卷题块「BOOK II.」（册内 634），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Second Book.」。",
+      "refs": {
+        "milton-en": [
+          741,
+          748
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第三卷（Book 3）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [748, 753)（《诗集》册内 [641, 646)），共 5 块；起于卷题块「BOOK III.」（册内 641），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Third Book.」。",
+      "refs": {
+        "milton-en": [
+          748,
+          753
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第四卷（Book 4）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [753, 759)（《诗集》册内 [646, 652)），共 6 块；起于卷题块「BOOK IV.」（册内 646），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Fourth Book.」。",
+      "refs": {
+        "milton-en": [
+          753,
+          759
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第五卷（Book 5）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [759, 765)（《诗集》册内 [652, 658)），共 6 块；起于卷题块「BOOK V.」（册内 652），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Fifth Book.」。",
+      "refs": {
+        "milton-en": [
+          759,
+          765
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第六卷（Book 6）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [765, 770)（《诗集》册内 [658, 663)），共 5 块；起于卷题块「BOOK VI.」（册内 658），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Sixth Book.」。",
+      "refs": {
+        "milton-en": [
+          765,
+          770
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第七卷（Book 7）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [770, 777)（《诗集》册内 [663, 670)），共 7 块；起于卷题块「BOOK VII.」（册内 663），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End of the Seventh Book」。",
+      "refs": {
+        "milton-en": [
+          770,
+          777
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第八卷（Book 8）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [777, 783)（《诗集》册内 [670, 676)），共 6 块；起于卷题块「BOOK VIII.」（册内 670），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Eighth Book.」。",
+      "refs": {
+        "milton-en": [
+          777,
+          783
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第九卷（Book 9）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [783, 789)（《诗集》册内 [676, 682)），共 6 块；起于卷题块「BOOK IX.」（册内 676），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Ninth Book.」。",
+      "refs": {
+        "milton-en": [
+          783,
+          789
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第十卷（Book 10）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [789, 795)（《诗集》册内 [682, 688)），共 6 块；起于卷题块「BOOK X.」（册内 682），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End Of The Tenth Book.」。",
+      "refs": {
+        "milton-en": [
+          789,
+          795
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第十一卷（Book 11）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [795, 801)（《诗集》册内 [688, 694)），共 6 块；起于卷题块「BOOK XI.」（册内 688），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The end of the Eleventh Book.」。",
+      "refs": {
+        "milton-en": [
+          795,
+          801
+        ]
+      }
+    },
+    {
+      "title": "诗集·失乐园 第十二卷（Book 12）",
+      "part": "《诗集》：失乐园",
+      "note": "虚拟块 [801, 807)（《诗集》册内 [694, 700)），共 6 块；起于卷题块「BOOK XII.」（册内 694），含 THE ARGUMENT、诗正文、随卷 Notes 与书末行「The End.」。",
+      "refs": {
+        "milton-en": [
+          801,
+          807
+        ]
+      }
+    },
+    {
+      "title": "诗集·复乐园 第一书（The First Book）",
+      "part": "《诗集》：复乐园",
+      "note": "虚拟块 [814, 818)（《诗集》册内 [707, 711)），共 4 块；起于作品题块「PARADISE REGAIN'D.」（册内 707）与「The First Book.」（708）；止于下一书卷题块之前。",
+      "refs": {
+        "milton-en": [
+          814,
+          818
+        ]
+      }
+    },
+    {
+      "title": "诗集·复乐园 第二书（The Second Book）",
+      "part": "《诗集》：复乐园",
+      "note": "虚拟块 [818, 822)（《诗集》册内 [711, 715)），共 4 块；起于卷题块「The Second Book.」（册内 711）；止于下一书卷题块之前。",
+      "refs": {
+        "milton-en": [
+          818,
+          822
+        ]
+      }
+    },
+    {
+      "title": "诗集·复乐园 第三书（The Third Book）",
+      "part": "《诗集》：复乐园",
+      "note": "虚拟块 [822, 825)（《诗集》册内 [715, 718)），共 3 块；起于卷题块「The Third Book.」（册内 715）；止于下一书卷题块之前。",
+      "refs": {
+        "milton-en": [
+          822,
+          825
+        ]
+      }
+    },
+    {
+      "title": "诗集·复乐园 第四书（The Fourth Book）",
+      "part": "《诗集》：复乐园",
+      "note": "虚拟块 [825, 828)（《诗集》册内 [718, 721)），共 3 块；起于卷题块「The Fourth Book.」（册内 718）；止于「Transcriber's Note: Title page of first edition of Samson Agonistes…」（册内 721）之前。",
+      "refs": {
+        "milton-en": [
+          825,
+          828
+        ]
+      }
+    },
+    {
+      "title": "诗集·力士参孙（Samson Agonistes, A Dramatic Poem）",
+      "part": "《诗集》：力士参孙与附录",
+      "note": "虚拟块 [829, 997)（《诗集》册内 [722, 890)），共 168 块；起于作品题块「SAMSON AGONISTES, A DRAMATIC POEM.」（册内 722），含论悲剧短论（731–733）、The Argument（734）、The Persons（736–737）、The Scene（738）与全剧正文至「The End.」（册内 889），止于「APPENDIX.」（册内 890）之前。",
+      "refs": {
+        "milton-en": [
+          829,
+          997
+        ]
+      }
+    },
+    {
+      "title": "诗集·附录（手稿本〈时〉等）",
+      "part": "《诗集》：力士参孙与附录",
+      "note": "虚拟块 [997, 1003)（《诗集》册内 [890, 896)），共 6 块；起于题块「APPENDIX.」（册内 890），含 891「Specimen of Milton's spelling, from the Cambridge autograph manuscript.」、892「ON TIME」、893「(Set on a clock case)」、894 手稿本《时》诗、895 PG 尾行「End of Project Gutenberg's The Poetical Works of John Milton…」。",
+      "refs": {
+        "milton-en": [
+          997,
+          1003
+        ]
+      }
+    }
+  ]
+}

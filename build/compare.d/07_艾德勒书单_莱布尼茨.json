@@ -1,0 +1,118 @@
+{
+  "book": "07_艾德勒书单/066_莱布尼茨_形而上学谈·人类理智新论·单子论",
+  "title": "莱布尼茨：神义论（英译）・单子论（法文 Piat 编注本）（两书合刊，单栏通读）",
+  "unitLabel": "篇",
+  "base": "leibniz-mix",
+  "align": "manual",
+  "note": "本书为莱布尼茨（G. W. Leibniz）两部不同著作、两种语言的英／法文合刊：①《神义论》（Theodicy: Essays on the Goodness of God, the Freedom of Man and the Origin of Evil，E. M. Huggard 译自 C. J. Gerhardt 编《哲学著作集》1875–90，Austin Farrer 导论，Open Court 1985 年版）t24e1638f55，Project Gutenberg #17147，1027 块；②《单子论》（La Monadologie，法文原文，Clodius Piat 校注本，Paris: Librairie Victor Lecoffre, 1900，附长篇研究「PHILOSOPHIE DE LEIBNIZ」与编注 436 条）tfc73652eff，PG #17641，827 块。⚠ 书目题名写「形而上学谈·人类理智新论·单子论」，但本库为该书目挂接的两册实为《神义论》英译与《单子论》法文编注本：《形而上学谈》（Discours de métaphysique）与《人类理智新论》（Nouveaux essais sur l'entendement humain）均未入库；《单子论》仅收法文原文（无英译或中译），《神义论》仅收英译（无拉丁／法文原文）。留痕，不虚构对应。两册是不同著作、不同语种，**不构成同一著作的原文—译文平行本**，不能跨语言逐段对读，故本配置只作单栏通读。本库暂无中译，当前为单栏通读；中译入库后并排对读。\n\n一、版本与拼接：本配置用 kind:\"texts\" 版本「leibniz-mix」跨两册（textIds＝[t24e1638f55, tfc73652eff]），虚拟块序列＝《神义论》0–1026（1027 块）＋《单子论》1027–1853（827 块），共 1854 块；《单子论》虚拟块号＝册内块号＋1027。texts 版本一律物化为 inline，单元 refs 为虚拟块整块区间。\n\n二、单元粒度与边界（共 7 单元，unitLabel「篇」，parts 按两作分）：\n①《神义论》5 单元（单元 1–5）：按源本自有题块立「序言 PREFACE」「初步论辩 PRELIMINARY DISSERTATION」「第一部 PART ONE」「第二部 PART TWO」「第三部 PART THREE」；边界册内 143／184／286／417／616／997（末止于拉丁附录题块 997 前）。各部题块均在册内，源本于每部前重出总题「ESSAYS ON THE JUSTICE OF GOD…」并紧接 PART 题（286+288、417+419、616+618），单元自总题块起，避免把总题留在单元外。\n②《单子论》2 单元（单元 6–7）：按 Piat 编注本自有题块立「I.--NOTICE（题解与说明）」（册内 578–585）与「II.--TEXTE ET NOTES（正文与编注）」（册内 586–814）。表解/目录（815–824）与版权行（826）不入单元。\n\n三、单元外内容（逐段实测，照录不改，仅不入单元）：\n【《神义论》（t24e1638f55）册内 0–142（虚拟 0–142，143 块）】0 库内 h1 标题；1 PG 制作说明（Produced by John Hagerson…）；2–8 书名页（Theodicy／Essays on the Goodness of God the Freedom of Man and the Origin of Evil／G.W. LEIBNIZ／Edited with an Introduction by Austin Farrer／Translated by E.M. Huggard from C.J. Gerhardt's Edition…／Open Court, La Salle, Illinois）；9–18 版权页（Open Court 出版说明：1985 年版、1951 年 Routledge & Kegan Paul 初版、美国印行；14–17 美国国会图书馆编目数据与 ISBN）；19–21「CONTENTS」（21 为长目录块）；23–141「EDITOR'S INTRODUCTION」Austin Farrer 导论（分节 I、II…，末段引 Bayle）；142 hr。单元 1 自 143「PREFACE」起。\n【《神义论》册内 997–1026（虚拟 997–1026，30 块）】997–999 拉丁文附录「CAUSA DEI ASSERTA PER JUSTITIAM EJUS cum caeteris ejus perfectionibus cunctisque actionibus conciliatam」（原版第四附录，源本仅存题行与英文说明段 999）；1000 hr；1001–1026「INDEX」索引（1001 题块，1002–1026 为按字母分组的长条目 p 块）。\n【《单子论》（tfc73652eff）册内 0–577（虚拟 1027–1604，578 块）】0 库内 h1 标题；1 PG 制作说明（Zoran Stefanovic、Renald Levesque 与 Distributed Proofreaders Europe）；2–8 书名页（CLODIUS PIAT／AGRÉGÉ DE PHILOSOPHIE／LEIBNIZ／LA MONADOLOGIE／AVEC ÉTUDE ET NOTES／PARIS LIBRAIRIE VICTOR LECOFFRE, RUE BONAPARTE, 90／1900）；9–15「OUVRAGES DU MÊME AUTEUR」（同作者著作 6 种）；16–577 Piat 长篇研究「PHILOSOPHIE DE LEIBNIZ」（分章：16「I. IDÉE MAITRESSE」、35「II.--LA SUBSTANCE」、174「III.--L'AME」、410「IV.--DIEU」、494「V.--LE BIEN」、557「CONCLUSION」），内含随文编注 [Note N: …] 共 318 条（至册内 577 [Note 318]）。**该研究为编者研究，非莱布尼茨原著，故不入单元。**\n【《单子论》册内 815–826（虚拟 1842–1853，12 块）】815–824「TABLE DES MATIÈRES」（815 题块；816–824 为研究各章与 MONADOLOGIE I–II 的目录条目）；825 hr；826 版权行「Tours, imp. Deslisle Frères, 6, rue Gambetta.」。\n以上 单元内 1091 块（《神义论》854＋《单子论》237）＋单元外 763 块＝1854 块；分册核：神义论 单元内 854＋单元外 173＝1027；单子论 单元内 237＋单元外 590＝827（自洽）。\n\n四、对齐依据：单版本（两册为不同著作、不同语种，无法互相对读；本库亦无同一著作的第二个版本），故不做版本间对齐；单元边界全部取自各册自身题块（PREFACE／PRELIMINARY DISSERTATION／PART ONE–THREE；MONADOLOGIE／I.--NOTICE／II.--TEXTE ET NOTES），无锚点消歧与跨版本错位风险。\n\n五、源数据实情（照录不改）：《神义论》块型 h×1（块 0 库内标题）、p×441、hr×25、li×560——正文大量以 li 块排印（如 PART 各部正文、PRELIMINARY DISSERTATION 各段），随文页码标记作「[69]」等内嵌于块文本；《单子论》块型 h×1、p×735、hr×2、li×89——正文以 li 块排 Monade 各节（587–814 间 89 个 li），编注为 p 块「[Note 320: …]」，随文拉丁引文为 p 块。经实检，两册正文均无乱码（无私人使用区字符，除块 0 库内标题外无汉字）。\n\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（PG #17147、#17641），licenseClass=pd，无 NC／SA／restricted 内容；本库暂无中译。",
+  "groups": [
+    "英／法文两书合刊（两册，单一版本，单栏通读）"
+  ],
+  "versions": {
+    "leibniz-mix": {
+      "kind": "texts",
+      "textIds": [
+        "t24e1638f55",
+        "tfc73652eff"
+      ],
+      "name": "莱布尼茨：神义论（英译）・单子论（法文，Piat 编注本）",
+      "short": "英／法合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英／法文两书合刊（两册，单一版本，单栏通读）",
+      "canBase": true,
+      "year": 1710,
+      "dateText": "《神义论》1710 年首版（Essais de Théodicée），本册为 E. M. Huggard 英译（据 C. J. Gerhardt 编《哲学著作集》1875–90），Open Court 1985 年版，PG #17147；《单子论》1714 年稿本（La Monadologie），本册为 Clodius Piat 校注本，Paris: Victor Lecoffre 1900 年版，PG #17641",
+      "desc": "莱布尼茨两部不同著作、两种语言合刊（《神义论》英译 1027 块＋《单子论》法文编注本 827 块＝1854 块）：《神义论》5 单元（序言、初步论辩、第一至三部），《单子论》2 单元（题解与说明、正文与编注），合计 7 单元。本库暂无中译，单栏通读；书目题名所提《形而上学谈》《人类理智新论》未入库。",
+      "caveat": "单版本（本库暂无中译，中译入库后并排对读）；两册是不同著作、不同语种（《神义论》英译／《单子论》法文），非同一著作分册，也不构成原文—译文平行本，不能跨语言逐段对读；书目题名所提《形而上学谈》《人类理智新论》两册未收；《单子论》卷首 Piat 长篇研究（册内 16–577）为编者研究、不入单元；《神义论》拉丁文第四附录（997–999）与 INDEX（1001–1026）不入单元；两册均仅库内标题为 h 块。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册，两册是同一作者两部不同著作、两种语言的合刊（不是同一著作分册，也不是同一著作的异译本）：textIds＝[t24e1638f55（《神义论》英译，PG #17147，1027 块）, tfc73652eff（《单子论》法文 Piat 编注本，PG #17641，827 块）]，拼接后 1854 块（《单子论》块号＝册内块号＋1027）。",
+        "《神义论》（t24e1638f55，块型 h×1、p×441、hr×25、li×560）：册内 0–142（库内标题、PG 说明、书名页与版权页、CONTENTS 19–21、EDITOR'S INTRODUCTION 23–141、hr 142）不入单元；143–996 入单元 1–5（PREFACE 143–183、PRELIMINARY DISSERTATION 184–285、PART ONE 286–416、PART TWO 417–615、PART THREE 616–996）；997–1026（拉丁文第四附录 CAUSA DEI ASSERTA 997–999、hr 1000、INDEX 1001–1026）不入单元。",
+        "《单子论》（tfc73652eff，块型 h×1、p×735、hr×2、li×89）：册内 0–577（库内标题、PG 说明、书名页 2–8、同作者书目 9–15、编者长论 PHILOSOPHIE DE LEIBNIZ 16–577 含 I. IDÉE MAITRESSE 16／II.--LA SUBSTANCE 35／III.--L'AME 174／IV.--DIEU 410／V.--LE BIEN 494／CONCLUSION 557，随文编注 318 条）不入单元；578–814 入单元 6–7（MONADOLOGIE 578／hr 579／I.--NOTICE 580–585；II.--TEXTE ET NOTES 586–814，其中 89 个 li 块排正文各节）；815–826（TABLE DES MATIÈRES 815–824、hr 825、版权行 826）不入单元。",
+        "粒度：unitLabel「篇」；《神义论》按源本自有序言/论辩/三部立 5 单元；《单子论》按 Piat 编注本的 NOTICE 与 TEXTE ET NOTES 两题立 2 单元（编者长论属研究不入单元）。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为虚拟块整块区间）；hr 丢弃、li 降为 p（源块型照录，不改文本）。",
+        "【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本，licenseClass=pd；无 SA／NC／restricted 内容。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《神义论》序言（PREFACE）",
+      "part": "《神义论》（Theodicy，英译）",
+      "note": "虚拟块 [143, 184)（《神义论》册内 [143, 184)），41 块；起于题块「PREFACE」（册内 143；144 为 hr），下接序言正文 38 块（册内 145–182），止于 183 hr，下一块 184 为「PRELIMINARY DISSERTATION ON THE CONFORMITY OF FAITH WITH REASON」题块。",
+      "refs": {
+        "leibniz-mix": [
+          143,
+          184
+        ]
+      }
+    },
+    {
+      "title": "《神义论》初步论辩：信仰与理性的契合（PRELIMINARY DISSERTATION）",
+      "part": "《神义论》（Theodicy，英译）",
+      "note": "册内 [184, 286)，102 块；起于题块「PRELIMINARY DISSERTATION ON THE CONFORMITY OF FAITH WITH REASON」（册内 184；185 hr），正文 186–284（以 li 块为主，间有拉丁/希腊引诗 p 块），止于 285 hr，下一块 286 为「ESSAYS ON THE JUSTICE OF GOD AND THE FREEDOM OF MAN IN THE ORIGIN OF EVIL」总题。",
+      "refs": {
+        "leibniz-mix": [
+          184,
+          286
+        ]
+      }
+    },
+    {
+      "title": "《神义论》论上帝的公义与人的自由·第一部（PART ONE）",
+      "part": "《神义论》（Theodicy，英译）",
+      "note": "册内 [286, 417)，131 块；起于总题块「ESSAYS ON THE JUSTICE OF GOD AND THE FREEDOM OF MAN IN THE ORIGIN OF EVIL」（册内 286；287 hr）与「PART ONE」（册内 288），正文 289–415，止于 416 hr、417 处重出的总题块之前（源本每部前重出总题，照录）。",
+      "refs": {
+        "leibniz-mix": [
+          286,
+          417
+        ]
+      }
+    },
+    {
+      "title": "《神义论》论上帝的公义与人的自由·第二部（PART TWO）",
+      "part": "《神义论》（Theodicy，英译）",
+      "note": "册内 [417, 616)，199 块；起于总题块（册内 417；418 hr）与「PART TWO」（册内 419），正文 420–614，止于 615 hr、616 处重出的总题块之前。",
+      "refs": {
+        "leibniz-mix": [
+          417,
+          616
+        ]
+      }
+    },
+    {
+      "title": "《神义论》论上帝的公义与人的自由·第三部（PART THREE）",
+      "part": "《神义论》（Theodicy，英译）",
+      "note": "册内 [616, 997)，381 块；起于总题块（册内 616；617 hr）与「PART THREE」（册内 618），正文含 619–995（末段为对 Bayle 的答辩），止于 996 hr，下一块 997 为拉丁文附录题「CAUSA DEI ASSERTA PER JUSTITIAM EJUS」及说明（997–999），不入单元。",
+      "refs": {
+        "leibniz-mix": [
+          616,
+          997
+        ]
+      }
+    },
+    {
+      "title": "《单子论》题解与说明（MONADOLOGIE：NOTICE）",
+      "part": "《单子论》（La Monadologie，法文，Clodius Piat 编注本）",
+      "note": "虚拟块 [1605, 1613)（《单子论》册内 [578, 586)），8 块；起于题块「MONADOLOGIE」（册内 578；579 hr）与「I.--NOTICE」（册内 580），说明文字 581–585（含 [Note 318–319] 注块），止于 586「II.--TEXTE ET NOTES」之前。",
+      "refs": {
+        "leibniz-mix": [
+          1605,
+          1613
+        ]
+      }
+    },
+    {
+      "title": "《单子论》正文与编注（II.--TEXTE ET NOTES）",
+      "part": "《单子论》（La Monadologie，法文，Clodius Piat 编注本）",
+      "note": "虚拟块 [1613, 1842)（《单子论》册内 [586, 815)），229 块；起于题块「II.--TEXTE ET NOTES」（册内 586），下接 587 起正文（以 li 块排 Monade 各节，共 89 个 li 块）与随文 [Note NNN: …] 编注 p 块（至注 436），收至册内 814，止于 815「TABLE DES MATIÈRES」之前。",
+      "refs": {
+        "leibniz-mix": [
+          1613,
+          1842
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "book": "07_艾德勒书单/060_帕斯卡尔_致外省人信札·思想录科学论文",
+  "title": "帕斯卡尔：思想录・致外省人信札（英译两书合刊，单栏通读）",
+  "unitLabel": "篇",
+  "base": "pascal-en",
+  "align": "manual",
+  "note": "本书为帕斯卡尔（Blaise Pascal）两部著作的英译本合刊，本库两册并非同一著作的分册，也不是同一著作的异译本：①《思想录》（Pascal's Pensées，英译，T. S. Eliot 导论，E. P. Dutton 1958 年版）t11ac4503f4，Project Gutenberg #18269，3704 块；②《致外省人信札》（The Provincial Letters of Blaise Pascal，Thomas M'Crie 新译并附历史导论与注，Edinburgh／New York 1856）t9a7fc69717，PG #73959，1972 块。⚠ 书目题名写「致外省人信札·思想录科学论文」，但这两册所收为《思想录》正文（SECTION I–XIV＋APPENDIX＋NOTES＋INDEX）与《致外省人信札》全 19 封信＋复信，未见独立的「科学论文」专题（《思想录》卷首有 Eliot 导论与 NOTE，正文各节无科学论文题；《致外省人信札》无科学论文），留痕，不虚构对应。本库暂无中译，当前为单栏通读；中译入库后并排对读。\n\n一、版本与拼接：本配置用 kind:\"texts\" 版本「pascal-en」跨两册（textIds＝[t11ac4503f4, t9a7fc69717]），虚拟块序列＝《思想录》0–3703（3704 块）＋《致外省人信札》3704–5675（1972 块），共 5676 块；《致外省人信札》块号＝册内块号＋3704。texts 版本一律物化为 inline，单元 refs 为虚拟块整块区间。两册块型：《思想录》h×1（块 0 库内标题）、p×3686、hr×1、li×16；《致外省人信札》h×1（块 0 库内标题）、p×1910、hr×44、li×17。\n\n二、单元粒度与边界（共 35 单元，unitLabel「篇」，parts 按两作分）：\n①《思想录》15 单元（单元 1–15）：按源本自有的 SECTION I–XIV 立 14 单元（部题块在册内 42／191／546／719／846／978／1189／1629／1737／1948／2138／2387／2582／2824，每部自「SECTION X」题块起、含部名副题，止于下一部题块之前；SECTION XIV 源本无独立正文，下接附录）；「APPENDIX: POLEMICAL FRAGMENTS」立 1 单元（册内 2825–3014）。单元 1–14 的部名与副题逐部核对（SECTION I THOUGHTS ON MIND AND ON STYLE … SECTION XIII THE MIRACLES … SECTION XIV）。\n②《致外省人信札》20 单元（单元 16–35）：按源本 LETTER I–XIX 与夹在第二、三信之间的「REPLY OF THE “PROVINCIAL” TO THE FIRST TWO LETTERS」立 20 单元；题块册内 301（I）、402（II）、451（REPLY）、461（III）、512（IV）、580（V）、712（VI）、801（VII）、892（VIII）、986（IX）、1123（X）、1235（XI）、1302（XII）、1342（XIII）、1387（XIV）、1442（XV）、1485（XVI）、1600（XVII）、1688（XVIII）、1760（XIX）。每单元自信/复信题块起、止于下一题块之前；末封（XIX）止于「THE END」（册内 1768）前。信内脚注「Footnote N:」块随信照录；第 18 封信正文首句用「LETTER XVIII.」等照录。\n\n三、单元外内容（实证结论，照录不改，仅不入单元）：\n【《思想录》（t11ac4503f4）册内 0–41（虚拟 0–41）】0 库内 h1 标题；1 PG 制作说明；2–7 书名页与出版信息（PASCAL'S PENSÉES／INTRODUCTION BY T. S. ELIOT／A Dutton Paperback／New York E. P. DUTTON & CO.／1958 版权行／SBN）；8–35「INTRODUCTION」T. S. Eliot 长篇导论（末署 T. S. ELIOT. 块 35）；36–37「CONTENTS」目录（37 为长目录块）；38 hr；39–41「NOTE」（说明方括号为帕斯卡尔删去之语、编者所加文字亦以方括号标示，及 Fragment 514 移入 NOTES 后重新编号）。\n【《思想录》册内 3015–3703（虚拟 3015–3703，689 块）】3015「NOTES」编者注（3016 起「The following brief notes…」与编号注 1 起至 3411）；3412–3696「INDEX」索引（字母序条目 p 块）；3697–3703「Transcribers' note」（希腊文转写、脚注重编号、勘误表）。均不入单元。\n【《致外省人信札》（t9a7fc69717）册内 0–300（虚拟 3704–4004）】0 库内 h1 标题；1–14 书名页（THE PROVINCIAL LETTERS OF BLAISE PASCAL／A NEW TRANSLATION WITH HISTORICAL INTRODUCTION AND NOTES, BY THE REV. THOMAS M'CRIE／EDINBURGH／1856／NEW YORK: ROBERT CARTER & BROTHERS）与 hr、题辞；15–56「CONTENTS.」（目录：PREFACE、HISTORICAL INTRODUCTION、LETTER I–XIX、Reply of “the Provincial” 页码）；57–63「THE TRANSLATOR'S PREFACE.」；64–299「HISTORICAL INTRODUCTION」M'Crie 历史导论（含题注引诗、脚注「Footnote N:」及 hr×… 等，至 299 hr）；300「THE PROVINCIAL LETTERS.」总题行（不入单元，单元 16 自 301 LETTER I 起）。\n【《致外省人信札》册内 1768–1971（虚拟 5472–5675，204 块）】1768「THE END」；1769 空块；1770–1964 出版社书目广告「CARTERS' CATALOGUE.」及新书推介（含 hr 与 li 块）；1965–1971「=Transcriber's Notes=」转录说明与勘误表。均不入单元。\n以上 单元内 4440 块＋单元外 1236 块＝5676 块（4440＋1236＝5676，自洽）。\n\n四、对齐依据：本书只有这一套英译本（本库暂无中译），合刊内两作互不相同（《思想录》为笔记片段集，《致外省人信札》为书信体）；单元边界逐部/逐信取自源文本自身 SECTION／LETTER 题块，不依赖锚点消歧，无跨版本错位风险。\n\n五、源数据实情（照录不改）：两册均仅库内标题为 h 块（块 0），所有部题、信题、脚注题均为 p 块（源本如此）；《思想录》片段编号（「1」「2」…）为独立 p 块，方括号「[…]」表删改、编者补字；《致外省人信札》含空块（册内 1764、1767、1769 等，物化时丢弃）、hr 44 个（物化时丢弃）、li 17 个（人物/条目，物化时降为 p）；两册脚注均作「Footnote N:」块＋注文块。\n\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（作者帕斯卡尔 1662 年卒；M'Crie 译本 1856 年出版、Eliot 导论本 1958 年出版），licenseClass=pd，无 nc／sa／restricted 内容；两册 license 字段随文本目录带出。",
+  "groups": [
+    "英译两书合刊（两册，单一版本，单栏通读）"
+  ],
+  "versions": {
+    "pascal-en": {
+      "kind": "texts",
+      "textIds": [
+        "t11ac4503f4",
+        "t9a7fc69717"
+      ],
+      "name": "帕斯卡尔：思想录・致外省人信札（英译合刊）",
+      "short": "英译合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英译两书合刊（两册，单一版本，单栏通读）",
+      "canBase": true,
+      "year": 1662,
+      "dateText": "《思想录》帕斯卡尔 1662 年卒后遗稿，1670 年初版（本册为 E. P. Dutton 1958 年版，T. S. Eliot 导论，PG #18269）；《致外省人信札》1656–1657 年刊（Thomas M'Crie 新译，1856 年 Edinburgh／New York，PG #73959）",
+      "desc": "帕斯卡尔两部英译著作合刊（《思想录》3704 块＋《致外省人信札》1972 块＝5676 块）：《思想录》14 部＋附录 15 单元，《致外省人信札》19 封信＋复信 20 单元，合计 35 单元。本库暂无中译，单栏通读；书目题名所提「科学论文」未见。",
+      "caveat": "单版本（本库暂无中译，中译入库后并排对读）；两册为同一作者两部不同著作的英译合刊（非同一著作分册）；书目题名所提「科学论文」两册未收；两册均仅库内标题为 h 块，部题/信题/脚注题均为 p 块，源本如此；《思想录》SECTION XIV 源本无独立正文；《思想录》卷首 Eliot 导论、NOTES、INDEX 与《致外省人信札》卷首历史导论、卷末出版社书目广告均不入单元。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册，两册是同一作者两部不同著作的英译合刊（不是同一著作分册）：textIds＝[t11ac4503f4（《思想录》，PG #18269，3704 块）, t9a7fc69717（《致外省人信札》，PG #73959，1972 块）]，拼接后 5676 块（《致外省人信札》块号＝册内块号＋3704）。",
+        "《思想录》（t11ac4503f4）：册内 0–41 卷首（库内标题、PG 说明、书名页、Eliot 导论 INTRODUCTION 8–35、CONTENTS 36–37、hr、NOTE 39–41）不入单元；42–3014 SECTION I–XIV（部题 42／191／546／719／846／978／1189／1629／1737／1948／2138／2387／2582／2824）与 APPENDIX: POLEMICAL FRAGMENTS（2825–3014）入单元 1–15；3015–3703 NOTES、INDEX、Transcribers' note 不入单元。",
+        "《致外省人信札》（t9a7fc69717）：册内 0–300 卷首（库内标题、书名页、CONTENTS、TRANSLATOR'S PREFACE、HISTORICAL INTRODUCTION 64–299、总题行 THE PROVINCIAL LETTERS. 300）不入单元；301–1767 LETTER I–XIX 与 REPLY 共 20 单元；1768–1971 THE END、出版社书目广告 CARTERS' CATALOGUE、转录说明不入单元。",
+        "粒度：按源本自有部题/信题立 35 单元（unitLabel「篇」）；《思想录》以 SECTION（部）为单元（SECTION XIV 源本仅题块 1 块，下接附录，已在单元 note 说明），附录独立 1 单元；《致外省人信札》以每封信/复信为单元（20 单元）。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为虚拟块整块区间）；源块型 h/p/hr/li，物化时 hr 丢弃、li 降为 p，空块丢弃（构建器自动规范化）。",
+        "【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本，licenseClass=pd；无 sa／nc／restricted 内容。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第1部 SECTION I · THOUGHTS ON MIND AND ON STYLE",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [42, 191)（《思想录》册内 [42, 191)），共 149 块；起于部题块「SECTION I」（册内 42）与部名副题「THOUGHTS ON MIND AND ON STYLE」（册内 43），下接编号片段（册内 44 起）。",
+      "refs": {
+        "pascal-en": [
+          42,
+          191
+        ]
+      }
+    },
+    {
+      "title": "第2部 SECTION II · THE MISERY OF MAN WITHOUT GOD",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [191, 546)（《思想录》册内 [191, 546)），共 355 块；起于部题块「SECTION II」（册内 191）与部名副题「THE MISERY OF MAN WITHOUT GOD」（册内 192），下接编号片段（册内 193 起）。",
+      "refs": {
+        "pascal-en": [
+          191,
+          546
+        ]
+      }
+    },
+    {
+      "title": "第3部 SECTION III · OF THE NECESSITY OF THE WAGER",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [546, 719)（《思想录》册内 [546, 719)），共 173 块；起于部题块「SECTION III」（册内 546）与部名副题「OF THE NECESSITY OF THE WAGER」（册内 547），下接编号片段（册内 548 起）。",
+      "refs": {
+        "pascal-en": [
+          546,
+          719
+        ]
+      }
+    },
+    {
+      "title": "第4部 SECTION IV · OF THE MEANS OF BELIEF",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [719, 846)（《思想录》册内 [719, 846)），共 127 块；起于部题块「SECTION IV」（册内 719）与部名副题「OF THE MEANS OF BELIEF」（册内 720），下接编号片段（册内 721 起）。",
+      "refs": {
+        "pascal-en": [
+          719,
+          846
+        ]
+      }
+    },
+    {
+      "title": "第5部 SECTION V · JUSTICE AND THE REASON OF EFFECTS",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [846, 978)（《思想录》册内 [846, 978)），共 132 块；起于部题块「SECTION V」（册内 846）与部名副题「JUSTICE AND THE REASON OF EFFECTS」（册内 847），下接编号片段（册内 848 起）。",
+      "refs": {
+        "pascal-en": [
+          846,
+          978
+        ]
+      }
+    },
+    {
+      "title": "第6部 SECTION VI · THE PHILOSOPHERS",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [978, 1189)（《思想录》册内 [978, 1189)），共 211 块；起于部题块「SECTION VI」（册内 978）与部名副题「THE PHILOSOPHERS」（册内 979），下接编号片段（册内 980 起）。",
+      "refs": {
+        "pascal-en": [
+          978,
+          1189
+        ]
+      }
+    },
+    {
+      "title": "第7部 SECTION VII · MORALITY AND DOCTRINE",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [1189, 1629)（《思想录》册内 [1189, 1629)），共 440 块；起于部题块「SECTION VII」（册内 1189）与部名副题「MORALITY AND DOCTRINE」（册内 1190），下接编号片段（册内 1191 起）。",
+      "refs": {
+        "pascal-en": [
+          1189,
+          1629
+        ]
+      }
+    },
+    {
+      "title": "第8部 SECTION VIII · THE FUNDAMENTALS OF THE CHRISTIAN RELIGION",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [1629, 1737)（《思想录》册内 [1629, 1737)），共 108 块；起于部题块「SECTION VIII」（册内 1629）与部名副题「THE FUNDAMENTALS OF THE CHRISTIAN RELIGION」（册内 1630），下接编号片段（册内 1631 起）。",
+      "refs": {
+        "pascal-en": [
+          1629,
+          1737
+        ]
+      }
+    },
+    {
+      "title": "第9部 SECTION IX · PERPETUITY",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [1737, 1948)（《思想录》册内 [1737, 1948)），共 211 块；起于部题块「SECTION IX」（册内 1737）与部名副题「PERPETUITY」（册内 1738），下接编号片段（册内 1739 起）。",
+      "refs": {
+        "pascal-en": [
+          1737,
+          1948
+        ]
+      }
+    },
+    {
+      "title": "第10部 SECTION X · TYPOLOGY",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [1948, 2138)（《思想录》册内 [1948, 2138)），共 190 块；起于部题块「SECTION X」（册内 1948）与部名副题「TYPOLOGY」（册内 1949），下接编号片段（册内 1950 起）。",
+      "refs": {
+        "pascal-en": [
+          1948,
+          2138
+        ]
+      }
+    },
+    {
+      "title": "第11部 SECTION XI · THE PROPHECIES",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [2138, 2387)（《思想录》册内 [2138, 2387)），共 249 块；起于部题块「SECTION XI」（册内 2138）与部名副题「THE PROPHECIES」（册内 2139），下接编号片段（册内 2140 起）。",
+      "refs": {
+        "pascal-en": [
+          2138,
+          2387
+        ]
+      }
+    },
+    {
+      "title": "第12部 SECTION XII · PROOFS OF JESUS CHRIST",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [2387, 2582)（《思想录》册内 [2387, 2582)），共 195 块；起于部题块「SECTION XII」（册内 2387）与部名副题「PROOFS OF JESUS CHRIST」（册内 2388），下接编号片段（册内 2389 起）。",
+      "refs": {
+        "pascal-en": [
+          2387,
+          2582
+        ]
+      }
+    },
+    {
+      "title": "第13部 SECTION XIII · THE MIRACLES",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [2582, 2824)（《思想录》册内 [2582, 2824)），共 242 块；起于部题块「SECTION XIII」（册内 2582）与部名副题「THE MIRACLES」（册内 2583），下接编号片段（册内 2584 起）。",
+      "refs": {
+        "pascal-en": [
+          2582,
+          2824
+        ]
+      }
+    },
+    {
+      "title": "第14部 SECTION XIV · （无独立正文，下接 APPENDIX）",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [2824, 2825)（《思想录》册内 [2824, 2825)），共 1 块；起于部题块「SECTION XIV」（册内 2824）；源本此部题块下无独立正文，下一块即「APPENDIX: POLEMICAL FRAGMENTS」（册内 2825），照录，故本单元仅含该题块 1 块。",
+      "refs": {
+        "pascal-en": [
+          2824,
+          2825
+        ]
+      }
+    },
+    {
+      "title": "附录 APPENDIX: POLEMICAL FRAGMENTS",
+      "part": "《思想录》（Pascal's Pensées）",
+      "note": "虚拟块 [2825, 3015)（《思想录》册内 [2825, 3015)），共 190 块；起于题块「APPENDIX: POLEMICAL FRAGMENTS」（册内 2825），下接编号片段 856 起至末（册内 3014 为最后片段），止于「NOTES」（册内 3015）之前。",
+      "refs": {
+        "pascal-en": [
+          2825,
+          3015
+        ]
+      }
+    },
+    {
+      "title": "第 1 封信 LETTER I",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4005, 4106)（《致外省人信札》册内 [301, 402)），共 101 块；起于题块「LETTER I.」（册内 301），止于下一封信/复信题块（册内 402）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4005,
+          4106
+        ]
+      }
+    },
+    {
+      "title": "第 2 封信 LETTER II",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4106, 4155)（《致外省人信札》册内 [402, 451)），共 49 块；起于题块「LETTER II.」（册内 402），止于下一封信/复信题块（册内 451）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4106,
+          4155
+        ]
+      }
+    },
+    {
+      "title": "《致外省人》前两信复信（REPLY OF THE “PROVINCIAL”）",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4155, 4165)（《致外省人信札》册内 [451, 461)），共 10 块；起于题块「REPLY OF THE “PROVINCIAL” TO THE FIRST TWO LETTERS OF HIS FRIEND.」（册内 451），止于下一封信/复信题块（册内 461）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4155,
+          4165
+        ]
+      }
+    },
+    {
+      "title": "第 3 封信 LETTER III",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4165, 4216)（《致外省人信札》册内 [461, 512)），共 51 块；起于题块「LETTER III.」（册内 461），止于下一封信/复信题块（册内 512）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4165,
+          4216
+        ]
+      }
+    },
+    {
+      "title": "第 4 封信 LETTER IV",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4216, 4284)（《致外省人信札》册内 [512, 580)），共 68 块；起于题块「LETTER IV.」（册内 512），止于下一封信/复信题块（册内 580）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4216,
+          4284
+        ]
+      }
+    },
+    {
+      "title": "第 5 封信 LETTER V",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4284, 4416)（《致外省人信札》册内 [580, 712)），共 132 块；起于题块「LETTER V.」（册内 580），止于下一封信/复信题块（册内 712）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4284,
+          4416
+        ]
+      }
+    },
+    {
+      "title": "第 6 封信 LETTER VI",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4416, 4505)（《致外省人信札》册内 [712, 801)），共 89 块；起于题块「LETTER VI.」（册内 712），止于下一封信/复信题块（册内 801）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4416,
+          4505
+        ]
+      }
+    },
+    {
+      "title": "第 7 封信 LETTER VII",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4505, 4596)（《致外省人信札》册内 [801, 892)），共 91 块；起于题块「LETTER VII.[162]」（册内 801），止于下一封信/复信题块（册内 892）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4505,
+          4596
+        ]
+      }
+    },
+    {
+      "title": "第 8 封信 LETTER VIII",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4596, 4690)（《致外省人信札》册内 [892, 986)），共 94 块；起于题块「LETTER VIII.[173]」（册内 892），止于下一封信/复信题块（册内 986）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4596,
+          4690
+        ]
+      }
+    },
+    {
+      "title": "第 9 封信 LETTER IX",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4690, 4827)（《致外省人信札》册内 [986, 1123)），共 137 块；起于题块「LETTER IX.」（册内 986），止于下一封信/复信题块（册内 1123）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4690,
+          4827
+        ]
+      }
+    },
+    {
+      "title": "第 10 封信 LETTER X",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4827, 4939)（《致外省人信札》册内 [1123, 1235)），共 112 块；起于题块「LETTER X.」（册内 1123），止于下一封信/复信题块（册内 1235）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4827,
+          4939
+        ]
+      }
+    },
+    {
+      "title": "第 11 封信 LETTER XI",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [4939, 5006)（《致外省人信札》册内 [1235, 1302)），共 67 块；起于题块「LETTER XI.」（册内 1235），止于下一封信/复信题块（册内 1302）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          4939,
+          5006
+        ]
+      }
+    },
+    {
+      "title": "第 12 封信 LETTER XII",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5006, 5046)（《致外省人信札》册内 [1302, 1342)），共 40 块；起于题块「LETTER XII.」（册内 1302），止于下一封信/复信题块（册内 1342）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5006,
+          5046
+        ]
+      }
+    },
+    {
+      "title": "第 13 封信 LETTER XIII",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5046, 5091)（《致外省人信札》册内 [1342, 1387)），共 45 块；起于题块「LETTER XIII.」（册内 1342），止于下一封信/复信题块（册内 1387）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5046,
+          5091
+        ]
+      }
+    },
+    {
+      "title": "第 14 封信 LETTER XIV",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5091, 5146)（《致外省人信札》册内 [1387, 1442)），共 55 块；起于题块「LETTER XIV.」（册内 1387），止于下一封信/复信题块（册内 1442）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5091,
+          5146
+        ]
+      }
+    },
+    {
+      "title": "第 15 封信 LETTER XV",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5146, 5189)（《致外省人信札》册内 [1442, 1485)），共 43 块；起于题块「LETTER XV.[267]」（册内 1442），止于下一封信/复信题块（册内 1485）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5146,
+          5189
+        ]
+      }
+    },
+    {
+      "title": "第 16 封信 LETTER XVI",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5189, 5304)（《致外省人信札》册内 [1485, 1600)），共 115 块；起于题块「LETTER XVI.[277]」（册内 1485），止于下一封信/复信题块（册内 1600）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5189,
+          5304
+        ]
+      }
+    },
+    {
+      "title": "第 17 封信 LETTER XVII",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5304, 5392)（《致外省人信札》册内 [1600, 1688)），共 88 块；起于题块「LETTER XVII.[317]」（册内 1600），止于下一封信/复信题块（册内 1688）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5304,
+          5392
+        ]
+      }
+    },
+    {
+      "title": "第 18 封信 LETTER XVIII",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5392, 5464)（《致外省人信札》册内 [1688, 1760)），共 72 块；起于题块「LETTER XVIII.」（册内 1688），止于下一封信/复信题块（册内 1760）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5392,
+          5464
+        ]
+      }
+    },
+    {
+      "title": "第 19 封信 LETTER XIX",
+      "part": "《致外省人信札》（The Provincial Letters）",
+      "note": "虚拟块 [5464, 5472)（《致外省人信札》册内 [1760, 1768)），共 8 块；起于题块「LETTER XIX.」（册内 1760），收至末封信正文末（册内 1767，内含空块 1764、1767），止于「THE END」（册内 1768）之前；信内脚注「Footnote N:」随信照录。",
+      "refs": {
+        "pascal-en": [
+          5464,
+          5472
+        ]
+      }
+    }
+  ]
+}

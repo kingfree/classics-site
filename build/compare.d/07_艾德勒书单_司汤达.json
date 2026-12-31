@@ -1,0 +1,151 @@
+{
+  "book": "07_艾德勒书单/093_司汤达_红与黑·巴马修道院·论爱情",
+  "title": "司汤达：红与黑·巴马修道院（法文原文）·论爱情（英译）",
+  "unitLabel": "部",
+  "base": "stendhal-fr",
+  "align": "manual",
+  "note": "本书目下三册：①《红与黑》法文（Le Rouge et le Noir，PG #798，3978 块）；②《巴马修道院》法文（La Chartreuse de Parme，PG #796，2614 块）；③《论爱情》英译（On Love，PG #53720，2543 块）。三册是三部不同著作（不是同一著作的分册，也不是同一著作的双译本）：本库既无中译，也无同一著作的双语对。⚠ 实测结论与预定假设不合：本库无同一著作的法文原文与英译并存（《论爱情》仅有英译、无 De l’amour 法文原文；两部小说仅有法文、无英译），故不存在可跨语言对齐的单元。\n\n切分：两个版本。版本一 stendhal-fr（kind:\"texts\"，法文两册合刊：红与黑＋巴马修道院，3978＋2614＝6592 块）为底本；版本二 tbccd203b93（kind:text，《论爱情》英译本，2543 块）为译文。\n\n粒度：unitLabel「部」，共 9 单元：红与黑 2 部（VOLUME PREMIER/SECOND）、巴马修道院 2 卷（LIVRE PREMIER/SECOND）、《论爱情》5 单元（序言、卷一卷三、附录；按源本 BOOK I–III 分卷，章题 OCR 多处重复不作章级切分）。\n\n跨版本对应：两版本覆盖的单元互不重叠（严格按著作分），并非跨语言对读；默认右栏为译文版（《论爱情》），此时左栏小说单元右栏显示「缺此单元」，而《论爱情》单元左栏亦显示缺——请用版本下拉自行切换。\n\n单元外实测：《红与黑》题名页 5 块（库内标题 1 块、Produced by 行 1 块、题名与作者 3 块） [0,5)（5 块）；《巴马修道院》题名页 4 块（库内标题 1 块、Produced by 行 1 块、题名与作者 2 块） [3978,3982)（4 块）；《论爱情》册首 123 块（库内标题 1 块、Produced by 行、题名页、译者导言与脚注 1–110、CONTENTS 表 111–122） [6592,6715)（123 块）。单元内 9003 块 ＋ 单元外 132 块 ＝ 总块数 9135 块（三个 textId 拼接后的虚拟总块数；两版本各自块数之和 6592＋2543＝9135）。\n\n【许可与显著标注】三册均为 Project Gutenberg 公有领域电子本（PG #798／#796／#53720），licenseClass=pd，无 NC／restricted 文本，故无需授权显著标注。本库暂无中译，当前为单栏通读；中译入库后并排对读。",
+  "groups": [
+    "法文原文（小说）",
+    "英译（论爱情）"
+  ],
+  "versions": {
+    "stendhal-fr": {
+      "kind": "texts",
+      "textIds": [
+        "t20a193fe87",
+        "t8131e2fde7"
+      ],
+      "name": "司汤达小说两部：红与黑·巴马修道院（法文原文，两册合刊）",
+      "short": "法文原文两册",
+      "role": "底本",
+      "lang": "fr",
+      "group": "法文原文（小说）",
+      "canBase": true,
+      "dateText": "Project Gutenberg #798（Le Rouge et le Noir，1830）／#796（La Chartreuse de Parme，1839）",
+      "desc": "同一作者两部小说的法文原文合刊：textIds 按册次拼接（3978＋2614＝6592 块），覆盖 4/9 单元（unitLabel「部」：红与黑 2 部＋巴马修道院 2 卷）。本库无各书中译，单栏通读。",
+      "caveat": "【授权】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC/restricted 限制；来源与版权信息见各册题名页，文本照录不改。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册合刊（两部不同小说，非同一著作分册）：textIds＝[t20a193fe87（红与黑，3978 块）、t8131e2fde7（巴马修道院，2614 块）]，拼接后 6592 块；第 2 册块号＝册内块号＋3978。",
+        "册一《红与黑》（3978 块，块型 h×1、p×3961、hr×16）：块 0 库内标题；1–4 题名页（1 Produced by 行、2「Le Rouge et le Noir」、3「Chronique du XIXe siècle」、4 by Stendhal）；5「VOLUME PREMIER」至 1664「Fin du Premier Volume」为第一部（含 8「CHAPITRE PREMIER」至 1620 前后「CHAPITRE XXX」共 30 章）；1665「VOLUME SECOND」至 3976 为第二部（1668「CHAPITRE PREMIER」至 3924「CHAPITRE XLV」共 45 章）；3977「FIN」。",
+        "册二《巴马修道院》（2614 块，块型 h×1、p×2612、hr×1）：块 0 库内标题；1–3 题名页（1 Produced by 行、2「LA CHARTREUSE DE PARME」、3 par Stendhal）；4「LIVRE PREMIER」至 1224 为第一卷（7「CHAPITRE PREMIER」至 1116「CHAPITRE XIII」共 13 章）；1225「LIVRE SECOND」起至 2612 为第二卷（1227「CHAPITRE XIV」至 2520「CHAPITRE XXVIII」共 15 章）；2613「TO THE HAPPY FEW」。",
+        "粒度：unitLabel「部」——按源本自身的「VOLUME / LIVRE」分卷立单元（红与黑 2 部、巴马修道院 2 卷），因为两部小说无中译也无法与第二版本逐段对齐，取可定位的「部/卷」层级；各章细切在后续可增。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为单元号字符串）；hr 丢弃、li 降为 p（源块型照录，不改文本）。",
+        "被排除版本：无。本书目下仅三册（红与黑 fr、巴马修道院 fr、论爱情 en），无中译、无第二译本，无重复文本。",
+        "【许可与显著标注】本版本两册均为 Project Gutenberg 公有领域电子本（PG #798／#796），licenseClass=pd，无 NC／restricted 限制；本库暂无中译。"
+      ]
+    },
+    "tbccd203b93": {
+      "name": "斯托代尔《论爱情》英译本（On Love，Project Gutenberg #53720）",
+      "short": "论爱情英译",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译（论爱情）",
+      "canBase": false,
+      "dateText": "Project Gutenberg #53720（On Love，英译本；原书 De l’amour，1822）",
+      "desc": "《论爱情》（De l’amour）英译本，2543 块，覆盖 5/9 单元（序言、卷一至卷三、附录）。本版本仅覆盖《论爱情》相关单元；底本《红与黑》《巴马修道院》单元本版本缺。",
+      "caveat": "【授权】本册为 Project Gutenberg 公有领域电子本（PG #53720，licenseClass=pd），无 NC/restricted 限制；文本照录不改。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:text，单一 textId＝tbccd203b93（2543 块，块型 h×1、p×2377、li×153、hr×12）。",
+        "结构：块 0 库内标题；1–122 册首（Produced by 行、题名页、译者导言与脚注、CONTENTS 表）；123「[Pg 1] PREFACE[1]」至 191 为序言；192「[Pg 17] BOOK I」至 1043 为卷一（195「CHAPTER I」至 1029 共 39 章）；1044「BOOK II」至 1678 为卷二（1077「CHAPTER XLI」至 1611「CHAPTER LIX」）；1679「BOOK III」至 2260 为卷三（含 1396「FRAGMENTS」）；2261「[Pg 332] APPENDIX」至 2542 为附录（含《论宫廷爱情》与译者/编者注）。",
+        "源本异常留痕：章题 OCR 重复——「CHAPTER XXXIX」见于 977、1006、1029 三处；「CHAPTER LVI」见于 1499、1531 两处；「CHAPTER LII(39)」「CHAPTER LIV(43)」等携括号注号。照录不改；因章题异常，本版本不按章对齐，取「卷（Book）」层级立单元。",
+        "粒度：按源本「BOOK I–III」＋序言＋附录立 5 单元（unitLabel「部」），与底本的两部小说无对应关系。",
+        "【许可与显著标注】本版本为 Project Gutenberg 公有领域电子本（PG #53720），licenseClass=pd，无 NC／restricted 限制；本库无《论爱情》法文原本。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《红与黑》第一部（VOLUME PREMIER，第 1–30 章）",
+      "note": "块 [5,1665)（法文版 stendhal-fr 拼接序列，即虚拟块 [5,1665)，1660 块）；起于块 5，止于块 1665 之前。",
+      "refs": {
+        "stendhal-fr": [
+          5,
+          1665
+        ]
+      }
+    },
+    {
+      "title": "《红与黑》第二部（VOLUME SECOND，第 1–45 章）",
+      "note": "块 [1665,3978)（法文版 stendhal-fr 拼接序列，即虚拟块 [1665,3978)，2313 块）；起于块 1665，止于块 3978 之前。",
+      "refs": {
+        "stendhal-fr": [
+          1665,
+          3978
+        ]
+      }
+    },
+    {
+      "title": "《巴马修道院》第一卷（LIVRE PREMIER，第 I–XIII 章）",
+      "note": "块 [3982,5203)（法文版 stendhal-fr 拼接序列，即虚拟块 [3982,5203)，1221 块）；起于块 3982，止于块 5203 之前。",
+      "refs": {
+        "stendhal-fr": [
+          3982,
+          5203
+        ]
+      }
+    },
+    {
+      "title": "《巴马修道院》第二卷（LIVRE SECOND，第 XIV–XXVIII 章）",
+      "note": "块 [5203,6592)（法文版 stendhal-fr 拼接序列，即虚拟块 [5203,6592)，1389 块）；起于块 5203，止于块 6592 之前。",
+      "refs": {
+        "stendhal-fr": [
+          5203,
+          6592
+        ]
+      }
+    },
+    {
+      "title": "《论爱情》序言（Preface）",
+      "note": "块 [123,192)（英文版 tbccd203b93 册内块，虚拟块 [6715,6784)，69 块）；起于块 123，止于块 192 之前。",
+      "refs": {
+        "tbccd203b93": [
+          123,
+          192
+        ]
+      }
+    },
+    {
+      "title": "《论爱情》卷一（Book I，第 I–XXXIX 章）",
+      "note": "块 [192,1044)（英文版 tbccd203b93 册内块，虚拟块 [6784,7636)，852 块）；起于块 192，止于块 1044 之前。",
+      "refs": {
+        "tbccd203b93": [
+          192,
+          1044
+        ]
+      }
+    },
+    {
+      "title": "《论爱情》卷二（Book II，第 XLI–LIX 章）",
+      "note": "块 [1044,1679)（英文版 tbccd203b93 册内块，虚拟块 [7636,8271)，635 块）；起于块 1044，止于块 1679 之前。",
+      "refs": {
+        "tbccd203b93": [
+          1044,
+          1679
+        ]
+      }
+    },
+    {
+      "title": "《论爱情》卷三：零散片段（Book III — Scattered Fragments）",
+      "note": "块 [1679,2261)（英文版 tbccd203b93 册内块，虚拟块 [8271,8853)，582 块）；起于块 1679，止于块 2261 之前。",
+      "refs": {
+        "tbccd203b93": [
+          1679,
+          2261
+        ]
+      }
+    },
+    {
+      "title": "《论爱情》附录（Appendix）",
+      "note": "块 [2261,2543)（英文版 tbccd203b93 册内块，虚拟块 [8853,9135)，282 块）；起于块 2261，止于块 2543 之前。",
+      "refs": {
+        "tbccd203b93": [
+          2261,
+          2543
+        ]
+      }
+    }
+  ]
+}

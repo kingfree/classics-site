@@ -1,0 +1,255 @@
+{
+  "book": "08_汉译名著/政治法律社会学/106_神学政治论",
+  "unitLabel": "章",
+  "base": "tpt-elwes-en",
+  "align": "manual",
+  "note": "本库暂无中译，当前为单栏通读；中译入库后并排对读。\n\n全库只有 R. H. M. Elwes 英译一个文本（Project Gutenberg #989–#992 四册，均为公有领域），无第二个版本、无中译，故不涉及版本取舍、排除或重复判定。用一个 kind:\"texts\" 版本把这四册串成一条虚拟块序列（textIds 依次 t04137e9e87／t856b7ea381／t8a24e70a0f／t89098d2e33，册内块数 284／297／154／253，拼接后 988 块；册界＝284、581、735），按通行 20 章立 20 个单元，unitLabel「章」。\n\n实测结构与册界（2026-12-31 核对 site/data/texts 各册 meta.json 与 p001.json.gz）：四册块型合计 h 4、p 977、li 7。h 块只有 4 个，全是构建时注入的库内卷题（0「… · 卷一」、284「… · 卷二」、581「… · 卷三」、735「… · 卷四」），不是原书章题；20 个章题全部是 p 块（原电子本把章题与正文分块，如 69「CHAPTER I. - Of Prophecy」、782「[16:0] CHAPTER XVI - OF THE FOUNDATIONS OF A STATE…」）。原书分四「部」：第一部（1–5 章）在卷一册 0–283、第二部（6–10 章）在卷二册 284–580、第三部（11–15 章）在卷三册 581–734、第四部（16–20 章）在卷四册 735–987。换册点全部落在部界，因此 20 章没有一章跨册，各单元在拼接序列里都是一段连续区间（每章的块区间落在单一册内）。li 块 7 个全部落在章内（134–136 在第二章、187–189 在第三章、970 在第二十章），物化时降为 p 照录。\n\n单元边界：每章自本章章题块起、止于下一章题块之前（20 个章题块：69／126／176／209／245／327／385／455／488／524／607／621／650／668／700／782／824／882／910／940）。每部末章另外收在本部结束行块之前，把部末结束行与作者附注挡在单元外：第五章 [245,273) 止于 273「End of Part 1」前（272 为该章末段）、第十章 [524,552) 止于 552「End of Part 2.」前、第十五章 [700,728) 止于 728「End of Part 3 - Chapters XI to XV.」前、第二十章 [940,972) 止于 972「End of Part 4 of 4.」前。全部用整块区间，不用锚点——因为 20 个章题在「TABLE OF CONTENTS」里各有大小写混排的同名条目（如 13「CHAPTER I - Of Prophecy.」对 69「CHAPTER I. - Of Prophecy」），第四部目录条目还带「[16:0]」前缀（741），锚点需逐条消歧且易误撞，整块区间无歧义。\n\n不入单元者（逐一说明）：① 块 0 库内 h1 卷题；② 块 1–68 卷一册卷首：1「Sentence Numbers, shown thus (1), have been added by volunteer.」（PG 志愿者所加句码说明）、2–6 书名页（「A Theologico-Political Treatise」「Part 1 - Chapters I to V」「Baruch Spinoza」，前后重复一次）、7–47「TABLE OF CONTENTS:」（8–12 序言细目、13–44 第一至五章章题与提要、45「Authors Endnotes to the Treatise.」、46–47 重复书名页）、48–68「PREFACE.」序言（48 为题，49–68 为 20 个自然段）；③ 块 273–283：273「End of Part 1」部末结束行，274–283 第一部作者附注（274「AUTHOR'S ENDNOTES TO THE THEOLOGICO-POLITICAL TREATISE」、275「CHAPTERS I to V」、276–282 的 Endnote 1–5、283「End of Endnotes to PART I」）——附注是全书统一编号的校注，不属任一单章，故不入单元；④ 块 284–326 卷二册卷首：284 库内 h1、285「Produced by Joseph B. Yesselman. HTML version by Al Haines.」、286 句码说明、287–290 书名页与「TABLE OF CONTENTS:」、291–326 第二部的章目；⑤ 块 552–580：552「End of Part 2.」，553–580 第二部作者附注（Endnote 6–23，末块 580「End of Endnotes to Part II. - Chapters VI to X.」）；⑥ 块 581–606 卷三册卷首：581 库内 h1、582 句码说明、583–586 书名页与目次题、587–606 第三部章目；⑦ 块 728–734：728「End of Part 3 - Chapters XI to XV.」，729–734 第三部作者附注（Endnote 24–25，末块 734「End of Part III - Chapters XI to XV.」）；⑧ 块 735–781 卷四册卷首：735 库内 h1、736 句码说明、737–740 书名页与目次题（740 说明目录用的是「[16:x]」检索串）、741–781 第四部章目与检索串；⑨ 块 972–987：972「End of Part 4 of 4.」，973–987 第四部作者附注（Endnote 26–33，末块 987「End of Part IV Endnotes.」）。以上不入单元的块合计 69+54+55+54+16＝248 块，与 20 个单元的 740 块合计 988 块，无遗漏无重叠。\n\n文本照录：源为 Project Gutenberg 志愿者整理的 Elwes 英译电子本，句码「(1)」由志愿者补入（块 1／286／582／736 自述），一律照录；整理本讹字与占位符亦不改（如块 339「of which the causes annot be explained」（cannot 脱 c）、块 562「Idumoea」、块 575「Maccaboeus」、块 731「The translators render the {Greek} word」（原希腊文以 {Greek} 占位））。",
+  "versions": {
+    "tpt-elwes-en": {
+      "kind": "texts",
+      "textIds": [
+        "t04137e9e87",
+        "t856b7ea381",
+        "t8a24e70a0f",
+        "t89098d2e33"
+      ],
+      "name": "斯宾诺莎：神学政治论（Theologico-Political Treatise，R. H. M. Elwes 英译，四册）",
+      "short": "Elwes 英译",
+      "role": "底本",
+      "lang": "en",
+      "canBase": true,
+      "year": 1670,
+      "dateText": "原著 1670 年匿名刊行；R. H. M. Elwes 英译（Bohn Library），Project Gutenberg #989–#992 电子本",
+      "desc": "斯宾诺莎《神学政治论》R. H. M. Elwes 英译全本，Project Gutenberg #989–#992 分四册入库（本对读按册次串为一个版本）；含四部 20 章正文，每部末附作者附注（Endnote 1–33）。单栏通读，覆盖 20/20 章。",
+      "caveat": "本库暂无中译，当前为单栏通读；中译入库后并排对读。四册均为 PG 志愿者整理本：句码「(n)」为志愿者所加；讹字与占位符照录不改（339「annot」、562「Idumoea」、575「Maccaboeus」、731「{Greek}」）。卷一册 0–68、卷二册 284–326、卷三册 581–606、卷四册 735–781 为书名页/目录/序言，各部末的作者附注（273–283／552–580／728–734／972–987）均不入单元，详见书级 note。",
+      "notes": [
+        "块数：四册 284／297／154／253，拼接 988（h 4、p 977、li 7）；h 块全是库内卷题（0／284／581／735）。",
+        "20 个章题块（全为 p）：69「CHAPTER I. - Of Prophecy」、126「CHAPTER II. - OF PROPHETS.」、176「CHAPTER III. OF THE VOCATION OF THE HEBREWS…」、209「CHAPTER IV. - OF THE DIVINE LAW.」、245「CHAPTER V. - OF THE CEREMONIAL LAW.」、327「CHAPTER VI. - OF MIRACLES.」、385「CHAPTER VII. - OF THE INTERPRETATION OF SCRIPTURE」、455「CHAPTER VIII. - OF THE AUTHORSHIP OF THE PENTATEUCH…」、488「CHAPTER IX - OTHER QUESTIONS CONCERNING THE SAME BOOKS…」、524「CHAPTER X. - AN EXAMINATION OF THE REMAINING BOOKS…」、607「CHAPTER XI - AN INQUIRY WHETHER THE APOSTLES WROTE…」、621「CHAPTER XII - OF THE TRUE ORIGINAL OF THE DIVINE LAW…」、650「CHAPTER XIII - IT IS SHOWN THAT SCRIPTURE TEACHES…」、668「CHAPTER XIV - DEFINITIONS OF FAITH…」、700「CHAPTER XV - THEOLOGY IS SHOWN NOT TO BE SUBSERVIENT TO REASON…」、782「[16:0] CHAPTER XVI - OF THE FOUNDATIONS OF A STATE…」、824「[17:0] CHAPTER XVII - IT IS SHOWN THAT NO ONE CAN…」、882「[18:0] CHAPTER XVIII - FROM THE COMMONWEALTH OF THE HEBREWS…」、910「[19:0] CHAPTER XIX - IT IS SHOWN THAT THE RIGHT OVER MATTERS SPIRITUAL…」、940「[20:0] CHAPTER XX - THAT IN A FREE STATE EVERY MAN MAY THINK…」。",
+        "第四部（卷四册）章题前带「[16:0]」等检索串，目录块 741–781 与正文章题同形，配置按块号取正文，不取目录。",
+        "不跨册：卷一册止于第一部作者附注末块 283，第二部起于卷二册 284；同理 580／581、734／735 三处换册点都落在部界，20 个单元各在单一册内。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一章",
+      "part": "第一部（第一至五章）",
+      "note": "自块 69「CHAPTER I. - Of Prophecy」起、止于块 126「CHAPTER II. - OF PROPHETS.」之前，共 57 块（全 p）；章题块后首段为块 70「(1) Prophecy, or revelation is sure knowledge …」。",
+      "refs": {
+        "tpt-elwes-en": [
+          69,
+          126
+        ]
+      }
+    },
+    {
+      "title": "第二章",
+      "part": "第一部（第一至五章）",
+      "note": "自块 126「CHAPTER II. - OF PROPHETS.」起、止于块 176「CHAPTER III. OF THE VOCATION OF THE HEBREWS, AND WHETHER THE GIFT OF P…」之前，共 50 块（p 47、li 3）；章题块后首段为块 127「(1) It follows from the last chapter that, as …」。",
+      "refs": {
+        "tpt-elwes-en": [
+          126,
+          176
+        ]
+      }
+    },
+    {
+      "title": "第三章",
+      "part": "第一部（第一至五章）",
+      "note": "自块 176「CHAPTER III. OF THE VOCATION OF THE HEBREWS, AND WHETHER THE GIFT OF PROPHECY WAS PECULIAR TO THEM.」起、止于块 209「CHAPTER IV. - OF THE DIVINE LAW.」之前，共 33 块（p 30、li 3）；章题块后首段为块 177「(1) Every man's true happiness and blessedness…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          176,
+          209
+        ]
+      }
+    },
+    {
+      "title": "第四章",
+      "part": "第一部（第一至五章）",
+      "note": "自块 209「CHAPTER IV. - OF THE DIVINE LAW.」起、止于块 245「CHAPTER V. - OF THE CEREMONIAL LAW.」之前，共 36 块（全 p）；章题块后首段为块 210「(1) The word law, taken in the abstract, means…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          209,
+          245
+        ]
+      }
+    },
+    {
+      "title": "第五章",
+      "part": "第一部（第一至五章）",
+      "note": "自块 245「CHAPTER V. - OF THE CEREMONIAL LAW.」起、止于块 273「End of Part 1」之前，共 28 块（全 p）；本章为第一部末章，正文止于块 272「(91) However, that these are mere figments, and are not supp…」，其后块 273 的部末结束行与本部作者附注（块 274–283）不入单元。",
+      "refs": {
+        "tpt-elwes-en": [
+          245,
+          273
+        ]
+      }
+    },
+    {
+      "title": "第六章",
+      "part": "第二部（第六至十章）",
+      "note": "自块 327「CHAPTER VI. - OF MIRACLES.」起、止于块 385「CHAPTER VII. - OF THE INTERPRETATION OF SCRIPTURE」之前，共 58 块（全 p）；章题块后首段为块 328「(1) As men are accustomed to call Divine the k…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          327,
+          385
+        ]
+      }
+    },
+    {
+      "title": "第七章",
+      "part": "第二部（第六至十章）",
+      "note": "自块 385「CHAPTER VII. - OF THE INTERPRETATION OF SCRIPTURE」起、止于块 455「CHAPTER VIII. - OF THE AUTHORSHIP OF THE PENTATEUCH AND THE OTHER HIST…」之前，共 70 块（全 p）；章题块后首段为块 386「(1) When people declare, as all are ready to d…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          385,
+          455
+        ]
+      }
+    },
+    {
+      "title": "第八章",
+      "part": "第二部（第六至十章）",
+      "note": "自块 455「CHAPTER VIII. - OF THE AUTHORSHIP OF THE PENTATEUCH AND THE OTHER HISTORICAL BOOKS OF THE OLD TESTAMENT」起、止于块 488「CHAPTER IX - OTHER QUESTIONS CONCERNING THE SAME BOOKS: NAMELY, WHETHE…」之前，共 33 块（全 p）；章题块后首段为块 456「(1) In the former chapter we treated of the fo…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          455,
+          488
+        ]
+      }
+    },
+    {
+      "title": "第九章",
+      "part": "第二部（第六至十章）",
+      "note": "自块 488「CHAPTER IX - OTHER QUESTIONS CONCERNING THE SAME BOOKS: NAMELY, WHETHER THEY WERE COMPLETELY FINISHED BY EZRA,…」起、止于块 524「CHAPTER X. - AN EXAMINATION OF THE REMAINING BOOKS OF THE OLD TESTAMEN…」之前，共 36 块（全 p）；章题块后首段为块 489「(1) How greatly the inquiry we have just made …」。",
+      "refs": {
+        "tpt-elwes-en": [
+          488,
+          524
+        ]
+      }
+    },
+    {
+      "title": "第十章",
+      "part": "第二部（第六至十章）",
+      "note": "自块 524「CHAPTER X. - AN EXAMINATION OF THE REMAINING BOOKS OF THE OLD TESTAMENT ACCORDING TO THE PRECEDING METHOD.」起、止于块 552「End of Part 2.」之前，共 28 块（全 p）；本章为第二部末章，正文止于块 551「(105) The time has now come for examining in the same manner…」，其后块 552 的部末结束行与本部作者附注（块 553–580）不入单元。",
+      "refs": {
+        "tpt-elwes-en": [
+          524,
+          552
+        ]
+      }
+    },
+    {
+      "title": "第十一章",
+      "part": "第三部（第十一至十五章）",
+      "note": "自块 607「CHAPTER XI - AN INQUIRY WHETHER THE APOSTLES WROTE THEIR EPISTLES AS APOSTLES AND PROPHETS, OR MERELY AS TEACH…」起、止于块 621「CHAPTER XII - OF THE TRUE ORIGINAL OF THE DIVINE LAW, AND WHEREFORE SC…」之前，共 14 块（全 p）；章题块后首段为块 608「(1) No reader of the New Testament can doubt t…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          607,
+          621
+        ]
+      }
+    },
+    {
+      "title": "第十二章",
+      "part": "第三部（第十一至十五章）",
+      "note": "自块 621「CHAPTER XII - OF THE TRUE ORIGINAL OF THE DIVINE LAW, AND WHEREFORE SCRIPTURE IS CALLED SACRED, AND THE WORD O…」起、止于块 650「CHAPTER XIII - IT IS SHOWN THAT SCRIPTURE TEACHES ONLY VERY SIMPLE DOC…」之前，共 29 块（全 p）；章题块后首段为块 622「(1) Those who look upon the Bible as a message…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          621,
+          650
+        ]
+      }
+    },
+    {
+      "title": "第十三章",
+      "part": "第三部（第十一至十五章）",
+      "note": "自块 650「CHAPTER XIII - IT IS SHOWN THAT SCRIPTURE TEACHES ONLY VERY SIMPLE DOCTRINES, SUCH AS SUFFICE FOR RIGHT CONDUC…」起、止于块 668「CHAPTER XIV - DEFINITIONS OF FAITH, THE FAITH, AND THE FOUNDATIONS OF …」之前，共 18 块（全 p）；章题块后首段为块 651「(1) In the second chapter of this treatise we …」。",
+      "refs": {
+        "tpt-elwes-en": [
+          650,
+          668
+        ]
+      }
+    },
+    {
+      "title": "第十四章",
+      "part": "第三部（第十一至十五章）",
+      "note": "自块 668「CHAPTER XIV - DEFINITIONS OF FAITH, THE FAITH, AND THE FOUNDATIONS OF FAITH, WHICH IS ONCE FOR ALL SEPARATED F…」起、止于块 700「CHAPTER XV - THEOLOGY IS SHOWN NOT TO BE SUBSERVIENT TO REASON, NOR RE…」之前，共 32 块（全 p）；章题块后首段为块 669「(1) For a true knowledge of faith it is above …」。",
+      "refs": {
+        "tpt-elwes-en": [
+          668,
+          700
+        ]
+      }
+    },
+    {
+      "title": "第十五章",
+      "part": "第三部（第十一至十五章）",
+      "note": "自块 700「CHAPTER XV - THEOLOGY IS SHOWN NOT TO BE SUBSERVIENT TO REASON, NOR REASON TO THEOLOGY: A DEFINITION OF THE RE…」起、止于块 728「End of Part 3 - Chapters XI to XV.」之前，共 28 块（全 p）；本章为第三部末章，正文止于块 727「(87) If they boast that they themselves assent because of th…」，其后块 728 的部末结束行与本部作者附注（块 729–734）不入单元。",
+      "refs": {
+        "tpt-elwes-en": [
+          700,
+          728
+        ]
+      }
+    },
+    {
+      "title": "第十六章",
+      "part": "第四部（第十六至二十章）",
+      "note": "自块 782「[16:0] CHAPTER XVI - OF THE FOUNDATIONS OF A STATE; OF THE NATURAL AND CIVIL RIGHTS OF INDIVIDUALS; AND OF THE…」起、止于块 824「[17:0] CHAPTER XVII - IT IS SHOWN THAT NO ONE CAN, OR NEED, TRANSFER A…」之前，共 42 块（全 p）；章题块后首段为块 783「(1) Hitherto our care has been to separate phi…」。 卷四册（t89098d2e33）的章题与提要带「[16:0]」等检索串前缀，本书按块号取正文章题（块 782），卷首目录块 741–781 同形但不入单元，不用锚点 occurrence 消歧。",
+      "refs": {
+        "tpt-elwes-en": [
+          782,
+          824
+        ]
+      }
+    },
+    {
+      "title": "第十七章",
+      "part": "第四部（第十六至二十章）",
+      "note": "自块 824「[17:0] CHAPTER XVII - IT IS SHOWN THAT NO ONE CAN, OR NEED, TRANSFER ALL HIS RIGHTS TO THE SOVEREIGN POWER. OF…」起、止于块 882「[18:0] CHAPTER XVIII - FROM THE COMMONWEALTH OF THE HEBREWS, AND THEIR…」之前，共 58 块（全 p）；章题块后首段为块 825「[17:1] (1) The theory put forward in the last …」。",
+      "refs": {
+        "tpt-elwes-en": [
+          824,
+          882
+        ]
+      }
+    },
+    {
+      "title": "第十八章",
+      "part": "第四部（第十六至二十章）",
+      "note": "自块 882「[18:0] CHAPTER XVIII - FROM THE COMMONWEALTH OF THE HEBREWS, AND THEIR HISTORY, CERTAIN POLITICAL DOCTRINES AR…」起、止于块 910「[19:0] CHAPTER XIX - IT IS SHOWN THAT THE RIGHT OVER MATTERS SPIRITUAL…」之前，共 28 块（全 p）；章题块后首段为块 883「[18:1] (1) Although the commonwealth of the He…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          882,
+          910
+        ]
+      }
+    },
+    {
+      "title": "第十九章",
+      "part": "第四部（第十六至二十章）",
+      "note": "自块 910「[19:0] CHAPTER XIX - IT IS SHOWN THAT THE RIGHT OVER MATTERS SPIRITUAL LIES WHOLLY WITH THE SOVEREIGN, AND THA…」起、止于块 940「[20:0] CHAPTER XX - THAT IN A FREE STATE EVERY MAN MAY THINK WHAT HE L…」之前，共 30 块（全 p）；章题块后首段为块 911「(1) When I said that the possessors of soverei…」。",
+      "refs": {
+        "tpt-elwes-en": [
+          910,
+          940
+        ]
+      }
+    },
+    {
+      "title": "第二十章",
+      "part": "第四部（第十六至二十章）",
+      "note": "自块 940「[20:0] CHAPTER XX - THAT IN A FREE STATE EVERY MAN MAY THINK WHAT HE LIKES, AND SAY WHAT HE THINKS.」起、止于块 972「End of Part 4 of 4.」之前，共 32 块（p 31、li 1）；本章为第四部末章，正文止于块 971「(20:82) I have thus fulfilled the task I set myself in this …」，其后块 972 的部末结束行与本部作者附注（块 973–987）不入单元。",
+      "refs": {
+        "tpt-elwes-en": [
+          940,
+          972
+        ]
+      }
+    }
+  ]
+}

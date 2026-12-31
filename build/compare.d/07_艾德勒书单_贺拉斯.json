@@ -1,0 +1,130 @@
+{
+  "book": "07_艾德勒书单/019_贺拉斯_著作颂歌·书简·诗艺",
+  "title": "贺拉斯：《颂歌》《世纪之歌》《长短句集》英译与拉丁原文对读",
+  "unitLabel": "卷",
+  "base": "t9ed70d06d1",
+  "align": "manual",
+  "note": "本书目下 2 册为贺拉斯《颂歌》等作的英译本与拉丁原文，各作一个版本做跨语言对读（不是分册）：底本 t9ed70d06d1（PG #5432，The Odes and Carmen Saeculare of Horace，英译，460 块），对读 t4223ddf698（PG #9646，Horace: Odes and Epodes，拉丁文，807 块）。注意：本书目题名作「颂歌·书简·诗艺」，但本库两册实际收录的是《颂歌》四卷＋《世纪之歌》（英、拉）与《长短句集》（仅拉），两册均无《书简》（Epistles）与《诗艺》（Ars Poetica）——留痕，未虚构对应。\n粒度：按「卷」立 6 单元（unitLabel「卷」）：《颂歌》卷一至卷四与《世纪之歌》两本皆有；《长短句集》仅拉丁本有（英译缺）。英译本卷题在册内块 27（BOOK I.）、138（BOOK II.）、196（BOOK III.）、289（BOOK IV.）、332（CARMEN SAECULARE.）；拉丁本卷题在 11–12（CARMINUM／LIBER PRIMUS.）、216–217、372–373、622–623、756–757（CARMEN／SAECULARE.）、777–778（EPODON／LIBER.）。\n【跨语言说明】英、拉两本无法逐段对齐，只保证「卷」级单元对应；《颂歌》各卷内诗篇数英拉相同但诗篇次序与分行不同，单元内为整卷并排，不作逐首对照。\n单元外：英译本卷首出版/题名/献辞/目录 [0, 27)（27 块，含 26「THE ODES OF HORACE.」）与《世纪之歌》后「NOTES.」至卷末（336–459 为逐诗笺注）[335, 460)（125 块）；拉丁本卷首题名/出版行 [0, 11)（11 块）。单元内 英译 308 块 ＋ 单元外 152 块 ＝ 460 块；拉丁本 单元内 796 块 ＋ 单元外 11 块 ＝ 807 块。\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（贺拉斯卒于公元前 8 年），licenseClass=pd，无 NC／restricted 文本，故无需授权显著标注。本库暂无中译，当前为英／拉双栏对读。",
+  "groups": [
+    "英文译本",
+    "拉丁文原文（对读）"
+  ],
+  "versions": {
+    "t9ed70d06d1": {
+      "short": "英译本（Odes & Carmen Saeculare）",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文译本",
+      "canBase": true,
+      "dateText": "Project Gutenberg #5432 电子本（Conington 等英译，含 NOTES 笺注）",
+      "desc": "《颂歌》四卷＋《世纪之歌》英译本（PG #5432），460 块（h×1、p×458、hr×1），覆盖 6 单元中的 5 单元（缺《长短句集》）；单元内 308 块。",
+      "caveat": "【授权】Project Gutenberg #5432 公有领域电子本（licenseClass=pd），无 NC/restricted 限制；本电子本含 190–459 笺注与 1 个 hr，文本照录不改。",
+      "align": "manual",
+      "notes": [
+        "结构：460 块，h×1（块 0 库内标题）、p×458、hr×1。",
+        "块序：1–2 题名/制作行；…26「THE ODES OF HORACE.」；27「BOOK I.」、138「BOOK II.」、196「BOOK III.」、289「BOOK IV.」；332「CARMEN SAECULARE.」、334 正文；335「NOTES.」至 459 笺注（首条 336「BOOK I, ODE 3.」）。无《长短句集》。",
+        "边界逐块核对：块 26「THE ODES OF HORACE.」（篇题）/27「BOOK I.」；331 为卷四末首正文末行、332 为「CARMEN SAECULARE.」；334 为世纪之歌正文、335 为「NOTES.」。",
+        "【许可与显著标注】Project Gutenberg #5432 公有领域（licenseClass=pd），无 NC/restricted 限制；本库暂无中译。"
+      ]
+    },
+    "t4223ddf698": {
+      "short": "拉丁原文（Odes & Epodes）",
+      "role": "对读",
+      "lang": "la",
+      "group": "拉丁文原文（对读）",
+      "canBase": false,
+      "dateText": "Project Gutenberg #9646 电子本（拉丁文，Odes and Epodes）",
+      "desc": "《颂歌》四卷＋《世纪之歌》＋《长短句集》拉丁文原文（PG #9646），807 块（h×1、p×806），覆盖 6/6 单元；单元内 796 块。",
+      "caveat": "【授权】Project Gutenberg #9646 公有领域电子本（licenseClass=pd），无 NC/restricted 限制；拉丁文原文及诗节编号照录不改。",
+      "align": "manual",
+      "notes": [
+        "结构：807 块，h×1（块 0 库内标题）、p×806；无 hr／li／q。",
+        "块序：1–10 题名/制作行；11「CARMINUM」12「LIBER PRIMUS.」…；216–217 LIBER SECUNDUS；372–373 LIBER TERTIUS；622–623 LIBER QUARTUS；756–757「CARMEN」「SAECULARE.」；777–778「EPODON」「LIBER.」；779 起《长短句集》各首（I.、II.…至 XVII.）。",
+        "边界逐块核对：块 10 为制作行、11「CARMINUM」；215 为卷一首末行、216「CARMINUM」；755 为卷四末行、756「CARMEN」；776 为世纪之歌末行、777「EPODON」；末块 806 为《长短句集》第 XVII 首末行。",
+        "【许可与显著标注】Project Gutenberg #9646 公有领域（licenseClass=pd），无 NC/restricted 限制；本库暂无中译。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《颂歌》卷一（Carminum Liber I）",
+      "refs": {
+        "t9ed70d06d1": [
+          27,
+          138
+        ],
+        "t4223ddf698": [
+          11,
+          216
+        ]
+      },
+      "note": "英译册内块 [27, 138)，111 块，起于块 27「BOOK I.」（26「THE ODES OF HORACE.」列单元外），止于块 138「BOOK II.」之前；拉丁本册内块 [11, 216)，205 块，起于块 11「CARMINUM」/12「LIBER PRIMUS.」，止于块 216「CARMINUM」之前。"
+    },
+    {
+      "title": "《颂歌》卷二（Carminum Liber II）",
+      "refs": {
+        "t9ed70d06d1": [
+          138,
+          196
+        ],
+        "t4223ddf698": [
+          216,
+          372
+        ]
+      },
+      "note": "英译册内块 [138, 196)，58 块，起于「BOOK II.」，止于 196「BOOK III.」之前；拉丁本册内块 [216, 372)，156 块，起于 216「CARMINUM」/217「LIBER SECUNDUS.」，止于 372「CARMINUM」之前。"
+    },
+    {
+      "title": "《颂歌》卷三（Carminum Liber III）",
+      "refs": {
+        "t9ed70d06d1": [
+          196,
+          289
+        ],
+        "t4223ddf698": [
+          372,
+          622
+        ]
+      },
+      "note": "英译册内块 [196, 289)，93 块，起于「BOOK III.」，止于 289「BOOK IV.」之前；拉丁本册内块 [372, 622)，250 块，起于 372「CARMINUM」/373「LIBER TERTIUS.」，止于 622「CARMINUM」之前。"
+    },
+    {
+      "title": "《颂歌》卷四（Carminum Liber IV）",
+      "refs": {
+        "t9ed70d06d1": [
+          289,
+          332
+        ],
+        "t4223ddf698": [
+          622,
+          756
+        ]
+      },
+      "note": "英译册内块 [289, 332)，43 块，起于「BOOK IV.」，止于 332「CARMEN SAECULARE.」之前；拉丁本册内块 [622, 756)，134 块，起于 622「CARMINUM」/623「LIBER QUARTUS.」，止于 756「CARMEN」之前。"
+    },
+    {
+      "title": "《世纪之歌》（Carmen Saeculare）",
+      "refs": {
+        "t9ed70d06d1": [
+          332,
+          335
+        ],
+        "t4223ddf698": [
+          756,
+          777
+        ]
+      },
+      "note": "英译册内块 [332, 335)，3 块：332「CARMEN SAECULARE.」、333「PHOEBE, SILVARUMQUE.」、334 正文，止于 335「NOTES.」之前；拉丁本册内块 [756, 777)，21 块，起于 756「CARMEN」/757「SAECULARE.」，止于 777「EPODON」之前。"
+    },
+    {
+      "title": "《长短句集》（Epodon Liber，仅拉丁本）",
+      "refs": {
+        "t4223ddf698": [
+          777,
+          807
+        ]
+      },
+      "note": "仅拉丁本有：册内块 [777, 807)，30 块，起于 777「EPODON」/778「LIBER.」（779「I.」起各首），止于册末（807 块，末块为第 XVII 首）。英译本 PG #5432 只收《颂歌》与《世纪之歌》，不收《长短句集》，故此单元英译缺。"
+    }
+  ]
+}

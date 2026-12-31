@@ -1,0 +1,771 @@
+{
+  "book": "07_艾德勒书单/078_斯特恩_项狄传·感伤之旅",
+  "title": "斯特恩：项狄传·感伤之旅（英文两册合刊）",
+  "unitLabel": "章",
+  "base": "sterne-en",
+  "align": "manual",
+  "note": "本对读覆盖本书目下两册英文原作，均为劳伦斯·斯特恩（Laurence Sterne，1768 年卒）著作的 Project Gutenberg 公有领域电子本，本库暂无中译。两册是两部不同著作（不是同一著作的分册）：册一《项狄传》（The Life and Opinions of Tristram Shandy, Gentleman，PG #1079，3218 块，实收四卷）、册二《感伤之旅》（A Sentimental Journey Through France and Italy，PG #804，683 块）。按「同一作者多部著作合刊」用 kind:\"texts\" 串成一个版本（单一版本，单栏通读），拼接后 3218＋683＝3901 块（第 2 册块号＝册内块号＋3218）。\n\n粒度：unitLabel「章」，共 73 单元。《项狄传》按卷立 4 单元（第一至四卷，各含卷末「END OF THE … VOLUME」行）；《感伤之旅》按章题块立 69 单元（全大写短题块，重复题名照多处各自成章）。\n\n单元外实测：《项狄传》库内标题（1 块） [0,1)（1 块）；《项狄传》第二卷卷末题页（「Tristram Shandy」两行，2 块） [560,562)（2 块）；《项狄传》第三卷卷末题页（「Tristram Shandy」两行，2 块） [1311,1313)（2 块）；《项狄传》第四卷卷末题页（「Tristram Shandy」两行，2 块） [2196,2198)（2 块）；《感伤之旅》册首 7 块（库内标题 1 块、题名页 1–4、卷首无题引子 5–6「THEY order, said I…」至「But I have scarce set a foot in your dominions.—」） [3218,3225)（7 块）；《感伤之旅》卷末 hr 与「THE END」（册内块 672–674，3 块） [3890,3893)（3 块）；《感伤之旅》FOOTNOTES 尾注 8 块（含 {557}–{652} 法语词语注） [3893,3901)（8 块）。单元内 3876 块 ＋ 单元外 25 块 ＝ 总块数 3901 块。\n\n【块型】两册共 h×2、p×3874、li×15、hr×10，合刊物化为 inline 时 hr 丢弃、li 降为 p（文本照录不改）。\n\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC／restricted 文本，故无需授权显著标注。本库暂无中译，当前为单栏通读；中译入库后并排对读。",
+  "groups": [
+    "英文两册合刊（单一版本，单栏通读）"
+  ],
+  "versions": {
+    "sterne-en": {
+      "kind": "texts",
+      "textIds": [
+        "tba417e7b09",
+        "t31ac6e808e"
+      ],
+      "name": "斯特恩著作英文两册合刊：项狄传·感伤之旅",
+      "short": "英文两册合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文两册合刊（单一版本，单栏通读）",
+      "canBase": true,
+      "dateText": "Project Gutenberg #1079（项狄传）／#804（感伤之旅）",
+      "desc": "同一作者两部著作的英文合刊：textIds 按册次拼接（3218＋683＝3901 块），覆盖 73/73 单元（unitLabel「章」：项狄传 4 卷＋感伤之旅 69 章）。本库暂无中译，单栏通读。",
+      "caveat": "【授权】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC/restricted 限制；来源与版权信息见各册题名页，文本照录不改。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册合刊（两部不同著作，非同一著作分册）：textIds＝[tba417e7b09（项狄传，3218 块）、t31ac6e808e（感伤之旅，683 块）]，拼接后 3901 块；第 2 册块号＝册内块号＋3218。",
+        "册一《项狄传》（3218 块，块型 h×1、p×3194、li×15、hr×8）：块 0 库内标题；1「THE LIFE AND OPINIONS OF TRISTRAM SHANDY, GENTLEMAN」至 559「END OF THE FIRST VOLUME」为第一卷；560–561 卷末题页（「Tristram Shandy」两行）；562「THE LIFE AND OPINIONS OF TRISTRAM SHANDY, GENTLEMAN」、563「Volume the Second」起至 1310「END OF THE SECOND VOLUME」为第二卷；1311–1312 卷末题页，1313 起至 2195「END OF THE THIRD VOLUME」为第三卷；2196–2197 卷末题页，2198 起至 3217「END OF THE FOURTH VOLUME」为第四卷。PG #1079 所收仅四卷，第五至九卷不在本册。",
+        "册二《感伤之旅》（683 块，块型 h×1、p×680、hr×2）：块 0 库内标题；1–6 题名页与卷首无题引子；7–671 为正文；672 hr、673「THE END」、675–682「FOOTNOTES.」尾注。",
+        "《感伤之旅》按章题块切分，章题为全大写短块（含重复题名，如「THE MONK. CALAIS.」「THE REMISE. CALAIS.」各多处、「THE PASSPORT. VERSAILLES.」多处）；逐个实测得 69 个章题块（册内块号：7、15、23、27、29、31、61、68、74、82、93、99、108、115、119、133、138、150、159、165、167、172、177、191、207、217、228、236、250、262、268、277、292、301、308、317、330、339、359、366、381、390、400、409、421、432、446、453、460、467、480、495、499、506、515、523、536、542、561、567、581、585、603、615、623、627、631、639、644）。",
+        "《项狄传》不按章切分：源本章题作「C H A P. I」等字间加空形式，且卷内多章无题（如第四卷后半直接承接），题块体例不齐，故退到「卷」一级。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为单元号字符串）；hr 丢弃、li 降为 p（源块型照录，不改文本）。",
+        "【许可与显著标注】本版本两册均为 Project Gutenberg 公有领域电子本（PG #1079／#804），licenseClass=pd，无 NC／restricted 限制；本库暂无中译。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《项狄传》第一卷（Volume I；含献辞与卷首题献）",
+      "note": "块 [1,560)，559 块；起于块 1「THE LIFE AND OPINIONS OF TRISTRAM SHANDY, GENT」，止于块 560「Tristram Shandy」之前。",
+      "refs": {
+        "sterne-en": [
+          1,
+          560
+        ]
+      }
+    },
+    {
+      "title": "《项狄传》第二卷（Volume the Second）",
+      "note": "块 [562,1311)，749 块；起于块 562「THE LIFE AND OPINIONS OF TRISTRAM SHANDY, GENT」，止于块 1311「Tristram Shandy」之前。",
+      "refs": {
+        "sterne-en": [
+          562,
+          1311
+        ]
+      }
+    },
+    {
+      "title": "《项狄传》第三卷（Volume the Third）",
+      "note": "块 [1313,2196)，883 块；起于块 1313「THE LIFE AND OPINIONS OF TRISTRAM SHANDY, GENT」，止于块 2196「Tristram Shandy」之前。",
+      "refs": {
+        "sterne-en": [
+          1313,
+          2196
+        ]
+      }
+    },
+    {
+      "title": "《项狄传》第四卷（Volume the Fourth）",
+      "note": "块 [2198,3218)，1020 块；起于块 2198「THE LIFE AND OPINIONS OF TRISTRAM SHANDY, GENT」，止于块 3218「斯特恩：感伤之旅（A Sentimental Journey Through France 」之前。",
+      "refs": {
+        "sterne-en": [
+          2198,
+          3218
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》CALAIS（同名章题第 1/2 处）",
+      "note": "块 [3225,3233)，8 块；起于册内题块 7「CALAIS」，止于下一题块 15「THE MONK. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3225,
+          3233
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE MONK. CALAIS（同名章题第 1/3 处）",
+      "note": "块 [3233,3241)，8 块；起于册内题块 15「THE MONK. CALAIS」，止于下一题块 23「THE MONK. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3233,
+          3241
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE MONK. CALAIS（同名章题第 2/3 处）",
+      "note": "块 [3241,3245)，4 块；起于册内题块 23「THE MONK. CALAIS」，止于下一题块 27「THE MONK. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3241,
+          3245
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE MONK. CALAIS（同名章题第 3/3 处）",
+      "note": "块 [3245,3247)，2 块；起于册内题块 27「THE MONK. CALAIS」，止于下一题块 29「THE DESOBLIGEANT. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3245,
+          3247
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE DESOBLIGEANT. CALAIS",
+      "note": "块 [3247,3249)，2 块；起于册内题块 29「THE DESOBLIGEANT. CALAIS」，止于下一题块 31「PREFACE. IN THE DESOBLIGEANT.」之前。",
+      "refs": {
+        "sterne-en": [
+          3247,
+          3249
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》PREFACE. IN THE DESOBLIGEANT",
+      "note": "块 [3249,3279)，30 块；起于册内题块 31「PREFACE. IN THE DESOBLIGEANT」，止于下一题块 61「CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3249,
+          3279
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》CALAIS（同名章题第 2/2 处）",
+      "note": "块 [3279,3286)，7 块；起于册内题块 61「CALAIS」，止于下一题块 68「IN THE STREET. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3279,
+          3286
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》IN THE STREET. CALAIS（同名章题第 1/3 处）",
+      "note": "块 [3286,3292)，6 块；起于册内题块 68「IN THE STREET. CALAIS」，止于下一题块 74「THE REMISE DOOR. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3286,
+          3292
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE REMISE DOOR. CALAIS（同名章题第 1/3 处）",
+      "note": "块 [3292,3300)，8 块；起于册内题块 74「THE REMISE DOOR. CALAIS」，止于下一题块 82「THE REMISE DOOR. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3292,
+          3300
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE REMISE DOOR. CALAIS（同名章题第 2/3 处）",
+      "note": "块 [3300,3311)，11 块；起于册内题块 82「THE REMISE DOOR. CALAIS」，止于下一题块 93「THE SNUFF BOX. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3300,
+          3311
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE SNUFF BOX. CALAIS",
+      "note": "块 [3311,3317)，6 块；起于册内题块 93「THE SNUFF BOX. CALAIS」，止于下一题块 99「THE REMISE DOOR. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3311,
+          3317
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE REMISE DOOR. CALAIS（同名章题第 3/3 处）",
+      "note": "块 [3317,3326)，9 块；起于册内题块 99「THE REMISE DOOR. CALAIS」，止于下一题块 108「IN THE STREET. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3317,
+          3326
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》IN THE STREET. CALAIS（同名章题第 2/3 处）",
+      "note": "块 [3326,3333)，7 块；起于册内题块 108「IN THE STREET. CALAIS」，止于下一题块 115「THE REMISE. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3326,
+          3333
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE REMISE. CALAIS（同名章题第 1/3 处）",
+      "note": "块 [3333,3337)，4 块；起于册内题块 115「THE REMISE. CALAIS」，止于下一题块 119「THE REMISE. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3333,
+          3337
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE REMISE. CALAIS（同名章题第 2/3 处）",
+      "note": "块 [3337,3351)，14 块；起于册内题块 119「THE REMISE. CALAIS」，止于下一题块 133「THE REMISE. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3337,
+          3351
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE REMISE. CALAIS（同名章题第 3/3 处）",
+      "note": "块 [3351,3356)，5 块；起于册内题块 133「THE REMISE. CALAIS」，止于下一题块 138「IN THE STREET. CALAIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3351,
+          3356
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》IN THE STREET. CALAIS（同名章题第 3/3 处）",
+      "note": "块 [3356,3368)，12 块；起于册内题块 138「IN THE STREET. CALAIS」，止于下一题块 150「MONTREUIL.」之前。",
+      "refs": {
+        "sterne-en": [
+          3356,
+          3368
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MONTREUIL（同名章题第 1/5 处）",
+      "note": "块 [3368,3377)，9 块；起于册内题块 150「MONTREUIL」，止于下一题块 159「MONTREUIL.」之前。",
+      "refs": {
+        "sterne-en": [
+          3368,
+          3377
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MONTREUIL（同名章题第 2/5 处）",
+      "note": "块 [3377,3383)，6 块；起于册内题块 159「MONTREUIL」，止于下一题块 165「MONTREUIL.」之前。",
+      "refs": {
+        "sterne-en": [
+          3377,
+          3383
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MONTREUIL（同名章题第 3/5 处）",
+      "note": "块 [3383,3385)，2 块；起于册内题块 165「MONTREUIL」，止于下一题块 167「MONTREUIL.」之前。",
+      "refs": {
+        "sterne-en": [
+          3383,
+          3385
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MONTREUIL（同名章题第 4/5 处）",
+      "note": "块 [3385,3390)，5 块；起于册内题块 167「MONTREUIL」，止于下一题块 172「A FRAGMENT.」之前。",
+      "refs": {
+        "sterne-en": [
+          3385,
+          3390
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》A FRAGMENT",
+      "note": "块 [3390,3395)，5 块；起于册内题块 172「A FRAGMENT」，止于下一题块 177「MONTREUIL.」之前。",
+      "refs": {
+        "sterne-en": [
+          3390,
+          3395
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MONTREUIL（同名章题第 5/5 处）",
+      "note": "块 [3395,3409)，14 块；起于册内题块 177「MONTREUIL」，止于下一题块 191「THE BIDET.」之前。",
+      "refs": {
+        "sterne-en": [
+          3395,
+          3409
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE BIDET",
+      "note": "块 [3409,3425)，16 块；起于册内题块 191「THE BIDET」，止于下一题块 207「NAMPONT. THE DEAD ASS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3409,
+          3425
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》NAMPONT. THE DEAD ASS",
+      "note": "块 [3425,3435)，10 块；起于册内题块 207「NAMPONT. THE DEAD ASS」，止于下一题块 217「NAMPONT. THE POSTILION.」之前。",
+      "refs": {
+        "sterne-en": [
+          3425,
+          3435
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》NAMPONT. THE POSTILION",
+      "note": "块 [3435,3446)，11 块；起于册内题块 217「NAMPONT. THE POSTILION」，止于下一题块 228「AMIENS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3435,
+          3446
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》AMIENS",
+      "note": "块 [3446,3454)，8 块；起于册内题块 228「AMIENS」，止于下一题块 236「THE LETTER. AMIENS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3446,
+          3454
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE LETTER. AMIENS",
+      "note": "块 [3454,3468)，14 块；起于册内题块 236「THE LETTER. AMIENS」，止于下一题块 250「THE LETTER.」之前。",
+      "refs": {
+        "sterne-en": [
+          3454,
+          3468
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE LETTER",
+      "note": "块 [3468,3480)，12 块；起于册内题块 250「THE LETTER」，止于下一题块 262「PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3468,
+          3480
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》PARIS（同名章题第 1/2 处）",
+      "note": "块 [3480,3486)，6 块；起于册内题块 262「PARIS」，止于下一题块 268「THE WIG. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3480,
+          3486
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE WIG. PARIS",
+      "note": "块 [3486,3495)，9 块；起于册内题块 268「THE WIG. PARIS」，止于下一题块 277「THE PULSE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3486,
+          3495
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PULSE. PARIS",
+      "note": "块 [3495,3510)，15 块；起于册内题块 277「THE PULSE. PARIS」，止于下一题块 292「THE HUSBAND. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3495,
+          3510
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE HUSBAND. PARIS",
+      "note": "块 [3510,3519)，9 块；起于册内题块 292「THE HUSBAND. PARIS」，止于下一题块 301「THE GLOVES. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3510,
+          3519
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE GLOVES. PARIS",
+      "note": "块 [3519,3526)，7 块；起于册内题块 301「THE GLOVES. PARIS」，止于下一题块 308「THE TRANSLATION. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3519,
+          3526
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE TRANSLATION. PARIS",
+      "note": "块 [3526,3535)，9 块；起于册内题块 308「THE TRANSLATION. PARIS」，止于下一题块 317「THE DWARF. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3526,
+          3535
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE DWARF. PARIS",
+      "note": "块 [3535,3548)，13 块；起于册内题块 317「THE DWARF. PARIS」，止于下一题块 330「THE ROSE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3535,
+          3548
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE ROSE. PARIS",
+      "note": "块 [3548,3557)，9 块；起于册内题块 330「THE ROSE. PARIS」，止于下一题块 339「THE FILLE DE CHAMBRE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3548,
+          3557
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE FILLE DE CHAMBRE. PARIS",
+      "note": "块 [3557,3577)，20 块；起于册内题块 339「THE FILLE DE CHAMBRE. PARIS」，止于下一题块 359「THE PASSPORT. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3557,
+          3577
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PASSPORT. PARIS",
+      "note": "块 [3577,3584)，7 块；起于册内题块 359「THE PASSPORT. PARIS」，止于下一题块 366「THE PASSPORT. THE HOTEL AT PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3577,
+          3584
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PASSPORT. THE HOTEL AT PARIS",
+      "note": "块 [3584,3599)，15 块；起于册内题块 366「THE PASSPORT. THE HOTEL AT PARIS」，止于下一题块 381「THE CAPTIVE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3584,
+          3599
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE CAPTIVE. PARIS",
+      "note": "块 [3599,3608)，9 块；起于册内题块 381「THE CAPTIVE. PARIS」，止于下一题块 390「THE STARLING. ROAD TO VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3599,
+          3608
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE STARLING. ROAD TO VERSAILLES",
+      "note": "块 [3608,3618)，10 块；起于册内题块 390「THE STARLING. ROAD TO VERSAILLES」，止于下一题块 400「THE ADDRESS. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3608,
+          3618
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE ADDRESS. VERSAILLES",
+      "note": "块 [3618,3627)，9 块；起于册内题块 400「THE ADDRESS. VERSAILLES」，止于下一题块 409「LE PATISSIER. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3618,
+          3627
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》LE PATISSIER. VERSAILLES",
+      "note": "块 [3627,3639)，12 块；起于册内题块 409「LE PATISSIER. VERSAILLES」，止于下一题块 421「THE SWORD. RENNES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3627,
+          3639
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE SWORD. RENNES",
+      "note": "块 [3639,3650)，11 块；起于册内题块 421「THE SWORD. RENNES」，止于下一题块 432「THE PASSPORT. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3639,
+          3650
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PASSPORT. VERSAILLES（同名章题第 1/4 处）",
+      "note": "块 [3650,3664)，14 块；起于册内题块 432「THE PASSPORT. VERSAILLES」，止于下一题块 446「THE PASSPORT. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3650,
+          3664
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PASSPORT. VERSAILLES（同名章题第 2/4 处）",
+      "note": "块 [3664,3671)，7 块；起于册内题块 446「THE PASSPORT. VERSAILLES」，止于下一题块 453「THE PASSPORT. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3664,
+          3671
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PASSPORT. VERSAILLES（同名章题第 3/4 处）",
+      "note": "块 [3671,3678)，7 块；起于册内题块 453「THE PASSPORT. VERSAILLES」，止于下一题块 460「THE PASSPORT. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3671,
+          3678
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE PASSPORT. VERSAILLES（同名章题第 4/4 处）",
+      "note": "块 [3678,3685)，7 块；起于册内题块 460「THE PASSPORT. VERSAILLES」，止于下一题块 467「CHARACTER. VERSAILLES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3678,
+          3685
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》CHARACTER. VERSAILLES",
+      "note": "块 [3685,3698)，13 块；起于册内题块 467「CHARACTER. VERSAILLES」，止于下一题块 480「THE TEMPTATION. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3685,
+          3698
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE TEMPTATION. PARIS",
+      "note": "块 [3698,3713)，15 块；起于册内题块 480「THE TEMPTATION. PARIS」，止于下一题块 495「THE CONQUEST.」之前。",
+      "refs": {
+        "sterne-en": [
+          3698,
+          3713
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE CONQUEST",
+      "note": "块 [3713,3717)，4 块；起于册内题块 495「THE CONQUEST」，止于下一题块 499「THE MYSTERY. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3713,
+          3717
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE MYSTERY. PARIS",
+      "note": "块 [3717,3724)，7 块；起于册内题块 499「THE MYSTERY. PARIS」，止于下一题块 506「THE CASE OF CONSCIENCE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3717,
+          3724
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE CASE OF CONSCIENCE. PARIS",
+      "note": "块 [3724,3733)，9 块；起于册内题块 506「THE CASE OF CONSCIENCE. PARIS」，止于下一题块 515「THE RIDDLE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3724,
+          3733
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE RIDDLE. PARIS",
+      "note": "块 [3733,3741)，8 块；起于册内题块 515「THE RIDDLE. PARIS」，止于下一题块 523「LE DIMANCHE. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3733,
+          3741
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》LE DIMANCHE. PARIS",
+      "note": "块 [3741,3754)，13 块；起于册内题块 523「LE DIMANCHE. PARIS」，止于下一题块 536「THE FRAGMENT. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3741,
+          3754
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE FRAGMENT. PARIS（同名章题第 1/2 处）",
+      "note": "块 [3754,3760)，6 块；起于册内题块 536「THE FRAGMENT. PARIS」，止于下一题块 542「THE FRAGMENT. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3754,
+          3760
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE FRAGMENT. PARIS（同名章题第 2/2 处）",
+      "note": "块 [3760,3779)，19 块；起于册内题块 542「THE FRAGMENT. PARIS」，止于下一题块 561「THE FRAGMENT, AND THE BOUQUET. {648} PAR」之前。",
+      "refs": {
+        "sterne-en": [
+          3760,
+          3779
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE FRAGMENT, AND THE BOUQUET. {648} PARIS",
+      "note": "块 [3779,3785)，6 块；起于册内题块 561「THE FRAGMENT, AND THE BOUQUET. {648} PARIS」，止于下一题块 567「THE ACT OF CHARITY. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3779,
+          3785
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE ACT OF CHARITY. PARIS",
+      "note": "块 [3785,3799)，14 块；起于册内题块 567「THE ACT OF CHARITY. PARIS」，止于下一题块 581「THE RIDDLE EXPLAINED. PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3785,
+          3799
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE RIDDLE EXPLAINED. PARIS",
+      "note": "块 [3799,3803)，4 块；起于册内题块 581「THE RIDDLE EXPLAINED. PARIS」，止于下一题块 585「PARIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3799,
+          3803
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》PARIS（同名章题第 2/2 处）",
+      "note": "块 [3803,3821)，18 块；起于册内题块 585「PARIS」，止于下一题块 603「MARIA. MOULINES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3803,
+          3821
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MARIA. MOULINES（同名章题第 1/2 处）",
+      "note": "块 [3821,3833)，12 块；起于册内题块 603「MARIA. MOULINES」，止于下一题块 615「MARIA.」之前。",
+      "refs": {
+        "sterne-en": [
+          3821,
+          3833
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MARIA",
+      "note": "块 [3833,3841)，8 块；起于册内题块 615「MARIA」，止于下一题块 623「MARIA. MOULINES.」之前。",
+      "refs": {
+        "sterne-en": [
+          3833,
+          3841
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》MARIA. MOULINES（同名章题第 2/2 处）",
+      "note": "块 [3841,3845)，4 块；起于册内题块 623「MARIA. MOULINES」，止于下一题块 627「THE BOURBONNNOIS.」之前。",
+      "refs": {
+        "sterne-en": [
+          3841,
+          3845
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE BOURBONNNOIS",
+      "note": "块 [3845,3849)，4 块；起于册内题块 627「THE BOURBONNNOIS」，止于下一题块 631「THE SUPPER.」之前。",
+      "refs": {
+        "sterne-en": [
+          3845,
+          3849
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE SUPPER",
+      "note": "块 [3849,3857)，8 块；起于册内题块 631「THE SUPPER」，止于下一题块 639「THE GRACE.」之前。",
+      "refs": {
+        "sterne-en": [
+          3849,
+          3857
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE GRACE",
+      "note": "块 [3857,3862)，5 块；起于册内题块 639「THE GRACE」，止于下一题块 644「THE CASE OF DELICACY.」之前。",
+      "refs": {
+        "sterne-en": [
+          3857,
+          3862
+        ]
+      }
+    },
+    {
+      "title": "《感伤之旅》THE CASE OF DELICACY",
+      "note": "块 [3862,3890)，28 块；起于册内题块 644「THE CASE OF DELICACY」，止于册内块 672（hr）之前，即「THE END」之前。",
+      "refs": {
+        "sterne-en": [
+          3862,
+          3890
+        ]
+      }
+    }
+  ]
+}

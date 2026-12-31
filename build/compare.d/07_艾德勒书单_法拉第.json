@@ -1,0 +1,251 @@
+{
+  "book": "07_艾德勒书单/096_法拉第_蜡烛的故事·电学实验研究",
+  "title": "法拉第：蜡烛的故事·电学实验研究卷一（英文两册合刊）",
+  "unitLabel": "篇",
+  "base": "faraday-en",
+  "align": "manual",
+  "note": "本对读覆盖本书目下两册英文著作，均为迈克尔·法拉第（Michael Faraday，1867 年卒）的 Project Gutenberg 公有领域电子本，本库暂无中译。两册是两部不同著作（不是同一著作的分册）：册一《蜡烛的故事》（The Chemical History of a Candle，PG #14474，272 块，William Crookes 编 1908 榰）、册二《电学实验研究》卷一（Experimental Researches in Electricity, Vol. I，PG #14986，2446 块，1849 第二版，收十四辑）。按「同一作者多部著作合刊」用 kind:\"texts\" 串成一个版本（单一版本，单栏通读），拼接后 272＋2446＝2718 块（第 2 册块号＝册内块号＋272）。\n\n粒度：unitLabel「篇」，共 21 单元：《蜡烛的故事》7 单元（第一至第六讲＋铂金讲座）、⊕《电学实验研究》14 单元（第一至第十四辑）。\n\n单元外实测：《蜡烛的故事》册首 33 块（库内标题 1 块、题名页 1–10、PREFACE 11–17、CONTENTS 18–32） [0,33)（33 块）；《蜡烛的故事》卷末 NOTES 注释 21 块（[Footnote 1]–[Footnote 19]） [251,272)（21 块）；《电学实验研究》册首 26 块（库内标题 1 块、题名页 1–10、PREFACE 11–22、CONTENTS 23–24、题头 25） [272,298)（26 块）；《电学实验研究》INDEX 索引 48 块（含 hr 2 块） [2670,2718)（48 块）。单元内 2590 块 ＋ 单元外 128 块 ＝ 总块数 2718 块。\n\n【块型】两册共 h×2、p×874、li×1775、hr×67，合刊物化为 inline 时 hr 丢弃、li 降为 p（文本照录不改）。\n\n【许可与显著标注】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC／restricted 文本，故无需授权显著标注。本库暂无中译，当前为单栏通读；中译入库后并排对读。",
+  "groups": [
+    "英文两册合刊（单一版本，单栏通读）"
+  ],
+  "versions": {
+    "faraday-en": {
+      "kind": "texts",
+      "textIds": [
+        "td77739d0b1",
+        "t57da3db972"
+      ],
+      "name": "法拉第英文两册合刊：蜡烛的故事·电学实验研究卷一",
+      "short": "英文两册合刊",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文两册合刊（单一版本，单栏通读）",
+      "canBase": true,
+      "dateText": "Project Gutenberg #14474（The Chemical History of a Candle，Crookes 编，1908 新版）／#14986（Experimental Researches in Electricity, Vol. I，1849 第二版）",
+      "desc": "同一作者两部著作的英文合刊：textIds 按册次拼接（272＋2446＝2718 块），覆盖 21/21 单元（unitLabel「篇」：蜡烛的故事 7 讲＋电学实验研究 14 辑）。本库暂无中译，单栏通读。",
+      "caveat": "【授权】两册均为 Project Gutenberg 公有领域电子本（licenseClass=pd），无 NC/restricted 限制；来源与版权信息见各册题名页，文本照录不改。",
+      "align": "manual",
+      "notes": [
+        "本版本为 kind:\"texts\" 跨两册合刊（两部不同著作，非同一著作分册）：textIds＝[td77739d0b1（蜡烛的故事，272 块）、t57da3db972（电学实验研究卷一，2446 块）]，拼接后 2718 块；第 2 册块号＝册内块号＋272。",
+        "册一《蜡烛的故事》（272 块，块型 h×1、p×270、hr×1）：块 0 库内标题；1–10 题名页与出版信息（1908）；11–17 PREFACE；18–32 CONTENTS（目录含六讲、铂金讲座与 NOTES）；33「THE CHEMICAL HISTORY OF A CANDLE」至 34「LECTURE I.」起为六讲正文（讲次题块：34、66、87、123、156、197），225「LECTURE ON PLATINUM.」为附加讲座，251「NOTES.」至 271 为注释。",
+        "册二《电学实验研究》卷一（2446 块，块型 h×1、p×604、li×1775、hr×66）：块 0 库内标题；1–10 题名页与出版信息（1849 第二版）；11–22 PREFACE（Royal Institution, March, 1839）；23–24 CONTENTS；25 题头「EXPERIMENTAL RESEARCHES IN ELECTRICITY.」；26「FIRST SERIES.」至 2397 为十四辑（辑题块：26、198、342、532、628、803、928、1202、1422、1507、1565、1806、2031、2301）；2398「INDEX.」至 2445 为索引。",
+        "体例注记：第十三辑（THIRTEENTH SERIES）内含 § 19「Nature of the electric current」（册内块 2209）等节；第十一辑正文内另见小写题头「Eleventh Series.」（册内块 1791）为辑内小标题，不作单元起点。",
+        "粒度：unitLabel「篇」——各《讲》《辑》自身题块起、止于下一题块之前；《蜡烛的故事》铂金讲座作一单元；NOTES（注释）与 INDEX（索引）不入单元。",
+        "物化：texts 版本一律物化为 inline（单元 refs 为单元号字符串）；hr 丢弃、li 降为 p（源块型照录，不改文本）。",
+        "【许可与显著标注】本版本两册均为 Project Gutenberg 公有领域电子本（PG #14474／#14986），licenseClass=pd，无 NC／restricted 限制；本库暂无中译。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "《蜡烛的故事》第一讲（LECTURE I. 蜡烛：火焰——来源·结构·运动·亮度）",
+      "note": "块 [33,66)，33 块；起于块 33「THE CHEMICAL HISTORY OF A CANDLE」，止于块 66「LECTURE II.」之前。",
+      "refs": {
+        "faraday-en": [
+          33,
+          66
+        ]
+      }
+    },
+    {
+      "title": "《蜡烛的故事》第二讲（LECTURE II. 火焰的亮度·燃烧需要空气·水的生成）",
+      "note": "块 [66,87)，21 块；起于块 66「LECTURE II.」，止于块 87「LECTURE III.」之前。",
+      "refs": {
+        "faraday-en": [
+          66,
+          87
+        ]
+      }
+    },
+    {
+      "title": "《蜡烛的故事》第三讲（LECTURE III. 燃烧产物：水·水的性质·氢）",
+      "note": "块 [87,123)，36 块；起于块 87「LECTURE III.」，止于块 123「LECTURE IV.」之前。",
+      "refs": {
+        "faraday-en": [
+          87,
+          123
+        ]
+      }
+    },
+    {
+      "title": "《蜡烛的故事》第四讲（LECTURE IV. 蜡烛中的氢·氢燃烧生成水·氧）",
+      "note": "块 [123,156)，33 块；起于块 123「LECTURE IV.」，止于块 156「LECTURE V.」之前。",
+      "refs": {
+        "faraday-en": [
+          123,
+          156
+        ]
+      }
+    },
+    {
+      "title": "《蜡烛的故事》第五讲（LECTURE V. 空气与大气·燃烧的其他产物·碳酸）",
+      "note": "块 [156,197)，41 块；起于块 156「LECTURE V.」，止于块 197「LECTURE VI.」之前。",
+      "refs": {
+        "faraday-en": [
+          156,
+          197
+        ]
+      }
+    },
+    {
+      "title": "《蜡烛的故事》第六讲（LECTURE VI. 碳或木炭·煤气·呼吸与蜡烛燃烧的类比·结论）",
+      "note": "块 [197,225)，28 块；起于块 197「LECTURE VI.」，止于块 225「LECTURE ON PLATINUM.」之前。",
+      "refs": {
+        "faraday-en": [
+          197,
+          225
+        ]
+      }
+    },
+    {
+      "title": "《蜡烛的故事》铂金讲座（LECTURE ON PLATINUM.）",
+      "note": "块 [225,251)，26 块；起于块 225「LECTURE ON PLATINUM.」，止于块 251「NOTES.」之前。",
+      "refs": {
+        "faraday-en": [
+          225,
+          251
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第一辑（FIRST SERIES）",
+      "note": "块 [298,470)，172 块；起于块 298「FIRST SERIES.」，止于块 470「SECOND SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          298,
+          470
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第二辑（SECOND SERIES）",
+      "note": "块 [470,614)，144 块；起于块 470「SECOND SERIES.」，止于块 614「THIRD SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          470,
+          614
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第三辑（THIRD SERIES）",
+      "note": "块 [614,804)，190 块；起于块 614「THIRD SERIES.」，止于块 804「FOURTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          614,
+          804
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第四辑（FOURTH SERIES）",
+      "note": "块 [804,900)，96 块；起于块 804「FOURTH SERIES.」，止于块 900「FIFTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          804,
+          900
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第五辑（FIFTH SERIES）",
+      "note": "块 [900,1075)，175 块；起于块 900「FIFTH SERIES.」，止于块 1075「SIXTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          900,
+          1075
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第六辑（SIXTH SERIES）",
+      "note": "块 [1075,1200)，125 块；起于块 1075「SIXTH SERIES.」，止于块 1200「SEVENTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          1075,
+          1200
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第七辑（SEVENTH SERIES）",
+      "note": "块 [1200,1474)，274 块；起于块 1200「SEVENTH SERIES.」，止于块 1474「EIGHTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          1200,
+          1474
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第八辑（EIGHTH SERIES）",
+      "note": "块 [1474,1694)，220 块；起于块 1474「EIGHTH SERIES.」，止于块 1694「NINTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          1474,
+          1694
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第九辑（NINTH SERIES）",
+      "note": "块 [1694,1779)，85 块；起于块 1694「NINTH SERIES.」，止于块 1779「TENTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          1694,
+          1779
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第十辑（TENTH SERIES）",
+      "note": "块 [1779,1837)，58 块；起于块 1779「TENTH SERIES.」，止于块 1837「ELEVENTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          1779,
+          1837
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第十一辑（ELEVENTH SERIES）",
+      "note": "块 [1837,2078)，241 块；起于块 1837「ELEVENTH SERIES.」，止于块 2078「TWELFTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          1837,
+          2078
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第十二辑（TWELFTH SERIES）",
+      "note": "块 [2078,2303)，225 块；起于块 2078「TWELFTH SERIES.」，止于块 2303「THIRTEENTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          2078,
+          2303
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第十三辑（THIRTEENTH SERIES）",
+      "note": "块 [2303,2573)，270 块；起于块 2303「THIRTEENTH SERIES.」，止于块 2573「FOURTEENTH SERIES.」之前。",
+      "refs": {
+        "faraday-en": [
+          2303,
+          2573
+        ]
+      }
+    },
+    {
+      "title": "《电学实验研究》第十四辑（FOURTEENTH SERIES）",
+      "note": "块 [2573,2670)，97 块；起于块 2573「FOURTEENTH SERIES.」，止于块 2670「INDEX.」之前。",
+      "refs": {
+        "faraday-en": [
+          2573,
+          2670
+        ]
+      }
+    }
+  ]
+}

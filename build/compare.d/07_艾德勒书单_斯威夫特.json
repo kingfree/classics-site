@@ -1,0 +1,518 @@
+{
+  "book": "07_艾德勒书单/068_斯威夫特_木桶的故事·斯特拉日记·格列佛游记·一个小小的建议",
+  "title": "斯威夫特：一个小小的建议（A Modest Proposal）",
+  "unitLabel": "段",
+  "base": "tbe46a32382",
+  "align": "manual",
+  "note": "本对读只覆盖《一个小小的建议》（A Modest Proposal，1729）。本书另收《格列佛游记》《木桶的故事》《斯特拉日记》三种英文原作，本库暂无中译，故不在对读范围内（仍可在阅读页单独阅读）。\n\n实测结构：英文原作（tbe46a32382，Project Gutenberg #1080）38 块＝h1×1、p×37；本库中译（t628b40a866）38 块＝h1×1、p×37。两本逐块一一对应（块号完全相同），单元 1 为题名与献辞（块 1–4），单元 2–34 为正文 33 段（块 5–37，每段一单元）。\n\n单元外内容：两本的块 0 均为库内 h1 标题「斯威夫特：一个小小的建议（A Modest Proposal）」，不入单元；front matter 由构建器剥离，不入块。\n\n对齐依据：两本块数相同、块序相同，且逐块抽查首块、末块与中间若干块，内容一一对应（英 block 5「It is a melancholy object to those, who walk through this great town…」↔ 中 block 5「凡走过这座大城市，或游历乡间的人…」；英 block 37「I profess in the sincerity of my heart…」↔ 中 block 37「我以内心的至诚声明…」）。全部为整块区间，保持 kind:text，不物化 inline。\n\n【许可与显著标注】中译为本库（AI）译本，许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc；已在该版本的 caveat 首段（以「【授权】」起）、notes 末条与本条三处标注，并随文本目录的 license 字段带出。英文原作为 Project Gutenberg #1080 公有领域（斯威夫特 1745 年卒），licenseClass=pd。",
+  "groups": [
+    "英文原作",
+    "中译"
+  ],
+  "versions": {
+    "tbe46a32382": {
+      "short": "英文原作",
+      "role": "底本",
+      "lang": "en",
+      "group": "英文原作",
+      "year": 1729,
+      "dateText": "1729 年初版；Project Gutenberg #1080 电子本",
+      "desc": "乔纳森·斯威夫特《一个小小的建议》英文原作（Project Gutenberg #1080），38 块（h1×1、p×37），覆盖 34/34 单元。"
+    },
+    "t628b40a866": {
+      "short": "中译（本库译本）",
+      "role": "译文",
+      "lang": "zh",
+      "group": "中译",
+      "canBase": false,
+      "year": 2026,
+      "dateText": "本库中译，2026 年入库；据 Project Gutenberg #1080 英文原作逐块译出",
+      "desc": "《一个小小的建议》本库中译，据英文原作（tbe46a32382）逐块译出；38 块（h1×1、p×37），覆盖 34/34 单元，与英文原作逐块同序。",
+      "caveat": "【授权】本译本为本库（AI）译本，许可 MIT-NC 1.0（本库译本，仅限非商业用途），不得用于商业出版或再授权，转载须保留本标注。【体例】逐块对译：英文原作每一段对应中译一段，题名页（块 1–4）亦逐块对应；专名（都柏林、萨尔马纳扎、福尔摩沙等）保留原文括注，便于与左栏英文对照。",
+      "notes": [
+        "本本结构：38 块，块型 h1×1（块 0 库内标题）、p×37；无 li／hr／q；front matter 由构建器剥离，不入块。",
+        "与英文原作的块界对应：两本块数、块序完全相同（38＝38），单元区间即块号本身：单元 1＝[1,5)，单元 2–34＝[i,i+1)（i＝5…37）。",
+        "逐块对应抽查：块 1「A Modest Proposal」↔「一个小小的建议」；块 2 副题↔副题；块 3「by Dr. Jonathan Swift」↔「乔纳森·斯威夫特（Jonathan Swift）博士 著」；块 4「1729」↔「1729」；块 5、块 37 见书级 note。",
+        "【许可与显著标注】本译本许可为 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc；本栏 caveat 首段、front matter 的 license 字段与本条共同构成显著标注，转载或再分发须保留。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "题名与献辞",
+      "note": "英文块 1–4（A Modest Proposal／For preventing the children of poor people in Ireland…／by Dr. Jonathan Swift／1729）；中译块 1–4 逐块对应（一个小小的建议／为的是防止爱尔兰穷人的孩子成为父母或国家的负担…／乔纳森·斯威夫特博士 著／1729）。",
+      "refs": {
+        "tbe46a32382": [
+          1,
+          5
+        ],
+        "t628b40a866": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "title": "第 1 段",
+      "note": "英：It is a melancholy object to those, who walk t… ／ 中：凡走过这座大城市，或游历乡间的人，看到街道上、大路上、茅屋门…",
+      "refs": {
+        "tbe46a32382": [
+          5,
+          6
+        ],
+        "t628b40a866": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "title": "第 2 段",
+      "note": "英：I think it is agreed by all parties, that this… ／ 中：我想各方都会同意：在王国目前这种可悲的境况下，如此为数众多的…",
+      "refs": {
+        "tbe46a32382": [
+          6,
+          7
+        ],
+        "t628b40a866": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "title": "第 3 段",
+      "note": "英：But my intention is very far from being confin… ／ 中：但我的用意远不止于只供养那些明摆着的乞丐的孩子：它的范围要大…",
+      "refs": {
+        "tbe46a32382": [
+          7,
+          8
+        ],
+        "t628b40a866": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "title": "第 4 段",
+      "note": "英：As to my own part, having turned my thoughts f… ／ 中：至于我本人，多年来一直思索这一重要题目，并成熟地权衡过我们的…",
+      "refs": {
+        "tbe46a32382": [
+          8,
+          9
+        ],
+        "t628b40a866": [
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "title": "第 5 段",
+      "note": "英：There is likewise another great advantage in m… ／ 中：我的方案还有一个更大的好处：它将阻止那些自愿的堕胎，阻止妇女…",
+      "refs": {
+        "tbe46a32382": [
+          9,
+          10
+        ],
+        "t628b40a866": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "title": "第 6 段",
+      "note": "英：The number of souls in this kingdom being usua… ／ 中：这个王国的人口通常估算为一百五十万；我推算，其中约有二十万对…",
+      "refs": {
+        "tbe46a32382": [
+          10,
+          11
+        ],
+        "t628b40a866": [
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "title": "第 7 段",
+      "note": "英：I am assured by our merchants, that a boy or a… ／ 中：我们的商人们向我担保，男孩或女孩不到十二岁，是卖不出手的货；…",
+      "refs": {
+        "tbe46a32382": [
+          11,
+          12
+        ],
+        "t628b40a866": [
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "title": "第 8 段",
+      "note": "英：I shall now therefore humbly propose my own th… ／ 中：因此，我现在谨提出我自己的看法，希望它不会招致丝毫反对。",
+      "refs": {
+        "tbe46a32382": [
+          12,
+          13
+        ],
+        "t628b40a866": [
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "title": "第 9 段",
+      "note": "英：I have been assured by a very knowing American… ／ 中：伦敦一位我所熟识、见多识广的美洲人（American）向我担…",
+      "refs": {
+        "tbe46a32382": [
+          13,
+          14
+        ],
+        "t628b40a866": [
+          13,
+          14
+        ]
+      }
+    },
+    {
+      "title": "第 10 段",
+      "note": "英：I do therefore humbly offer it to publick cons… ／ 中：因此我谨向公众提出如下建议：在上述算出的十二万孩子中，可留两…",
+      "refs": {
+        "tbe46a32382": [
+          14,
+          15
+        ],
+        "t628b40a866": [
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "title": "第 11 段",
+      "note": "英：I have reckoned upon a medium, that a child ju… ／ 中：我按中等情形估算，刚出生的孩子重十二磅，经过一个太阳年，若照…",
+      "refs": {
+        "tbe46a32382": [
+          15,
+          16
+        ],
+        "t628b40a866": [
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "title": "第 12 段",
+      "note": "英：I grant this food will be somewhat dear, and t… ／ 中：我承认这种食物价钱会稍贵一些，因此正适合于地主们，他们既然已…",
+      "refs": {
+        "tbe46a32382": [
+          16,
+          17
+        ],
+        "t628b40a866": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "title": "第 13 段",
+      "note": "英：Infant’s flesh will be in season throughout th… ／ 中：婴肉全年都是应时的，不过三月及三月前后的一小段时间里更为充足…",
+      "refs": {
+        "tbe46a32382": [
+          17,
+          18
+        ],
+        "t628b40a866": [
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "title": "第 14 段",
+      "note": "英：I have already computed the charge of nursing … ／ 中：我已经算出，养活一个乞丐的孩子（我把所有茅舍农、雇工和五分之…",
+      "refs": {
+        "tbe46a32382": [
+          18,
+          19
+        ],
+        "t628b40a866": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "title": "第 15 段",
+      "note": "英：Those who are more thrifty (as I must confess … ／ 中：那些更节俭的人（我必须承认，如今这时势正需要节俭）可以把胴体…",
+      "refs": {
+        "tbe46a32382": [
+          19,
+          20
+        ],
+        "t628b40a866": [
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "title": "第 16 段",
+      "note": "英：As to our City of Dublin, shambles may be appo… ／ 中：至于我们的都柏林（Dublin）城，可以在最方便的地方设置肉…",
+      "refs": {
+        "tbe46a32382": [
+          20,
+          21
+        ],
+        "t628b40a866": [
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "title": "第 17 段",
+      "note": "英：A very worthy person, a true lover of his coun… ／ 中：一位非常值得敬重的人，一位真正的爱国者，其品德我极为推崇，前…",
+      "refs": {
+        "tbe46a32382": [
+          21,
+          22
+        ],
+        "t628b40a866": [
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "title": "第 18 段",
+      "note": "英：But in order to justify my friend, he confesse… ／ 中：不过，为了替我的朋友说句公道话，他承认这个办法是那位著名的萨…",
+      "refs": {
+        "tbe46a32382": [
+          22,
+          23
+        ],
+        "t628b40a866": [
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "title": "第 19 段",
+      "note": "英：Some persons of a desponding spirit are in gre… ／ 中：有些心志消沉的人，对于那一大批年老、患病或残疾的穷人深感忧虑…",
+      "refs": {
+        "tbe46a32382": [
+          23,
+          24
+        ],
+        "t628b40a866": [
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "title": "第 20 段",
+      "note": "英：I have too long digressed, and therefore shall… ／ 中：我离题太久了，还是回到本题上来。我认为，我所提出的这个建议，…",
+      "refs": {
+        "tbe46a32382": [
+          24,
+          25
+        ],
+        "t628b40a866": [
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "title": "第 21 段",
+      "note": "英：For first, as I have already observed, it woul… ／ 中：第一，正如我已经指出的，这会大大减少教皇党人的数目；我们每年…",
+      "refs": {
+        "tbe46a32382": [
+          25,
+          26
+        ],
+        "t628b40a866": [
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "title": "第 22 段",
+      "note": "英：Secondly, The poorer tenants will have somethi… ／ 中：第二，较穷的佃户将有些值钱的东西属于自己，且依法可被扣押抵租…",
+      "refs": {
+        "tbe46a32382": [
+          26,
+          27
+        ],
+        "t628b40a866": [
+          26,
+          27
+        ]
+      }
+    },
+    {
+      "title": "第 23 段",
+      "note": "英：Thirdly, Whereas the maintainance of a hundred… ／ 中：第三，既然十万个孩子从两岁起直到长大，供养费用每名每年算来不…",
+      "refs": {
+        "tbe46a32382": [
+          27,
+          28
+        ],
+        "t628b40a866": [
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "title": "第 24 段",
+      "note": "英：Fourthly, The constant breeders, besides the g… ／ 中：第四，常年生育的妇女，除了每年卖孩子可得八先令英镑的进项之外…",
+      "refs": {
+        "tbe46a32382": [
+          28,
+          29
+        ],
+        "t628b40a866": [
+          28,
+          29
+        ]
+      }
+    },
+    {
+      "title": "第 25 段",
+      "note": "英：Fifthly, This food would likewise bring great … ／ 中：第五，这种食物同样会为酒馆招来大批顾客；酒馆老板必定会十分精…",
+      "refs": {
+        "tbe46a32382": [
+          29,
+          30
+        ],
+        "t628b40a866": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "title": "第 26 段",
+      "note": "英：Sixthly, This would be a great inducement to m… ／ 中：第六，这会大大促成婚姻；一切明智的国家对婚姻不是以奖赏鼓励，…",
+      "refs": {
+        "tbe46a32382": [
+          30,
+          31
+        ],
+        "t628b40a866": [
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "title": "第 27 段",
+      "note": "英：Many other advantages might be enumerated. For… ／ 中：还可以列举许多别的好处。例如，在我们出口的桶装牛肉中，可以加…",
+      "refs": {
+        "tbe46a32382": [
+          31,
+          32
+        ],
+        "t628b40a866": [
+          31,
+          32
+        ]
+      }
+    },
+    {
+      "title": "第 28 段",
+      "note": "英：Supposing that one thousand families in this c… ／ 中：假定本城有一千户人家会成为婴肉的常年主顾，此外还有别的一些人…",
+      "refs": {
+        "tbe46a32382": [
+          32,
+          33
+        ],
+        "t628b40a866": [
+          32,
+          33
+        ]
+      }
+    },
+    {
+      "title": "第 29 段",
+      "note": "英：I can think of no one objection, that will pos… ／ 中：我想不出有什么反对意见能提得出来，除非有人要说：这样一来，王…",
+      "refs": {
+        "tbe46a32382": [
+          33,
+          34
+        ],
+        "t628b40a866": [
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "title": "第 30 段",
+      "note": "英：Therefore I repeat, let no man talk to me of t… ／ 中：因此我再重复一遍：谁也不要跟我谈这些以及诸如此类的权宜之计，…",
+      "refs": {
+        "tbe46a32382": [
+          34,
+          35
+        ],
+        "t628b40a866": [
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "title": "第 31 段",
+      "note": "英：But, as to myself, having been wearied out for… ／ 中：至于我自己，多年来提出种种空泛、无聊、想入非非的念头，早已厌…",
+      "refs": {
+        "tbe46a32382": [
+          35,
+          36
+        ],
+        "t628b40a866": [
+          35,
+          36
+        ]
+      }
+    },
+    {
+      "title": "第 32 段",
+      "note": "英：After all, I am not so violently bent upon my … ／ 中：说到底，我并不至于如此固执己见，以致拒绝明智之士提出的任何同…",
+      "refs": {
+        "tbe46a32382": [
+          36,
+          37
+        ],
+        "t628b40a866": [
+          36,
+          37
+        ]
+      }
+    },
+    {
+      "title": "第 33 段",
+      "note": "英：I profess in the sincerity of my heart, that I… ／ 中：我以内心的至诚声明：我努力推行这项必要的工作，绝无半点私利，…",
+      "refs": {
+        "tbe46a32382": [
+          37,
+          38
+        ],
+        "t628b40a866": [
+          37,
+          38
+        ]
+      }
+    }
+  ]
+}

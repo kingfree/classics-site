@@ -1,0 +1,94 @@
+{
+  "book": "08_汉译名著/历史地理/125_战争史(全两册)",
+  "unitLabel": "卷",
+  "base": "wars-dewing-en",
+  "align": "manual",
+  "note": "本库暂无中译，当前为单栏通读；中译入库后并排对读。\n\n全库只有 H. B. Dewing 希英对照 Loeb 译本一个文本（Project Gutenberg #16764／#16765／#20298 三册，均为公有领域），无第二个版本、无中译，故不涉及版本取舍、排除或重复判定。用一个 kind:\"texts\" 版本把三册串成一条虚拟块序列（textIds 依次 tb37a12c665「卷一至二 波斯战争」、te92d366b29「卷三至四 汪达尔战争」、t5dc2972242「卷五至六 哥特战争」，册内块数 917／970／934，拼接后 2821 块；册界＝917、1887），按通行 Books I–VI 立 6 个单元，unitLabel「卷」。\n\n实测结构与为什么只到「卷」（2026-12-31 核对 site/data/texts 各册 meta.json 与 p001–p003.json.gz）：三册块型合计 h 3、p 2804、li 7、hr 7。h 块只有 3 个，全是构建时注入的库内卷题（0「战争史 卷一至二 波斯战争…」、917「战争史 卷三至四 汪达尔战争…」、1887「战争史 卷五至六 哥特战争…」），原书没有 h 级卷题——六卷的卷题都是 p 块：「BOOK I」(47)、「HISTORY OF THE WARS: BOOK II」(246)、「BOOK III」(933)、「BOOK IV」(1178)、「BOOK V」(1906)、「HISTORY OF THE WARS: BOOK VI」(2239)，并各带书名页行（如 43「HISTORY OF THE WARS: BOOK I」、44「THE PERSIAN WAR」；246–249 与 1900 还出现目录式条目行）。\n\n章题层不采用：六卷的章题是单块纯罗马数字 p 块（如 49「I」，50 起为正文），实测 49–170（卷一，26 个）、250–385（卷二，30）、935–1039（卷三，25）、1180–1299（卷四，28）、1908–2228（卷五，29）、2241–2383（卷六，15）。这层不能不经臆测就用：① 卷四章题序列在块 1264 断掉——印作「XI」而按位应为第 19 章（1261「XVIII」→ 1264「XI」→ 1268「XX」），要与下一块连读才能判定它是误印，属推断而非照录；② 卷六只到第 15 章，缺原书第 16–30 章，章题层会把卷六切成残卷，与其余五卷不齐；③ 卷内附注与正文里成批的「[n]」注码块、纯罗马数字行与章题同形，章数、章号都要靠人工推断。故退到「卷」——六个卷题块与两处「INDEX」块都是单块、可照录的，6 个单元各是一段连续区间，且各卷都在单一册内（卷一／二 在 tb37a12c665，卷三／四 在 te92d366b29，卷五／六 在 t5dc2972242），无跨册单元。\n\n单元边界：每卷自本卷书名页块起（卷一 42「PROCOPIUS OF CAESAREA」，卷二 246「HISTORY OF THE WARS: BOOK II」，卷三 931「PROCOPIUS OF CAESAREA」，卷四 1176「HISTORY OF THE WARS:」，卷五 1904「PROCOPIUS OF CAESAREA」，卷六 2239「HISTORY OF THE WARS: BOOK VI」），止于下一卷书名页块或本册末的「INDEX」块之前：卷一 [42,246)、卷二 [246,452) 止于 452 hr／453「INDEX」前、卷三 [931,1175) 止于 1175 hr 前、卷四 [1176,1456) 止于 1456 hr／1457「INDEX」前、卷五 [1904,2239) 止于 2239、卷六 [2239,2396) 止于 2396「INDEX」前。全部用整块区间，不用锚点：卷二「HISTORY OF THE WARS: BOOK II」「THE PERSIAN WAR (Continued)」在 246–249 各重复两次、卷五卷题在 1900 的目录块里也出现，锚点需逐条数 occurrence，整块区间无歧义。\n\n不入单元者（逐一说明）：① 块 0–41 卷一册卷首：0 库内 h1 卷题、1「E-text prepared by Jonathan Ingram…」、2–9 书名页（「PROCOPIUS / With an English Translation by H. B. Dewing / In Seven Volumes / I / HISTORY OF THE WARS, BOOKS I AND II / London… / MCMLXXI / First Printed 1914」）、10–14「CONTENTS」（含 13「BOOK I.--THE PERSIAN WAR 1」、14「BOOK II.--THE PERSIAN WAR (continued) 259」）、15–25「INTRODUCTION」（15 为标题，16–25 为 10 段导论）、26–38「BIBLIOGRAPHY」（26 标题、27–37 书目与 32–37 六种专论、38 为 li 块）、39–41「FOOTNOTE: / [1] / [Greek: xymboulos], Proc. Bell. I. xii. 24.…」；② 块 452–916 卷一册卷末：452 hr、453–905「INDEX」（Books I–II 人名地名索引）、906 hr、907–916「Transcriber's Notes: / Index errata:」及 8 条勘误（909–916）；③ 块 917–930 卷二册卷首：917 库内 h1、918「E-text prepared by…」、919–926 书名页（「… / II / HISTORY OF THE WARS, BOOKS III AND IV / … / First Printed 1916」）、927–930「CONTENTS」；④ 块 1175 一个 hr（卷三卷末）；⑤ 块 1456–1903 卷二册卷末与卷三册卷首：1456 hr、1457–1865「INDEX」（Books III–IV，其中 1864「Transcriber's Note:」、1865 索引罗马数字加句点说明）、1866–1886「Index Errata:」及 20 条勘误、1887 库内 h1、1888–1901 卷三册书名页与「CONTENTS」（含 1900「BOOK V.--THE GOTHIC WAR 1 BOOK VI.--THE GOTHIC WAR (continued) 287」、1901「INDEX 427」）、1902 hr、1903「PLAN OF WALLS AND GATES OF ROME facing 185」（插图说明）；⑥ 块 2396–2820 卷三册卷末：2396–2810「INDEX」（Books V–VI）、2811–2820「Transcriber's Notes:」（2812 说明原书边注改为字母脚注、2813 标点径改、2814–2816 页校、2817–2820 索引校字）。以上不入单元的块合计 42+479+1+448+425＝1395 块，与 6 个单元的 1426 块合计 2821 块，无遗漏无重叠。\n\n文本状况（照录不改）：三册均为 Project Gutenberg 整理本。① 卷六正文只到第 15 章就接「FOOTNOTES:」与「INDEX」，原书第 16–30 章缺（内证见卷六单元 note 与版本 caveat）；其余五卷章数（26／30／25／28／29）与卷内章题序列完整；② 卷四块 1264 章题误印作「XI」；③ 排印残迹照录：块 217 为 ASCII 阵图 li 块、块 216「[Illustration: Roman formation.]」为插图说明块、块 41 等处以「[Greek: …]」转写占位；④ 卷五册（t5dc2972242）附注体例是逐章附注（卷内「FOOTNOTES:」多处），与其他两册的卷末集中附注不同，随卷保留，未做拆分。",
+  "versions": {
+    "wars-dewing-en": {
+      "kind": "texts",
+      "textIds": [
+        "tb37a12c665",
+        "te92d366b29",
+        "t5dc2972242"
+      ],
+      "name": "普罗柯比：战争史（History of the Wars，H. B. Dewing 希英对照 Loeb 译本，三册）",
+      "short": "Dewing 希英对照",
+      "role": "底本",
+      "lang": "en",
+      "canBase": true,
+      "year": 550,
+      "dateText": "原著约 545–554 年写成；H. B. Dewing 希英对照 Loeb 本（1914／1916／1919 初版），Project Gutenberg #16764／#16765／#20298 电子本",
+      "desc": "普罗柯比《战争史》H. B. Dewing 希英对照 Loeb 译本全六卷（Books I–VI），Project Gutenberg 分三册入库（卷一至二 波斯战争／卷三至四 汪达尔战争／卷五至六 哥特战争），本对读按册次串为一个版本。底本为英译栏（原文希腊文以「[Greek: …]」转写或未转写），立 6 卷单元，覆盖 6/6 卷。",
+      "caveat": "本库暂无中译，当前为单栏通读；中译入库后并排对读。源数据缺陷照录不改：卷六（t5dc2972242 后半）正文只到 Book VI 第 15 章（块 2383「XV」、末段 2388），原书第 16–30 章缺（内证：卷一附注块 245「Book VI. xxx. 30.」、卷五附注块 2215「…Book VI. xxvi.…」）；卷四块 1264 章题误印作「XI」（按序应为第 19 章）。章节级章题是单块纯罗马数字 p 块，因上述缺章与误印无法不臆测地立单元，本配置退到「卷」6 单元（详见书级 note）。三册卷首书名页、导论、文献、卷末索引与勘误、Transcriber's Notes 均不入单元。",
+      "notes": [
+        "块数：三册 917／970／934，拼接 2821（h 3、p 2804、li 7、hr 7）；册界＝917、1887；h 块全是库内卷题（0／917／1887）。",
+        "六卷卷题块（全为 p）：47「BOOK I」、246「HISTORY OF THE WARS: BOOK II」、933「BOOK III」、1178「BOOK IV」、1906「BOOK V」、2239「HISTORY OF THE WARS: BOOK VI」；各卷单元起点落在其书名页首块（42／246／931／1176／1904／2239）。",
+        "章题块实测（纯罗马数字 p 块）：卷一 49–170（26 个，I–XXVI；70 作「VII.」带句点）、卷二 250–385（30）、卷三 935–1039（25）、卷四 1180–1299（28，其中 1264 误印「XI」）、卷五 1908–2228（29）、卷六 2241–2383（15，缺 16–30 章）。",
+        "不跨册：卷一／二 在 tb37a12c665（0–916），卷三／四 在 te92d366b29（917–1886），卷五／六 在 t5dc2972242（1887–2820），6 个单元各在单一册内。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "卷一　波斯战争",
+      "note": "自块 42「PROCOPIUS OF CAESAREA」起至块 246 之前（末块 245「Book VI. xxx. 30.」），共 204 块（p 198、li 6）；26 章，章题块 49–170（卷内纯罗马数字章题块实测 26 个），首章正文见块 50「Procopius of Caesarea has written the history of the…」，卷内「FOOTNOTES:」1 处。卷内另有 li 块 6 个（211–215 为「Bouzes and Pharas.」等 5 条人名目、217 为 ASCII 阵图），物化时降为 p 照录。附注集中在卷末（173「FOOTNOTES:」至 245，注 [1]–[32]），末块 245「Book VI. xxx. 30.」为第 32 注。",
+      "refs": {
+        "wars-dewing-en": [
+          42,
+          246
+        ]
+      }
+    },
+    {
+      "title": "卷二　波斯战争（续）",
+      "note": "自块 246「HISTORY OF THE WARS: BOOK II」起至块 452 之前（末块 451「Latin clausura, \"a narrow shut-in road.\"」），共 206 块（p 206）；30 章，章题块 250–385（卷内纯罗马数字章题块实测 30 个），首章正文见块 251「Not long after this Chosroes, upon learning that Bel…」，卷内「FOOTNOTES:」1 处。全卷 206 块皆 p。附注集中在卷末（395「FOOTNOTES:」至 451，注 [1]–[28]），末块 451「Latin clausura, \"a narrow shut-in road.\"」为第 28 注。",
+      "refs": {
+        "wars-dewing-en": [
+          246,
+          452
+        ]
+      }
+    },
+    {
+      "title": "卷三　汪达尔战争",
+      "note": "自块 931「PROCOPIUS OF CAESAREA」起至块 1175 之前（末块 1174「Also a dux foederatorum, and domesticus of Belisarius. C…」），共 244 块（p 244）；25 章，章题块 935–1039（卷内纯罗马数字章题块实测 25 个），首章正文见块 936「Such, then, was the final outcome of the Persian War…」，卷内「FOOTNOTES:」1 处。卷内结构：书名页 931–934（931「PROCOPIUS OF CAESAREA」、932「HISTORY OF THE WARS.」、933「BOOK III」、934「THE VANDALIC WAR」）。附注集中在卷末（1044「FOOTNOTES:」至 1174，注 [1]–[65]），末块 1174「Also a dux foederatorum, and domesticus of Belisarius. Cf. III. xi. 5 ff.」。块 1175 为 hr（空隙内，物化时丢弃）。",
+      "refs": {
+        "wars-dewing-en": [
+          931,
+          1175
+        ]
+      }
+    },
+    {
+      "title": "卷四　汪达尔战争（续）",
+      "note": "自块 1176「HISTORY OF THE WARS:」起至块 1456 之前（末块 1455「See Book IV. xxi. 27.」），共 280 块（p 279、hr 1）；28 章，章题块 1180–1299（卷内纯罗马数字章题块实测 28 个），首章正文见块 1181「Gelimer, seeing all the Vandals gathered together, l…」，卷内「FOOTNOTES:」1 处。卷内结构：书名页 1176–1179（1176「HISTORY OF THE WARS:」、1177 hr、1178「BOOK IV」、1179「THE VANDALIC WAR (Continued)」）。章题块 1180–1299 共 28 个，但块 1264 印作「XI」——位在 1261「XVIII」与 1268「XX」之间，按序应为第 19 章（原书第 19 章章题误印，照录不改）。附注集中在卷末（1305「FOOTNOTES:」至 1455，注 [1]–[75]），末块 1455「See Book IV. xxi. 27.」。",
+      "refs": {
+        "wars-dewing-en": [
+          1176,
+          1456
+        ]
+      }
+    },
+    {
+      "title": "卷五　哥特战争",
+      "note": "自块 1904「PROCOPIUS OF CAESAREA」起至块 2239 之前（末块 2238「[140] Cf. Book IV. xxvii. 38, note.」），共 335 块（p 335）；29 章，章题块 1908–2228（卷内纯罗马数字章题块实测 29 个），首章正文见块 1909「Such, then, were the fortunes of the Romans in Libya…」，卷内「FOOTNOTES:」24 处。卷内结构：书名页 1904–1907（1904「PROCOPIUS OF CAESAREA」、1905「HISTORY OF THE WARS:」、1906「BOOK V」、1907「THE GOTHIC WAR」）。本册附注体例与前两册不同：不集中在卷末，而是随章附于各章之后（卷内「FOOTNOTES:」块多处，首见 1918 在第一章后，末见 2236 在第二十九章后，注码 [1]–[140] 全在卷内）。末块 2238「[140] Cf. Book IV. xxvii. 38, note.」。",
+      "refs": {
+        "wars-dewing-en": [
+          1904,
+          2239
+        ]
+      }
+    },
+    {
+      "title": "卷六　哥特战争（续）",
+      "note": "自块 2239「HISTORY OF THE WARS: BOOK VI」起至块 2396 之前（末块 2395「[197] Chap. xiv. 37 introduces this topic.」），共 157 块（p 157）；15 章，章题块 2241–2383（卷内纯罗马数字章题块实测 15 个），首章正文见块 2242「After this the Romans no longer dared risk a battle …」，卷内「FOOTNOTES:」12 处。卷内结构：书名页 2239–2240（2239「HISTORY OF THE WARS: BOOK VI」、2240「THE GOTHIC WAR (continued)」）。本卷正文只到第 15 章（章题块 2241「I」至 2383「XV」，末段 2388），其后即 2389「FOOTNOTES:」与 2395 末注 [197]，原书第 16–30 章在本电子本中缺——内证：卷一附注块 245 引「Book VI. xxx. 30.」、卷五正文附注块 2215 引「…described in Book VI. xxvi. and Book VII. xiv. ff.」，均指向第 16 章以后的章次。照录缺文，不补配、不改写。",
+      "refs": {
+        "wars-dewing-en": [
+          2239,
+          2396
+        ]
+      }
+    }
+  ]
+}
