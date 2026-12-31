@@ -11,6 +11,43 @@ function isHr(t) {
   return HR_RE.test(t);
 }
 
+const CJK_RE = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u;
+const WORD_NOT_CJK_RE = /[[\p{L}\p{N}]--[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]]/v;
+const HAS_TEXT_RE = /[\p{L}\p{N}]/u;
+
+// 中文强调 _…_：上面的通用规则要求下划线两侧不是字母/数字，而汉字属 \p{L}，
+// 故紧邻汉字的 _…_ 不会被剥离。这里按下划线出现顺序配对，只补处理「至少一侧
+// 紧邻 CJK」的情形；内容须含字母或数字，出土文献文字層的缺字占位（_□_）等保持原样。
+function stripCjkEmphasis(s) {
+  const n = s.length;
+  const isWordNotCjk = (ch) => !!ch && WORD_NOT_CJK_RE.test(ch);
+  let out = "";
+  let last = 0;
+  let open = -1;
+  for (let i = 0; i < n; i++) {
+    if (s[i] !== "_") continue;
+    const pre = i > 0 ? s[i - 1] : "";
+    const post = i + 1 < n ? s[i + 1] : "";
+    if (open < 0) {
+      if (!isWordNotCjk(pre)) open = i;
+      continue;
+    }
+    if (isWordNotCjk(post)) {
+      if (!isWordNotCjk(pre)) open = i;
+      continue;
+    }
+    const mid = s.slice(open + 1, i);
+    const openPre = open > 0 ? s[open - 1] : "";
+    const cjkSide = (openPre && CJK_RE.test(openPre)) || (post && CJK_RE.test(post));
+    if (cjkSide && !mid.includes("\n") && HAS_TEXT_RE.test(mid)) {
+      out += s.slice(last, open) + mid;
+      last = i + 1;
+    }
+    open = -1;
+  }
+  return out + s.slice(last);
+}
+
 export function cleanInline(s) {
   let out = String(s || "");
   // 图片丢弃
@@ -33,6 +70,7 @@ export function cleanInline(s) {
   out = out.replace(/\*([^*\n]+)\*/g, "$1");
   out = out.replace(/__([^_]+)__/g, "$1");
   out = out.replace(/(^|[^\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu, "$1$2");
+  out = stripCjkEmphasis(out);
   out = out.replace(/~~([^~]+)~~/g, "$1");
   // 反斜杠转义
   out = out.replace(/\\([\\`*_{}\[\]()#+\-.!>])/g, "$1");

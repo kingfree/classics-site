@@ -1154,21 +1154,41 @@
       }
 
       // ----- 载入 -----
-      function initVersions(b) {
-        var vs = (b && b.versions) || [];
-        var base = null, i;
-        for (i = 0; i < vs.length; i++) if (vs[i].role === "底本" && vs[i].canBase !== false) { base = vs[i]; break; }
-        if (!base) for (i = 0; i < vs.length; i++) if (vs[i].canBase !== false) { base = vs[i]; break; }
-        if (!base) base = vs[0] || null;
-        var lk = base ? base.key : "";
-        var rk = "";
-        var roles = ["对读", "译文"];
-        for (var r = 0; r < roles.length && !rk; r++) {
-          for (i = 0; i < vs.length; i++) {
-            if (vs[i].key !== lk && vs[i].role === roles[r]) { rk = vs[i].key; break; }
-          }
+      // 某版本是否收有第 n 单元（n 为空表示不过滤，退回全书默认）
+      function keyHasUnit(b, key, n) {
+        if (n == null) return true;
+        var us = (b && b.units) || [];
+        for (var i = 0; i < us.length; i++) {
+          if (us[i].n === n) return !!(us[i].refs && key && Object.prototype.hasOwnProperty.call(us[i].refs, key));
         }
-        if (!rk) for (i = 0; i < vs.length; i++) if (vs[i].key !== lk) { rk = vs[i].key; break; }
+        return false;
+      }
+      // 左栏（底本）候选：底本优先，其次可作底本者，最后任意；同一优先级内取版本表顺序
+      function pickLeft(b, n, exclude) {
+        var vs = (b && b.versions) || [], i;
+        var ok = function (v) { return v && v.key && v.key !== exclude && keyHasUnit(b, v.key, n); };
+        for (i = 0; i < vs.length; i++) if (ok(vs[i]) && vs[i].role === "底本" && vs[i].canBase !== false) return vs[i].key;
+        for (i = 0; i < vs.length; i++) if (ok(vs[i]) && vs[i].canBase !== false) return vs[i].key;
+        for (i = 0; i < vs.length; i++) if (ok(vs[i])) return vs[i].key;
+        return "";
+      }
+      // 右栏（对读 / 译文）候选：对读优先，其次译文，最后任意非左栏版本
+      function pickRight(b, n, lk) {
+        var vs = (b && b.versions) || [], i, r;
+        var roles = ["对读", "译文"];
+        var ok = function (v) { return v && v.key && v.key !== lk && keyHasUnit(b, v.key, n); };
+        for (r = 0; r < roles.length; r++) {
+          for (i = 0; i < vs.length; i++) if (ok(vs[i]) && vs[i].role === roles[r]) return vs[i].key;
+        }
+        for (i = 0; i < vs.length; i++) if (ok(vs[i])) return vs[i].key;
+        return "";
+      }
+      // 默认版本对必须覆盖当前单元：一书多作品时各单元的版本对不同，按单元取版本；
+      // 当前单元无任何版本可收时退回全书默认（此时页面显示「缺此单元」并给出可切换的版本）。
+      function initVersions(b) {
+        var n = unitN.value;
+        var lk = pickLeft(b, n, "") || pickLeft(b, null, "");
+        var rk = pickRight(b, n, lk) || pickRight(b, null, lk);
         leftKey.value = lk;
         rightKey.value = rk;
       }
@@ -1363,7 +1383,21 @@
       watch([bookState, leftKey, rightKey, unitN], function () {
         if (bookState.value === "ok") loadUnitsNow();
       });
-      watch(unitN, function () { try { window.scrollTo(0, 0); } catch (e) {} });
+      watch(unitN, function () {
+        try { window.scrollTo(0, 0); } catch (e) {}
+        // 换单元时，若某一栏所选版本未收此单元，就地换成收有此单元的版本（用户的选择只要仍适用就保留）
+        var b = cmpBook.value;
+        if (!b || bookState.value !== "ok") return;
+        var n = unitN.value;
+        if (!keyHasUnit(b, leftKey.value, n)) {
+          var lk = pickLeft(b, n, "");
+          if (lk) leftKey.value = lk;
+        }
+        if (!keyHasUnit(b, rightKey.value, n) || rightKey.value === leftKey.value) {
+          var rk = pickRight(b, n, leftKey.value);
+          if (rk) rightKey.value = rk;
+        }
+      });
       onMounted(function () {
         window.addEventListener("keydown", onKey);
         ensureCatalog().catch(function () {});
