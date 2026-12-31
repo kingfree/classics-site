@@ -1,0 +1,320 @@
+{
+  "book": "02_印度佛教/八章书",
+  "unitLabel": "章",
+  "base": "t03a9e04913",
+  "align": "manual",
+  "groups": [
+    "梵本",
+    "英译"
+  ],
+  "note": "按《八章书》（Aṣṭādhyāyī）八章（adhyāya）分 8 个单元，unitLabel「章」，单元序号＝adhyāya 次第 1–8；各单元以该章首条经（sūtra）起、止于次章首条经之前。六本实测（site/data/texts 与原始语料 02_印度佛教/八章书/text/，2026-12-31 核对，块号为全局块号）：①梵文底本（t03a9e04913，GRETIL，licenseClass nc，CC BY-NC-SA 4.0——仅限非商业本地研究、须注明出处，特此显著标注）：全本仅 26 块，其中正文整部《八章书》落在单一块 25（p 块，150062 字符，格式「经 || ps_章,节.经号 ||」），无八章卷题块；因传本每条经自带号（如开篇「vṛddhir ād-aic || ps_1,1.1 ||」至「a a iti || ps_8,4.68 ||」），八章章界可按各章首经在块 25 内的字符偏移精确定位，不依赖臆测：章 1 自 0「vṛddhir ād-aic」（ps_1,1.1，＝I.1.1）；章 2 自 12151「samarthaḥ padavidhiḥ」（ps_2,1.1，＝II.1.1）；章 3 自 22962「pratyayaḥ」（III.1.1）；章 4 自 47589「ṅy-āp-prātipadikāt」（IV.1.1）；章 5 自 71323「prāk-krītāc chaḥ」（V.1.1）；章 6 自 92975「eka-aco dve prathamasya」（VI.1.1）；章 7 自 120728「yu-vor ana-akau」（VII.1.1）；章 8 自 136339「sarvasya dve」（VIII.1.1），至 150062 收「a a iti || ps_8,4.68 ||」。各章末经与传本一致（I.4.110、II.4.85、III.4.117、IV.4.144、V.4.160、VI.4.175、VII.4.97、VIII.4.68），八章无缺、无错简。因引用为 [块,偏移] 而非整块区间，构建后梵文本为 kind:inline（切片仅含 p 块 25 的子串，符合 inline 只允许 h/p 的要求），正文切好写入 data/compare/bf85d3e3fce/t03a9e04913.json，不复制其它文本。②Vasu 英译按「Book（即 adhyāya）」分册扫描，共 5 个文本，实测每本都以「BOOK <序数>. / Chapter First.」承卷题（p 块，OCR 讹形照录），每本内各 Book 为单一连续区间：Book I＝tcbd0b905fe [78,4023)（78「BOOK I. Chapter First.」；4023 起为图书馆戳记与「/」残块；书前 0–77 为图书馆标签、书名页、献辞、Introduction 39–43、Preface 74–77）；Book II＝ta976b0ecde [46,2909)（46「BOOK SECOKD.」＝BOOK SECOND；2909「tl」残块、2910 起图书馆戳记）；Book III＝ta2686ecc9a [56,5957)（56「BOOK THIED.」；5957 起图书馆戳记；0–55 为图书馆标签、书名页、献辞、PREFACE）；Book IV＝t23afe3948e [33,6002)（33「BOOK FOURTH.」；6002「BOOK V.」起为卷五；0–32 为图书馆标签、书名页、献辞）；Book V 在 t23afe3948e 内亦完整一段 [6021,10717)（6021「BOOK FIFTH」，6022「Chapter First」；6002–6020 为卷五书名页与献辞；10717「G:.」及 10718–10719 印刷行残块）；Books V–VIII＝t6323d1d675：Book V [67,4904)（67「BOOK FIFTH」，68「Chapter First」；0–66 为书前 OPINIONS OF THE PRESS、预订价目、卷五书名页与献辞；4904 印刷行），Book VI [4974,11797)（4974「li(JOK SIXTH.」＝BOOK SIXTH；4904–4973 为其书前书评、价目、书名页与献辞；11797 印刷行），Book VII [11856,16069)（11856「BOOK SEVENTH.」；11797–11855 同上书前），Book VIII [16139,20861)（16139「BOOK EIGHTH.」；16069–16138 同上书前；20861 起为装订厂残块）。③「跨文件分卷」处理：梵文本单文件覆八章；Vasu Book I/II/III 各独立一文件（只含该 Book 一段）；Book IV 在 t23afe3948e 内以 [33,6002) 完整呈现（不与 Book V 混于同一单元）；Books V–VIII 的 4 个 Book 在 t6323d1d675 内各为独立连续区间 [67,4904)／[4974,11797)／[11856,16069)／[16139,20861)，故全部 8 章在梵文本与 Vasu 各本都能各以单一连续区间对应，无需退回更粗层级、无「卷横跨两文件」缺项。④Book V 重出留痕：扫描本 t23afe3948e（目录题 Book IV）实含 Book V 全段 [6021,10717)（61,538 词／308,540 字符），与 t6323d1d675 的 Book V [67,4904)（61,680 词／312,417 字符）为同一英译的两次扫描，量化依据（去非字母小写、n-gram 双向互覆盖）：3-gram v4→v58 36.1%／v58→v4 34.9%，4-gram 25.6%／24.8%，5-gram 19.2%／18.6%；对照（v4 Book IV→v58 Book V）4-gram 仅 4.0%／5.3%，相差 5–6 倍，差额来自 OCR 讹形而非译文不同；两脚本均完整（起「BOOK FIFTH Chapter First」止第五章末经 V.4.160），故两本对单元 5 均给 Book V，不减收录、不错位（同译本两会话，作版本间可供互校的两份 OCR 证据）；于此留痕。复核补记（主会话实测）：两段词级 1-gram 覆盖 A→B 89.4%、词级 5-gram 17.5%，而对照组（同一译者的 Book IV 对 Book V）词级 5-gram 仅 0.9%，相差约 19 倍，确证为同一译本两次扫描；两段 OCR 噪声密度相当（37.9‰ 与 40.9‰）。因两段均完整、噪声相当，不删版本，改为在 t23afe3948e 的 short 明示「Book V 与 V–VIII 册为同一译本两次扫描」，以免读者误认为两个译本。⑤无版本被排除：六本均入 versions（梵文底本＋Vasu 五册英译）；Vasu 五册互不重复（Book 序数 1–8 各归其位）。⑥块型限制：Vasu 五册块型均含 li（并含 q 3–54 处），inline 物化只接受 h/p，故五册一律 kind:text、整块区间定位，不复制正文。⑦不入单元内容：各 Vasu 册的书前（图书馆标签、书名页、献辞、OPINIONS OF THE PRESS、RATES OF SUBSCRIPTION、PREFACE）与册末（印刷行、装订厂残块、借书卡）均已按上列块号排除；GRETIL 文件头（块 0–24：h1 书题 0、p 1「Pāṇini: Aṣṭādhyāyī」、h1 2「Header」、录入/来源/出版者/授权/引用结构/注记/修订各行与 li 块）共 2188 字符，不入单元。⑧源数据为 OCR 与电子转写，讹形（如「BOOK SECOKD.」「BOOK THIED.」「li(JOK SIXTH.」「BOOK VIL」及大量梵文天城体乱码）照录不改；Vasu 为英文译释（经文＋Kāśikā 译文），与梵文本属跨语言组合，前端不做字级异文比对，只并排。",
+  "versions": {
+    "t03a9e04913": {
+      "short": "梵文底本（GRETIL）",
+      "role": "底本",
+      "lang": "sa",
+      "group": "梵本",
+      "canBase": true,
+      "year": -350,
+      "dateText": "约前4世纪（Pāṇini；GRETIL 电子文本，Mari Minamino 录校，2020-07-31）",
+      "edition": "GRETIL 电子文本（据 Aryendra Sharma 编《Kāśikā》等；Mari Minamino 录校，2020-07-31）",
+      "source": "GRETIL",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pANini-aSTAdhyAyI.txt",
+      "license": "CC BY-NC-SA 4.0（GRETIL 文件头声明；需注明出处，仅限非商业本地研究）",
+      "licenseClass": "nc",
+      "desc": "Pāṇini《Aṣṭādhyāyī》（八章书）梵文原文 IAST 转写，GRETIL 电子文本；全本 8 章（adhyāya）每章 4 节（pāda），每条经后附「|| ps_章,节.经号 ||」引用标记，共 150062 字符。本对读底本。",
+      "caveat": "【授权】licenseClass＝nc，CC BY-NC-SA 4.0：需注明出处（GRETIL）、仅限非商业本地研究，不得商业再分发（照目录元数据照录，显著标注）。【结构】全本正文落在单一块 25（p 块），无章题块，八章章界用块 25 内字符偏移定位，构建后为 kind:inline（切片只含 p 块，合规）。",
+      "align": "marker",
+      "notes": [
+        "本本结构：26 块（h1 3／h2 9／p 7／li 7），块 0–24 为 GRETIL 文件头与「Text」标题（2188 字符），块 25 为整部经文（150062 字符，p 块）。",
+        "章界（块 25 内字符偏移 [起,止)）：1 [0,12151)、2 [12151,22962)、3 [22962,47589)、4 [47589,71323)、5 [71323,92975)、6 [92975,120728)、7 [120728,136339)、8 [136339,150062)；起讫经文：1 起「vṛddhir ād-aic || ps_1,1.1」止「virāmo 'vasānam || ps_1,4.110」；2 起「samarthaḥ padavidhiḥ || ps_2,1.1」止「luṭaḥ prathamasya ḍāraurasaḥ || ps_2,4.85」；3 起「pratyayaḥ || ps_3,1.1」止「chandasy ubhayathā || ps_3,4.117」；4 起「ṅy-āp-prātipadikāt || ps_4,1.1」止「bhāve ca || ps_4,4.144」；5 起「prāk-krītāc chaḥ || ps_5,1.1」止「niṣpravāṇiś ca || ps_5,4.160」；6 起「eka-aco dve prathamasya || ps_6,1.1」止「yu-vor ana-akau || ps_6,4.175」；7 起「yu-vor ana-akau || ps_7,1.1」止「sarvasya dve || ps_7,4.97」；8 起「sarvasya dve || ps_8,1.1」止「a a iti || ps_8,4.68」。",
+        "八章齐备具全（各章末经号与传本一致），无缺章、无错简；块 25 内每条经号连续（ps_1,1.1…ps_8,4.68），故章界非臆测。",
+        "不入单元：块 0–24（GRETIL 文件头：书题、Header、Data entry/Contribution、Date of this version、Source、Publisher、Licence、Structure of references、Notes、Revisions、另有 li 7 条与 p 段，其中 p 24「Text」为正文起头的标题块）。",
+        "因引用为 [块,偏移]（字符级），构建器复制本版正文到 data/compare/bf85d3e3fce/t03a9e04913.json 并标为 kind:inline；元数据（edition/source/license/licenseClass＝nc）照目录保留。"
+      ]
+    },
+    "tcbd0b905fe": {
+      "short": "Vasu 译 Book I",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1891,
+      "dateText": "1891（Allahabad: Indian Press；archive.org 扫描本 OCR）",
+      "edition": "Allahabad: Indian Press, 1891",
+      "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27182）",
+      "url": "https://archive.org/download/in.gov.ignca.27182/27182_djvu.txt",
+      "license": "公有领域（1891 年出版；美国出版已满 95 年）",
+      "licenseClass": "pd",
+      "desc": "Srisa Chandra Vasu 英译《The Ashtadhyayi of Panini》Book I（adhyāya 1，含经、Kāśikā 译文与注疏），Allahabad: Indian Press 1891；archive.org 扫描本 OCR 直录。",
+      "caveat": "archive.org 扫描本 OCR 直录，天城体原文与译文大量乱码、页眉页码（如 95「[Bk. I. Ch. I. §. 3」）混排，照录不改；卷题不以 h 块出现（78 为 p 块「BOOK I. Chapter First.」，另有 OCR 误判 h1 块 754、3070），故以块号区间定位；块型含 li 438、q 6，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "本本结构：4026 块（h 3／p 3579／li 438／q 6）；h1 块 0 为书题目录名，754、3070 为 OCR 误判的正文行。",
+        "单元区间：1 [78,4023)：起 78「BOOK I. Chapter First.」，止于 4023 前（4022「Tho word avaa&na occurs in sfttra VIII, 3. 15 &c.」为 Book I 末经注记；4023「/」残块，4024–4025 图书馆戳记）。",
+        "覆盖：Book I（adhyāya 1，4 节）1/8 章；与梵文章 1 对应（经 I.1.1–I.4.110）。",
+        "不入单元：块 0–77（图书馆标签 1–8、书名页 9–23、献辞 24–35、Introduction 39–43、Preface 74–77 等）；块 4023–4025（「/」残块、图书馆戳记）。"
+      ]
+    },
+    "ta976b0ecde": {
+      "short": "Vasu 译 Book II",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1891,
+      "dateText": "1891（Allahabad: Indian Press；archive.org 扫描本 OCR）",
+      "edition": "Allahabad: Indian Press, 1891",
+      "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27183）",
+      "url": "https://archive.org/download/in.gov.ignca.27183/27183_djvu.txt",
+      "license": "公有领域（1891 年出版；美国出版已满 95 年）",
+      "licenseClass": "pd",
+      "desc": "Srisa Chandra Vasu 英译《The Ashtadhyayi of Panini》Book II（adhyāya 2，含经、Kāśikā 译文与注疏），Allahabad: Indian Press 1891；archive.org 扫描本 OCR 直录。",
+      "caveat": "archive.org 扫描本 OCR 直录，卷题讹形（46「BOOK SECOKD.」＝BOOK SECOND）照录不改；卷题不以 h 块出现，故以块号区间定位；块型含 li 378、q 4，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "本本结构：2924 块（h 2／p 2540／li 378／q 4）；h1 块 0 为书题目录名、620 为 OCR 误判的正文行。",
+        "单元区间：2 [46,2909)：起 46「BOOK SECOKD.」（＝BOOK SECOND）、47「Chapter First.」，止于 2909 前（2909「tl」残块，2910 起图书馆戳记）。",
+        "覆盖：Book II（adhyāya 2，4 节）1/8 章；与梵文章 2 对应（经 II.1.1–II.4.85）。",
+        "不入单元：块 0–45（图书馆标签 1–8、书名页 9–22、Preface 23–45）；块 2909–2923（残块、图书馆戳记与借书卡）。"
+      ]
+    },
+    "ta2686ecc9a": {
+      "short": "Vasu 译 Book III",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1894,
+      "dateText": "1894（Allahabad: Indian Press；archive.org 扫描本 OCR）",
+      "edition": "Allahabad: Indian Press, 1894",
+      "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27184）",
+      "url": "https://archive.org/download/in.gov.ignca.27184/27184_djvu.txt",
+      "license": "公有领域（1894 年出版；美国出版已满 95 年）",
+      "licenseClass": "pd",
+      "desc": "Srisa Chandra Vasu 英译《The Ashtadhyayi of Panini》Book III（adhyāya 3，含经、Kāśikā 译文与注疏），Allahabad: Indian Press 1894；archive.org 扫描本 OCR 直录。",
+      "caveat": "archive.org 扫描本 OCR 直录，卷题讹形（56「BOOK THIED.」＝BOOK THIRD）照录不改；块型含 li 607、q 16，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "本本结构：5972 块（h 1／p 5348／li 607／q 16）；h1 块 0 为书题目录名。",
+        "单元区间：3 [56,5957)：起 56「BOOK THIED.」（＝BOOK THIRD）、57「Chapter I.」，止于 5957 前（5956 为 Book III 末经 III.4.117 的译文段；5957 起图书馆戳记）。",
+        "覆盖：Book III（adhyāya 3，4 节）1/8 章；与梵文章 3 对应（经 III.1.1–III.4.117）。",
+        "不入单元：块 0–55（图书馆标签 1–8、书名页 9–25「BOOK III. THE…1894」、献辞 26–40、PREFACE 41–55）；块 5957–5971（图书馆戳记与借书卡）。"
+      ]
+    },
+    "t23afe3948e": {
+      "short": "Vasu 译 Book IV–V（Book V 与 V–VIII 册为同一译本两次扫描）",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1896,
+      "dateText": "1896（Book IV）／1897（Book V），Allahabad: Panini Office；archive.org 扫描本 OCR",
+      "edition": "Allahabad: Indian Press, 1896",
+      "source": "archive.org（Digital Library of India 扫描，in.ernet.dli.2015.195971）",
+      "url": "https://archive.org/download/in.ernet.dli.2015.195971/2015.195971.The-Ashtadhyayi-Of-Panini--Vol-4_djvu.txt",
+      "license": "公有领域（1896 年出版；美国出版已满 95 年）",
+      "licenseClass": "pd",
+      "desc": "Srisa Chandra Vasu 英译《The Ashtadhyayi of Panini》Book IV（adhyāya 4），Allahabad 1896；该扫描本（目录题 Book IV）合订了 Book IV 与 Book V 两册，故本本另含 Book V（adhyāya 5）全段（Block 6021–10716，1897 年印本）。",
+      "caveat": "目录题名只作「Book IV」，但扫描本实含 Book V 全段（6021 起「BOOK FIFTH」至 10716 末，Book V 亦见 t6323d1d675，同一英译两次扫描，全书级 note ④已量化）；OCR 直录，误判 h1 块 250／331／847／1217／1220／2467／4048／4354／4911／5446／5720 为正文行照录不改；块型含 li 1124、q 14，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "本本结构：10720 块（h 12／p 9570／li 1124／q 14）；h1 块 0 为书题目录名，其余 11 个 h1 均为 OCR 误判的正文行（如 1220「and respectively, in the senses specified in the apho-」）。",
+        "单元区间：4 [33,6002)：起 33「BOOK FOURTH.」、34「Chapter First.」；6002「BOOK V.」起为卷五书名页与献辞（6002–6020 不入单元）；5 [6021,10717)：起 6021「BOOK FIFTH」、6022「Chapter First」，止于 10717 前（10717「G:.」与 10718「!\\\\ k, ^」、10719 印刷行残块不入单元）。",
+        "覆盖：Book IV（章 4）、Book V（章 5）2/8 章；与梵文章 4、5 对应（经 IV.1.1–IV.4.144、V.1.1–V.4.160）。",
+        "Book V 在此本的末段与 t6323d1d675 [67,4904) 重复，见书级 note ④（4-gram 25.6%／24.8%，对照 4.0%／5.3%）；两本各自完整，均收录。",
+        "不入单元：块 0–32（图书馆标签与书标 1–5、卷四书名页 6–23「BOOK IV. THE ASHTADHYAYI…1896」、献辞 15–23、图书馆戳记 24–32）；块 6002–6020（卷五书名页与献辞）；块 10717–10719（残块与印刷行）。"
+      ]
+    },
+    "t6323d1d675": {
+      "short": "Vasu 译 Book V–VIII",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1897,
+      "dateText": "1897–1898（Allahabad: Panini Office／Indian Press；archive.org 扫描本 OCR）",
+      "edition": "Allahabad: Indian Press, 1897",
+      "source": "archive.org（Digital Library of India 扫描，in.ernet.dli.2015.47708）",
+      "url": "https://archive.org/download/in.ernet.dli.2015.47708/2015.47708.The-Ashtadhyayi-Of-Panini--Vol-5-8_djvu.txt",
+      "license": "公有领域（1897 年出版；美国出版已满 95 年）",
+      "licenseClass": "pd",
+      "desc": "Srisa Chandra Vasu 英译《The Ashtadhyayi of Panini》Books V–VIII（adhyāya 5–8 合订一册，内每 Book 各有自己的书名页与「BOOK <序数>／Chapter First」承卷题），Allahabad: Panini Office 1897–1898；archive.org 扫描本 OCR 直录。",
+      "caveat": "archive.org 扫描本 OCR 直录，卷题有讹形（4974「li(JOK SIXTH.」＝BOOK SIXTH、11839「BOOK VIL」＝BOOK VII）照录；各 Book 之间夹有书前 OPINIONS OF THE PRESS、RATES OF SUBSCRIPTION、书名页与献辞（如 4905–4973、11798–11855、16070–16138）及印刷行残块，均不入单元；误判 h1 块 5847／7585／11052／11115／11547／13383／14939／17942／18027／18029／20015／20838 与 hr 1 处为正文行照录不改；块型含 li 1710、q 54、hr 1，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "本本结构：20862 块（h 13／p 19084／li 1710／q 54／hr 1）；h1 块 0 为书题目录名。四个 Book 承卷题均为 p 块：67「BOOK FIFTH」（68「Chapter First」）、4974「li(JOK SIXTH.」（4975「CuAPi'ER First.」）、11856「BOOK SEVENTH.」（11857「Chapter First.」）、16139「BOOK EIGHTH.」（16140「Chapter First.」）；另各 Book 书名页首行 44「BOOK V.」、4954「BOOK VI.」、11839「BOOK VIL」、16117「BOOK VIII.」在承卷题之前，属该册书前，不入单元。",
+        "单元区间：5 [67,4904)（止于 4904 前，4904 印刷行「Printed by Freeman k Co…」）、6 [4974,11797)（止于 11797 印刷行前）、7 [11856,16069)（止于 16069 印刷行前）、8 [16139,20861)（止于 20861 前，20861「5REE8ARASWATIB00K BINDING WORKB」为装订厂残块）。",
+        "覆盖：Book V–VIII（章 5–8）4/8 章；与梵文章 5–8 对应（经 V.1.1–V.4.160、VI.1.1–VI.4.175、VII.1.1–VII.4.97、VIII.1.1–VIII.4.68）。",
+        "不入单元：块 0–66（书评 2–29、预订价目 30–38、出版者地址 39–43、卷五书名页 44–53、献辞 54–66）；块 4904–4973（卷五印刷行＋卷六书评、价目、书名页、献辞）；块 11797–11855（卷六印刷行＋卷七书前）；块 16069–16138（卷七印刷行＋卷八书前）；块 20861（装订厂残块）。",
+        "Book V 在 t23afe3948e [6021,10717) 另有重复扫描，见书级 note ④与 t23afe3948e 版本 caveat。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "第一章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            0
+          ],
+          "to": [
+            25,
+            12151
+          ]
+        },
+        "tcbd0b905fe": [
+          78,
+          4023
+        ]
+      },
+      "note": "梵文 [25,0]–[25,12151)：「vṛddhir ād-aic || ps_1,1.1」至「virāmo 'avasānam || ps_1,4.110」；Vasu Book I [78,4023) 卷题 78「BOOK I. Chapter First.」。"
+    },
+    {
+      "title": "第二章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            12151
+          ],
+          "to": [
+            25,
+            22962
+          ]
+        },
+        "ta976b0ecde": [
+          46,
+          2909
+        ]
+      },
+      "note": "梵文 [25,12151]–[25,22962)：「samarthaḥ padavidhiḥ || ps_2,1.1」至「luṭaḥ prathamasya ḍāraurasaḥ || ps_2,4.85」；Vasu Book II [46,2909) 卷题 46「BOOK SECOKD.」（＝BOOK SECOND）。"
+    },
+    {
+      "title": "第三章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            22962
+          ],
+          "to": [
+            25,
+            47589
+          ]
+        },
+        "ta2686ecc9a": [
+          56,
+          5957
+        ]
+      },
+      "note": "梵文 [25,22962]–[25,47589)：「pratyayaḥ || ps_3,1.1」至「chandasy ubhayathā || ps_3,4.117」；Vasu Book III [56,5957) 卷题 56「BOOK THIED.」（＝BOOK THIRD）。"
+    },
+    {
+      "title": "第四章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            47589
+          ],
+          "to": [
+            25,
+            71323
+          ]
+        },
+        "t23afe3948e": [
+          33,
+          6002
+        ]
+      },
+      "note": "梵文 [25,47589]–[25,71323)：「ṅy-āp-prātipadikāt || ps_4,1.1」至「bhāve ca || ps_4,4.144」；Vasu Book IV 见 t23afe3948e [33,6002) 卷题 33「BOOK FOURTH.」，止于 6002「BOOK V.」前。"
+    },
+    {
+      "title": "第五章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            71323
+          ],
+          "to": [
+            25,
+            92975
+          ]
+        },
+        "t23afe3948e": [
+          6021,
+          10717
+        ],
+        "t6323d1d675": [
+          67,
+          4904
+        ]
+      },
+      "note": "梵文 [25,71323]–[25,92975)：「prāk-krītāc chaḥ || ps_5,1.1」至「niṣpravāṇiś ca || ps_5,4.160」；Vasu Book V 两见（同一英译两次扫描，书级 note ④）：t23afe3948e [6021,10717)（6021「BOOK FIFTH」）与 t6323d1d675 [67,4904)（67「BOOK FIFTH」）。"
+    },
+    {
+      "title": "第六章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            92975
+          ],
+          "to": [
+            25,
+            120728
+          ]
+        },
+        "t6323d1d675": [
+          4974,
+          11797
+        ]
+      },
+      "note": "梵文 [25,92975]–[25,120728)：「eka-aco dve prathamasya || ps_6,1.1」至「yu-vor ana-akau || ps_6,4.175」；Vasu Book VI 见 t6323d1d675 [4974,11797) 卷题 4974「li(JOK SIXTH.」（＝BOOK SIXTH），止于 11797 印刷行前。"
+    },
+    {
+      "title": "第七章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            120728
+          ],
+          "to": [
+            25,
+            136339
+          ]
+        },
+        "t6323d1d675": [
+          11856,
+          16069
+        ]
+      },
+      "note": "梵文 [25,120728]–[25,136339)：「yu-vor ana-akau || ps_7,1.1」至「sarvasya dve || ps_7,4.97」；Vasu Book VII 见 t6323d1d675 [11856,16069) 卷题 11856「BOOK SEVENTH.」，止于 16069 印刷行前。"
+    },
+    {
+      "title": "第八章",
+      "refs": {
+        "t03a9e04913": {
+          "from": [
+            25,
+            136339
+          ],
+          "to": [
+            25,
+            150062
+          ]
+        },
+        "t6323d1d675": [
+          16139,
+          20861
+        ]
+      },
+      "note": "梵文 [25,136339]–[25,150062)：「sarvasya dve || ps_8,1.1」至「a a iti || ps_8,4.68」；Vasu Book VIII 见 t6323d1d675 [16139,20861) 卷题 16139「BOOK EIGHTH.」，止于 20861 装订厂残块前。"
+    }
+  ]
+}

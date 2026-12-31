@@ -1,0 +1,225 @@
+{
+  "book": "03_希腊罗马基督教/政治学",
+  "unitLabel": "卷",
+  "base": "t6b19b7f239",
+  "align": "manual",
+  "note": "按通行《政治学》八卷分 8 个单元，unitLabel「卷」，单元序号＝通行卷次 1–8，title 作「卷一」…「卷八」。三本实测结构（2026-12-31 核对 site/data/texts 与 classics-texts/catalog/texts.json）：①希腊文原文（t6b19b7f239，Perseus Digital Library canonical-greekLit: tlg0086.tlg035，452 块：h 2、p 450；原始 md 仅「# 政治学（希腊文原文，Perseus 校本）」「# Politics」两个一级标题，正文 450 个 p 块无任何卷题块，亦无 Bekker 页号或行号残块；八卷卷界全部恰落在块首，可由各卷希腊文首句定位（锚点全文各 1 见，occurrence=1）：卷一 block 2「ἐπειδὴ πᾶσαν πόλιν ὁρῶμεν」（Bekker 1252a1）、卷二 41「ἐπεὶ δὲ προαιρούμεθα θεωρῆσαι περὶ τῆς κοινωνίας τῆς πολιτικῆς」、卷三 108「τῷ περὶ πολιτείας ἐπισκοποῦντι」、卷四 183「ἐν ἁπάσαις ταῖς τέχναις καὶ ταῖς ἐπιστήμαις」、卷五 243「περὶ μὲν οὖν τῶν ἄλλων ὧν προειλόμεθα」、卷六 318「πόσαι μὲν οὖν διαφοραὶ καὶ τίνες τοῦ τε βουλευτικοῦ」、卷七 350「περὶ δὲ πολιτείας ἀρίστης τὸν μέλλοντα」、卷八 423「ὅτι μὲν οὖν τῷ νομοθέτῃ μάλιστα」；每条均与 Ellis／Jowett 各卷卷题后首段文意逐卷吻合（如卷二 Ellis II.1「Since then we propose to inquire what civil society is of all others best…」＝「ἐπεὶ δὲ προαιρούμεθα θεωρῆσαι περὶ τῆς κοινωνίας τῆς πολιτικῆς, τίς κρατίστη πασῶν…」、卷三 Jowett III.1「He who would inquire into the essence and attributes of various kinds of governments must first of all determine 'What is a state?'」＝「…πρώτη σκέψις περὶ πόλεως ἰδεῖν, τί ποτέ ἐστιν ἡ πόλις」、卷四 Jowett IV.1「In all arts and sciences which embrace the whole of any subject…」＝「ἐν ἁπάσαις ταῖς τέχναις καὶ ταῖς ἐπιστήμαις…」、卷六 Jowett VI.1「We have now considered the varieties of the deliberative or supreme power in states…」＝「πόσαι μὲν οὖν διαφοραὶ…τοῦ τε βουλευτικοῦ…」、卷七 Ellis VII.1「He who proposes to make that inquiry which is necessary concerning what government is best, ought first to determine what manner of living is most eligible」＝「περὶ δὲ πολιτείας ἀρίστης…πρῶτον τίς αἱρετώτατος βίος」、卷八 Ellis VIII.1「No one can doubt that the magistrate ought greatly to interest himself in the care of youth」＝「ὅτι μὲν οὖν τῷ νομοθέτῃ μάλιστα πραγματευτέον περὶ τὴν τῶν νέων παιδείαν」），且各卷上一块末尾均恰为前卷结语（40／107／182／242／317／349／422 均为前卷末段），块界无跨卷切分。故希腊本卷界可可靠定位，作底本。②Ellis 译本（td6d74886b5，Gutenberg #6762，Everyman’s Library 本，导言 A. D. Lindsay，663 块：h 1、p 659、li 3）：blocks 0–44 为书名页／出版信息（1–6）、INTRODUCTION（7–26，末署 A. D. LINDSAY，内有 li 块 22、23）、BIBLIOGRAPHY（27–43，内有 li 块 42）、block 44「A TREATISE ON GOVERNMENT」半书名，均不入单元；正文自 block 45「BOOK I」起，八卷卷题块依次 45／84／154／234／301／331／351／391，每卷卷题后为「CHAPTER I」…分章标目与正文；卷八正文止于 block 411，block 412「INDEX」起为索引（412–662），不入单元。全书 3 个 li 块（22、23、42）全在前言／书目区，正文卷内仅 p 块。③Jowett 译本（t10223f7cda，Internet Classics Archive（MIT）电子本，Jowett 1885 译本，241 块：h 1、p 240）：block 0 为库内一级标题，block 1「Book One」起正文八卷，卷题块 1「Book One」、35「Book Two」、61「Book Three」、98「Book Four」、138「Book Five」、161「Book Six」、185「Book Seven」、226「Book Eight」，每卷内以「Part I」…分节；源数据把 MIT 页面导航残块（「Table of Contents」「Home」「Browse andComment」「Search」「Buy Books andCD-ROMs」「Help」「© 1994-2009」）夹在部分卷末：blocks 28–34（卷一末，卷一正文止于 27）、131–137（卷四末，止于 130）、178–184（卷六末，止于 177）、222–225（卷七末，止于 221，仅 4 块：Table of Contents／Home／Browse andComment／Search，缺后三行）；按「卷末残块用 to=[残块块号,0] 收在残块之前」的边界原则，卷末一律止于导航残块之前（1→28、98→131、161→178、185→222），不入单元；卷八正文止于 block 240（全文末，The End），无导论、无索引。源文疑误照录：Jowett 卷二首段 block 35「Our urpose is to consider…」（缺 p）、卷八首段 block 228「No ne will doubt…」（缺 o）系源文本录入讹误；卷二末 block 60 截断于「…point out their tombs, whic」、卷五末 block 160 截断于「…let it b」（均在单词中断），卷七 block 191 止于「…for states and for mankind collectively」未见句末标点（疑源数据截断）；均未改一字。四、排除与重复判定：三本为「希腊文原文＋两个独立英译」，无版本被排除。Ellis 与 Jowett 量化比对（仅单元内正文，词元化后 5-gram 双向互覆盖）：Ellis→Jowett 1756/92756＝1.9%，Jowett→Ellis 1756/85004＝2.1%，逐卷 1.1–2.0%／1.2–2.1%，属独立译本、非重复，两本均保留。单元内去空白字数／词元数：希腊本 337899 字（□ 0、U+FFFD 0）、Ellis 429729 字／94480 词元（□ 0、U+FFFD 0）、Jowett 396937 字／86218 词元（□ 0、U+FFFD 0）。跨语言：底本为希腊文，两英译本 role＝译文；前端对跨语言组合不做字级异文比对，只并排显示，属预期。",
+  "groups": [
+    "希腊文原文",
+    "英译"
+  ],
+  "versions": {
+    "t6b19b7f239": {
+      "short": "希腊文原文",
+      "role": "底本",
+      "lang": "el",
+      "group": "希腊文原文",
+      "canBase": true,
+      "year": -330,
+      "dateText": "约前330年（亚里士多德讲稿）；Perseus Digital Library 希腊文校本（canonical-greekLit: tlg0086.tlg035）",
+      "desc": "《政治学》希腊文原文，Perseus Digital Library 校本（canonical-greekLit: tlg0086.tlg035），TEI XML 转纯文本，共 452 块；本库唯一希腊文原文文本，无卷题块，卷界以各卷首句块首定位。",
+      "source": "Perseus Digital Library",
+      "url": "",
+      "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+      "licenseClass": "sa",
+      "caveat": "原数据无卷题／分卷标记（原始 md 仅两个一级标题「政治学（希腊文原文，Perseus 校本）」「Politics」），卷界由各卷希腊文首句在块首定位（见版本 notes 与各单元 note）；正文无 Bekker 页号或行号残块；全书仅 h/p 两种块型，但保持 kind:text 整块区间以与两英译一致。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 [起,止) 首句锚点／块号；锚点全文各 1 见，occurrence=1）：1 [2,41)「ἐπειδὴ πᾶσαν πόλιν ὁρῶμεν」/2；2 [41,108)「ἐπεὶ δὲ προαιρούμεθα θεωρῆσαι περὶ τῆς κοινωνίας τῆς πολιτικῆς」/41；3 [108,183)「τῷ περὶ πολιτείας ἐπισκοποῦντι」/108；4 [183,243)「ἐν ἁπάσαις ταῖς τέχναις καὶ ταῖς ἐπιστήμαις」/183；5 [243,318)「περὶ μὲν οὖν τῶν ἄλλων ὧν προειλόμεθα」/243；6 [318,350)「πόσαι μὲν οὖν διαφοραὶ καὶ τίνες τοῦ τε βουλευτικοῦ」/318；7 [350,423)「περὶ δὲ πολιτείας ἀρίστης τὸν μέλλοντα」/350；8 [423,452)「ὅτι μὲν οὖν τῷ νομοθέτῃ μάλιστα」/423，止于文本末尾 block 451。",
+        "块 0–1 为两个 h1 标题，不入单元；八卷全部落入区间，无缺卷、无截断；各卷末块（40／107／182／242／317／349／422）均恰为前卷结语。",
+        "希腊本无任何卷题原文，卷界依各卷开篇首句（原文一字不差、全文唯一）在块首定位，并与 Ellis／Jowett 各卷首段文意逐卷核对一致；见书级 note。",
+        "正文无 □ 缺字、无 U+FFFD、无控制符；452 块全为 h/p，保持 kind:text 整块区间，不复制正文、不产生 inline 文件。"
+      ]
+    },
+    "td6d74886b5": {
+      "short": "Ellis 译本",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1912,
+      "dateText": "1912 初版（Everyman’s Library，导言 A. D. Lindsay；Project Gutenberg #6762 电子本）",
+      "desc": "William Ellis 英译本（A Treatise on Government，Everyman’s Library，导言 A. D. Lindsay；Project Gutenberg #6762 电子本），共 663 块：出版信息、导言、参考书目、正文八卷（BOOK I–BOOK VIII，各卷 CHAPTER I–XVII 分章）、索引。",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/6762",
+      "license": "公有领域（Project Gutenberg #6762，William Ellis 译）",
+      "licenseClass": "pd",
+      "caveat": "卷末无附录；INDEX（412–662）不入单元；3 个 li 块（22、23、42）均在卷首导言／书目内，单元内全为 p 块；正文卷内无 h 块，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 [起,止) 卷题块原文／块号）：1 [45,84)「BOOK I」/45；2 [84,154)「BOOK II」/84；3 [154,234)「BOOK III」/154；4 [234,301)「BOOK IV」/234；5 [301,331)「BOOK V」/301；6 [331,351)「BOOK VI」/331；7 [351,391)「BOOK VII」/351；8 [391,412)「BOOK VIII」/391，止于 412「INDEX」之前。",
+        "不入单元：blocks 0–44（书名页／出版信息 1–6、INTRODUCTION 7–26、BIBLIOGRAPHY 27–43、半书名 44「A TREATISE ON GOVERNMENT」）；blocks 412–662（INDEX，逐条参见人名与页码，如 413「ACHILLES, 76」）。",
+        "每卷卷题后紧接「CHAPTER I」等分章标目；卷末无「THE END」类题行，八卷正文块依次止于 83／153／233／300／330／350／390／411。",
+        "正文无 □ 缺字、无 U+FFFD；单元内无 li/hr 等非 p 块，保持 kind:text 整块区间。"
+      ]
+    },
+    "t10223f7cda": {
+      "short": "Jowett 译本",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1885,
+      "dateText": "1885（Benjamin Jowett 译；Internet Classics Archive（MIT）电子本）",
+      "desc": "Benjamin Jowett 英译本（Internet Classics Archive（MIT）电子本），共 241 块：正文八卷 Book One–Book Eight，每卷以 Part I…Part XVII 分节，无导论、无索引。",
+      "source": "Internet Classics Archive（MIT）",
+      "url": "",
+      "license": "公有领域（Benjamin Jowett 译，1885）",
+      "licenseClass": "pd",
+      "caveat": "源数据把 MIT 页面导航残块（「Table of Contents」「Home」「Browse andComment」「Search」「Buy Books andCD-ROMs」「Help」「© 1994-2009」）夹在卷一／四／六／七卷末（blocks 28–34、131–137、178–184、222–225），已按卷末残块收在单元之前、不入单元；源文有录入讹误（block 35「Our urpose」、block 228「No ne」等）照录未改；卷二末 block 60 截断于「…point out their tombs, whic」、卷五末 block 160 截断于「…let it b」（均在单词中断）与卷七 block 191 止于「…for states and for mankind collectively」未见句末标点，均系源数据截断，照录不改；全书仅 h/p 两种块型，保持 kind:text。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 [起,止) 卷题块原文／块号）：1 [1,28)「Book One」/1（止于 28「Table of Contents」导航残块之前）；2 [35,61)「Book Two」/35；3 [61,98)「Book Three」/61；4 [98,131)「Book Four」/98（止于 131 导航残块之前）；5 [138,161)「Book Five」/138；6 [161,178)「Book Six」/161（止于 178 导航残块之前）；7 [185,222)「Book Seven」/185（止于 222 导航残块之前）；8 [226,241)「Book Eight」/226，止于文本末尾 block 240。",
+        "不入单元：block 0 为库内一级标题；导航残块 28–34、131–137、178–184、222–225（均非正文）；无其他前言／附录。",
+        "卷内书名题块：「Book One」…「Book Eight」均为 p 块，每卷首块即卷题；卷内「Part I」… 分节标目随卷保留。",
+        "正文无 □ 缺字、无 U+FFFD；单元内全为 p 块，保持 kind:text 整块区间。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "卷一",
+      "note": "希腊文自 block 2「ἐπειδὴ πᾶσαν πόλιν ὁρῶμεν」（全文 1 见，Bekker 1252a1）起至 block 40；Ellis 自 block 45「BOOK I」起（含「CHAPTER I」及以下分章），至 block 83；Jowett 自 block 1「Book One」起（含 Part I–XIII），至 block 27「Thus it is clear that household management…」止，不含 28–34 导航残块。",
+      "refs": {
+        "t6b19b7f239": [
+          2,
+          41
+        ],
+        "td6d74886b5": [
+          45,
+          84
+        ],
+        "t10223f7cda": [
+          1,
+          28
+        ]
+      }
+    },
+    {
+      "title": "卷二",
+      "note": "希腊文自 block 41「ἐπεὶ δὲ προαιρούμεθα θεωρῆσαι περὶ τῆς κοινωνίας τῆς πολιτικῆς」（全文 1 见）起至 block 107；Ellis 自 block 84「BOOK II」起至 block 153；Jowett 自 block 35「Book Two」起至 block 60。",
+      "refs": {
+        "t6b19b7f239": [
+          41,
+          108
+        ],
+        "td6d74886b5": [
+          84,
+          154
+        ],
+        "t10223f7cda": [
+          35,
+          61
+        ]
+      }
+    },
+    {
+      "title": "卷三",
+      "note": "希腊文自 block 108「τῷ περὶ πολιτείας ἐπισκοποῦντι」（全文 1 见）起至 block 182；Ellis 自 block 154「BOOK III」起至 block 233；Jowett 自 block 61「Book Three」起至 block 97。",
+      "refs": {
+        "t6b19b7f239": [
+          108,
+          183
+        ],
+        "td6d74886b5": [
+          154,
+          234
+        ],
+        "t10223f7cda": [
+          61,
+          98
+        ]
+      }
+    },
+    {
+      "title": "卷四",
+      "note": "希腊文自 block 183「ἐν ἁπάσαις ταῖς τέχναις καὶ ταῖς ἐπιστήμαις」（全文 1 见）起至 block 242；Ellis 自 block 234「BOOK IV」起至 block 300；Jowett 自 block 98「Book Four」起（含 Part I–XVI），至 block 130 止，不含 131–137 导航残块。",
+      "refs": {
+        "t6b19b7f239": [
+          183,
+          243
+        ],
+        "td6d74886b5": [
+          234,
+          301
+        ],
+        "t10223f7cda": [
+          98,
+          131
+        ]
+      }
+    },
+    {
+      "title": "卷五",
+      "note": "希腊文自 block 243「περὶ μὲν οὖν τῶν ἄλλων ὧν προειλόμεθα」（全文 1 见；与 Jowett V.1「The design which we proposed to ourselves is now nearly completed…」、Ellis V.1「We have now gone through those particulars we proposed to speak of…」吻合）起至 block 317；Ellis 自 block 301「BOOK V」起至 block 330；Jowett 自 block 138「Book Five」起至 block 160。",
+      "refs": {
+        "t6b19b7f239": [
+          243,
+          318
+        ],
+        "td6d74886b5": [
+          301,
+          331
+        ],
+        "t10223f7cda": [
+          138,
+          161
+        ]
+      }
+    },
+    {
+      "title": "卷六",
+      "note": "希腊文自 block 318「πόσαι μὲν οὖν διαφοραὶ καὶ τίνες τοῦ τε βουλευτικοῦ」（全文 1 见；与 Ellis VI.1「We have already shown what is the nature of the supreme council in the state…」、Jowett VI.1「We have now considered the varieties of the deliberative or supreme power in states…」吻合）起至 block 349；Ellis 自 block 331「BOOK VI」起至 block 350；Jowett 自 block 161「Book Six」起至 block 177 止，不含 178–184 导航残块。",
+      "refs": {
+        "t6b19b7f239": [
+          318,
+          350
+        ],
+        "td6d74886b5": [
+          331,
+          351
+        ],
+        "t10223f7cda": [
+          161,
+          178
+        ]
+      }
+    },
+    {
+      "title": "卷七",
+      "note": "希腊文自 block 350「περὶ δὲ πολιτείας ἀρίστης τὸν μέλλοντα」（全文 1 见）起至 block 422；Ellis 自 block 351「BOOK VII」起至 block 390；Jowett 自 block 185「Book Seven」起至 block 221 止，不含 222–225 导航残块。",
+      "refs": {
+        "t6b19b7f239": [
+          350,
+          423
+        ],
+        "td6d74886b5": [
+          351,
+          391
+        ],
+        "t10223f7cda": [
+          185,
+          222
+        ]
+      }
+    },
+    {
+      "title": "卷八",
+      "note": "希腊文自 block 423「ὅτι μὲν οὖν τῷ νομοθέτῃ μάλιστα」（全文 1 见）起至文本末尾 block 451；Ellis 自 block 391「BOOK VIII」起至 block 411 止（412「INDEX」之前）；Jowett 自 block 226「Book Eight」起（含 Part I–VII）至文本末尾 block 240。",
+      "refs": {
+        "t6b19b7f239": [
+          423,
+          452
+        ],
+        "td6d74886b5": [
+          391,
+          412
+        ],
+        "t10223f7cda": [
+          226,
+          241
+        ]
+      }
+    }
+  ]
+}

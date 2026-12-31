@@ -1,0 +1,867 @@
+{
+  "book": "03_希腊罗马基督教/奥德赛",
+  "unitLabel": "卷",
+  "base": "t6ba5ebf27e",
+  "align": "manual",
+  "note": "按通行《奥德赛》二十四卷分 24 个单元，unitLabel「卷」，单元序号＝通行卷次 1–24，title 作「卷一」…「卷二十四」。六本实测结构（2026-12-31 核对 site/data/texts/<textId> 与 classics-texts/catalog/texts.json，块号为全局块号）：①Samuel Butler 散文译本（t6ba5ebf27e，底本）：1324 块（h 1、p 1321、li 2）；block 0 为库内标题，blocks 1–41 为卷首（1「[Illustration]」、2–4 书名页「The Odyssey / by Homer / rendered into English prose for the use of those who cannot read the original」、5「Contents」、6 目录一条（PREFACE TO FIRST EDITION、PREFACE TO SECOND EDITION、THE ODYSSEY、BOOK I.–XXIV.）、7 意大利文题献、8–28「PREFACE TO FIRST EDITION」（27「S. BUTLER.」、28「July 25, 1900.」）、29–40「PREFACE TO SECOND EDITION」（39「HENRY FESTING JONES.」、40「120 MAIDA VALE, W.9. 4th December, 1921.」）、41「THE ODYSSEY」半书名行），不入单元；正文自 block 42「BOOK I」起，24 个卷题块为独立 p 块（无句点，作「BOOK I」…「BOOK XXIV」），依次 42、76、113、153、236、275、303、334、386、432、483、539、580、620、657、707、754、819、862、903、941、985、1039、1070，卷号 I–XXIV 连续无缺、无重、无错序；每卷卷题后先一行卷目提要（如 43「THE GODS IN COUNCIL—MINERVA’S VISIT TO ITHACA—THE CHALLENGE FROM TELEMACHUS TO THE SUITORS.」）再正文；卷二十四正文止于 block 1116「Thus spoke Minerva, and Ulysses obeyed her gladly…」，block 1117「FOOTNOTES:」起至末块 1323 为全书脚注 [1]–[187]（其中 li 块 1205、1272 在注内，如 1205「at the stern of the ship…」），不入单元。②Butcher & Lang 散文译本（t39e7b3ef39）：1407 块（h 1、p 1405、li 1）；blocks 1–80 为卷首（1–7 书名页「The Odyssey / by Homer / DONE INTO ENGLISH PROSE / by S. H. BUTCHER, M.A. … AND A. LANG, M.A. …」、8「Contents」、9–10 目录、11–12 Andrew Lang 题诗与署名「A. L.」、13「PREFACE.」起至 79 的序文与「INTRODUCTION.」（含「DAY 1」…「DAY 42 (Books xxiii, xxiv).」情节日程表）、80「The Odyssey」半书名行），不入单元；正文自 81「BOOK I.」起，卷题块 81、120、164、203、296、339、364、393、456、513、576、642、688、734、773、841、901、993、1056、1115、1179、1233、1304、1341；每卷卷题后有一行卷目提要（如 82「In a Council of the Gods, Poseidon absent, Pallas procureth an order for the restitution of Odysseus…」）；卷二十四正文止于 1404「So spake Athene, and he obeyed and was glad at heart…」，1405–1406 为 Andrew Lang 题诗与署名「A. L.」，不入单元；卷内夹 42 个 [n] 脚注块，另 1 个 li 块 954（「The v. 1. προτὶ = πρὸς is a simpler reading, but by no means certain.」，卷十七内校注）与 1 个插图占位残块 512（「image」，卷九内），均随卷照录，故保持 kind:text。③Alexander Pope 诗体译本（te443d0d9ba）：1177 块（h 1、p 1176）；blocks 1–82 为卷首（1–3 书名页「The Odyssey / by Homer / Translated by Alexander Pope」、4「Contents」、5 目录一条（INTRODUCTION. THE ODYSSEY OF HOMER BOOK I.–XXIV.）、6「INTRODUCTION.」起至 81 的 Buckley 导论（80「THEODORE ALOIS BUCKLEY.」、81「Christ Church.」）、82「THE ODYSSEY OF HOMER.」书名行），不入单元；正文自 83「BOOK I.」起，卷题块 83、115、159、186、262、300、328、359、419、454、505、585、632、675、706、755、803、863、915、963、1009、1051、1106、1135；每卷格式为「BOOK n.」＋「ARGUMENT.」＋卷旨小题（如 84「ARGUMENT. MINERVA’S DESCENT TO ITHACA.」）＋散文解题＋押韵对句诗体正文；卷二十四止于末块 1176「So Pallas spoke: the mandate from above The king obey’d…」，全书无脚注区、无卷末附录。④George Chapman 诗体译本（t637d6dae34）：552 块（h 1、p 551）；blocks 1–27 为卷首（1–7 书名页「The Odysseys of Homer / by Homer / Translated according to the Greek by George Chapman / London: Published by George Newnes Limited…」、8「Contents」、9 目录一条、10「CHAPMAN’S INTRODUCTION.」起至 27 的献词、题诗与 18「CERTAIN ANCIENT GREEK EPIGRAMS TRANSLATED」），不入单元；正文自 28「THE FIRST BOOK OF HOMER’S ODYSSEYS」起，24 个卷题块依次 28、47、55、64、110、123、141、157、178、198、218、235、247、263、277、290、301、314、321、331、340、348、355、364，每卷内依次「THE ARGUMENT」「ANOTHER ARGUMENT」与押韵对句诗体正文（正文按卷为 1–4 个超大 p 块）、卷末「THE END OF THE … BOOK OF HOMER’S ODYSSEYS.」（卷十三起每卷有，如 253、卷二十四 370「THE END OF THE TWENTY-FOURTH AND LAST BOOK OF HOMER’S ODYSSEYS.」）与 [n] 脚注块（单元内 134 个），均在卷内；卷二十四止于 370，blocks 371–551 不入单元（371–377 译者跋诗「SO WROUGHT DIVINE ULYSSES」等、378「THE BATRACHOMYOMACHIA」起为同卷所收《蛙鼠之战》及献词与注至 389「THE END OF HOMER’S BATTLE OF FROGS AND MICE.」、392–546 为短诗与题赠、547「The Translator’s Epilogue」至 551「FINIS」）。⑤William Cowper 无韵诗译本（t681d33e21f）：695 块（h 1、p 693、hr 1）；blocks 1–2 为转录者说明（1「{Transcriber’s note:」），3–8 书名页与献词（3「THE ODYSSEY OF HOMER Translated by WILLIAM COWPER」、4「LONDON: PUBLISHED by J. M. DENT & SONS LTD AND IN NEW YORK BY E. P. DUTTON & CO」、5「TO THE RIGHT HONOURABLE」、6「COUNTESS DOWAGER SPENCER」、7 献词、8「THE ODYSSEY OF HOMER TRANSLATED INTO ENGLISH BLANK VERSE」半书名行），不入单元；正文自 9「BOOK I」起，每卷格式为「BOOK n」＋「ARGUMENT」＋散文提要＋无韵诗正文＋「FOOTNOTES:」＋该卷注文（均在卷内），卷题块 9、19、25、33、51、58、65、73、84、96、103、124、132、140、149、161、167、179、187、198、211、223、233、241；卷二十四为 [241,254)（241「BOOK XXIV」、242「ARGUMENT」、243 提要、244 诗体正文 27,183 字符、245「FOOTNOTES:」至 252 注文、253「END OF THE ODYSSEY」）；254「NOTES」起为编者附注（NOTE I.–IV.，255–267，末署 267「F. M. S.」），268 印行题记「MADE AT THE TEMPLE PRESS LETCHWORTH GREAT BRITAIN」，269「EVERYMAN’S LIBRARY」起至 677 为出版社书目（675 hr），678–694 为转录者说明与 13 条校字记录（680–693，如 683「Book IX, Argument. “binds him while he sleeps” changed to “blinds him while he sleeps”.」），均不入单元。⑥希腊文原文（tf910b1e928，Perseus Digital Library，canonical-greekLit: tlg0012.tlg002）：12109 块（h 2、p 12107）；blocks 0–1 为库内标题与「Odyssey」，无任何卷题块，亦无行号、ΒΙΒΛΙΟΝ 之类标记，正文自 block 2「ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ」起，一行一 p 块；卷界全部恰落在块首，由各卷首行定位（24 个首块 2、446、880、1377、2224、2717、3048、3395、3981、4547、5120、5760、6213、6653、7186、7743、8223、8829、9257、9861、10255、10689、11190、11561），逐卷与五英译各卷首段文意吻合（如卷一 2「ἄνδρα μοι ἔννεπε…」＝Butler I block 44「Tell me, O Muse, of that ingenious hero…」、卷五 2224「Ἠὼς δʼ ἐκ λεχέων παρʼ ἀγαυοῦ Τιθωνοῖο」＝Butler V block 238「And now, as Dawn rose from her couch beside Tithonus…」、卷九 3981「τὸν δʼ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·」＝Butler IX block 388「And Ulysses answered, “King Alcinous, it is a good thing to hear a bard with such a divine voice as this man has.”」、卷二十四 11561「Ἑρμῆς δὲ ψυχὰς Κυλλήνιος ἐξεκαλείτο」＝Butler XXIV block 1072「Then Mercury of Cyllene summoned the ghosts of the suitors…」），末卷止于末块 12108「Μέντορι εἰδομένη ἠμὲν δέμας ἠδὲ καὶ αὐδήν.」（24.548）。逐卷块数与通行行数（12,110 行）比对：卷一 444、卷二 434、卷三 497、卷四 847、卷五 493、卷六 331、卷七 347、卷八 586、卷九 566、卷十一 640、卷十二 453、卷十三 440、卷十四 533、卷十五 557、卷十七 606、卷十八 428、卷十九 604、卷二十 394、卷二十一 434、卷二十二 501、卷二十四 548 与通行行数全同；卷十 573 块（通行 574 行）、卷十六 480 块（481 行）、卷二十三 371 块（372 行）各少 1 块，三卷内最长块仅 54 字符、无词数异常长块，未能确证系并块抑或源本少行（另全书 115 块在诗行中段夹软换行，如 485「ὦ γέρον, οὐχ ἑκὰς οὗτος ἀνήρ, τάχα δʼ εἴσεαι／αὐτός,」），一律照录不改，卷界与对齐不受影响。对齐方式与边界：六本一律用「[起始块, 结束块)」整块区间（左闭右开，块号从 0 起），每单元以本卷卷题块起、止于次卷卷题块之前，末卷止于各自卷末残块之前（Butler 止于 1117「FOOTNOTES:」前；Butcher & Lang 止于 1405 题诗前；Pope 至文本末 1177；Chapman 止于 371 跋诗前；Cowper 止于 254「NOTES」前；希腊文至 12109）；24 卷 × 6 版本无缺卷、无缺单元，不需「缺此单元」的标注，六本均保持 kind:text、不生成 inline 文件。底本与排除判定：六本互不重复，无版本被排除。五英译去标点小写词级 5-gram 双向互覆盖（仅单元内正文）最高为 Butler↔Butcher & Lang 1.16%／1.04%（同为散文体、时代相近，共用词较多），其余各对 0.02%–0.24%（Butler↔Pope 0.02%／0.02%、Butler↔Chapman 0.07%／0.05%、Butler↔Cowper 0.14%／0.14%、Butcher & Lang↔Pope 0.03%／0.03%、Butcher & Lang↔Chapman 0.08%／0.08%、Butcher & Lang↔Cowper 0.21%／0.24%、Pope↔Chapman 0.02%／0.01%、Pope↔Cowper 0.09%／0.08%、Chapman↔Cowper 0.04%／0.05%）；希腊文与五英译互覆盖皆 0.00%（跨语言），均为独立译本。底本取 Samuel Butler 散文译本：卷题块每卷恰一个、卷内全为 p 块（无 li/hr、无插图说明、无脚注块），结构最清；Butcher & Lang 本卷内夹 42 个脚注块与 1 个 li、1 个「image」占位块；Pope 本卷内亦全为 p（但为诗体）；Chapman 本卷内夹 134 个 [n] 脚注块、Cowper 本卷内夹 114 个 [n] 脚注块（并于每卷末出「FOOTNOTES:」行）；希腊文本为 Perseus 校本且 licenseClass=sa（非公有领域，见下），故不作底本。许可与显著标注：希腊文原文（tf910b1e928）为 CC BY-SA 3.0（Perseus Digital Library 古希腊文校本，canonical-greekLit: tlg0012.tlg002，licenseClass=sa），非公有领域、须署名并以相同方式共享，此处照录全文、不删改任何一字，特此显著标注，使用时请遵守 CC BY-SA 3.0；其余五英译均为 Project Gutenberg 电子本、公有领域（pd）。源数据问题（照录不改）：希腊本卷十、十六、二十三各少 1 块与 115 处行内软换行见上；Butcher & Lang 本卷九内 block 512 为「image」插图占位残块；Cowper 本卷内 114 个 [n] 脚注块与卷末「FOOTNOTES:」行；Chapman 本卷内 134 个 [n] 脚注块；均未改文本。卷内语言与体例：Butler、Butcher & Lang 为散文体，Pope、Chapman 为押韵对句诗体，Cowper 为无韵诗；希腊文为六音步史诗原文；前端对跨语言组合只并排显示，不做字级异文比对。",
+  "groups": [
+    "英译",
+    "希腊文原文"
+  ],
+  "versions": {
+    "t6ba5ebf27e": {
+      "short": "Butler 译本",
+      "role": "底本",
+      "lang": "en",
+      "group": "英译",
+      "canBase": true,
+      "year": 1900,
+      "dateText": "1900 初版（Samuel Butler 译；第二版由 Henry Festing Jones 校订，1921 印记；Project Gutenberg #1727 电子本）",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1727",
+      "license": "公有领域（Project Gutenberg #1727，Samuel Butler 译）",
+      "licenseClass": "pd",
+      "desc": "Samuel Butler 散文译本（The Odyssey, rendered into English prose for the use of those who cannot read the original；Project Gutenberg #1727），1324 块：卷首 1–41（两篇序言）、正文 24 卷（卷题块 42–1070）、全书脚注 1117–1323。",
+      "caveat": "卷内全为 p 块，无 li/hr/脚注块；每卷卷题（无句点，作「BOOK I」）后有一行卷目提要。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 → [起,止) 卷题块原文／块号）：1 [42,76)「BOOK I」/42；2 [76,113)「BOOK II」/76；3 [113,153)「BOOK III」/113；4 [153,236)「BOOK IV」/153；5 [236,275)「BOOK V」/236；6 [275,303)「BOOK VI」/275；7 [303,334)「BOOK VII」/303；8 [334,386)「BOOK VIII」/334；9 [386,432)「BOOK IX」/386；10 [432,483)「BOOK X」/432；11 [483,539)「BOOK XI」/483；12 [539,580)「BOOK XII」/539；13 [580,620)「BOOK XIII」/580；14 [620,657)「BOOK XIV」/620；15 [657,707)「BOOK XV」/657；16 [707,754)「BOOK XVI」/707；17 [754,819)「BOOK XVII」/754；18 [819,862)「BOOK XVIII」/819；19 [862,903)「BOOK XIX」/862；20 [903,941)「BOOK XX」/903；21 [941,985)「BOOK XXI」/941；22 [985,1039)「BOOK XXII」/985；23 [1039,1070)「BOOK XXIII」/1039；24 [1070,1117)「BOOK XXIV」/1070（末卷止于块 1116）。",
+        "不入单元：blocks 0（库内标题 h1）、1–41（1「[Illustration]」、2–4 书名页、5「Contents」、6 目录一条、7 意大利文题献、8–28「PREFACE TO FIRST EDITION」（末署 27「S. BUTLER.」、28「July 25, 1900.」）、29–40「PREFACE TO SECOND EDITION」（末署 39「HENRY FESTING JONES.」、40「120 MAIDA VALE, W.9. 4th December, 1921.」）、41「THE ODYSSEY」半书名行）；blocks 1117–1323（1117「FOOTNOTES:」起全书脚注 [1]–[187]，含 li 块 1205、1272，至末块 1323）。",
+        "块型：h 1（块 0）＋ p 1321 ＋ li 2（1205、1272，均在脚注区）；单元内 p 1075。卷内格式（例卷一 [42,76)）：42「BOOK I」/43 卷目提要/44 起正文。",
+        "量化（单元内）：字符 608,684、词元 118,362；与其余四英译词级 5-gram 双向互覆盖 0.02%–1.16%（最高对 Butcher & Lang 1.16%／1.04%），判为独立译本。"
+      ]
+    },
+    "t39e7b3ef39": {
+      "short": "Butcher & Lang 译本",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1879,
+      "dateText": "1879 初版、第三版序（S. H. Butcher、Andrew Lang 译；Project Gutenberg #1728 电子本）",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1728",
+      "license": "公有领域（Project Gutenberg #1728，S. H. Butcher、Andrew Lang 译）",
+      "licenseClass": "pd",
+      "desc": "Butcher & Lang 散文译本（The Odyssey, done into English prose by S. H. Butcher and A. Lang；Project Gutenberg #1728），1407 块：卷首 1–80（题诗、序言、导论与情节日程表）、正文 24 卷（卷题块 81–1341）、卷末题诗 1405–1406。",
+      "caveat": "卷内夹 42 个 [n] 脚注块、1 个 li 块 954（卷十七内校注）与 1 个插图占位块 512（卷九内「image」），故保持 kind:text 整块区间、不物化 inline。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 → [起,止) 卷题块原文／块号）：1 [81,120)「BOOK I.」/81；2 [120,164)「BOOK II.」/120；3 [164,203)「BOOK III.」/164；4 [203,296)「BOOK IV.」/203；5 [296,339)「BOOK V.」/296；6 [339,364)「BOOK VI.」/339；7 [364,393)「BOOK VII.」/364；8 [393,456)「BOOK VIII.」/393；9 [456,513)「BOOK IX.」/456；10 [513,576)「BOOK X.」/513；11 [576,642)「BOOK XI.」/576；12 [642,688)「BOOK XII.」/642；13 [688,734)「BOOK XIII.」/688；14 [734,773)「BOOK XIV.」/734；15 [773,841)「BOOK XV.」/773；16 [841,901)「BOOK XVI.」/841；17 [901,993)「BOOK XVII.」/901；18 [993,1056)「BOOK XVIII.」/993；19 [1056,1115)「BOOK XIX.」/1056；20 [1115,1179)「BOOK XX.」/1115；21 [1179,1233)「BOOK XXI.」/1179；22 [1233,1304)「BOOK XXII.」/1233；23 [1304,1341)「BOOK XXIII.」/1304；24 [1341,1405)「BOOK XXIV.」/1341（末卷止于块 1404）。",
+        "不入单元：blocks 0（库内标题 h1）、1–80（1–7 书名页「The Odyssey / by Homer / DONE INTO ENGLISH PROSE / by S. H. BUTCHER, M.A. … AND A. LANG, M.A. …」、8「Contents」、9–10 目录、11–12 Andrew Lang 题诗与署名「A. L.」、13「PREFACE.」起至 79 序文与「INTRODUCTION.」含「DAY 1」…「DAY 42 (Books xxiii, xxiv).」、80「The Odyssey」半书名行）；blocks 1405–1406（Andrew Lang 题诗「Homer, thy song men liken to the sea…」与署名「A. L.」）。",
+        "块型：h 1（块 0）＋ p 1405 ＋ li 1（954）；单元内 p 1323 ＋ li 1，另含 42 个以「[n]」起头的脚注 p 块与 512「image」。卷内格式（例卷一 [81,120)）：81「BOOK I.」/82 卷目提要/83 起正文；例卷十七 [901,993) 内 953「[31] πόθι can hardly have a local meaning here…」、954 li「The v. 1. προτὶ = πρὸς is a simpler reading, but by no means certain.」、955 续正文。",
+        "量化（单元内）：字符 715,468、词元 137,135；与其余四英译词级 5-gram 双向互覆盖 0.03%–1.16%（对 Butler 1.04%／1.16%），判为独立译本。"
+      ]
+    },
+    "te443d0d9ba": {
+      "short": "Pope 译本",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1726,
+      "dateText": "1725–1726（Alexander Pope 押韵对句译；Buckley 注本导论；Project Gutenberg #3160 电子本）",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3160",
+      "license": "公有领域（Project Gutenberg #3160，Alexander Pope 译）",
+      "licenseClass": "pd",
+      "desc": "Alexander Pope 诗体译本（The Odyssey of Homer, translated by Alexander Pope；Project Gutenberg #3160），1177 块：卷首 1–82（Buckley 导论）、正文 24 卷（卷题块 83–1135，至末块 1176）。",
+      "caveat": "卷内全为 p 块（含「ARGUMENT.」与散文解题），无 li/hr；每卷卷题后为「ARGUMENT.」与押韵对句诗体正文。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 → [起,止) 卷题块原文／块号）：1 [83,115)「BOOK I.」/83；2 [115,159)「BOOK II.」/115；3 [159,186)「BOOK III.」/159；4 [186,262)「BOOK IV.」/186；5 [262,300)「BOOK V.」/262；6 [300,328)「BOOK VI.」/300；7 [328,359)「BOOK VII.」/328；8 [359,419)「BOOK VIII.」/359；9 [419,454)「BOOK IX.」/419；10 [454,505)「BOOK X.」/454；11 [505,585)「BOOK XI.」/505；12 [585,632)「BOOK XII.」/585；13 [632,675)「BOOK XIII.」/632；14 [675,706)「BOOK XIV.」/675；15 [706,755)「BOOK XV.」/706；16 [755,803)「BOOK XVI.」/755；17 [803,863)「BOOK XVII.」/803；18 [863,915)「BOOK XVIII.」/863；19 [915,963)「BOOK XIX.」/915；20 [963,1009)「BOOK XX.」/963；21 [1009,1051)「BOOK XXI.」/1009；22 [1051,1106)「BOOK XXII.」/1051；23 [1106,1135)「BOOK XXIII.」/1106；24 [1135,1177)「BOOK XXIV.」/1135（末卷止于块 1176）。",
+        "不入单元：blocks 0（库内标题 h1）、1–82（1–3 书名页「The Odyssey / by Homer / Translated by Alexander Pope」、4「Contents」、5 目录一条、6「INTRODUCTION.」起至 81 的 Buckley 导论（80「THEODORE ALOIS BUCKLEY.」、81「Christ Church.」）、82「THE ODYSSEY OF HOMER.」书名行）。卷二十四止于末块 1176，文本无脚注区与卷末附录。",
+        "块型：h 1（块 0）＋ p 1176；单元内 p 1094。卷内格式（例卷一 [83,115)）：83「BOOK I.」/84「ARGUMENT. MINERVA’S DESCENT TO ITHACA.」/85 散文解题/86 起押韵诗体正文。",
+        "量化（单元内）：字符 635,147、词元 115,148；与其余四英译词级 5-gram 双向互覆盖 0.01%–0.09%，判为独立译本。"
+      ]
+    },
+    "t637d6dae34": {
+      "short": "Chapman 译本",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1615,
+      "dateText": "1614–1615（George Chapman 押韵对句译；Project Gutenberg #48895 电子本）",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/48895",
+      "license": "公有领域（Project Gutenberg #48895，George Chapman 译）",
+      "licenseClass": "pd",
+      "desc": "George Chapman 诗体译本（The Odysseys of Homer, translated according to the Greek by George Chapman；Project Gutenberg #48895），552 块：卷首 1–27（献词、题诗与希腊短诗译）、正文 24 卷（卷题块 28–364）、跋诗与同卷所收《蛙鼠之战》371–551。",
+      "caveat": "正文按卷并入超大 p 块（每卷 1–4 块），卷内夹「THE ARGUMENT」「ANOTHER ARGUMENT」、卷末「THE END OF THE … BOOK OF HOMER’S ODYSSEYS.」与 [n] 脚注块（单元内 134 个，希腊文引文有字形讹误如「Παρἁ κληîδος」，照录不改）。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 → [起,止) 卷题块原文／块号）：1 [28,47)「THE FIRST BOOK OF HOMER’S ODYSSEYS」/28；2 [47,55)「THE SECOND BOOK OF HOMER’S ODYSSEYS」/47；3 [55,64)「THE THIRD BOOK OF HOMER’S ODYSSEYS」/55；4 [64,110)「THE FOURTH BOOK OF HOMER’S ODYSSEYS」/64；5 [110,123)「THE FIFTH BOOK OF HOMER’S ODYSSEYS」/110；6 [123,141)「THE SIXTH BOOK OF HOMER’S ODYSSEYS」/123；7 [141,157)「THE SEVENTH BOOK OF HOMER’S ODYSSEYS」/141；8 [157,178)「THE EIGHTH BOOK OF HOMER’S ODYSSEYS」/157；9 [178,198)「THE NINTH BOOK OF HOMER’S ODYSSEYS」/178；10 [198,218)「THE TENTH BOOK OF HOMER’S ODYSSEYS」/198；11 [218,235)「THE ELEVENTH BOOK OF HOMER’S ODYSSEYS」/218；12 [235,247)「THE TWELFTH BOOK OF HOMER’S ODYSSEYS」/235；13 [247,263)「THE THIRTEENTH BOOK OF HOMER’S ODYSSEYS」/247；14 [263,277)「THE FOURTEENTH BOOK OF HOMER’S ODYSSEYS」/263；15 [277,290)「THE FIFTEENTH BOOK OF HOMER’S ODYSSEYS」/277；16 [290,301)「THE SIXTEENTH BOOK OF HOMER’S ODYSSEYS」/290；17 [301,314)「THE SEVENTEENTH BOOK OF HOMER’S ODYSSEYS」/301；18 [314,321)「THE EIGHTEENTH BOOK OF HOMER’S ODYSSEYS」/314；19 [321,331)「THE NINETEENTH BOOK OF HOMER’S ODYSSEYS」/321；20 [331,340)「THE TWENTIETH BOOK OF HOMER’S ODYSSEYS」/331；21 [340,348)「THE TWENTY-FIRST BOOK OF HOMER’S ODYSSEYS」/340；22 [348,355)「THE TWENTY-SECOND BOOK OF HOMER’S ODYSSEYS」/348；23 [355,364)「THE TWENTY-THIRD BOOK OF HOMER’S ODYSSEYS」/355；24 [364,371)「THE TWENTY-FOURTH BOOK OF HOMER’S ODYSSEYS」/364（末卷止于块 370）。",
+        "不入单元：blocks 0（库内标题 h1）、1–27（1–7 书名页「The Odysseys of Homer / by Homer / Translated according to the Greek by George Chapman / London: Published by George Newnes Limited / Southhampton Street Strand W.C. / New York: Published by Charles Scribner’s Sons」、8「Contents」、9 目录一条、10「CHAPMAN’S INTRODUCTION.」起至 27 的献词、题诗与 18「CERTAIN ANCIENT GREEK EPIGRAMS TRANSLATED」）；blocks 371–551（371「“SO WROUGHT DIVINE ULYSSES”」至 377 跋诗「AD DEUM」「DEO OPT. MAX. GLORIA」、378「THE BATRACHOMYOMACHIA」起同卷所收《蛙鼠之战》与献词至 389「THE END OF HOMER’S BATTLE OF FROGS AND MICE.」、392–546 短诗与题赠、547「The Translator’s Epilogue」至 551「FINIS」）。",
+        "块型：h 1（块 0）＋ p 551；单元内全为 p（343 块，含 134 个 [n] 脚注块）。卷内格式（例卷一 [28,47)）：28「THE FIRST BOOK OF HOMER’S ODYSSEYS」/29「THE ARGUMENT」/30 提要诗/…/33 起诗体正文（超大块）/46 末脚注。",
+        "量化（单元内）：字符 761,439、词元 147,299；与其余四英译词级 5-gram 双向互覆盖 0.04%–0.08%，判为独立译本。"
+      ]
+    },
+    "t681d33e21f": {
+      "short": "Cowper 译本",
+      "role": "译文",
+      "lang": "en",
+      "group": "英译",
+      "canBase": false,
+      "year": 1791,
+      "dateText": "1791（William Cowper 无韵诗译；J. M. Dent & Sons / E. P. Dutton 重印；Project Gutenberg #24269 电子本）",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/24269",
+      "license": "公有领域（Project Gutenberg #24269，William Cowper 译）",
+      "licenseClass": "pd",
+      "desc": "William Cowper 无韵诗译本（The Odyssey of Homer, translated into English blank verse by William Cowper；Project Gutenberg #24269），695 块：卷首 1–8、正文 24 卷（卷题块 9–241，含各卷「FOOTNOTES:」注文）、编者附注与出版社书目 254–694。",
+      "caveat": "每卷末有「FOOTNOTES:」行与该卷注文（单元内 [n] 脚注块 114 个）落于卷内；卷二十四末 253「END OF THE ODYSSEY」后 254「NOTES」起为编者附注（NOTE I.–IV.）与 Everyman’s Library 书目，不入单元。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 → [起,止) 卷题块原文／块号）：1 [9,19)「BOOK I」/9；2 [19,25)「BOOK II」/19；3 [25,33)「BOOK III」/25；4 [33,51)「BOOK IV」/33；5 [51,58)「BOOK V」/51；6 [58,65)「BOOK VI」/58；7 [65,73)「BOOK VII」/65；8 [73,84)「BOOK VIII」/73；9 [84,96)「BOOK IX」/84；10 [96,103)「BOOK X」/96；11 [103,124)「BOOK XI」/103；12 [124,132)「BOOK XII」/124；13 [132,140)「BOOK XIII」/132；14 [140,149)「BOOK XIV」/140；15 [149,161)「BOOK XV」/149；16 [161,167)「BOOK XVI」/161；17 [167,179)「BOOK XVII」/167；18 [179,187)「BOOK XVIII」/179；19 [187,198)「BOOK XIX」/187；20 [198,211)「BOOK XX」/198；21 [211,223)「BOOK XXI」/211；22 [223,233)「BOOK XXII」/223；23 [233,241)「BOOK XXIII」/233；24 [241,254)「BOOK XXIV」/241（末卷止于块 253）。",
+        "不入单元：blocks 0（库内标题 h1）、1–8（1「{Transcriber’s note:」、2 说明、3 书名页「THE ODYSSEY OF HOMER Translated by WILLIAM COWPER」、4 出版项、5「TO THE RIGHT HONOURABLE」、6「COUNTESS DOWAGER SPENCER」、7 献词、8 半书名行「THE ODYSSEY OF HOMER TRANSLATED INTO ENGLISH BLANK VERSE」）；blocks 254–694（254「NOTES」、255–267 编者附注 NOTE I.–IV. 末署「F. M. S.」、268 印行题记、269「EVERYMAN’S LIBRARY」起出版社书目至 677（675 hr）、678–694 转录者说明与校字记录，如 680「Book III, line 447. “My frend’s own son” no change made.」）。",
+        "块型：h 1（块 0）＋ p 693 ＋ hr 1（675，在书目区）；单元内 p 245（含 114 个 [n] 脚注块与每卷的「FOOTNOTES:」行）。卷内格式（例卷二十四 [241,254)）：241「BOOK XXIV」/242「ARGUMENT」/243 提要/244 诗体正文（27,183 字符）/245「FOOTNOTES:」/246–252 注文（如 246「[111] Τρίζουσαι—τετριγῦιαι—the ghosts…」）/253「END OF THE ODYSSEY」。",
+        "量化（单元内）：字符 658,912、词元 115,137；与其余四英译词级 5-gram 双向互覆盖 0.05%–0.24%，判为独立译本。"
+      ]
+    },
+    "tf910b1e928": {
+      "short": "希腊文原文（Perseus）",
+      "role": "对读",
+      "lang": "el",
+      "group": "希腊文原文",
+      "canBase": false,
+      "year": -750,
+      "dateText": "约前750年（荷马史诗）；Perseus Digital Library 希腊文校本（canonical-greekLit: tlg0012.tlg002）",
+      "source": "Perseus Digital Library",
+      "url": "",
+      "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+      "licenseClass": "sa",
+      "desc": "希腊文原文（Ὀδύσσεια，Perseus Digital Library canonical-greekLit: tlg0012.tlg002 校本），12109 块：库内标题与「Odyssey」2 个 h 块、正文 12107 个单行诗 p 块；无卷题块、无行号残块。",
+      "caveat": "【授权】非公有领域：licenseClass=sa，CC BY-SA 3.0（Perseus Digital Library），须署名并以相同方式共享；本配置照录其全文、不删改任何一字，特此显著标注。原始 md 仅两个一级标题「奥德赛（希腊文原文，Perseus 校本）」「Odyssey」，无卷题块；卷界由各卷希腊文首行在块首定位（24 个首块见 notes 与各单元 note）；源录文卷十、卷十六、卷二十三各少 1 块（相对通行行数），另有 115 块在诗行中段夹软换行，照录不改。",
+      "align": "marker",
+      "notes": [
+        "卷界（单元号 → [起,止) 卷首行／起块号）：1 [2,446)「ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ」/2；2 [446,880)「ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,」/446；3 [880,1377)「Ἠέλιος δʼ ἀνόρουσε, λιπὼν περικαλλέα λίμνην,」/880；4 [1377,2224)「οἱ δʼ ἷξον κοίλην Λακεδαίμονα κητώεσσαν,」/1377；5 [2224,2717)「Ἠὼς δʼ ἐκ λεχέων παρʼ ἀγαυοῦ Τιθωνοῖο」/2224；6 [2717,3048)「ὣς ὁ μὲν ἔνθα καθεῦδε πολύτλας δῖος Ὀδυσσεὺς」/2717；7 [3048,3395)「ὧς ὁ μὲν ἔνθʼ ἠρᾶτο πολύτλας δῖος Ὀδυσσεύς,」/3048；8 [3395,3981)「ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,」/3395；9 [3981,4547)「τὸν δʼ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·」/3981；10 [4547,5120)「Αἰολίην δʼ ἐς νῆσον ἀφικόμεθʼ· ἔνθα δʼ ἔναιεν」/4547；11 [5120,5760)「αὐτὰρ ἐπεί ῥʼ ἐπὶ νῆα κατήλθομεν ἠδὲ θάλασσαν,」/5120；12 [5760,6213)「αὐτὰρ ἐπεὶ ποταμοῖο λίπεν ῥόον Ὠκεανοῖο」/5760；13 [6213,6653)「ὣς ἔφαθʼ, οἱ δʼ ἄρα πάντες ἀκὴν ἐγένοντο σιωπῇ,」/6213；14 [6653,7186)「αὐτὰρ ὁ ἐκ λιμένος προσέβη τρηχεῖαν ἀταρπὸν」/6653；15 [7186,7743)「ἡ δʼ εἰς εὐρύχορον Λακεδαίμονα Παλλὰς Ἀθήνη」/7186；16 [7743,8223)「τὼ δʼ αὖτʼ ἐν κλισίῃ Ὀδυσεὺς καὶ δῖος ὑφορβὸς」/7743；17 [8223,8829)「ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,」/8223；18 [8829,9257)「ἦλθε δʼ ἐπὶ πτωχὸς πανδήμιος, ὃς κατὰ ἄστυ」/8829；19 [9257,9861)「αὐτὰρ ὁ ἐν μεγάρῳ ὑπελείπετο δῖος Ὀδυσσεύς,」/9257；20 [9861,10255)「αὐτὰρ ὁ ἐν προδόμῳ εὐνάζετο δῖος Ὀδυσσεύς·」/9861；21 [10255,10689)「τῇ δʼ ἄρʼ ἐπὶ φρεσὶ θῆκε θεὰ γλαυκῶπις Ἀθήνη,」/10255；22 [10689,11190)「αὐτὰρ ὁ γυμνώθη ῥακέων πολύμητις Ὀδυσσεύς,」/10689；23 [11190,11561)「γρηῢς δʼ εἰς ὑπερῷʼ ἀνεβήσετο καγχαλόωσα,」/11190；24 [11561,12109)「Ἑρμῆς δὲ ψυχὰς Κυλλήνιος ἐξεκαλεῖτο」/11561（末卷止于块 12108）。",
+        "不入单元：blocks 0–1（0 h1 库内标题「奥德赛（希腊文原文，Perseus 校本）」、1 h1「Odyssey」）；正文自 block 2 起至末块 12108，其后无附录、无索引、无注文区。全部 p 块为单行诗（最长 57 字符），无 li/hr/q 混入，保持 kind:text。",
+        "源数据分块差异（不改原文）：相对通行 12,110 行，卷一 444、卷二 434、卷三 497、卷四 847、卷五 493、卷六 331、卷七 347、卷八 586、卷九 566、卷十一 640、卷十二 453、卷十三 440、卷十四 533、卷十五 557、卷十七 606、卷十八 428、卷十九 604、卷二十 394、卷二十一 434、卷二十二 501、卷二十四 548 与通行行数全同；卷十 573 块（通行 574 行）、卷十六 480 块（481 行）、卷二十三 371 块（372 行）各少 1 块，三卷内最长块 54 字符、无词数异常长块，未能确证系并块抑或源本少行；另 115 块在诗行中段夹软换行（如 485「ὦ γέρον, οὐχ ἑκὰς οὗτος ἀνήρ, τάχα δʼ εἴσεαι／αὐτός,」、7788「ὣς φάθʼ, ὁ δʼ αὖτις ἰὼν κατʼ ἄρʼ ἕζετο· τῷ δὲ／συβώτης.」），照录不改。",
+        "量化（单元内）：字符 526,196、希腊语词元 97,260；与五英译词级 5-gram 互覆盖均 0.00%（跨语言）；licenseClass=sa 照录并标注，见 caveat 与书级 note。"
+      ]
+    }
+  },
+  "units": [
+    {
+      "title": "卷一",
+      "note": "Butler [42,76) 起块「BOOK I」至块 75；Butcher & Lang [81,120) 起块「BOOK I.」至块 119；Pope [83,115) 起块「BOOK I.」至块 114；Chapman [28,47) 起块「THE FIRST BOOK OF HOMER’S ODYSSEYS」至块 46；Cowper [9,19) 起块「BOOK I」至块 18；希腊文 [2,446) 起块「ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ」至块 445。",
+      "refs": {
+        "t6ba5ebf27e": [
+          42,
+          76
+        ],
+        "t39e7b3ef39": [
+          81,
+          120
+        ],
+        "te443d0d9ba": [
+          83,
+          115
+        ],
+        "t637d6dae34": [
+          28,
+          47
+        ],
+        "t681d33e21f": [
+          9,
+          19
+        ],
+        "tf910b1e928": [
+          2,
+          446
+        ]
+      }
+    },
+    {
+      "title": "卷二",
+      "note": "Butler [76,113) 起块「BOOK II」至块 112；Butcher & Lang [120,164) 起块「BOOK II.」至块 163；Pope [115,159) 起块「BOOK II.」至块 158；Chapman [47,55) 起块「THE SECOND BOOK OF HOMER’S ODYSSEYS」至块 54；Cowper [19,25) 起块「BOOK II」至块 24；希腊文 [446,880) 起块「ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,」至块 879。",
+      "refs": {
+        "t6ba5ebf27e": [
+          76,
+          113
+        ],
+        "t39e7b3ef39": [
+          120,
+          164
+        ],
+        "te443d0d9ba": [
+          115,
+          159
+        ],
+        "t637d6dae34": [
+          47,
+          55
+        ],
+        "t681d33e21f": [
+          19,
+          25
+        ],
+        "tf910b1e928": [
+          446,
+          880
+        ]
+      }
+    },
+    {
+      "title": "卷三",
+      "note": "Butler [113,153) 起块「BOOK III」至块 152；Butcher & Lang [164,203) 起块「BOOK III.」至块 202；Pope [159,186) 起块「BOOK III.」至块 185；Chapman [55,64) 起块「THE THIRD BOOK OF HOMER’S ODYSSEYS」至块 63；Cowper [25,33) 起块「BOOK III」至块 32；希腊文 [880,1377) 起块「Ἠέλιος δʼ ἀνόρουσε, λιπὼν περικαλλέα λίμνην,」至块 1376。",
+      "refs": {
+        "t6ba5ebf27e": [
+          113,
+          153
+        ],
+        "t39e7b3ef39": [
+          164,
+          203
+        ],
+        "te443d0d9ba": [
+          159,
+          186
+        ],
+        "t637d6dae34": [
+          55,
+          64
+        ],
+        "t681d33e21f": [
+          25,
+          33
+        ],
+        "tf910b1e928": [
+          880,
+          1377
+        ]
+      }
+    },
+    {
+      "title": "卷四",
+      "note": "Butler [153,236) 起块「BOOK IV」至块 235；Butcher & Lang [203,296) 起块「BOOK IV.」至块 295；Pope [186,262) 起块「BOOK IV.」至块 261；Chapman [64,110) 起块「THE FOURTH BOOK OF HOMER’S ODYSSEYS」至块 109；Cowper [33,51) 起块「BOOK IV」至块 50；希腊文 [1377,2224) 起块「οἱ δʼ ἷξον κοίλην Λακεδαίμονα κητώεσσαν,」至块 2223。",
+      "refs": {
+        "t6ba5ebf27e": [
+          153,
+          236
+        ],
+        "t39e7b3ef39": [
+          203,
+          296
+        ],
+        "te443d0d9ba": [
+          186,
+          262
+        ],
+        "t637d6dae34": [
+          64,
+          110
+        ],
+        "t681d33e21f": [
+          33,
+          51
+        ],
+        "tf910b1e928": [
+          1377,
+          2224
+        ]
+      }
+    },
+    {
+      "title": "卷五",
+      "note": "Butler [236,275) 起块「BOOK V」至块 274；Butcher & Lang [296,339) 起块「BOOK V.」至块 338；Pope [262,300) 起块「BOOK V.」至块 299；Chapman [110,123) 起块「THE FIFTH BOOK OF HOMER’S ODYSSEYS」至块 122；Cowper [51,58) 起块「BOOK V」至块 57；希腊文 [2224,2717) 起块「Ἠὼς δʼ ἐκ λεχέων παρʼ ἀγαυοῦ Τιθωνοῖο」至块 2716。",
+      "refs": {
+        "t6ba5ebf27e": [
+          236,
+          275
+        ],
+        "t39e7b3ef39": [
+          296,
+          339
+        ],
+        "te443d0d9ba": [
+          262,
+          300
+        ],
+        "t637d6dae34": [
+          110,
+          123
+        ],
+        "t681d33e21f": [
+          51,
+          58
+        ],
+        "tf910b1e928": [
+          2224,
+          2717
+        ]
+      }
+    },
+    {
+      "title": "卷六",
+      "note": "Butler [275,303) 起块「BOOK VI」至块 302；Butcher & Lang [339,364) 起块「BOOK VI.」至块 363；Pope [300,328) 起块「BOOK VI.」至块 327；Chapman [123,141) 起块「THE SIXTH BOOK OF HOMER’S ODYSSEYS」至块 140；Cowper [58,65) 起块「BOOK VI」至块 64；希腊文 [2717,3048) 起块「ὣς ὁ μὲν ἔνθα καθεῦδε πολύτλας δῖος Ὀδυσσεὺς」至块 3047。",
+      "refs": {
+        "t6ba5ebf27e": [
+          275,
+          303
+        ],
+        "t39e7b3ef39": [
+          339,
+          364
+        ],
+        "te443d0d9ba": [
+          300,
+          328
+        ],
+        "t637d6dae34": [
+          123,
+          141
+        ],
+        "t681d33e21f": [
+          58,
+          65
+        ],
+        "tf910b1e928": [
+          2717,
+          3048
+        ]
+      }
+    },
+    {
+      "title": "卷七",
+      "note": "Butler [303,334) 起块「BOOK VII」至块 333；Butcher & Lang [364,393) 起块「BOOK VII.」至块 392；Pope [328,359) 起块「BOOK VII.」至块 358；Chapman [141,157) 起块「THE SEVENTH BOOK OF HOMER’S ODYSSEYS」至块 156；Cowper [65,73) 起块「BOOK VII」至块 72；希腊文 [3048,3395) 起块「ὧς ὁ μὲν ἔνθʼ ἠρᾶτο πολύτλας δῖος Ὀδυσσεύς,」至块 3394。",
+      "refs": {
+        "t6ba5ebf27e": [
+          303,
+          334
+        ],
+        "t39e7b3ef39": [
+          364,
+          393
+        ],
+        "te443d0d9ba": [
+          328,
+          359
+        ],
+        "t637d6dae34": [
+          141,
+          157
+        ],
+        "t681d33e21f": [
+          65,
+          73
+        ],
+        "tf910b1e928": [
+          3048,
+          3395
+        ]
+      }
+    },
+    {
+      "title": "卷八",
+      "note": "Butler [334,386) 起块「BOOK VIII」至块 385；Butcher & Lang [393,456) 起块「BOOK VIII.」至块 455；Pope [359,419) 起块「BOOK VIII.」至块 418；Chapman [157,178) 起块「THE EIGHTH BOOK OF HOMER’S ODYSSEYS」至块 177；Cowper [73,84) 起块「BOOK VIII」至块 83；希腊文 [3395,3981) 起块「ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,」至块 3980。",
+      "refs": {
+        "t6ba5ebf27e": [
+          334,
+          386
+        ],
+        "t39e7b3ef39": [
+          393,
+          456
+        ],
+        "te443d0d9ba": [
+          359,
+          419
+        ],
+        "t637d6dae34": [
+          157,
+          178
+        ],
+        "t681d33e21f": [
+          73,
+          84
+        ],
+        "tf910b1e928": [
+          3395,
+          3981
+        ]
+      }
+    },
+    {
+      "title": "卷九",
+      "note": "Butler [386,432) 起块「BOOK IX」至块 431；Butcher & Lang [456,513) 起块「BOOK IX.」至块 512；Pope [419,454) 起块「BOOK IX.」至块 453；Chapman [178,198) 起块「THE NINTH BOOK OF HOMER’S ODYSSEYS」至块 197；Cowper [84,96) 起块「BOOK IX」至块 95；希腊文 [3981,4547) 起块「τὸν δʼ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·」至块 4546。",
+      "refs": {
+        "t6ba5ebf27e": [
+          386,
+          432
+        ],
+        "t39e7b3ef39": [
+          456,
+          513
+        ],
+        "te443d0d9ba": [
+          419,
+          454
+        ],
+        "t637d6dae34": [
+          178,
+          198
+        ],
+        "t681d33e21f": [
+          84,
+          96
+        ],
+        "tf910b1e928": [
+          3981,
+          4547
+        ]
+      }
+    },
+    {
+      "title": "卷十",
+      "note": "Butler [432,483) 起块「BOOK X」至块 482；Butcher & Lang [513,576) 起块「BOOK X.」至块 575；Pope [454,505) 起块「BOOK X.」至块 504；Chapman [198,218) 起块「THE TENTH BOOK OF HOMER’S ODYSSEYS」至块 217；Cowper [96,103) 起块「BOOK X」至块 102；希腊文 [4547,5120) 起块「Αἰολίην δʼ ἐς νῆσον ἀφικόμεθʼ· ἔνθα δʼ ἔναιεν」至块 5119。",
+      "refs": {
+        "t6ba5ebf27e": [
+          432,
+          483
+        ],
+        "t39e7b3ef39": [
+          513,
+          576
+        ],
+        "te443d0d9ba": [
+          454,
+          505
+        ],
+        "t637d6dae34": [
+          198,
+          218
+        ],
+        "t681d33e21f": [
+          96,
+          103
+        ],
+        "tf910b1e928": [
+          4547,
+          5120
+        ]
+      }
+    },
+    {
+      "title": "卷十一",
+      "note": "Butler [483,539) 起块「BOOK XI」至块 538；Butcher & Lang [576,642) 起块「BOOK XI.」至块 641；Pope [505,585) 起块「BOOK XI.」至块 584；Chapman [218,235) 起块「THE ELEVENTH BOOK OF HOMER’S ODYSSEYS」至块 234；Cowper [103,124) 起块「BOOK XI」至块 123；希腊文 [5120,5760) 起块「αὐτὰρ ἐπεί ῥʼ ἐπὶ νῆα κατήλθομεν ἠδὲ θάλασσαν,」至块 5759。",
+      "refs": {
+        "t6ba5ebf27e": [
+          483,
+          539
+        ],
+        "t39e7b3ef39": [
+          576,
+          642
+        ],
+        "te443d0d9ba": [
+          505,
+          585
+        ],
+        "t637d6dae34": [
+          218,
+          235
+        ],
+        "t681d33e21f": [
+          103,
+          124
+        ],
+        "tf910b1e928": [
+          5120,
+          5760
+        ]
+      }
+    },
+    {
+      "title": "卷十二",
+      "note": "Butler [539,580) 起块「BOOK XII」至块 579；Butcher & Lang [642,688) 起块「BOOK XII.」至块 687；Pope [585,632) 起块「BOOK XII.」至块 631；Chapman [235,247) 起块「THE TWELFTH BOOK OF HOMER’S ODYSSEYS」至块 246；Cowper [124,132) 起块「BOOK XII」至块 131；希腊文 [5760,6213) 起块「αὐτὰρ ἐπεὶ ποταμοῖο λίπεν ῥόον Ὠκεανοῖο」至块 6212。",
+      "refs": {
+        "t6ba5ebf27e": [
+          539,
+          580
+        ],
+        "t39e7b3ef39": [
+          642,
+          688
+        ],
+        "te443d0d9ba": [
+          585,
+          632
+        ],
+        "t637d6dae34": [
+          235,
+          247
+        ],
+        "t681d33e21f": [
+          124,
+          132
+        ],
+        "tf910b1e928": [
+          5760,
+          6213
+        ]
+      }
+    },
+    {
+      "title": "卷十三",
+      "note": "Butler [580,620) 起块「BOOK XIII」至块 619；Butcher & Lang [688,734) 起块「BOOK XIII.」至块 733；Pope [632,675) 起块「BOOK XIII.」至块 674；Chapman [247,263) 起块「THE THIRTEENTH BOOK OF HOMER’S ODYSSEYS」至块 262；Cowper [132,140) 起块「BOOK XIII」至块 139；希腊文 [6213,6653) 起块「ὣς ἔφαθʼ, οἱ δʼ ἄρα πάντες ἀκὴν ἐγένοντο σιωπῇ,」至块 6652。",
+      "refs": {
+        "t6ba5ebf27e": [
+          580,
+          620
+        ],
+        "t39e7b3ef39": [
+          688,
+          734
+        ],
+        "te443d0d9ba": [
+          632,
+          675
+        ],
+        "t637d6dae34": [
+          247,
+          263
+        ],
+        "t681d33e21f": [
+          132,
+          140
+        ],
+        "tf910b1e928": [
+          6213,
+          6653
+        ]
+      }
+    },
+    {
+      "title": "卷十四",
+      "note": "Butler [620,657) 起块「BOOK XIV」至块 656；Butcher & Lang [734,773) 起块「BOOK XIV.」至块 772；Pope [675,706) 起块「BOOK XIV.」至块 705；Chapman [263,277) 起块「THE FOURTEENTH BOOK OF HOMER’S ODYSSEYS」至块 276；Cowper [140,149) 起块「BOOK XIV」至块 148；希腊文 [6653,7186) 起块「αὐτὰρ ὁ ἐκ λιμένος προσέβη τρηχεῖαν ἀταρπὸν」至块 7185。",
+      "refs": {
+        "t6ba5ebf27e": [
+          620,
+          657
+        ],
+        "t39e7b3ef39": [
+          734,
+          773
+        ],
+        "te443d0d9ba": [
+          675,
+          706
+        ],
+        "t637d6dae34": [
+          263,
+          277
+        ],
+        "t681d33e21f": [
+          140,
+          149
+        ],
+        "tf910b1e928": [
+          6653,
+          7186
+        ]
+      }
+    },
+    {
+      "title": "卷十五",
+      "note": "Butler [657,707) 起块「BOOK XV」至块 706；Butcher & Lang [773,841) 起块「BOOK XV.」至块 840；Pope [706,755) 起块「BOOK XV.」至块 754；Chapman [277,290) 起块「THE FIFTEENTH BOOK OF HOMER’S ODYSSEYS」至块 289；Cowper [149,161) 起块「BOOK XV」至块 160；希腊文 [7186,7743) 起块「ἡ δʼ εἰς εὐρύχορον Λακεδαίμονα Παλλὰς Ἀθήνη」至块 7742。",
+      "refs": {
+        "t6ba5ebf27e": [
+          657,
+          707
+        ],
+        "t39e7b3ef39": [
+          773,
+          841
+        ],
+        "te443d0d9ba": [
+          706,
+          755
+        ],
+        "t637d6dae34": [
+          277,
+          290
+        ],
+        "t681d33e21f": [
+          149,
+          161
+        ],
+        "tf910b1e928": [
+          7186,
+          7743
+        ]
+      }
+    },
+    {
+      "title": "卷十六",
+      "note": "Butler [707,754) 起块「BOOK XVI」至块 753；Butcher & Lang [841,901) 起块「BOOK XVI.」至块 900；Pope [755,803) 起块「BOOK XVI.」至块 802；Chapman [290,301) 起块「THE SIXTEENTH BOOK OF HOMER’S ODYSSEYS」至块 300；Cowper [161,167) 起块「BOOK XVI」至块 166；希腊文 [7743,8223) 起块「τὼ δʼ αὖτʼ ἐν κλισίῃ Ὀδυσεὺς καὶ δῖος ὑφορβὸς」至块 8222。",
+      "refs": {
+        "t6ba5ebf27e": [
+          707,
+          754
+        ],
+        "t39e7b3ef39": [
+          841,
+          901
+        ],
+        "te443d0d9ba": [
+          755,
+          803
+        ],
+        "t637d6dae34": [
+          290,
+          301
+        ],
+        "t681d33e21f": [
+          161,
+          167
+        ],
+        "tf910b1e928": [
+          7743,
+          8223
+        ]
+      }
+    },
+    {
+      "title": "卷十七",
+      "note": "Butler [754,819) 起块「BOOK XVII」至块 818；Butcher & Lang [901,993) 起块「BOOK XVII.」至块 992；Pope [803,863) 起块「BOOK XVII.」至块 862；Chapman [301,314) 起块「THE SEVENTEENTH BOOK OF HOMER’S ODYSSEYS」至块 313；Cowper [167,179) 起块「BOOK XVII」至块 178；希腊文 [8223,8829) 起块「ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,」至块 8828。",
+      "refs": {
+        "t6ba5ebf27e": [
+          754,
+          819
+        ],
+        "t39e7b3ef39": [
+          901,
+          993
+        ],
+        "te443d0d9ba": [
+          803,
+          863
+        ],
+        "t637d6dae34": [
+          301,
+          314
+        ],
+        "t681d33e21f": [
+          167,
+          179
+        ],
+        "tf910b1e928": [
+          8223,
+          8829
+        ]
+      }
+    },
+    {
+      "title": "卷十八",
+      "note": "Butler [819,862) 起块「BOOK XVIII」至块 861；Butcher & Lang [993,1056) 起块「BOOK XVIII.」至块 1055；Pope [863,915) 起块「BOOK XVIII.」至块 914；Chapman [314,321) 起块「THE EIGHTEENTH BOOK OF HOMER’S ODYSSEYS」至块 320；Cowper [179,187) 起块「BOOK XVIII」至块 186；希腊文 [8829,9257) 起块「ἦλθε δʼ ἐπὶ πτωχὸς πανδήμιος, ὃς κατὰ ἄστυ」至块 9256。",
+      "refs": {
+        "t6ba5ebf27e": [
+          819,
+          862
+        ],
+        "t39e7b3ef39": [
+          993,
+          1056
+        ],
+        "te443d0d9ba": [
+          863,
+          915
+        ],
+        "t637d6dae34": [
+          314,
+          321
+        ],
+        "t681d33e21f": [
+          179,
+          187
+        ],
+        "tf910b1e928": [
+          8829,
+          9257
+        ]
+      }
+    },
+    {
+      "title": "卷十九",
+      "note": "Butler [862,903) 起块「BOOK XIX」至块 902；Butcher & Lang [1056,1115) 起块「BOOK XIX.」至块 1114；Pope [915,963) 起块「BOOK XIX.」至块 962；Chapman [321,331) 起块「THE NINETEENTH BOOK OF HOMER’S ODYSSEYS」至块 330；Cowper [187,198) 起块「BOOK XIX」至块 197；希腊文 [9257,9861) 起块「αὐτὰρ ὁ ἐν μεγάρῳ ὑπελείπετο δῖος Ὀδυσσεύς,」至块 9860。",
+      "refs": {
+        "t6ba5ebf27e": [
+          862,
+          903
+        ],
+        "t39e7b3ef39": [
+          1056,
+          1115
+        ],
+        "te443d0d9ba": [
+          915,
+          963
+        ],
+        "t637d6dae34": [
+          321,
+          331
+        ],
+        "t681d33e21f": [
+          187,
+          198
+        ],
+        "tf910b1e928": [
+          9257,
+          9861
+        ]
+      }
+    },
+    {
+      "title": "卷二十",
+      "note": "Butler [903,941) 起块「BOOK XX」至块 940；Butcher & Lang [1115,1179) 起块「BOOK XX.」至块 1178；Pope [963,1009) 起块「BOOK XX.」至块 1008；Chapman [331,340) 起块「THE TWENTIETH BOOK OF HOMER’S ODYSSEYS」至块 339；Cowper [198,211) 起块「BOOK XX」至块 210；希腊文 [9861,10255) 起块「αὐτὰρ ὁ ἐν προδόμῳ εὐνάζετο δῖος Ὀδυσσεύς·」至块 10254。",
+      "refs": {
+        "t6ba5ebf27e": [
+          903,
+          941
+        ],
+        "t39e7b3ef39": [
+          1115,
+          1179
+        ],
+        "te443d0d9ba": [
+          963,
+          1009
+        ],
+        "t637d6dae34": [
+          331,
+          340
+        ],
+        "t681d33e21f": [
+          198,
+          211
+        ],
+        "tf910b1e928": [
+          9861,
+          10255
+        ]
+      }
+    },
+    {
+      "title": "卷二十一",
+      "note": "Butler [941,985) 起块「BOOK XXI」至块 984；Butcher & Lang [1179,1233) 起块「BOOK XXI.」至块 1232；Pope [1009,1051) 起块「BOOK XXI.」至块 1050；Chapman [340,348) 起块「THE TWENTY-FIRST BOOK OF HOMER’S ODYSSEYS」至块 347；Cowper [211,223) 起块「BOOK XXI」至块 222；希腊文 [10255,10689) 起块「τῇ δʼ ἄρʼ ἐπὶ φρεσὶ θῆκε θεὰ γλαυκῶπις Ἀθήνη,」至块 10688。",
+      "refs": {
+        "t6ba5ebf27e": [
+          941,
+          985
+        ],
+        "t39e7b3ef39": [
+          1179,
+          1233
+        ],
+        "te443d0d9ba": [
+          1009,
+          1051
+        ],
+        "t637d6dae34": [
+          340,
+          348
+        ],
+        "t681d33e21f": [
+          211,
+          223
+        ],
+        "tf910b1e928": [
+          10255,
+          10689
+        ]
+      }
+    },
+    {
+      "title": "卷二十二",
+      "note": "Butler [985,1039) 起块「BOOK XXII」至块 1038；Butcher & Lang [1233,1304) 起块「BOOK XXII.」至块 1303；Pope [1051,1106) 起块「BOOK XXII.」至块 1105；Chapman [348,355) 起块「THE TWENTY-SECOND BOOK OF HOMER’S ODYSSEYS」至块 354；Cowper [223,233) 起块「BOOK XXII」至块 232；希腊文 [10689,11190) 起块「αὐτὰρ ὁ γυμνώθη ῥακέων πολύμητις Ὀδυσσεύς,」至块 11189。",
+      "refs": {
+        "t6ba5ebf27e": [
+          985,
+          1039
+        ],
+        "t39e7b3ef39": [
+          1233,
+          1304
+        ],
+        "te443d0d9ba": [
+          1051,
+          1106
+        ],
+        "t637d6dae34": [
+          348,
+          355
+        ],
+        "t681d33e21f": [
+          223,
+          233
+        ],
+        "tf910b1e928": [
+          10689,
+          11190
+        ]
+      }
+    },
+    {
+      "title": "卷二十三",
+      "note": "Butler [1039,1070) 起块「BOOK XXIII」至块 1069；Butcher & Lang [1304,1341) 起块「BOOK XXIII.」至块 1340；Pope [1106,1135) 起块「BOOK XXIII.」至块 1134；Chapman [355,364) 起块「THE TWENTY-THIRD BOOK OF HOMER’S ODYSSEYS」至块 363；Cowper [233,241) 起块「BOOK XXIII」至块 240；希腊文 [11190,11561) 起块「γρηῢς δʼ εἰς ὑπερῷʼ ἀνεβήσετο καγχαλόωσα,」至块 11560。",
+      "refs": {
+        "t6ba5ebf27e": [
+          1039,
+          1070
+        ],
+        "t39e7b3ef39": [
+          1304,
+          1341
+        ],
+        "te443d0d9ba": [
+          1106,
+          1135
+        ],
+        "t637d6dae34": [
+          355,
+          364
+        ],
+        "t681d33e21f": [
+          233,
+          241
+        ],
+        "tf910b1e928": [
+          11190,
+          11561
+        ]
+      }
+    },
+    {
+      "title": "卷二十四",
+      "note": "Butler [1070,1117) 起块「BOOK XXIV」至块 1116；Butcher & Lang [1341,1405) 起块「BOOK XXIV.」至块 1404；Pope [1135,1177) 起块「BOOK XXIV.」至块 1176；Chapman [364,371) 起块「THE TWENTY-FOURTH BOOK OF HOMER’S ODYSSEYS」至块 370；Cowper [241,254) 起块「BOOK XXIV」至块 253；希腊文 [11561,12109) 起块「Ἑρμῆς δὲ ψυχὰς Κυλλήνιος ἐξεκαλεῖτο」至块 12108。",
+      "refs": {
+        "t6ba5ebf27e": [
+          1070,
+          1117
+        ],
+        "t39e7b3ef39": [
+          1341,
+          1405
+        ],
+        "te443d0d9ba": [
+          1135,
+          1177
+        ],
+        "t637d6dae34": [
+          364,
+          371
+        ],
+        "t681d33e21f": [
+          241,
+          254
+        ],
+        "tf910b1e928": [
+          11561,
+          12109
+        ]
+      }
+    }
+  ]
+}

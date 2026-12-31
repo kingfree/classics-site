@@ -1,0 +1,403 @@
+{
+ "book": "03_希腊罗马基督教/上帝之城",
+ "title": "上帝之城",
+ "unitLabel": "卷",
+ "base": "t5ae602eae2",
+ "align": "manual",
+ "groups": [
+  "拉丁文原本",
+  "英译（Dods）"
+ ],
+ "note": "以拉丁文原本（t5ae602eae2，archive.org 扫描本，Leipzig: Tauchnitz 1825 年两册合扫 OCR）为底本，与 Marcus Dods 英译本卷一（t14d517ea01，Project Gutenberg #45304，卷一至卷十三）、卷二（t7f578f53f2，PG #45305，卷十四至卷二十二）按「卷」层级对读，立 22 个单元，unitLabel「卷」，单元序号＝卷次 1–22，title 作「卷一」…「卷二十二」。\n\n一、换册点实测（本批主要难点）：① 拉丁本为单文件（5039 块）但实含两册，册界落在卷十三／卷十四之间，与 Dods 两册之切分一致，故三文件均可按卷安全对齐、无「一卷跨两文件」之情况。拉丁本实测：卷首块 0–40（块 0 库内书名、块 1–2 扫描书衣「Theology library」「SCHOOL OF THEOLOGY AT CLAREMONT」、块 3–36 书衣与藏书印残页（含块 37 为《Retractationes》摘录残行「in duodecim posterioribus redarguamus adversa…」）、块 38–40「DIVI AVRELII AVGVSTINI HIPPONENSIS EPISCOPI AD MARCELLINVM,」题名行）；正文卷一自块 41「CO N TRA PA GA NOS LIBER PRIMVS.」（次块 42「PRAEFATIO De suscepti operis consilio et argumento.」）起；卷一至卷十三正文止于块 2269；块 2270「ELENCHVS」／2271「OPERIS DE CIVIT…」起为第一册卷末索引（卷至卷十三逐章目录「LIBER PRIMVS.」块 2272 … 「LIBER TERTIVS DECIMVS.」块 2624，至块 2641 止）；块 2642–2647 为第二册半题「AVGVSTINI HIPPONENSIS EPISCOPI DE CIVITATE DEI LIBRI XXII. TOMVS II. CONTINET LIBB. XIV—XXII.」（此块即源内自证：第二册含卷十四至卷二十二）、块 2648–2649「LIPSIAE SVMTIBVS ET TYPIS CAROLI TAVCHNITII」「1825」、块 2650–2652 第二册题名残行；第二册正文自块 2653「…LIBER QVARTVS DECIMVS.」起，卷十四至卷二十二正文止于块 4746（卷二十二末「gratias congratulates agant. Amen.」）；块 4747–4748「ELEN」「CHVS」、4749 起为第二册卷末索引（块 4750「LIBERQVARTVSDECIMVS.」…至块 5038 装订残块）。22 个卷题块块号实测为 41、277、438、607、765、966、1120、1334、1516、1638、1815、1979、2132、2653、2836、3060、3298、3503、3877、4053、4290、4490（原文依次作 LIBER PRIMVS／SECVNDVS／TERTIVS／QVARTVS／QVINTVS／SEXTVS／SEPTIMVS／OCTAVVS／NONVS／DECIMVS／VNDECIMVS／DVODECIMVS／DECIMVS TERTIVS／QVARTVS DECIMVS／QVINTVS DECIMVS／SEXTVS DECIMVS／DECIMVS SEPTIMVS／DECIMVS OCTAVVS／DECIMVS NONVS／VIGESIMVS／VIGESIMVS PRIMVS／VIGESIMVS SECVNDVS，序号单调、无缺、无重）；旁证为逐页页眉实测——「DE CIVITATE DEI LIB. n」式页眉自块 47「…LIB. I. 5」连续推进至块 4707「…LIB. XXII 417」，其中块 2266 页眉「DE CIVITATE DEI LIB. XIII 413」之后下一枚页眉为块 2662「DE CIVITATE DEI LIB. XIV 3」（页码重起为 3），恰与两册换册点吻合。② Dods 译本两册换册点亦在卷十三／卷十四：卷一册（t14d517ea01，1742 块）13 个卷题块 95「BOOK FIRST.」、266「BOOK SECOND.」、379「BOOK THIRD.」、511「BOOK FOURTH.」、617「BOOK FIFTH.」、748「BOOK SIXTH.」、820「BOOK SEVENTH.」、965「BOOK EIGHTH.」、1074「BOOK NINTH.」、1166「BOOK TENTH.」、1323「BOOK ELEVENTH.」、1480「BOOK TWELFTH.」、1603「BOOK THIRTEENTH.」；卷二册（t7f578f53f2，3861 块）9 个卷题块 56「BOOK FOURTEENTH.」、271「BOOK FIFTEENTH.」、448「BOOK SIXTEENTH.」、682「BOOK SEVENTEENTH.」、909「BOOK EIGHTEENTH.」、1175「BOOK NINETEENTH.」、1303「BOOK TWENTIETH.」、1579「BOOK TWENTY-FIRST.」、1791「BOOK TWENTY-SECOND.」。即卷一册覆盖单元 1–13、卷二册覆盖单元 14–22，无一卷横跨两文件。\n\n二、底本选择：拉丁本单文件覆盖 22/22 单元，正文 OCR 质量可用（抽样：块 2656「…iximus iam in superioribus libris, ad humanum genus, non solum naturae similitudine sociandum…」、块 2660、2663、4734 等为可读拉丁正文，唯首字母饰线偶佚），故取为底本（canBase:true）；Dods 两册为 1871 年 Edinburgh: T. & T. Clark 排印本电子化（卷一册/卷二册各只覆盖 13／9 卷），role＝译文、canBase:false（覆盖不全，不宜作底本）；若改以 Dods 卷一册为底本，改 base 为 t14d517ea01 即可，但底本将只覆盖 13 个单元。\n\n三、OCR 留痕（照录不改，未改一字）：拉丁本正文夹页眉页码块（如块 2266「DE CIVITATE DEI LIB. XIII 413」、块 170? 类）、装订与版面残块（如块 2654「C ALPUT-.IE」为「CAPUT I.」讹形、块 2653 卷题前的装饰行残字「C90 UN UTUR A P\"A\"Q'UA-N O'S」、块 4703「!」、块 4722「D4?」、块 4712「II.」）；OCR 讹形如块 1334「LIBER OCTAVYV S.」、块 1979「LIBER DVODECIMVVS.」、块 1855「DE CIVITATE DELI LIB. XI. 329」等均照录；catalog 对该本记有 mojibake 警告「疑似误修已跳过（保留原样）：É£→ɣ」，源已按原样保留，本配置亦不改。Dods 两册为 PG 排印本，正文夹「[1]」「[2]」式注（PG 作独立 p 块）与卷末「FOOTNOTES:」区，照录不改；卷内 li 块（卷一册 li×370、卷二册 li×294）与卷二册的 hr 块（4 个，皆在书末 INDEXES 内）使两册必须以整块区间、保持 kind:text。四文本块型实测：拉丁本 h 1（块 0）／p 4934／li 104；Dods 卷一册 h 1／p 1371／li 370；Dods 卷二册 h 1／p 3562／li 294／hr 4。\n\n四、单元边界与单元外内容：一律以本卷卷题块起、止于下一卷卷题块之前。拉丁本：块 0–40 不入单元（理由见上）；卷十三止于块 2270 之前（不收第一册卷末索引与第二册书名页，即块 2270–2652）；卷十四起于块 2653（该块虽夹装饰行残字，仍是第二册卷十四卷题块，不做字符级切分）；卷二十二止于块 4747 之前（不收第二册卷末索引 4747–5038）。Dods 卷一册：块 0–94 不入单元＝库内书名 0、书名页 1–24（「THE WORKS OF AURELIUS AUGUSTINE, BISHOP OF HIPPO. A NEW TRANSLATION. Edited by the REV. MARCUS DODS, M.A. VOLUME I. EDINBURGH: T. & T. CLARK…MDCCCLXXI.」与卷二译者分工说明 24）、CONTENTS 25–53（卷一至卷十三提要与页数）、编者导论 54–68 及其注 69–93、块 94「THE CITY OF GOD.」（全书书名行，与块 95「BOOK FIRST.」相邻，按单元边界原则归入单元 1 首）、块 1730–1741＝出版社书目广告（块 1730「LIST OF WORKS PUBLISHED BY T. & T. CLARK, EDINBURGH.」…1737）与 Transcriber's Notes 1738–1741（故卷十三止于块 1730 之前，仍收其卷末注 1669–1729）；Dods 卷二册：块 0–55 不入单元＝库内书名 0、订阅者通告 1–12（「TO SUBSCRIBERS.」）、书名页 13–34（含 30「VOLUME II.」、32–33 出版项、34 译者分工）、CONTENTS 35–54（卷十四至卷二十二）、块 55「THE CITY OF GOD.」；卷二十二止于块 2005 之前（不收 2005 起「INDEXES.」＝圣经引文索引 2006 起、主题索引、块 3806「MURRAY AND GIBB, EDINBURGH, PRINTERS TO HER MAJESTY'S STATIONERY OFFICE.」排印题记、出版社广告（块 3807 起）与 Transcribers Notes（块 3857–3860），亦不收其中 4 个 hr 块 2486、2528、3816、3824）。各册卷末注（「FOOTNOTES:」块：Dods 卷一册 69、209、344、469、588、704、800、918、1035、1130、1246、1399、1547、1669；卷二册 140、355、559、754、1052、1248、1399、1679、1906）皆落在本卷正文之后、下一卷卷题之前，随所在卷照录。\n\n五、对齐可靠性：三文件按卷对齐的依据是「卷题块序列两两互证」——拉丁 22 个 LIBER 卷题块（序号 1–22 单调无缺）、Dods 13＋9 个 BOOK 卷题块（序数词 FIRST–TWENTY-SECOND 单调无缺）、拉丁页眉「LIB. n」逐页连续（I→XXII，且在卷十三／十四处页码重起），三者卷次一一对应，无需按正文内容匹配，故不存在「跨语言相似度低」导致的定位不确定。转录正文的跨语言 5-gram 覆盖天然偏低，仅作留痕不作判据（见交付报告 crosscheck 数字）。跨语言组合前端不做字级异文比对，只并排显示，属预期；Dods 两册同为英文，二者可做字级异文比对（同一译者同一译本的两册）。\n\n六、许可：三本 licenseClass 均为 pd（公有领域）；拉丁本为 archive.org 扫描本、Dods 两册为 Project Gutenberg 电子本，无 restricted 文本。另作独立校验（不依赖共用语汇）：逐卷去空白字数比对——拉丁本 22 卷与 Dods 卷一册（1–13）＋卷二册（14–22）的逐卷字数序列皮尔逊相关 r＝0.986（故意错位 i→i+1 为 r＝0.365），与卷题序数序列互证，确认 22 卷对齐无错位。",
+ "versions": {
+  "t5ae602eae2": {
+   "short": "拉丁文原本",
+   "role": "底本",
+   "lang": "la",
+   "group": "拉丁文原本",
+   "canBase": true,
+   "year": 413,
+   "dateText": "413—426 年成书；本对读用 archive.org 扫描本（Leipzig: Taubnitz 1825 年两册合扫，OCR，decivitatedeilib0000augu_djvu.txt）",
+   "desc": "《De Civitate Dei Libri XXII》拉丁文原本，archive.org 扫描本（1825 年两册合扫）；5039 块，单文件含全 22 卷（两册：卷一至卷十三、卷十四至卷二十二），本对读底本，覆盖 22/22 单元。",
+   "caveat": "OCR 扫描本未经校对：页眉页码块、装订/版面残块（如块 2653 卷题前装饰行残字、块 4703「!」、块 4722「D4?」）与讹形（如块 2654「C ALPUT-.IE」＝CAPUT I.、块 1334「LIBER OCTAVYV S.」）一律照录不改；块型含 li×104，故保持 kind:text；两册的卷末索引「ELENCHVS LIBRORVM ET CAPITVM」（块 2270–2641、4747–5038）与第二册书名页（2642–2652）不入单元。",
+   "notes": [
+    "本本结构：5039 块，h×1（块 0 库内书名）、p×4934、li×104。",
+    "两册之界：第一册正文卷一至卷十三＝块 41–2269；块 2270「ELENCHVS」起第一册卷末索引（卷至卷十三）至块 2641；块 2642–2647 第二册半题「AVGVSTINI HIPPONENSIS EPISCOPI DE CIVITATE DEI LIBRI XXII. TOMVS II. CONTINET LIBB. XIV—XXII.」、块 2648–2649「LIPSIAE SVMTIBVS ET TYPIS CAROLI TAVCHNITII」「1825」、块 2650–2652 题名残行；第二册正文卷十四至卷二十二＝块 2653–4746；块 4747–4748「ELEN」「CHVS」起第二册卷末索引至块 5038。",
+    "卷界（单元号 [起,止) 块号，均整块区间）：1 [41,277)、2 [277,438)、3 [438,607)、4 [607,765)、5 [765,966)、6 [966,1120)、7 [1120,1334)、8 [1334,1516)、9 [1516,1638)、10 [1638,1815)、11 [1815,1979)、12 [1979,2132)、13 [2132,2270)、14 [2653,2836)、15 [2836,3060)、16 [3060,3298)、17 [3298,3503)、18 [3503,3877)、19 [3877,4053)、20 [4053,4290)、21 [4290,4490)、22 [4490,4747)。卷题块原文（照录 OCR 原形）：41「CO N TRA PA GA NOS LIBER PRIMVS.」、277「LIBER SECVNDVS UG A.P. Vn T LE」、438「LIBER TERTIVS. CAP V T- I.」、607「LIBER QVARTVS. CAPVT IL」、765「LIBER QVINTVS.」、966「LIBER SEXTVS&」、1120「LIBER SEPTIMVS.」、1334「LIBER OCTAVYV S.」、1516「LIBER NONVS. 3」、1638「LIBER DECIMVS. CAPVT」、1815「LIBER VNDECIMVS. QA pEVe TORTE」、1979「LIBER DVODECIMVYS. CAPVT I」、2132「LIBER DECIMVS TERTIVS. CQuA P*YpP」、2653「C90 UN UTUR A P…\nLIBER QVARTVS DECIMVS.」、2836「LIBER QVINTVS DECIMVYS. CAPVT L」、3060「LIBER SEXTVS DECIMVS. CQr-A-PLV T.」、3298「LIBER DECIMVS SEPTIMYVS.」、3503「LIBER DECIMVS OCTAYVS. CAPVT L」、3877「LIBER DECIMVS NONVS. CAPVT L」、4053「LIBER VIGESIMVS.」、4290「LIBER VIGESIMVS PRIMVS. CAPVT L」、4490「LIBER VIGESIMVS SECVNDVS. CAPVT IL」。",
+    "页眉旁证：块 47「…LIB. I. 5」、110「…LIB. L 1」、191「…LIB. IL 23」、282「…LIB. II. 39」、434「…LIB. III. 69」、610「…LIB. IV. 103」、762「…LIB. V. 133」、963「…LIB. VI. 169」、1131「…LIB. VII 191」、1331「…LIB. VIII. 223」、1514「…LIB. IX. X 257」、1635「…LIB. X. 279」、1817「…LIB. XI. 321」、1982「…LIB. XII. 355」、2154「…LIB. XIII. 389」、2266「…LIB. XIII 413」→ 2662「…LIB. XIV 3」、2833「…LIB. XV. 37」、3057「…LIB. XVI. 79」、3297「…LIB. XVII. 129」、3510「…LIB. XVIII. 169」、3874「…LIB. XIX. 229」、4059「…LIB. XX. 271」、4293「…LIB. XXI. 325」、4487「…LIB. XXII. 369」、4707「…LIB. XXII 417」，连续推进且卷十三→十四处页码重起（413→3），与两册换册点吻合。",
+    "卷首块 0–40 不入单元：块 0 库内书名、块 1「Theology library」、块 2「SCHOOL OF TH ECLOGY AT CLAREMONT…」（藏书印）、块 3–36 书衣与印鉴残页（含块 37《Retractationes》摘录残行）、块 38–40 装订与题名残行「DIVI AVRELII AVGVSTINI HIPPONENSIS EPISCOPI AD MARCELLINVM,」。",
+    "卷内照录的残块示例：块 2654「C ALPUT-.IE」、块 2662 页眉、块 4703「!」、块 4712「II.」、块 4722「D4?」、块 2653 装饰行；其余 OCR 讹形与页眉残块散见各卷，均照录、未改一字。"
+   ]
+  },
+  "t14d517ea01": {
+   "short": "Dods 译本卷一",
+   "role": "译文",
+   "lang": "en",
+   "group": "英译（Dods）",
+   "canBase": false,
+   "year": 1871,
+   "dateText": "1871（Edinburgh: T. & T. Clark；Marcus Dods 等译，The Works of Aurelius Augustine, A New Translation, Volume I）；Project Gutenberg #45304",
+   "desc": "《The City of God》Volume I，Marcus Dods 等英译（Books IV、XVII、XVIII 由 George Wilson 译，Books V–VIII 由 J. J. Smith 译，见块 24），Project Gutenberg #45304，1742 块；覆盖 13/22 单元（卷一至卷十三）。",
+   "caveat": "仅卷一至卷十三，缺卷十四至卷二十二（单元 14–22 缺此单元，因该册止于卷十三，块 1603–1729）；源数据仅 1 个 h 块（块 0 库内书名），卷题一律为 p 块（「BOOK FIRST.」「BOOK SECOND.」…「BOOK THIRTEENTH.」），故单元首块非 h；含 li×370，保持 kind:text；不覆盖全书，故 canBase:false。",
+   "notes": [
+    "本本结构：1742 块，h×1（块 0）、p×1371、li×370。",
+    "卷首（不入单元）：块 0–94＝库内书名 0、书名页 1–24（「THE WORKS OF AURELIUS AUGUSTINE, BISHOP OF HIPPO. A NEW TRANSLATION.」、编者与译者 6–24、21「VOLUME I.」、22–23「EDINBURGH: T. & T. CLARK, 38, GEORGE STREET.」「MDCCCLXXI.」、24 卷二译者分工）、CONTENTS 25–53（块 25「CONTENTS.」、26「BOOK I.」、27「PAGE」、28 提要…、53「BOOK XIII.」类，共 13 卷）、编者导论 54–68、其注 69–93（块 69「FOOTNOTES:」、70「[1] A.D. 410.」…93）、块 94「THE CITY OF GOD.」。",
+    "卷界（单元 1–13，[起,止) 块号；卷题块原文）：1 [95,266)「BOOK FIRST.」、2 [266,379)「BOOK SECOND.」、3 [379,511)「BOOK THIRD.」、4 [511,617)「BOOK FOURTH.[155]」、5 [617,748)「BOOK FIFTH.[183]」、6 [748,820)「BOOK SIXTH.」、7 [820,965)「BOOK SEVENTH.」、8 [965,1074)「BOOK EIGHTH.」、9 [1074,1166)「BOOK NINTH.」、10 [1166,1323)「BOOK TENTH.」、11 [1323,1480)「BOOK ELEVENTH.」、12 [1480,1603)「BOOK TWELFTH.」、13 [1603,1730)「BOOK THIRTEENTH.」。每卷卷题块后紧接「ARGUMENT.」（块 96、267、380、512、618、749、821、966、1075、1167、1324、1481、1604）与卷内分章提要，随卷照录。",
+    "卷末注：本题各卷末「FOOTNOTES:」块（69、209、344、469、588、704、800、918、1035、1130、1246、1399、1547、1669）落在本卷正文之后、下一卷卷题之前，随所在卷照录（如卷十三末注 1669–1729）。",
+    "册末（不入单元）：块 1730–1741＝出版社书目广告（块 1730「LIST OF WORKS PUBLISHED BY T. & T. CLARK, EDINBURGH.」、1731–1737 号列与「=Foreign Theological Library.=」）、块 1738–1741 Transcriber's Notes（块 1741「End of Project Gutenberg's The City of God, Volume I, by Aurelius Augustine」）。",
+    "交叉印证：本册卷题块 13 个（FIRST–THIRTEENTH）与拉丁本卷一至卷十三一一对应；本册无卷十四，拉丁本卷十四起于块 2653，两册换册点一致。无缺字 □、无 U+FFFD。"
+   ]
+  },
+  "t7f578f53f2": {
+   "short": "Dods 译本卷二",
+   "role": "译文",
+   "lang": "en",
+   "group": "英译（Dods）",
+   "canBase": false,
+   "year": 1871,
+   "dateText": "1871（Edinburgh: T. & T. Clark；The Works of Aurelius Augustine, A New Translation, Volume II）；Project Gutenberg #45305",
+   "desc": "《The City of God》Volume II，Marcus Dods 等英译（译者分工同卷一，见块 34），Project Gutenberg #45305，3861 块；覆盖 9/22 单元（卷十四至卷二十二）。",
+   "caveat": "仅卷十四至卷二十二，缺卷一至卷十三（单元 1–13 缺此单元，因该册起于卷十四，块 56）；源数据仅 1 个 h 块（块 0 库内书名），卷题一律为 p 块（「BOOK FOURTEENTH.[1]」…「BOOK TWENTY-SECOND.」），故单元首块非 h；含 li×294、hr×4（皆在书末 INDEXES 内，不在单元内），保持 kind:text；不覆盖全书，故 canBase:false。",
+   "notes": [
+    "本本结构：3861 块，h×1（块 0）、p×3562、li×294、hr×4（2486、2528、3816、3824）。",
+    "卷首（不入单元）：块 0–55＝库内书名 0、订阅者通告 1–12（块 1「TO SUBSCRIBERS.」…12）、书名页 13–34（块 30「VOLUME II.」、31–33「EDINBURGH:」「T. & T. CLARK, 38, GEORGE STREET.」「MDCCCLXXI.」、34 译者分工）、CONTENTS 35–54（块 35「CONTENTS.」、36「BOOK XIV.」…53「BOOK XXII.」、54 末条提要）、块 55「THE CITY OF GOD.」。",
+    "卷界（单元 14–22，[起,止) 块号；卷题块原文）：14 [56,271)「BOOK FOURTEENTH.[1]」、15 [271,448)「BOOK FIFTEENTH.」、16 [448,682)「BOOK SIXTEENTH.」、17 [682,909)「BOOK SEVENTEENTH.」、18 [909,1175)「BOOK EIGHTEENTH.」、19 [1175,1303)「BOOK NINETEENTH.」、20 [1303,1579)「BOOK TWENTIETH.」、21 [1579,1791)「BOOK TWENTY-FIRST.」、22 [1791,2005)「BOOK TWENTY-SECOND.」。每卷卷题块后紧接「ARGUMENT.」（块 57、272、449、683、910、1176、1304、1580、1792）与卷内分章提要，随卷照录。",
+    "卷末注：「FOOTNOTES:」块（140、355、559、754、1052、1248、1399、1679、1906）落在本卷正文之后、下一卷卷题之前，随所在卷照录（卷二十二末注 1906–2004）。",
+    "册末（不入单元）：块 2005–3860＝「INDEXES.」（块 2005、块 2006「I.--INDEX OF TEXTS OF SCRIPTURE.」起圣经引文索引、其后主题索引，含 4 个 hr 块 2486、2528、3816、3824）、块 3806「MURRAY AND GIBB, EDINBURGH, PRINTERS TO HER MAJESTY'S STATIONERY OFFICE.」、块 3807 起 T. & T. Clark 书目广告、块 3857–3860 Transcriber's Notes（末块 3860「End of Project Gutenberg's The City of God, Volume II, by Aurelius Augustine」）。",
+    "交叉印证：本册卷题块 9 个（FOURTEENTH–TWENTY-SECOND）与拉丁本卷十四至卷二十二一一对应；与卷一册在卷十三／十四之间无缝衔接（卷一册止于块 1729 卷十三末注，本册起于块 56 卷十四）。无缺字 □、无 U+FFFD。"
+   ]
+  }
+ },
+ "units": [
+  {
+   "title": "卷一",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "本卷卷首含拉丁本卷内序文「PRAEFATIO De suscepti operis consilio et argumento.」（块 42）；Dods 卷一册单元首为块 94「THE CITY OF GOD.」+ 块 95「BOOK FIRST.」（书名行归入本卷首）。Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     41,
+     277
+    ],
+    "t14d517ea01": [
+     95,
+     266
+    ]
+   }
+  },
+  {
+   "title": "卷二",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     277,
+     438
+    ],
+    "t14d517ea01": [
+     266,
+     379
+    ]
+   }
+  },
+  {
+   "title": "卷三",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     438,
+     607
+    ],
+    "t14d517ea01": [
+     379,
+     511
+    ]
+   }
+  },
+  {
+   "title": "卷四",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     607,
+     765
+    ],
+    "t14d517ea01": [
+     511,
+     617
+    ]
+   }
+  },
+  {
+   "title": "卷五",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     765,
+     966
+    ],
+    "t14d517ea01": [
+     617,
+     748
+    ]
+   }
+  },
+  {
+   "title": "卷六",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     966,
+     1120
+    ],
+    "t14d517ea01": [
+     748,
+     820
+    ]
+   }
+  },
+  {
+   "title": "卷七",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     1120,
+     1334
+    ],
+    "t14d517ea01": [
+     820,
+     965
+    ]
+   }
+  },
+  {
+   "title": "卷八",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     1334,
+     1516
+    ],
+    "t14d517ea01": [
+     965,
+     1074
+    ]
+   }
+  },
+  {
+   "title": "卷九",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     1516,
+     1638
+    ],
+    "t14d517ea01": [
+     1074,
+     1166
+    ]
+   }
+  },
+  {
+   "title": "卷十",
+   "part": "第一部：反驳异教（卷一至卷十）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     1638,
+     1815
+    ],
+    "t14d517ea01": [
+     1166,
+     1323
+    ]
+   }
+  },
+  {
+   "title": "卷十一",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     1815,
+     1979
+    ],
+    "t14d517ea01": [
+     1323,
+     1480
+    ]
+   }
+  },
+  {
+   "title": "卷十二",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     1979,
+     2132
+    ],
+    "t14d517ea01": [
+     1480,
+     1603
+    ]
+   }
+  },
+  {
+   "title": "卷十三",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "拉丁本止于块 2270 之前（不收第一册卷末索引 2270–2641 与第二册半题、书名页 2642–2652）；Dods 卷一册止于块 1730 之前（仍收卷末注 1669–1729，不收其后出版社书目广告 1730–1737 与 Transcriber’s Notes 1738–1741）。Dods 译本卷二（t7f578f53f2）缺此单元：该册起于卷十四（块 56），卷一至卷十三在卷一册（t14d517ea01）内。",
+   "refs": {
+    "t5ae602eae2": [
+     2132,
+     2270
+    ],
+    "t14d517ea01": [
+     1603,
+     1730
+    ]
+   }
+  },
+  {
+   "title": "卷十四",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "拉丁本卷题块 2653 前夹装饰行残字（照录不改），前有第二册半题「TOMVS II. CONTINET LIBB. XIV—XXII.」（块 2647）；Dods 卷二册单元首为块 55「THE CITY OF GOD.」+ 块 56「BOOK FOURTEENTH.[1]」。Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     2653,
+     2836
+    ],
+    "t7f578f53f2": [
+     56,
+     271
+    ]
+   }
+  },
+  {
+   "title": "卷十五",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     2836,
+     3060
+    ],
+    "t7f578f53f2": [
+     271,
+     448
+    ]
+   }
+  },
+  {
+   "title": "卷十六",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     3060,
+     3298
+    ],
+    "t7f578f53f2": [
+     448,
+     682
+    ]
+   }
+  },
+  {
+   "title": "卷十七",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     3298,
+     3503
+    ],
+    "t7f578f53f2": [
+     682,
+     909
+    ]
+   }
+  },
+  {
+   "title": "卷十八",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     3503,
+     3877
+    ],
+    "t7f578f53f2": [
+     909,
+     1175
+    ]
+   }
+  },
+  {
+   "title": "卷十九",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     3877,
+     4053
+    ],
+    "t7f578f53f2": [
+     1175,
+     1303
+    ]
+   }
+  },
+  {
+   "title": "卷二十",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     4053,
+     4290
+    ],
+    "t7f578f53f2": [
+     1303,
+     1579
+    ]
+   }
+  },
+  {
+   "title": "卷二十一",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     4290,
+     4490
+    ],
+    "t7f578f53f2": [
+     1579,
+     1791
+    ]
+   }
+  },
+  {
+   "title": "卷二十二",
+   "part": "第二部：两城之起源与终局（卷十一至卷二十二）",
+   "note": "拉丁本止于块 4747 之前（不收第二册卷末索引 4747–5038）；Dods 卷二册止于块 2005 之前（仍收卷末注 1906–2004，不收其后 INDEXES 2005 起）。Dods 译本卷一（t14d517ea01）缺此单元：该册止于卷十三（块 1603–1729），卷十四起在卷二册（t7f578f53f2）内。",
+   "refs": {
+    "t5ae602eae2": [
+     4490,
+     4747
+    ],
+    "t7f578f53f2": [
+     1791,
+     2005
+    ]
+   }
+  }
+ ]
+}
