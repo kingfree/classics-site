@@ -491,6 +491,14 @@ mark { background: var(--mark); color: var(--mark-ink); padding: 0 0.08em; borde
 .cmp-title { font-size: 25px; line-height: 1.35; letter-spacing: 0.04em; margin: 4px 0 6px; flex: 1 1 300px; }
 .cmp-title-sub { font-family: var(--sans); font-size: 13px; font-weight: 400; color: var(--muted); letter-spacing: 0.08em; margin-left: 8px; }
 .cmp-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding-top: 6px; }
+/* 对读页吸顶工具栏：与阅读器 .r-chrome 同构 */
+.cmp-chrome {
+  position: sticky; top: 56px; z-index: 50;
+  margin: 6px -34px 6px; padding: 0 34px;
+  background: var(--paper); border-bottom: 1px solid var(--line-2);
+}
+.cmp-bar { min-height: 44px; }
+.cmp-view.sans-body .cmp-body { font-family: var(--sans); }
 .cmp-unit-head { margin: 6px 0 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line-2); }
 .cmp-unit-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .cmp-unit-title { font-size: 19px; line-height: 1.45; margin: 0; letter-spacing: 0.03em; flex: 1 1 220px; text-align: center; }
@@ -515,7 +523,7 @@ mark { background: var(--mark); color: var(--mark-ink); padding: 0 0.08em; borde
 .cmp-coll[open] > summary { margin-bottom: 6px; }
 .cmp-coll .cmp-unit-note { margin-top: 0; }
 .cmp-coll .cmp-book-note { margin: 8px 0 0; }
-.cmp-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.cmp-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; max-width: var(--cw, none); margin-left: auto; margin-right: auto; }
 .cmp-col { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px 16px; }
 .cmp-col-h { padding-bottom: 10px; border-bottom: 1px solid var(--line-2); margin-bottom: 12px; }
 .cmp-col-sel { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -627,6 +635,8 @@ html.dark .cmp-klabel { background: #2e2820; border-color: #3f372c; }
 @media (max-width: 900px) {
   .cmp-view { display: block; margin: 0 -14px; }
   .cmp-main { padding: 0 14px 32px; }
+  .cmp-chrome { margin: 6px -14px 6px; padding: 0 14px; }
+  .cmp-bar .r-bar-tools .btn { padding: 5px 8px; font-size: 12.5px; }
   .cmp-cols { grid-template-columns: 1fr; gap: 12px; }
   .cmp-unit-title { font-size: 17px; }
 }

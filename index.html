@@ -536,7 +536,7 @@
 
 <!-- 统一对读 -->
 <script type="text/x-template" id="tpl-compare">
-  <div class="cmp-view" :class="{'toc-off': !prefs.tocOpen, 'toc-drawer': tocDrawer}" :style="{'--fs': prefs.fs + 'px', '--lh': prefs.lh}">
+  <div class="cmp-view" :class="{'toc-off': !prefs.tocOpen, 'toc-drawer': tocDrawer, 'sans-body': !prefs.serif}" :style="{'--fs': prefs.fs + 'px', '--lh': prefs.lh, '--cw': prefs.cw ? prefs.cw + 'px' : 'none'}">
     <div v-if="tocDrawer" class="scrim" @click="tocDrawer = false"></div>
     <aside class="toc cmp-toc" aria-label="对读单元目录">
       <div class="toc-h">
@@ -570,25 +570,61 @@
         <div class="cmp-title-row">
           <h1 class="cmp-title">{{ d(bookTitle) }}<span class="cmp-title-sub">统一对读</span></h1>
           <div class="cmp-tools">
-            <button v-if="!prefs.tocOpen" class="btn toc-open-btn" type="button" @click="prefs.tocOpen = true">目录</button>
-            <button class="btn only-narrow" type="button" @click="tocDrawer = true">目录</button>
-            <span class="r-tool-group" title="字号">
-              <button class="btn ico" type="button" aria-label="缩小字号" @click="bumpFs(-1)">A−</button>
-              <button class="btn ico" type="button" aria-label="放大字号" @click="bumpFs(1)">A+</button>
-            </span>
-            <button class="btn seg" type="button" :disabled="!hasSimp" title="繁体原文 / 简体显示（OpenCC）" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
-            <button class="btn" type="button" :class="{on: prefs.zhu}" title="显示或隐藏注疏（注 / 疏 / 义 / 相关引述）" @click="prefs.zhu = !prefs.zhu">注疏{{ prefs.zhu ? '开' : '关' }}</button>
-            <button v-if="hasAncient" class="btn seg" type="button" title="出土文献：释文原字 / 通行字" @click="tx = !tx"><span :class="{on: !tx}">释文</span><span :class="{on: tx}">通行字</span></button>
-            <button class="btn" type="button" :class="{on: prefs.dark}" :aria-pressed="prefs.dark" @click="prefs.dark = !prefs.dark">夜读</button>
-            <button class="btn" type="button" :disabled="!canSwap" :title="swapTitle" @click="swapSides">⇄ 左右互换</button>
             <a class="btn ghost" :href="'#/book/' + bookId">返回书目</a>
           </div>
         </div>
+
         <div class="cmp-unit-head" v-if="curUnit">
           <div class="cmp-unit-nav">
             <button class="btn" type="button" :disabled="!hasPrev" @click="stepUnit(-1)">‹ 上一{{ unitLabel }}</button>
             <h2 class="cmp-unit-title"><template v-if="curUnit.part">〔{{ d(curUnit.part) }}〕</template>第 {{ curUnit.n }} {{ unitLabel }}<template v-if="curUnit.title"> · {{ d(curUnit.title) }}</template></h2>
             <button class="btn" type="button" :disabled="!hasNext" @click="stepUnit(1)">下一{{ unitLabel }} ›</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-chrome">
+        <div class="r-bar cmp-bar">
+          <button class="rb" type="button" title="单元目录（窄屏为抽屉）" @click="toggleToc">{{ tocLabel }}</button>
+          <span class="r-sec" v-if="curUnit" :title="'第 ' + curUnit.n + ' ' + unitLabel + (curUnit.title ? ' · ' + d(curUnit.title) : '')">第 {{ curUnit.n }} {{ unitLabel }}<template v-if="curUnit.title"> · {{ d(curUnit.title) }}</template></span>
+          <span class="r-sec dim" v-else>{{ d(bookTitle) }}</span>
+          <span class="r-bar-tools">
+            <button class="btn" type="button" :class="{on: lookOpen}" title="外观：字号 / 行距 / 版心 / 字体" @click="lookOpen = !lookOpen">外观</button>
+            <button class="btn" type="button" :class="{on: prefs.dark}" :aria-pressed="prefs.dark" title="夜读（d）" @click="prefs.dark = !prefs.dark">{{ prefs.dark ? '日间' : '夜读' }}</button>
+            <button class="btn seg" type="button" :disabled="!hasSimp" title="繁体原文 / 简体显示（OpenCC）" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
+            <button class="btn" type="button" :class="{on: prefs.zhu}" title="显示或隐藏注疏（注 / 疏 / 义 / 相关引述）" @click="prefs.zhu = !prefs.zhu">注疏{{ prefs.zhu ? '开' : '关' }}</button>
+            <button v-if="hasAncient" class="btn seg" type="button" title="出土文献：释文原字 / 通行字" @click="tx = !tx"><span :class="{on: !tx}">释文</span><span :class="{on: tx}">通行字</span></button>
+            <button class="btn" type="button" :disabled="!canSwap" :title="swapTitle" @click="swapSides">⇄ 左右互换</button>
+          </span>
+        </div>
+
+        <div v-if="lookOpen" class="look">
+          <div class="look-row">
+            <span class="lk">字号</span>
+            <button class="btn ico" type="button" aria-label="缩小字号" @click="bumpFs(-1)">A−</button>
+            <span class="look-val">{{ prefs.fs }} px</span>
+            <button class="btn ico" type="button" aria-label="放大字号" @click="bumpFs(1)">A+</button>
+          </div>
+          <div class="look-row">
+            <span class="lk">行距</span>
+            <button class="btn ico" type="button" aria-label="减小行距" @click="bumpLh(-1)">行−</button>
+            <span class="look-val">{{ prefs.lh.toFixed(1) }}</span>
+            <button class="btn ico" type="button" aria-label="增大行距" @click="bumpLh(1)">行+</button>
+          </div>
+          <div class="look-row">
+            <span class="lk">版心</span>
+            <button class="btn ico" type="button" aria-label="收窄版心" @click="bumpW(-60)">窄</button>
+            <span class="look-val">{{ prefs.cw ? prefs.cw + ' px' : '不限' }}</span>
+            <button class="btn ico" type="button" aria-label="加宽版心" @click="bumpW(60)">宽</button>
+          </div>
+          <div class="look-row">
+            <span class="lk">字体</span>
+            <button class="btn" type="button" :class="{on: prefs.serif}" @click="prefs.serif = true">衬线</button>
+            <button class="btn" type="button" :class="{on: !prefs.serif}" @click="prefs.serif = false">无衬线</button>
+          </div>
+          <div class="look-row look-foot">
+            <button class="btn ghost" type="button" @click="resetLook">恢复默认</button>
+            <button class="btn ghost" type="button" @click="lookOpen = false">收起</button>
           </div>
         </div>
       </div>

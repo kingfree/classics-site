@@ -198,6 +198,7 @@
     zhu: savedPrefs.zhu !== false,
     dark: !!savedPrefs.dark,
     w: clampN(Number(savedPrefs.w) || 780, 560, 1100),
+    cw: clampN(Number(savedPrefs.cw) || 0, 0, 1920), // 对读页版心（两栏总宽），0 = 不限
     serif: savedPrefs.serif !== false,
     dict: savedPrefs.dict !== false,
     classical: !!savedPrefs.classical,
@@ -209,7 +210,7 @@
   if (prefs.simp && !toSimp) prefs.simp = false;
   var simpOn = computed(function () { return !!(toSimp && prefs.simp); });
   watch(prefs, function () {
-    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark, w: prefs.w, serif: !!prefs.serif, dict: !!prefs.dict, classical: !!prefs.classical });
+    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark, w: prefs.w, cw: prefs.cw || 0, serif: !!prefs.serif, dict: !!prefs.dict, classical: !!prefs.classical });
   }, { deep: true });
   watch(function () { return prefs.simp; }, function (v) { if (v && !toSimp) prefs.simp = false; });
   watch(function () { return prefs.dark; }, function (v) {
@@ -1186,6 +1187,8 @@
     setup: function (props) {
       var tocDrawer = ref(false);
       var tx = ref(false); // 出土文献：false 释文原字，true 通行字
+      var lookOpen = ref(false);
+      var narrow = ref(typeof window !== "undefined" && window.innerWidth <= 900);
       var bookId = computed(function () { return props.route.params.bookId || ""; });
       var unitN = computed(function () {
         var n = parseInt(props.route.params.unit, 10);
@@ -1523,6 +1526,22 @@
         goUnit(us[t].n);
       }
       function bumpFs(delta) { prefs.fs = clampN(prefs.fs + delta, 13, 30); }
+      function bumpLh(delta) { prefs.lh = Math.round(clampN(prefs.lh + delta * 0.1, 1.3, 2.8) * 10) / 10; }
+      // 对读页版心：0 表示不限；首次调整时从常用宽度起步
+      function bumpW(delta) {
+        if (!prefs.cw) { prefs.cw = delta < 0 ? 1600 : 1920; return; }
+        prefs.cw = clampN(prefs.cw + delta, 900, 1920);
+      }
+      function resetLook() { prefs.fs = 18; prefs.lh = 1.9; prefs.cw = 0; prefs.serif = true; }
+      var tocLabel = computed(function () {
+        if (narrow.value) return "目录";
+        return prefs.tocOpen ? "收起目录" : "展开目录";
+      });
+      function toggleToc() {
+        if (narrow.value) tocDrawer.value = true;
+        else prefs.tocOpen = !prefs.tocOpen;
+      }
+      function onResize() { narrow.value = window.innerWidth <= 900; }
       function onKey(e) {
         if (e.ctrlKey || e.metaKey || e.altKey) return;
         var t = e.target, tag = t && t.tagName;
@@ -1530,6 +1549,9 @@
         if (editing) return;
         if (e.key === "ArrowLeft") { e.preventDefault(); stepUnit(-1); }
         else if (e.key === "ArrowRight") { e.preventDefault(); stepUnit(1); }
+        else if (e.key === "d") { e.preventDefault(); prefs.dark = !prefs.dark; }
+        else if (e.key === "t") { e.preventDefault(); toggleToc(); }
+        else if (e.key === "Escape") { lookOpen.value = false; tocDrawer.value = false; }
       }
 
       watch(bookId, function () { loadBookData(); });
@@ -1553,6 +1575,7 @@
       });
       onMounted(function () {
         window.addEventListener("keydown", onKey);
+        window.addEventListener("resize", onResize);
         ensureCatalog().catch(function () {});
         loadBookData();
       });
@@ -1560,6 +1583,7 @@
         bookToken++;
         loadToken++;
         window.removeEventListener("keydown", onKey);
+        window.removeEventListener("resize", onResize);
       });
 
       return {
@@ -1571,7 +1595,9 @@
         canSwap: canSwap, swapTitle: swapTitle, hasAncient: hasAncient, hasSimp: hasSimp,
         cols: cols, diffStat: diffStat, diffNote: diffNote,
         unitMissing: unitMissing, altsFor: altsFor, setSide: setSide, swapSides: swapSides, goUnit: goUnit,
-        stepUnit: stepUnit, bumpFs: bumpFs, retrySide: retrySide, loadBookData: loadBookData,
+        stepUnit: stepUnit, bumpFs: bumpFs, bumpLh: bumpLh, bumpW: bumpW, resetLook: resetLook,
+        lookOpen: lookOpen, tocLabel: tocLabel, toggleToc: toggleToc,
+        retrySide: retrySide, loadBookData: loadBookData,
         d: d, esc: esc, fmtNum: fmtNum, enc: enc, licenseLabel: licenseLabel,
       };
     },
