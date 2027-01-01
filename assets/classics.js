@@ -811,6 +811,84 @@
       function bumpW(delta) { prefs.w = clampN(prefs.w + delta, 560, 1100); }
       function resetLook() { prefs.fs = 18; prefs.lh = 1.9; prefs.w = 780; prefs.serif = true; }
 
+      // ----- 朗读：从当前块开始连续朗读，播完自动下一块 -----
+      var ttsEl = ref(null);
+      var ttsOpen = ref(false);
+      var speakIdx = ref(0);
+      var ttsBusy = ref(false);
+      var ttsInfo = reactive({ state: "idle", msg: "", frac: 0, notes: 0, subs: [], skipped: null });
+      var ttsCtl = null;
+
+      function isAncientText() {
+        var s = [info.value.title, info.value.edition, info.value.source, info.value.book].join(" ");
+        return /帛書|帛书|楚簡|楚简|漢簡|汉简|簡帛|简帛|出土|馬王堆|马王堆/.test(s);
+      }
+      function readTextOf(i) {
+        var b = blockMap[i];
+        var raw = b && b.x != null ? String(b.x) : "";
+        var rd = isAncientText() ? readAncientText(raw) : { text: raw, notes: 0 };
+        var res = applyReadings(rd.text);
+        ttsInfo.notes = rd.notes;
+        ttsInfo.subs = res.subs;
+        return res.text;
+      }
+      function ensureTts() {
+        if (ttsCtl) return Promise.resolve(ttsCtl);
+        return loadTTS().then(function (TTS) {
+          if (!TTS) { ttsInfo.msg = "朗读引擎载入失败"; return null; }
+          var el = ttsEl.value;
+          if (!el) return null;
+          ttsCtl = TTS.mount(el, {
+            getText: function () { return Promise.resolve(readTextOf(speakIdx.value)); },
+            label: "朗读本块",
+            onState: function (s, msg) {
+              ttsInfo.state = s;
+              ttsInfo.msg = msg || "";
+              ttsBusy.value = (s === "speaking" || s === "loading");
+            },
+            onProgress: function (p) { ttsInfo.frac = p.fraction || 0; },
+            onSkip: function (st) { ttsInfo.skipped = st; },
+            onError: function (m) { ttsInfo.msg = m; },
+            onDone: function () { advanceSpeak(); },
+          });
+          return ttsCtl;
+        });
+      }
+      function startSpeak() {
+        if (!ttsCtl) return;
+        try { ttsCtl.stop(); } catch (e) {}
+        window.setTimeout(function () { try { ttsCtl.start(); } catch (e) {} }, 0);
+      }
+      function advanceSpeak() {
+        var next = speakIdx.value + 1;
+        if (!meta.value || next > meta.value.blocks - 1) { ttsBusy.value = false; ttsInfo.msg = "已读到末尾"; return; }
+        speakIdx.value = next;
+        ensurePart(partOfIndex(next)).then(function () {
+          curBlock.value = next;
+          saveProgressSoon();
+          nextTick(function () { scrollToBlock(next, "nearest"); });
+          startSpeak();
+        }).catch(function () { ttsBusy.value = false; });
+      }
+      function speakFromCurrent() {
+        speakIdx.value = curBlock.value;
+        ttsOpen.value = true;
+        ttsInfo.skipped = null;
+        nextTick(function () {
+          ensureTts().then(function (c) { if (c) startSpeak(); });
+        });
+      }
+      function closeTts() {
+        if (ttsCtl) {
+          try { ttsCtl.stop(); } catch (e) {}
+          try { ttsCtl.destroy(); } catch (e) {}
+          ttsCtl = null;
+        }
+        ttsBusy.value = false;
+        ttsOpen.value = false;
+      }
+      function toggleTts() { if (ttsOpen.value) closeTts(); else speakFromCurrent(); }
+
       watch(curBlock, function () {
         nextTick(function () {
           var toc = document.querySelector(".reader .toc");
@@ -935,6 +1013,7 @@
         window.removeEventListener("keydown", onKey);
         window.removeEventListener("resize", onResize);
         clearTimeout(flashTimer); clearTimeout(progTimer); clearTimeout(apiTimer);
+        if (ttsCtl) { try { ttsCtl.stop(); } catch (e) {} try { ttsCtl.destroy(); } catch (e) {} ttsCtl = null; }
         saveProgressNow();
       });
 
@@ -951,6 +1030,8 @@
         retryParts: retryParts, reload: reload,
         chromeEl: chromeEl, lookOpen: lookOpen, helpOpen: helpOpen, tocQ: tocQ, tocList: tocList,
         curSection: curSection, progress: progress, tocLabel: tocLabel, toggleToc: toggleToc,
+        ttsEl: ttsEl, ttsOpen: ttsOpen, speakIdx: speakIdx, ttsBusy: ttsBusy, ttsInfo: ttsInfo,
+        speakFromCurrent: speakFromCurrent, closeTts: closeTts, toggleTts: toggleTts,
       };
     },
   };
@@ -1581,6 +1662,41 @@
     });
     return out;
   }
+  // ---------- 朗读（本地离线 TTS，按需懒加载；引擎自绘控制条） ----------
+  var ttsPromise = null;
+  function loadTTS() {
+    if (ttsPromise) return ttsPromise;
+    ttsPromise = loadScriptOnce("assets/tts.js").then(function () {
+      return loadScriptOnce("data/tts-readings.js").catch(function () { return null; });
+    }).then(function () { return window.ClassicsTTS || null; });
+    return ttsPromise;
+  }
+  // 出土释文：X（Y）读 Y（整理者所加通行字）、X〈Y〉读 Y（校改字）
+  function readAncientText(raw) {
+    var notes = 0;
+    var out = String(raw == null ? "" : raw).replace(/[^\s（）〔〕〈〉｛｝](?:（([^（）〈〉]{1,4})）|〈([^（）〈〉]{1,4})〉)/g, function (m, a, b) {
+      notes++;
+      return a || b;
+    });
+    return { text: out, notes: notes };
+  }
+  // 生僻字按同音字表替换（只用于朗读，不改显示与检索）
+  function applyReadings(text) {
+    var R = window.CLASSICS_TTS_READINGS || {};
+    var subs = {}, out = "";
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i), r = R[ch];
+      var to = r && (Array.isArray(r) ? r[0] : r);
+      if (to && to !== ch) { out += to; subs[ch] = (subs[ch] || 0) + 1; }
+      else out += ch;
+    }
+    return {
+      text: out,
+      subs: Object.keys(subs).map(function (c) { return { ch: c, to: Array.isArray(R[c]) ? R[c][0] : R[c], count: subs[c] }; })
+        .sort(function (a, b) { return b.count - a.count; }),
+    };
+  }
+
   // 只在正文里划选才触发（目录、工具栏、检索结果不弹）
   function inReadingText(node) {
     var el = node && (node.nodeType === 1 ? node : node.parentElement);

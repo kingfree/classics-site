@@ -19,10 +19,9 @@ PORT=9000 node serve.mjs  # 换端口
 | `#/` | 首页：大搜索框（`/` 聚焦、`Esc` 清空，输入即在目录里筛选书名/作者/版本/来源，回车跳全文检索）、脉络/语种/许可类别快捷筛选、全库统计、最近阅读 |
 | `#/catalog` | 目录：全库表格，4 维筛选 + 7 种排序 + 分页，状态写入 URL。**默认按经典年代升序**（原典成书年代，译本不改变位次；缺年代的排在末尾） |
 | `#/book/<bookId>` | 书目页：该书全部文本（版本、作者、来源、许可、字数） |
-| `#/read/<textId>[/<block>][?q=]` | 阅读器：分片懒加载、侧栏目录、字号/行距/繁简切换、文内检索、键盘翻块（`j` `k` `[` `]`）、阅读进度记忆 |
+| `#/read/<textId>[/<block>][?q=]` | 阅读器：分片懒加载、侧栏目录（可筛选）、吸顶工具栏（外观面板：字号/行距/版心/字体、繁简、夜读、进度条）、文内检索、划字查词、连续朗读、键盘翻块（`j` `k` `[` `]` `/` `d` `t` `?`）、阅读进度记忆 |
 | `#/search?q=` | 全文检索结果：命中片段高亮、总数与耗时，点击跳到阅读器对应块 |
-| `#/compare/<bookId>[/<unit>]` | 统一对读：两栏并排、版本切换、左右互换、异文高亮、注疏开关、单元目录、繁简/夜读/字号 |
-| `laozi.html` | 老子专题页（原有页面，功能不变；老子数据已同时迁入统一对读格式） |
+| `#/compare/<bookId>[/<unit>]` | 统一对读：两栏并排、版本切换、左右互换、异文高亮、注疏开关、单元目录、繁简/夜读/字号、划字查词 |
 
 许可类别为 `restricted`（许可存疑或保留权利）的文本，阅读器顶部有醒目提示条。
 
@@ -30,18 +29,19 @@ PORT=9000 node serve.mjs  # 换端口
 
 ```
 site/
-├─ index.html / laozi.html      首页与老子专题页
+├─ index.html                  首页、目录、书目、阅读器、对读（单页 hash 路由）
 ├─ serve.mjs                    本地静态服务 + /api/search（Node，无依赖）
-├─ assets/                      classics.js / classics-data.js / classics-compare.js / classics.css，及老子页既有资源
+├─ assets/                      classics.js / classics-data.js / classics-compare.js / classics.css，
+│                               tts.js / tts-worker.js（朗读引擎，按需加载）
 ├─ build/                       classics-build.mjs（数据构建）、compare-build.mjs（对读构建）、
-│                               laozi-to-compare.mjs（老子数据迁移）、compare.d/（逐书对读配置）
+│                               dict.mjs / dict-classical.mjs（词典）、compare.d/（逐书对读配置）
 ├─ data/
 │   ├─ classics-catalog.json|js 目录（streams / books / texts / stats；books 含 year/yearText/yearNote）
 │   ├─ texts/<textId>/           meta.json + pNNN.json.gz（分片正文）
 │   ├─ compare/<bookId>.json     对读书目的单元与版本表（契约见 build/compare.d/README.md）
 │   ├─ compare/<bookId>/<key>.json  需要字符级切分的版本的单元正文
 │   ├─ compare/index.json        已生成对读数据的书目索引
-│   ├─ laozi/ index.js dict*.js tts-readings.js   老子专题数据、词典、朗读映射
+│   ├─ dict*.js tts-readings.js   词典（现代 / 古汉语字书）、朗读生僻字同音字表
 │   └─ fixture/                  开发用最小示例数据（?data=fixture）
 └─ vendor/                      Vue 3 全局构建、OpenCC、TTS 引擎
 ```
@@ -52,7 +52,6 @@ site/
 node build/classics-build.mjs --src ../classics-texts   # 从文本库重建全部数据
 node build/classics-build.mjs --only 01_华夏/论语       # 只重建一部分
 
-node build/laozi-to-compare.mjs                          # 老子数据迁入统一对读格式
 node build/compare-build.mjs                             # 由 build/compare.d/*.json 生成对读数据
 node build/compare-build.mjs --only 心经                 # 只重建一本
 ```

@@ -18,7 +18,6 @@
         <a href="#/" :class="{on: route.name === 'home'}">首页</a>
         <a href="#/catalog" :class="{on: route.name === 'catalog'}">目录</a>
         <a href="#/search" :class="{on: route.name === 'search'}">全文检索</a>
-        <a href="laozi.html">老子专题</a>
       </nav>
       <div class="tools">
         <span v-if="fixture" class="tag-fixture" title="当前使用 data/fixture 下的示例数据（URL 参数 ?data=fixture）">示例数据</span>
@@ -135,7 +134,7 @@
 
         <section class="entry">
           <a class="entry-card" href="#/catalog"><b>浏览全库目录</b><span>按脉络、语种、许可类别与来源筛选，查看 {{ fmtNum(stats.books) }} 部书的全部版本。</span></a>
-          <a class="entry-card" href="laozi.html"><b>老子专题 · 道德经诸本对读</b><span>二十余种底本逐章对读，繁简切换、词典注音与本地朗读。</span></a>
+          <a class="entry-card" href="#/book/be1af34d78f"><b>老子 · 道德经诸本对读</b><span>二十七种底本逐章对读，繁简切换、划字查词与本地朗读。</span></a>
         </section>
       </template>
     </template>
@@ -345,6 +344,7 @@
             <button class="btn" type="button" :class="{on: lookOpen}" title="外观：字号 / 行距 / 版心 / 字体" @click="lookOpen = !lookOpen; helpOpen = false">外观</button>
             <button class="btn" type="button" :class="{on: prefs.dark}" title="夜读（d）" @click="prefs.dark = !prefs.dark">{{ prefs.dark ? '日间' : '夜读' }}</button>
             <button class="btn" type="button" :class="{on: prefs.dict}" title="划选正文文字查词（新华字典 / CC-CEDICT）" @click="prefs.dict = !prefs.dict">查词</button>
+            <button class="btn" type="button" :class="{on: ttsOpen}" title="从当前块开始连续朗读（本地离线合成）" @click="toggleTts">朗读</button>
             <button class="btn" type="button" :class="{on: sOpen}" title="文内检索（/）" @click="sOpen ? closeSearch() : openSearch()">检索</button>
             <button class="btn ico" type="button" :class="{on: helpOpen}" title="快捷键（?）" aria-label="快捷键" @click="helpOpen = !helpOpen; lookOpen = false">?</button>
           </span>
@@ -463,6 +463,18 @@
           <span class="keys"><span class="kbd">j</span>/<span class="kbd">k</span> 或 <span class="kbd">↑</span>/<span class="kbd">↓</span> 翻块 · <span class="kbd">[</span>/<span class="kbd">]</span> 跳分片 · <span class="kbd">/</span> 文内检索 · <span class="kbd">d</span> 夜读 · <span class="kbd">?</span> 全部快捷键</span>
         </nav>
       </template>
+
+      <div class="tts-dock" v-if="ttsOpen">
+        <div class="tts-row">
+          <span>朗读 · 第 {{ speakIdx }} 块<span v-if="ttsBusy">　朗读中</span></span>
+          <button class="btn ghost" type="button" @click="closeTts">收起</button>
+        </div>
+        <div ref="ttsEl"></div>
+        <p class="tts-note dim" v-if="ttsInfo.notes">按释文括注读通行字 {{ ttsInfo.notes }} 处</p>
+        <p class="tts-note dim" v-if="ttsInfo.subs.length" :title="ttsInfo.subs.slice(0, 20).map(function (x) { return x.ch + '→' + x.to + '×' + x.count; }).join('  ')">按同音字表读 {{ ttsInfo.subs.length }} 个生僻字</p>
+        <p class="tts-note dim" v-if="ttsInfo.skipped && ttsInfo.skipped.total">{{ ttsInfo.skipped.distinct }} 个生僻字仍不朗读（共 {{ ttsInfo.skipped.total }} 处）</p>
+        <p class="tts-note dim" v-if="ttsInfo.msg">{{ ttsInfo.msg }}</p>
+      </div>
     </section>
   </div>
 </script>

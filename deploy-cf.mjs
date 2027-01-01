@@ -22,7 +22,7 @@ import { spawnSync } from "node:child_process";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const STAGE = join(ROOT, ".cf-stage");
-const PUBLISH = ["index.html", "laozi.html", "_headers", "assets", "vendor", "data"];
+const PUBLISH = ["index.html", "_headers", "assets", "vendor", "data"];
 const SKIP_DIRS = new Set(["fixture"]);          // data/fixture 是开发用示例数据
 const MAX_FILES = 20000;                          // Pages 免费版每站文件数上限
 const MAX_FILE = 25 * 1024 * 1024;                // 单文件 25 MiB

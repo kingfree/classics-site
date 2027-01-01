@@ -1,6 +1,6 @@
 # 第三方组件与数据来源（NOTICE）
 
-本仓库自身的代码（`index.html`、`laozi.html`、`serve.mjs`、`assets/**`、`build/**`）以
+本仓库自身的代码（`index.html`、`serve.mjs`、`assets/**`、`build/**`）以
 [MIT-NC 1.0](LICENSE) 授权。**下列第三方组件与数据不适用 MIT-NC**，各自按其原始许可授权，
 本仓库仅作随附分发；再分发时请保留各自的署名与许可声明。
 
@@ -20,7 +20,8 @@
 
 如需商用，请移除 `vendor/tts/` 与 `assets/tts.js`、`assets/tts-worker.js`、
 `data/tts-readings.js`（朗读功能随即停用，其余功能不受影响），或自行向上游取得授权。
-朗读功能仅在老子专题页 `laozi.html` 使用，站点首页、目录与阅读器均不加载上述文件。
+朗读功能在阅读器内**按需加载**：点击「朗读」时才注入 `assets/tts.js` 与 `data/tts-readings.js`，
+首页、目录与书目页不加载上述文件。
 
 ## 2. 数据（`data/`）
 
@@ -52,7 +53,8 @@
 [NOTICE.md](https://github.com/kingfree/classics-texts/blob/main/NOTICE.md)。
 许可类别为 `restricted` 的文本照录但阅读器顶部有醒目提示。
 
-### `data/laozi/`、`data/index.js`（老子专题数据）
+### 老子各版本的来源与整理说明
 
-各版本的来源、年代与整理说明见 `data/index.js` 中每个版本条目的 `desc` / `caveat` 字段，
-以及 `data/laozi/catalog.js` 的 `bibliography`。
+老子（原老子专题页）已并入统一结构：各版本的来源、年代与整理说明见
+`build/compare.d/01_华夏_老子.json` 的 `desc` / `caveat` 字段，文本本体见 `data/texts/` 与
+`data/compare/be1af34d78f/`，原始语料见文本库 `01_华夏/老子/`。
