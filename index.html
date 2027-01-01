@@ -590,8 +590,6 @@
             <h2 class="cmp-unit-title"><template v-if="curUnit.part">〔{{ d(curUnit.part) }}〕</template>第 {{ curUnit.n }} {{ unitLabel }}<template v-if="curUnit.title"> · {{ d(curUnit.title) }}</template></h2>
             <button class="btn" type="button" :disabled="!hasNext" @click="stepUnit(1)">下一{{ unitLabel }} ›</button>
           </div>
-          <p v-if="curUnit.note" class="cmp-unit-note">对齐说明：{{ d(curUnit.note) }}</p>
-          <p v-if="cmpBook && cmpBook.note" class="cmp-book-note dim small">{{ d(cmpBook.note) }}</p>
         </div>
       </div>
 
@@ -669,6 +667,11 @@
               </div>
             </section>
           </div>
+          <details class="cmp-coll" v-if="(curUnit && curUnit.note) || (cmpBook && cmpBook.note)">
+            <summary>校勘与对齐说明</summary>
+            <p v-if="curUnit && curUnit.note" class="cmp-unit-note">本{{ unitLabel }}对齐说明：{{ d(curUnit.note) }}</p>
+            <p v-if="cmpBook && cmpBook.note" class="cmp-book-note dim small">{{ d(cmpBook.note) }}</p>
+          </details>
           <nav class="cmp-foot dim">
             <button class="btn" type="button" :disabled="!hasPrev" @click="stepUnit(-1)">‹ 上一{{ unitLabel }}</button>
             <span class="keys"><span class="kbd">←</span> / <span class="kbd">→</span> 切换{{ unitLabel }} · 异文高亮仅比较中文正文</span>
