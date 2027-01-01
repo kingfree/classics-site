@@ -13,7 +13,21 @@
 /data/compare/*
   Cache-Control: public, max-age=600, stale-while-revalidate=86400
 
-/data/*
+# 注意：不要用 /data/* 兜底，它会与上面的 /data/texts/*、/data/compare/* 同时命中，
+# Cloudflare 会把两条规则拼成一个重复的 Cache-Control 头。这里逐个列出根目录文件。
+/data/classics-catalog.json
+  Cache-Control: public, max-age=600, must-revalidate
+
+/data/classics-catalog.js
+  Cache-Control: public, max-age=600, must-revalidate
+
+/data/dict.js
+  Cache-Control: public, max-age=600, must-revalidate
+
+/data/dict-classical.js
+  Cache-Control: public, max-age=600, must-revalidate
+
+/data/tts-readings.js
   Cache-Control: public, max-age=600, must-revalidate
 
 /*.html
