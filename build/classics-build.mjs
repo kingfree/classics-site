@@ -470,6 +470,20 @@ function sortedCounts(map) {
   return [...map.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
 }
 
+/** 读站点下线清单（相对语料根的路径）。文件不存在或 paths 为空即视为无下线。 */
+function loadExcludedPaths() {
+  const p = path.join(SITE_DIR, "build", "exclude-texts.json");
+  const set = new Set();
+  if (!isFile(p)) return set;
+  try {
+    const j = JSON.parse(fs.readFileSync(p, "utf8"));
+    for (const x of j.paths || []) if (typeof x === "string" && x.trim()) set.add(x.trim().replace(/\\/g, "/"));
+  } catch (e) {
+    console.warn("读取 exclude-texts.json 失败（忽略）:", e.message);
+  }
+  return set;
+}
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help) { usage(); return; }
@@ -492,6 +506,24 @@ async function main() {
   if (only) console.log("限定范围(--only):", only);
 
   const { tasks, booksFound } = collectTexts(srcRoot, only);
+
+  // 站点下线清单（build/exclude-texts.json）：这些文本不构建、不进 catalog，库内文件保留不动
+  const excludedRel = loadExcludedPaths();
+  if (excludedRel.size) {
+    const before = tasks.length;
+    const kept = tasks.filter((t) => !excludedRel.has(t.relPath));
+    const keptBooks = new Set(kept.map((t) => t.bookLogicalDir));
+    for (const k of [...booksFound.keys()]) if (!keptBooks.has(k)) booksFound.delete(k);
+    tasks.length = 0;
+    tasks.push(...kept);
+    console.log(`下线清单命中 ${before - kept.length} 个文本（库内文件保留）`);
+    // 清掉此前已生成的站点数据，避免残留
+    for (const rel of excludedRel) {
+      const dir = path.join(outDir, "texts", textIdOf(rel));
+      if (isDir(dir)) { fs.rmSync(dir, { recursive: true, force: true }); console.log("  已移除站点数据 " + textIdOf(rel)); }
+    }
+  }
+
   if (!tasks.length) {
     console.error("没有找到匹配的文本（检查 --src / --only）");
     process.exitCode = 1;
