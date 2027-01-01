@@ -80,8 +80,10 @@ function preflight() {
   return { files, bytes, biggest, problems };
 }
 
+// Windows 上 Node 不能直接 spawn .cmd（无 shell 会抛 EINVAL），故统一加 shell
+const IS_WIN = process.platform === "win32";
 function hasWrangler() {
-  const r = spawnSync(process.platform === "win32" ? "wrangler.cmd" : "wrangler", ["--version"], { encoding: "utf8" });
+  const r = spawnSync(IS_WIN ? "wrangler.cmd" : "wrangler", ["--version"], { encoding: "utf8", shell: IS_WIN });
   return r.status === 0 ? "wrangler" : "npx";
 }
 
@@ -112,7 +114,7 @@ const cmd = bin === "wrangler"
   ? [bin, ["pages", "deploy", STAGE, "--project-name", project, "--branch", "main"]]
   : ["npx", ["--yes", "wrangler", "pages", "deploy", STAGE, "--project-name", project, "--branch", "main"]];
 console.log("执行：" + cmd[0] + " " + cmd[1].join(" "));
-const r = spawnSync(process.platform === "win32" && bin === "wrangler" ? "wrangler.cmd" : cmd[0], cmd[1], { stdio: "inherit", cwd: ROOT });
+const r = spawnSync(IS_WIN && bin === "wrangler" ? "wrangler.cmd" : cmd[0], cmd[1], { stdio: "inherit", cwd: ROOT, shell: IS_WIN && bin === "wrangler" });
 const code = r.status == null ? 1 : r.status;
 if (code === 0 && !keep) { rmSync(STAGE, { recursive: true, force: true }); console.log("已清理 .cf-stage。"); }
 process.exit(code);
