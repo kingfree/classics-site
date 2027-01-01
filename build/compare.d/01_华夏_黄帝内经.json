@@ -74,9 +74,14 @@
      "toBefore": "四氣調神大論篇第二"
     },
     "tda8f790f9a": {
-     "from": "上古天真论篇第一",
-     "toBefore": "卷一",
-     "toOccurrence": 2
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ]
     }
    }
   },
@@ -93,9 +98,14 @@
      "toBefore": "生氣通天論篇第三"
     },
     "tda8f790f9a": {
-     "from": "四气调神大论篇第二",
-     "toBefore": "卷一",
-     "toOccurrence": 3
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      14,
+      0
+     ]
     }
    }
   },
@@ -112,9 +122,14 @@
      "toBefore": "金匱真言論篇第四"
     },
     "tda8f790f9a": {
-     "from": "生气通天论篇第三",
-     "toBefore": "卷一",
-     "toOccurrence": 4
+     "from": [
+      16,
+      0
+     ],
+     "to": [
+      18,
+      0
+     ]
     }
    }
   },
@@ -132,8 +147,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "金匮真言论篇第四",
-     "toBefore": "卷二"
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      23,
+      0
+     ]
     }
    }
   },
@@ -150,9 +171,14 @@
      "toBefore": "隂陽離合論篇第六"
     },
     "tda8f790f9a": {
-     "from": "阴阳应象大论篇第五",
-     "toBefore": "卷二",
-     "toOccurrence": 2
+     "from": [
+      25,
+      0
+     ],
+     "to": [
+      27,
+      0
+     ]
     }
    }
   },
@@ -169,9 +195,14 @@
      "toBefore": "隂陽别論篇第七"
     },
     "tda8f790f9a": {
-     "from": "阴阳离合论篇第六",
-     "toBefore": "卷二",
-     "toOccurrence": 3
+     "from": [
+      29,
+      0
+     ],
+     "to": [
+      31,
+      0
+     ]
     }
    }
   },
@@ -189,9 +220,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "阴阳别论篇第七",
-     "toBefore": "卷二",
-     "toOccurrence": 4
+     "from": [
+      33,
+      0
+     ],
+     "to": [
+      35,
+      0
+     ]
     }
    }
   },
@@ -209,9 +245,14 @@
      "toBefore": "六節藏象論篇第九"
     },
     "tda8f790f9a": {
-     "from": "灵兰秘典论篇第八",
-     "toBefore": "卷二",
-     "toOccurrence": 5
+     "from": [
+      37,
+      0
+     ],
+     "to": [
+      39,
+      0
+     ]
     }
    }
   },
@@ -229,9 +270,14 @@
      "toBefore": "五藏生成篇第十"
     },
     "tda8f790f9a": {
-     "from": "六节脏象论篇第九",
-     "toBefore": "卷二",
-     "toOccurrence": 6
+     "from": [
+      41,
+      0
+     ],
+     "to": [
+      43,
+      0
+     ]
     }
    }
   },
@@ -249,9 +295,14 @@
      "toBefore": "五藏别論篇第十一"
     },
     "tda8f790f9a": {
-     "from": "五脏生成篇第十",
-     "toBefore": "卷二",
-     "toOccurrence": 7
+     "from": [
+      45,
+      0
+     ],
+     "to": [
+      47,
+      0
+     ]
     }
    }
   },
@@ -269,9 +320,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "五脏别论篇第十一",
-     "toBefore": "卷二",
-     "toOccurrence": 8
+     "from": [
+      49,
+      0
+     ],
+     "to": [
+      51,
+      0
+     ]
     }
    }
   },
@@ -288,9 +344,14 @@
      "toBefore": "移精變氣論篇第十三"
     },
     "tda8f790f9a": {
-     "from": "异法方宜论篇第十二",
-     "toBefore": "卷二",
-     "toOccurrence": 9
+     "from": [
+      53,
+      0
+     ],
+     "to": [
+      55,
+      0
+     ]
     }
    }
   },
@@ -307,9 +368,14 @@
      "toBefore": "湯液醪醴論篇第十四"
     },
     "tda8f790f9a": {
-     "from": "移精变气论篇第十三",
-     "toBefore": "卷二",
-     "toOccurrence": 10
+     "from": [
+      57,
+      0
+     ],
+     "to": [
+      59,
+      0
+     ]
     }
    }
   },
@@ -326,8 +392,14 @@
      "toBefore": "玉版論要篇第十五"
     },
     "tda8f790f9a": {
-     "from": "汤液醪醴论篇第十四",
-     "toBefore": "卷三"
+     "from": [
+      61,
+      0
+     ],
+     "to": [
+      64,
+      0
+     ]
     }
    }
   },
@@ -345,9 +417,14 @@
      "toBefore": "診要經終論篇第十六"
     },
     "tda8f790f9a": {
-     "from": "玉版论要篇第十五",
-     "toBefore": "卷三",
-     "toOccurrence": 2
+     "from": [
+      66,
+      0
+     ],
+     "to": [
+      68,
+      0
+     ]
     }
    }
   },
@@ -365,9 +442,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "诊要经终论篇第十六",
-     "toBefore": "卷三",
-     "toOccurrence": 3
+     "from": [
+      70,
+      0
+     ],
+     "to": [
+      72,
+      0
+     ]
     }
    }
   },
@@ -384,9 +466,14 @@
      "toBefore": "平人氣象論篇第十八"
     },
     "tda8f790f9a": {
-     "from": "脉要精微论篇第十七",
-     "toBefore": "卷三",
-     "toOccurrence": 4
+     "from": [
+      74,
+      0
+     ],
+     "to": [
+      76,
+      0
+     ]
     }
    }
   },
@@ -403,9 +490,14 @@
      "toBefore": "重廣補注黄帝内經素問卷第五"
     },
     "tda8f790f9a": {
-     "from": "平人气象论篇第十八",
-     "toBefore": "卷三",
-     "toOccurrence": 5
+     "from": [
+      78,
+      0
+     ],
+     "to": [
+      80,
+      0
+     ]
     }
    }
   },
@@ -422,8 +514,14 @@
      "toBefore": "三部九候論篇第二十"
     },
     "tda8f790f9a": {
-     "from": "玉机真藏论篇第十九",
-     "toBefore": "卷四"
+     "from": [
+      82,
+      0
+     ],
+     "to": [
+      85,
+      0
+     ]
     }
    }
   },
@@ -441,9 +539,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "三部九候论篇第二十",
-     "toBefore": "卷四",
-     "toOccurrence": 2
+     "from": [
+      87,
+      0
+     ],
+     "to": [
+      89,
+      0
+     ]
     }
    }
   },
@@ -460,9 +563,14 @@
      "toBefore": "藏氣法時論篇第二十二"
     },
     "tda8f790f9a": {
-     "from": "经脉别论篇第二十一",
-     "toBefore": "卷四",
-     "toOccurrence": 3
+     "from": [
+      91,
+      0
+     ],
+     "to": [
+      93,
+      0
+     ]
     }
    }
   },
@@ -479,9 +587,14 @@
      "toBefore": "宣明五氣篇第二十三"
     },
     "tda8f790f9a": {
-     "from": "藏气法时论篇第二十二",
-     "toBefore": "卷四",
-     "toOccurrence": 4
+     "from": [
+      95,
+      0
+     ],
+     "to": [
+      97,
+      0
+     ]
     }
    }
   },
@@ -498,9 +611,14 @@
      "toBefore": "血氣形志篇第二十四"
     },
     "tda8f790f9a": {
-     "from": "宣明五气篇第二十三",
-     "toBefore": "卷四",
-     "toOccurrence": 5
+     "from": [
+      99,
+      0
+     ],
+     "to": [
+      101,
+      0
+     ]
     }
    }
   },
@@ -518,9 +636,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "血气形志篇第二十四",
-     "toBefore": "卷四",
-     "toOccurrence": 6
+     "from": [
+      103,
+      0
+     ],
+     "to": [
+      105,
+      0
+     ]
     }
    }
   },
@@ -538,9 +661,14 @@
      "toBefore": "八正神明論篇第二十六"
     },
     "tda8f790f9a": {
-     "from": "宝命全角论篇第二十五",
-     "toBefore": "卷四",
-     "toOccurrence": 7
+     "from": [
+      107,
+      0
+     ],
+     "to": [
+      109,
+      0
+     ]
     }
    }
   },
@@ -558,9 +686,14 @@
      "toBefore": "離合眞邪論篇第二十七"
     },
     "tda8f790f9a": {
-     "from": "人正神明论篇第二十六",
-     "toBefore": "卷四",
-     "toOccurrence": 8
+     "from": [
+      111,
+      0
+     ],
+     "to": [
+      113,
+      0
+     ]
     }
    }
   },
@@ -577,9 +710,14 @@
      "toBefore": "通評虚實論篇第二十八"
     },
     "tda8f790f9a": {
-     "from": "离合真邪论篇第二十七",
-     "toBefore": "卷四",
-     "toOccurrence": 9
+     "from": [
+      115,
+      0
+     ],
+     "to": [
+      117,
+      0
+     ]
     }
    }
   },
@@ -596,9 +734,14 @@
      "toBefore": "太隂陽明論篇第二十九"
     },
     "tda8f790f9a": {
-     "from": "通评虚实论篇第二十八",
-     "toBefore": "卷四",
-     "toOccurrence": 10
+     "from": [
+      119,
+      0
+     ],
+     "to": [
+      121,
+      0
+     ]
     }
    }
   },
@@ -615,9 +758,14 @@
      "toBefore": "陽明脉解篇第三十"
     },
     "tda8f790f9a": {
-     "from": "太阴阳明论篇第二十九",
-     "toBefore": "卷四",
-     "toOccurrence": 11
+     "from": [
+      123,
+      0
+     ],
+     "to": [
+      125,
+      0
+     ]
     }
    }
   },
@@ -635,9 +783,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "阳明脉解篇第三十",
-     "toBefore": "卷五",
-     "toOccurrence": 2
+     "from": [
+      127,
+      0
+     ],
+     "to": [
+      130,
+      0
+     ]
     }
    }
   },
@@ -654,9 +807,14 @@
      "toBefore": "剌熱篇第三十二"
     },
     "tda8f790f9a": {
-     "from": "热论篇第三十一",
-     "toBefore": "卷五",
-     "toOccurrence": 3
+     "from": [
+      132,
+      0
+     ],
+     "to": [
+      134,
+      0
+     ]
     }
    }
   },
@@ -673,9 +831,14 @@
      "toBefore": "評熱病論篇第三十三"
     },
     "tda8f790f9a": {
-     "from": "刺热篇第三十二",
-     "toBefore": "卷五",
-     "toOccurrence": 4
+     "from": [
+      136,
+      0
+     ],
+     "to": [
+      138,
+      0
+     ]
     }
    }
   },
@@ -692,9 +855,14 @@
      "toBefore": "逆調論篇第三十四"
     },
     "tda8f790f9a": {
-     "from": "评热病论篇第三十三",
-     "toBefore": "卷五",
-     "toOccurrence": 5
+     "from": [
+      140,
+      0
+     ],
+     "to": [
+      142,
+      0
+     ]
     }
    }
   },
@@ -712,9 +880,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "逆调论篇第三十四",
-     "toBefore": "卷五",
-     "toOccurrence": 6
+     "from": [
+      144,
+      0
+     ],
+     "to": [
+      146,
+      0
+     ]
     }
    }
   },
@@ -731,9 +904,14 @@
      "toBefore": "剌瘧篇第三十六"
     },
     "tda8f790f9a": {
-     "from": "疟论篇第三十五",
-     "toBefore": "卷五",
-     "toOccurrence": 7
+     "from": [
+      148,
+      0
+     ],
+     "to": [
+      150,
+      0
+     ]
     }
    }
   },
@@ -750,9 +928,14 @@
      "toBefore": "氣厥論篇第三十七"
     },
     "tda8f790f9a": {
-     "from": "刺疟篇第三十六",
-     "toBefore": "卷五",
-     "toOccurrence": 8
+     "from": [
+      152,
+      0
+     ],
+     "to": [
+      154,
+      0
+     ]
     }
    }
   },
@@ -769,9 +952,14 @@
      "toBefore": "欬論篇第三十八"
     },
     "tda8f790f9a": {
-     "from": "气厥论篇第三十七",
-     "toBefore": "卷五",
-     "toOccurrence": 9
+     "from": [
+      156,
+      0
+     ],
+     "to": [
+      158,
+      0
+     ]
     }
    }
   },
@@ -789,9 +977,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "咳论篇第三十八",
-     "toBefore": "卷五",
-     "toOccurrence": 10
+     "from": [
+      160,
+      0
+     ],
+     "to": [
+      162,
+      0
+     ]
     }
    }
   },
@@ -808,9 +1001,14 @@
      "toBefore": "腹中論篇第四十"
     },
     "tda8f790f9a": {
-     "from": "举痛论篇第三十九",
-     "toBefore": "卷五",
-     "toOccurrence": 11
+     "from": [
+      164,
+      0
+     ],
+     "to": [
+      166,
+      0
+     ]
     }
    }
   },
@@ -827,9 +1025,14 @@
      "toBefore": "刺𦝫痛篇第四十一"
     },
     "tda8f790f9a": {
-     "from": "腹中论篇第四十",
-     "toBefore": "卷五",
-     "toOccurrence": 12
+     "from": [
+      168,
+      0
+     ],
+     "to": [
+      170,
+      0
+     ]
     }
    }
   },
@@ -847,9 +1050,14 @@
      "toBefore": "重廣𥙷注黄帝内經素問卷第十一"
     },
     "tda8f790f9a": {
-     "from": "刺腰痛篇第四十一",
-     "toBefore": "卷五",
-     "toOccurrence": 13
+     "from": [
+      172,
+      0
+     ],
+     "to": [
+      174,
+      0
+     ]
     }
    }
   },
@@ -866,9 +1074,14 @@
      "toBefore": "痺論篇第四十三"
     },
     "tda8f790f9a": {
-     "from": "风论篇第四十二",
-     "toBefore": "卷五",
-     "toOccurrence": 14
+     "from": [
+      176,
+      0
+     ],
+     "to": [
+      178,
+      0
+     ]
     }
    }
   },
@@ -885,9 +1098,14 @@
      "toBefore": "痿論篇第四十四"
     },
     "tda8f790f9a": {
-     "from": "痹论篇第四十三",
-     "toBefore": "卷五",
-     "toOccurrence": 15
+     "from": [
+      180,
+      0
+     ],
+     "to": [
+      182,
+      0
+     ]
     }
    }
   },
@@ -904,9 +1122,14 @@
      "toBefore": "厥論篇第四十五"
     },
     "tda8f790f9a": {
-     "from": "痿论篇第四十四",
-     "toBefore": "卷五",
-     "toOccurrence": 16
+     "from": [
+      184,
+      0
+     ],
+     "to": [
+      186,
+      0
+     ]
     }
    }
   },
@@ -924,9 +1147,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "厥论篇第四十五",
-     "toBefore": "卷五",
-     "toOccurrence": 17
+     "from": [
+      188,
+      0
+     ],
+     "to": [
+      190,
+      0
+     ]
     }
    }
   },
@@ -943,9 +1171,14 @@
      "toBefore": "竒病論篇第四十七"
     },
     "tda8f790f9a": {
-     "from": "病能论篇第四十六",
-     "toBefore": "卷五",
-     "toOccurrence": 18
+     "from": [
+      192,
+      0
+     ],
+     "to": [
+      194,
+      0
+     ]
     }
    }
   },
@@ -962,9 +1195,14 @@
      "toBefore": "大竒論篇第四十八"
     },
     "tda8f790f9a": {
-     "from": "奇病论篇第四十七",
-     "toBefore": "卷五",
-     "toOccurrence": 19
+     "from": [
+      196,
+      0
+     ],
+     "to": [
+      198,
+      0
+     ]
     }
    }
   },
@@ -981,9 +1219,14 @@
      "toBefore": "脉解篇第四十九"
     },
     "tda8f790f9a": {
-     "from": "大奇论篇第四十八",
-     "toBefore": "卷五",
-     "toOccurrence": 20
+     "from": [
+      200,
+      0
+     ],
+     "to": [
+      202,
+      0
+     ]
     }
    }
   },
@@ -1001,8 +1244,14 @@
      "toBefore": "重廣補注黄帝内經素問卷第十三"
     },
     "tda8f790f9a": {
-     "from": "脉解篇第四十九",
-     "toBefore": "卷六"
+     "from": [
+      204,
+      0
+     ],
+     "to": [
+      207,
+      0
+     ]
     }
    }
   },
@@ -1019,9 +1268,14 @@
      "toBefore": "刺齊論篇第五十一"
     },
     "tda8f790f9a": {
-     "from": "刺要论篇第五十",
-     "toBefore": "卷六",
-     "toOccurrence": 2
+     "from": [
+      209,
+      0
+     ],
+     "to": [
+      211,
+      0
+     ]
     }
    }
   },
@@ -1038,9 +1292,14 @@
      "toBefore": "刺禁論篇第五十二"
     },
     "tda8f790f9a": {
-     "from": "刺齐论篇第五十一",
-     "toBefore": "卷六",
-     "toOccurrence": 3
+     "from": [
+      213,
+      0
+     ],
+     "to": [
+      215,
+      0
+     ]
     }
    }
   },
@@ -1057,9 +1316,14 @@
      "toBefore": "刺志論篇第五十三"
     },
     "tda8f790f9a": {
-     "from": "刺禁论篇第五十二",
-     "toBefore": "卷六",
-     "toOccurrence": 4
+     "from": [
+      217,
+      0
+     ],
+     "to": [
+      219,
+      0
+     ]
     }
    }
   },
@@ -1076,9 +1340,14 @@
      "toBefore": "鍼解篇第五十四"
     },
     "tda8f790f9a": {
-     "from": "刺志论篇第五十三",
-     "toBefore": "卷六",
-     "toOccurrence": 5
+     "from": [
+      221,
+      0
+     ],
+     "to": [
+      223,
+      0
+     ]
     }
    }
   },
@@ -1095,9 +1364,14 @@
      "toBefore": "長刺節論篇第五十五"
     },
     "tda8f790f9a": {
-     "from": "针解篇第五十四",
-     "toBefore": "卷六",
-     "toOccurrence": 6
+     "from": [
+      225,
+      0
+     ],
+     "to": [
+      227,
+      0
+     ]
     }
    }
   },
@@ -1115,8 +1389,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "长刺节论篇第五十五",
-     "toBefore": "卷七"
+     "from": [
+      229,
+      0
+     ],
+     "to": [
+      232,
+      0
+     ]
     }
    }
   },
@@ -1133,9 +1413,14 @@
      "toBefore": "經絡論篇第五十七"
     },
     "tda8f790f9a": {
-     "from": "皮部论篇第五十六",
-     "toBefore": "卷七",
-     "toOccurrence": 2
+     "from": [
+      234,
+      0
+     ],
+     "to": [
+      236,
+      0
+     ]
     }
    }
   },
@@ -1152,9 +1437,14 @@
      "toBefore": "氣穴論篇第五十八"
     },
     "tda8f790f9a": {
-     "from": "经络论篇第五十七",
-     "toBefore": "卷七",
-     "toOccurrence": 3
+     "from": [
+      238,
+      0
+     ],
+     "to": [
+      240,
+      0
+     ]
     }
    }
   },
@@ -1171,9 +1461,14 @@
      "toBefore": "氣府論篇第五十九"
     },
     "tda8f790f9a": {
-     "from": "气穴论篇第五十八",
-     "toBefore": "卷七",
-     "toOccurrence": 4
+     "from": [
+      242,
+      0
+     ],
+     "to": [
+      244,
+      0
+     ]
     }
    }
   },
@@ -1191,9 +1486,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "气府论篇第五十九",
-     "toBefore": "卷七",
-     "toOccurrence": 5
+     "from": [
+      246,
+      0
+     ],
+     "to": [
+      248,
+      0
+     ]
     }
    }
   },
@@ -1210,9 +1510,14 @@
      "toBefore": "水熱穴論篇第六十一"
     },
     "tda8f790f9a": {
-     "from": "骨空论篇第六十",
-     "toBefore": "卷七",
-     "toOccurrence": 6
+     "from": [
+      250,
+      0
+     ],
+     "to": [
+      252,
+      0
+     ]
     }
    }
   },
@@ -1229,9 +1534,14 @@
      "toBefore": "重廣補注黄帝内經素問卷第十六"
     },
     "tda8f790f9a": {
-     "from": "水热穴论篇第六十一",
-     "toBefore": "卷七",
-     "toOccurrence": 7
+     "from": [
+      254,
+      0
+     ],
+     "to": [
+      256,
+      0
+     ]
     }
    }
   },
@@ -1249,9 +1559,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "调经论篇第六十二",
-     "toBefore": "卷七",
-     "toOccurrence": 8
+     "from": [
+      258,
+      0
+     ],
+     "to": [
+      260,
+      0
+     ]
     }
    }
   },
@@ -1268,9 +1583,14 @@
      "toBefore": "四時刺逆從論篇第六十四"
     },
     "tda8f790f9a": {
-     "from": "缪刺论篇第六十三",
-     "toBefore": "卷七",
-     "toOccurrence": 9
+     "from": [
+      262,
+      0
+     ],
+     "to": [
+      264,
+      0
+     ]
     }
    }
   },
@@ -1287,9 +1607,14 @@
      "toBefore": "標本病傳論篇第六十五"
     },
     "tda8f790f9a": {
-     "from": "四时刺逆从论篇第六十四",
-     "toBefore": "卷七",
-     "toOccurrence": 10
+     "from": [
+      266,
+      0
+     ],
+     "to": [
+      268,
+      0
+     ]
     }
    }
   },
@@ -1307,8 +1632,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "标本病传论篇第六十五",
-     "toBefore": "卷八"
+     "from": [
+      270,
+      0
+     ],
+     "to": [
+      273,
+      0
+     ]
     }
    }
   },
@@ -1325,9 +1656,14 @@
      "toBefore": "五運行大論篇第六十七"
     },
     "tda8f790f9a": {
-     "from": "天元纪大论篇第六十六",
-     "toBefore": "卷八",
-     "toOccurrence": 2
+     "from": [
+      275,
+      0
+     ],
+     "to": [
+      277,
+      0
+     ]
     }
    }
   },
@@ -1344,9 +1680,14 @@
      "toBefore": "六微㫖大論篇第六十八"
     },
     "tda8f790f9a": {
-     "from": "五营运大论篇第六十七",
-     "toBefore": "卷八",
-     "toOccurrence": 4
+     "from": [
+      279,
+      0
+     ],
+     "to": [
+      285,
+      0
+     ]
     }
    }
   },
@@ -1364,9 +1705,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "六微旨大论篇第六十八",
-     "toBefore": "卷八",
-     "toOccurrence": 5
+     "from": [
+      287,
+      0
+     ],
+     "to": [
+      289,
+      0
+     ]
     }
    }
   },
@@ -1383,9 +1729,14 @@
      "toBefore": "五常政大論篇第七十"
     },
     "tda8f790f9a": {
-     "from": "气交变大论篇第六十九",
-     "toBefore": "卷八",
-     "toOccurrence": 6
+     "from": [
+      291,
+      0
+     ],
+     "to": [
+      293,
+      0
+     ]
     }
    }
   },
@@ -1403,9 +1754,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "五常政大论篇第七十",
-     "toBefore": "卷八",
-     "toOccurrence": 7
+     "from": [
+      295,
+      0
+     ],
+     "to": [
+      297,
+      0
+     ]
     }
    }
   },
@@ -1424,9 +1780,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "六元正纪大论篇第七十一",
-     "toBefore": "卷八",
-     "toOccurrence": 8
+     "from": [
+      299,
+      0
+     ],
+     "to": [
+      301,
+      0
+     ]
     }
    }
   },
@@ -1465,9 +1826,14 @@
      "toBefore": "重廣𥙷注黄帝内經素問卷第二十二"
     },
     "tda8f790f9a": {
-     "from": "至真要大论篇第七十四",
-     "toBefore": "卷九",
-     "toOccurrence": 2
+     "from": [
+      303,
+      0
+     ],
+     "to": [
+      306,
+      0
+     ]
     }
    }
   },
@@ -1485,9 +1851,14 @@
      "toBefore": "示從容論篇第七十六"
     },
     "tda8f790f9a": {
-     "from": "着至教论篇第七十五",
-     "toBefore": "卷九",
-     "toOccurrence": 3
+     "from": [
+      308,
+      0
+     ],
+     "to": [
+      310,
+      0
+     ]
     }
    }
   },
@@ -1504,9 +1875,14 @@
      "toBefore": "疏五過論篇第七十七"
     },
     "tda8f790f9a": {
-     "from": "示从容论篇第七十六",
-     "toBefore": "卷九",
-     "toOccurrence": 4
+     "from": [
+      312,
+      0
+     ],
+     "to": [
+      314,
+      0
+     ]
     }
    }
   },
@@ -1523,9 +1899,14 @@
      "toBefore": "徴四失論篇第七十八"
     },
     "tda8f790f9a": {
-     "from": "疏五过论篇第七十七",
-     "toBefore": "卷九",
-     "toOccurrence": 5
+     "from": [
+      316,
+      0
+     ],
+     "to": [
+      318,
+      0
+     ]
     }
    }
   },
@@ -1543,9 +1924,14 @@
      "toBefore": "重廣補注黄帝内經素問卷第二十三"
     },
     "tda8f790f9a": {
-     "from": "征四失论篇第七十八",
-     "toBefore": "卷九",
-     "toOccurrence": 6
+     "from": [
+      320,
+      0
+     ],
+     "to": [
+      322,
+      0
+     ]
     }
    }
   },
@@ -1562,9 +1948,14 @@
      "toBefore": "方盛衰論篇第八十"
     },
     "tda8f790f9a": {
-     "from": "阴阳类论篇第七十九",
-     "toBefore": "卷九",
-     "toOccurrence": 7
+     "from": [
+      324,
+      0
+     ],
+     "to": [
+      326,
+      0
+     ]
     }
    }
   },
@@ -1581,9 +1972,14 @@
      "toBefore": "解精微論篇第八十一"
     },
     "tda8f790f9a": {
-     "from": "方盛衰论篇第八十",
-     "toBefore": "卷九",
-     "toOccurrence": 8
+     "from": [
+      328,
+      0
+     ],
+     "to": [
+      330,
+      0
+     ]
     }
    }
   },
@@ -1601,8 +1997,14 @@
      "toOccurrence": 2
     },
     "tda8f790f9a": {
-     "from": "解精微论篇第八十一",
-     "toBefore": "跋"
+     "from": [
+      332,
+      0
+     ],
+     "to": [
+      335,
+      0
+     ]
     }
    }
   },

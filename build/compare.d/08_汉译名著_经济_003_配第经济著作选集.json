@@ -1,89 +1,89 @@
 {
-  "book": "08_汉译名著/经济/003_配第经济著作选集",
-  "unitLabel": "篇",
-  "base": "petty-en",
-  "align": "manual",
-  "title": "配第经济著作两种（《课税与捐献论》《人类与政治算术论集》）",
-  "note": "本库收威廉·配第（William Petty，1623–1687）英文经济著作 2 种（均 Project Gutenberg，PD）：《课税与捐献论》A Treatise of Taxes and Contributions（t1f2cb0b4f4，558 块：p 296、li 261、h 1，内含 SCHEME/CHAP. I–XV 等标题为 p 块）与《人类与政治算术论集》Essays on Mankind and Political Arithmetic（tf00e179de7，527 块：p 357、li 164、hr 5、h 1，Morley 编）。二者为不同著作，非同一书异本，按 BRIEFING 4.1 用单一 kind:\"texts\" 版本「petty-en」按序拼接、单栏通读；按每部著作立 1 单元（共 2 单元，unitLabel「篇」），区间为拼接序列中该集全文（自卷首 H1 标题块起、止于下一集首块之前）。第一集卷首 TRANSCRIBER’S NOTE 与目录、CHAP. I–XV 与卷末 FINIS/TRANSCRIBER’S NOTE 均在单元内；第二集 INTRODUCTION、THE STATIONER TO THE READER、各部分标题及卷末 FOOTNOTES 均在单元内，均照录不改；第二集含 5 个 hr 块，物化时按规则丢弃。原为英文原本单一版本单栏通读；2026 年接入本库中译（见下【中译与授权】），现为英文原本与中译两栏对读。\n【中译与授权】本库中译为跨两册的 kind:\"texts\" 版本「petty-zh」（textIds=[t8303b7c8fd, tb6b1b1022a]，与底本 petty-en 同构，按序拼接）：t8303b7c8fd 为《课税与捐献论》中译（据英文原著 t1f2cb0b4f4 逐块译出，源段/译段 555/555，站点块 558），tb6b1b1022a 为《人类与政治算术论集》中译（据英文原著 tf00e179de7 逐块译出，源段/译段 521/521，站点块 527）；拼接后共 1085 块，单元区间 1 [0,558)、2 [558,1085)，两单元均为整部著作全译。许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc，已在版本 caveat 首段、版本 notes 与文本 front matter 的 license 字段显著标注，转载或再分发须保留。",
-  "groups": [
-    "英文原本（单一版本单栏通读）",
-    "本库中译"
-  ],
-  "versions": {
-    "petty-en": {
-      "kind": "texts",
-      "textIds": [
-        "t1f2cb0b4f4",
-        "tf00e179de7"
-      ],
-      "name": "配第经济著作两种（Project Gutenberg 英文原本，合为一条序列）",
-      "short": "配第两种",
-      "role": "底本",
-      "lang": "en",
-      "group": "英文原本（单一版本单栏通读）",
-      "canBase": true,
-      "desc": "配第《课税与捐献论》《人类与政治算术论集》两种 Project Gutenberg 英文原本，按序拼接。",
-      "notes": [
-        "各册块数：t1f2cb0b4f4=558，tf00e179de7=527；拼接后总块数 1085。",
-        "单元区间（拼接序列，[起,止)）：1 [0,558)；2 [558,1085)。",
-        "两集为独立著作，无对读版本；本库书名为「配第经济著作选集」，实收此两种英文原著。 另有本库中译版本 petty-zh（见该版本条目）。"
-      ]
-    },
-    "petty-zh": {
-      "kind": "texts",
-      "textIds": [
-        "t8303b7c8fd",
-        "tb6b1b1022a"
-      ],
-      "name": "配第经济著作两种（本库中译，合为一条序列）",
-      "short": "中译（本库译本）",
-      "role": "译文",
-      "lang": "zh",
-      "group": "本库中译",
-      "canBase": false,
-      "year": 2026,
-      "dateText": "本库中译，2026 年入库；据本库英文原著逐块译出（两册各据其英文底本）",
-      "desc": "《课税与捐献论》与《人类与政治算术论集》本库中译，按序拼接为一条序列，与英文底本 petty-en 同构。",
-      "caveat": "【授权】本译本为本库（AI）译本，许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc，不得用于商业出版或再授权，转载须保留本标注。【体例】逐块对译：两册均按各自英文底本的段落逐块译出（555/555、521/521），不删节、不合并段落；表格与统计数字一律原样照录（表头与栏目名译出，数字与货币符号不改），页码标记如 {148}、脚注如 {75}–{77} 及编者注「——DP.」照译；专名首次出现括注原文。",
-      "align": "manual",
-      "notes": [
-        "各册块数：t8303b7c8fd=558（h×1、p×299、li×258），tb6b1b1022a=527（h×1、p×359、hr×5、li×162）；拼接后总块数 1085。",
-        "单元区间（拼接序列，[起,止)）：1 [0,558)；2 [558,1085)，与英文底本 petty-en 的 [0,558)、[558,1085) 完全一致。",
-        "逐块对译：源段与译段按空行切分后 1:1（第 1 部 555/555，第 2 部 521/521）；入库前已独立复核（front matter 四必填齐全、U+FFFD=0、无本地路径、表格数字逐行比对一致、多处逐块抽查）。",
-        "块数与底本一致（第 1 部 558/558、第 2 部 527/527），中英块序一一对应。英文底本有 5 处（第 1 部块 234、242、266；第 2 部块 71、116）因行首为句中数字（如「1000. Sheep under every Shepheard.」）被站点列表规则解析为独立 li 块并吞掉该数字；中译在同一位置按底本块序切块并保留该数字，故这 5 块中译为 p、底本为 li（对读页两者渲染相同），中译内容不缺。",
-        "所据版本：第 1 部据 t1f2cb0b4f4（Project Gutenberg 英文原著），第 2 部据 tf00e179de7（Project Gutenberg 英文原著，Morley 编）；均未据其他语种转译。",
-        "【许可与显著标注】本译本许可为 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc；本栏 caveat 首段、front matter 的 license 字段与本条共同构成显著标注，转载或再分发须保留。"
-      ]
-    }
+ "book": "08_汉译名著/经济/003_配第经济著作选集",
+ "unitLabel": "篇",
+ "base": "petty-en",
+ "align": "manual",
+ "title": "配第经济著作两种（《课税与捐献论》《人类与政治算术论集》）",
+ "note": "本库收威廉·配第（William Petty，1623–1687）英文经济著作 2 种（均 Project Gutenberg，PD）：《课税与捐献论》A Treatise of Taxes and Contributions（t1f2cb0b4f4，558 块：p 296、li 261、h 1，内含 SCHEME/CHAP. I–XV 等标题为 p 块）与《人类与政治算术论集》Essays on Mankind and Political Arithmetic（tf00e179de7，527 块：p 357、li 164、hr 5、h 1，Morley 编）。二者为不同著作，非同一书异本，按 BRIEFING 4.1 用单一 kind:\"texts\" 版本「petty-en」按序拼接、单栏通读；按每部著作立 1 单元（共 2 单元，unitLabel「篇」），区间为拼接序列中该集全文（自卷首 H1 标题块起、止于下一集首块之前）。第一集卷首 TRANSCRIBER’S NOTE 与目录、CHAP. I–XV 与卷末 FINIS/TRANSCRIBER’S NOTE 均在单元内；第二集 INTRODUCTION、THE STATIONER TO THE READER、各部分标题及卷末 FOOTNOTES 均在单元内，均照录不改；第二集含 5 个 hr 块，物化时按规则丢弃。原为英文原本单一版本单栏通读；2026 年接入本库中译（见下【中译与授权】），现为英文原本与中译两栏对读。\n【中译与授权】本库中译为跨两册的 kind:\"texts\" 版本「petty-zh」（textIds=[t8303b7c8fd, tb6b1b1022a]，与底本 petty-en 同构，按序拼接）：t8303b7c8fd 为《课税与捐献论》中译（据英文原著 t1f2cb0b4f4 逐块译出，源段/译段 555/555，站点块 558），tb6b1b1022a 为《人类与政治算术论集》中译（据英文原著 tf00e179de7 逐块译出，源段/译段 521/521，站点块 527）；拼接后共 1085 块，单元区间 1 [0,558)、2 [558,1085)，两单元均为整部著作全译。许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc，已在版本 caveat 首段、版本 notes 与文本 front matter 的 license 字段显著标注，转载或再分发须保留。",
+ "groups": [
+  "英文原本（单一版本单栏通读）",
+  "本库中译"
+ ],
+ "versions": {
+  "petty-en": {
+   "kind": "texts",
+   "textIds": [
+    "t1f2cb0b4f4",
+    "tf00e179de7"
+   ],
+   "name": "配第经济著作两种（Project Gutenberg 英文原本，合为一条序列）",
+   "short": "配第两种",
+   "role": "底本",
+   "lang": "en",
+   "group": "英文原本（单一版本单栏通读）",
+   "canBase": true,
+   "desc": "配第《课税与捐献论》《人类与政治算术论集》两种 Project Gutenberg 英文原本，按序拼接。",
+   "notes": [
+    "各册块数：t1f2cb0b4f4=558，tf00e179de7=527；拼接后总块数 1085。",
+    "单元区间（拼接序列，[起,止)）：1 [0,558)；2 [558,1085)。",
+    "两集为独立著作，无对读版本；本库书名为「配第经济著作选集」，实收此两种英文原著。 另有本库中译版本 petty-zh（见该版本条目）。"
+   ]
   },
-  "units": [
-    {
-      "title": "《课税与捐献论》（A Treatise of Taxes and Contributions）",
-      "refs": {
-        "petty-en": [
-          0,
-          558
-        ],
-        "petty-zh": [
-          0,
-          558
-        ]
-      },
-      "note": "本库中译（petty-zh）拼接序列区间 [0, 558)：558 块，为《课税与捐献论》整部全译；英文底本 petty-en 对应区间 [0, 558)，块序一一对应。"
-    },
-    {
-      "title": "《人类与政治算术论集》（Essays on Mankind and Political Arithmetic）",
-      "refs": {
-        "petty-en": [
-          558,
-          1085
-        ],
-        "petty-zh": [
-          558,
-          1085
-        ]
-      },
-      "note": "本库中译（petty-zh）拼接序列区间 [558, 1085)：527 块，为《人类与政治算术论集》整部全译（含卷末 FOOTNOTES）；英文底本 petty-en 对应区间 [558, 1085)，块序一一对应。"
-    }
-  ]
+  "petty-zh": {
+   "kind": "texts",
+   "textIds": [
+    "t8303b7c8fd",
+    "tb6b1b1022a"
+   ],
+   "name": "配第经济著作两种（本库中译，合为一条序列）",
+   "short": "中译（本库译本）",
+   "role": "译文",
+   "lang": "zh",
+   "group": "本库中译",
+   "canBase": false,
+   "year": 2026,
+   "dateText": "本库中译，2026 年入库；据本库英文原著逐块译出（两册各据其英文底本）",
+   "desc": "《课税与捐献论》与《人类与政治算术论集》本库中译，按序拼接为一条序列，与英文底本 petty-en 同构。",
+   "caveat": "【授权】本译本为本库（AI）译本，许可 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc，不得用于商业出版或再授权，转载须保留本标注。【体例】逐块对译：两册均按各自英文底本的段落逐块译出（555/555、521/521），不删节、不合并段落；表格与统计数字一律原样照录（表头与栏目名译出，数字与货币符号不改），页码标记如 {148}、脚注如 {75}–{77} 及编者注「——DP.」照译；专名首次出现括注原文。",
+   "align": "manual",
+   "notes": [
+    "各册块数：t8303b7c8fd=558（h×1、p×299、li×258），tb6b1b1022a=527（h×1、p×359、hr×5、li×162）；拼接后总块数 1085。",
+    "单元区间（拼接序列，[起,止)）：1 [0,558)；2 [558,1085)，与英文底本 petty-en 的 [0,558)、[558,1085) 完全一致。",
+    "逐块对译：源段与译段按空行切分后 1:1（第 1 部 555/555，第 2 部 521/521）；入库前已独立复核（front matter 四必填齐全、U+FFFD=0、无本地路径、表格数字逐行比对一致、多处逐块抽查）。",
+    "块数与底本一致（第 1 部 558/558、第 2 部 527/527），中英块序一一对应。英文底本有 5 处（第 1 部块 234、242、266；第 2 部块 71、116）因行首为句中数字（如「1000. Sheep under every Shepheard.」）被站点列表规则解析为独立 li 块并吞掉该数字；中译在同一位置按底本块序切块并保留该数字，故这 5 块中译为 p、底本为 li（对读页两者渲染相同），中译内容不缺。",
+    "所据版本：第 1 部据 t1f2cb0b4f4（Project Gutenberg 英文原著），第 2 部据 tf00e179de7（Project Gutenberg 英文原著，Morley 编）；均未据其他语种转译。",
+    "【许可与显著标注】本译本许可为 MIT-NC 1.0（本库译本，仅限非商业用途），licenseClass=nc；本栏 caveat 首段、front matter 的 license 字段与本条共同构成显著标注，转载或再分发须保留。"
+   ]
+  }
+ },
+ "units": [
+  {
+   "title": "《课税与捐献论》（A Treatise of Taxes and Contributions）",
+   "refs": {
+    "petty-en": [
+     0,
+     558
+    ],
+    "petty-zh": [
+     0,
+     578
+    ]
+   },
+   "note": "本库中译（petty-zh）拼接序列区间 [0, 558)：558 块，为《课税与捐献论》整部全译；英文底本 petty-en 对应区间 [0, 558)，块序一一对应。"
+  },
+  {
+   "title": "《人类与政治算术论集》（Essays on Mankind and Political Arithmetic）",
+   "refs": {
+    "petty-en": [
+     558,
+     1085
+    ],
+    "petty-zh": [
+     578,
+     1113
+    ]
+   },
+   "note": "本库中译（petty-zh）拼接序列区间 [558, 1085)：527 块，为《人类与政治算术论集》整部全译（含卷末 FOOTNOTES）；英文底本 petty-en 对应区间 [558, 1085)，块序一一对应。"
+  }
+ ]
 }
