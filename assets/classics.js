@@ -199,6 +199,8 @@
     dark: !!savedPrefs.dark,
     w: clampN(Number(savedPrefs.w) || 780, 560, 1100),
     serif: savedPrefs.serif !== false,
+    dict: savedPrefs.dict !== false,
+    classical: !!savedPrefs.classical,
   });
   var OPENCC = window.OpenCC, toSimp = null;
   if (OPENCC && OPENCC.Converter) {
@@ -207,7 +209,7 @@
   if (prefs.simp && !toSimp) prefs.simp = false;
   var simpOn = computed(function () { return !!(toSimp && prefs.simp); });
   watch(prefs, function () {
-    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark, w: prefs.w, serif: !!prefs.serif });
+    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark, w: prefs.w, serif: !!prefs.serif, dict: !!prefs.dict, classical: !!prefs.classical });
   }, { deep: true });
   watch(function () { return prefs.simp; }, function (v) { if (v && !toSimp) prefs.simp = false; });
   watch(function () { return prefs.dark; }, function (v) {
@@ -1495,6 +1497,222 @@
   };
 
   // ============================================================
+  // 划字查词（现代词典 data/dict.js + 古汉语字书 data/dict-classical.js，按需懒加载）
+  // ============================================================
+  var CJK_RE = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u3007\u{20000}-\u{323AF}]/u;
+  var DICT_MAX_SEL = 24, DICT_MAX_WORD = 8, DICT_MAX_WORDS = 12;
+  var dictLoading = {};
+  var dictState = reactive({
+    open: false, x: 0, y: 0, loading: false, err: "", note: "",
+    clsLoading: false, clsErr: "", ruby: [], chars: [], words: [], classical: [], expanded: {},
+  });
+
+  function loadScriptOnce(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = src;
+      s.onload = function () { resolve(); };
+      s.onerror = function () { reject(new Error("无法载入 " + src)); };
+      document.head.appendChild(s);
+    });
+  }
+  function loadOnce(name, src, pick) {
+    var hit = pick();
+    if (hit) return Promise.resolve(hit);
+    if (dictLoading[name]) return dictLoading[name];
+    dictLoading[name] = loadScriptOnce(src).then(function () {
+      var v = pick();
+      if (v) return v;
+      delete dictLoading[name];
+      throw new Error("数据文件已载入但未找到内容：" + src);
+    }, function (err) { delete dictLoading[name]; throw err; });
+    return dictLoading[name];
+  }
+  function loadDictData() { return loadOnce("dict", "data/dict.js", function () { return window.CLASSICS_DICT; }); }
+  function loadClassicalData() { return loadOnce("dict-classical", "data/dict-classical.js", function () { return window.CLASSICS_DICT_CLASSICAL; }); }
+
+  function fmtPinyin(p) {
+    var out = [];
+    String(p || "").split(/[、,，\s]+/).forEach(function (v) { v = v.trim(); if (v && out.indexOf(v) < 0) out.push(v); });
+    if (!out.length) return "";
+    return out.slice(0, 4).join(" ") + (out.length > 4 ? " …" : "");
+  }
+  function blankChar(ch) { return { ch: ch, p: "", d: "", r: "", s: "", alt: "" }; }
+  // 单字：先取本字自己的注音，释义缺失时回退到规范字（繁体、异体）
+  function lookupChar(D, ch) {
+    var e = D.chars[ch] || null, t = D.alias[ch] ? D.chars[D.alias[ch]] : null;
+    if (!e && !t) return blankChar(ch);
+    return {
+      ch: ch,
+      p: fmtPinyin((e && e.p) || (t && t.p)),
+      d: (e && e.d) || (t && t.d) || "",
+      r: (e && e.r) || (t && t.r) || "",
+      s: (e && e.s) || (t && t.s) || "",
+      alt: t && !(e && e.d) ? D.alias[ch] : "",
+    };
+  }
+  // 词语：最长匹配切分（上限 DICT_MAX_WORD 字），去重
+  function segmentWords(D, cps) {
+    var out = [], seen = {};
+    for (var i = 0; i < cps.length; ) {
+      var hit = null, len = 0;
+      for (var L = Math.min(DICT_MAX_WORD, cps.length - i); L >= 2; L--) {
+        var w = cps.slice(i, i + L).join("");
+        var key = D.words[w] ? w : (D.walias[w] && D.words[D.walias[w]] ? D.walias[w] : "");
+        if (key) { hit = { w: w, key: key }; len = L; break; }
+      }
+      if (hit) {
+        if (!seen[hit.key] && out.length < DICT_MAX_WORDS) {
+          seen[hit.key] = 1;
+          var e = D.words[hit.key];
+          out.push({ w: hit.w, k: hit.key, p: e.p || "", d: e.d || "", e: e.e || "", x: e.x ? 1 : 0 });
+        }
+        i += len;
+      } else i++;
+    }
+    return out;
+  }
+  function lookupClassical(K, chars) {
+    var out = [];
+    chars.forEach(function (ch) {
+      var e = K.chars[ch] || (K.alias[ch] ? K.chars[K.alias[ch]] : null);
+      if (!e) return;
+      out.push({ ch: ch, head: K.chars[ch] ? "" : K.alias[ch], kq: e.kq || "", kx: e.kx || "", sq: e.sq || "", sw: e.sw || "", sd: e.sd || "", ey: e.ey || "" });
+    });
+    return out;
+  }
+  // 只在正文里划选才触发（目录、工具栏、检索结果不弹）
+  function inReadingText(node) {
+    var el = node && (node.nodeType === 1 ? node : node.parentElement);
+    return !!(el && el.closest && el.closest(".r-body, .cmp-body, .blk, .cmp-blk"));
+  }
+
+  var DictPop = {
+    name: "dict-pop",
+    template: "#tpl-dict",
+    data: function () { return { st: dictState, prefs: prefs }; },
+    beforeCreate: function () { this.token = 0; this.anchor = null; this.uniq = []; },
+    mounted: function () {
+      var self = this;
+      this.onUp = function (e) { self.onPointerUp(e); };
+      this.onKeyUp = function (e) { self.onKeyUpEvt(e); };
+      this.onMove = function () { self.reposition(); };
+      document.addEventListener("mouseup", this.onUp);
+      document.addEventListener("keyup", this.onKeyUp);
+      window.addEventListener("scroll", this.onMove, true);
+      window.addEventListener("resize", this.onMove);
+      this.unwatch = [
+        watch(function () { return prefs.dict; }, function (v) { if (!v) self.close(); }),
+        watch(function () { return prefs.classical; }, function (v) { if (v && dictState.open && !dictState.classical.length) self.loadClassical(); }),
+      ];
+    },
+    unmounted: function () {
+      document.removeEventListener("mouseup", this.onUp);
+      document.removeEventListener("keyup", this.onKeyUp);
+      window.removeEventListener("scroll", this.onMove, true);
+      window.removeEventListener("resize", this.onMove);
+      (this.unwatch || []).forEach(function (f) { f(); });
+    },
+    methods: {
+      close: function () { dictState.open = false; },
+      toggle: function (id) {
+        var e = Object.assign({}, dictState.expanded);
+        e[id] = !e[id];
+        dictState.expanded = e;
+      },
+      onPointerUp: function (e) {
+        var t = e.target;
+        var inPop = !!(t && t.closest && t.closest(".dict-pop"));
+        var sel = window.getSelection();
+        var text = sel ? String(sel) : "";
+        if (!text.trim()) { if (!inPop) this.close(); return; }
+        if (inPop) return;
+        if (t && t.closest && t.closest("input, textarea, select")) return;
+        if (!inReadingText(sel.anchorNode)) return;
+        this.show(text, sel);
+      },
+      onKeyUpEvt: function (e) {
+        if (e.key === "Escape") { this.close(); return; }
+        var tag = e.target && e.target.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+        var sel = window.getSelection();
+        var text = sel ? String(sel) : "";
+        if (text.trim() && inReadingText(sel.anchorNode)) this.show(text, sel);
+      },
+      show: function (text, sel) {
+        if (!prefs.dict) return;
+        var chars = Array.from(text).filter(function (c) { return CJK_RE.test(c); });
+        if (!chars.length) return;
+        if (chars.length > DICT_MAX_SEL) { chars = chars.slice(0, DICT_MAX_SEL); dictState.note = "选区较长，只取前 " + DICT_MAX_SEL + " 字"; }
+        else dictState.note = "";
+        var rect;
+        try { rect = sel.getRangeAt(0).getBoundingClientRect(); } catch (err) { return; }
+        if (!rect || (!rect.width && !rect.height)) return;
+        this.anchor = { x: rect.left + window.scrollX, top: rect.top + window.scrollY, bottom: rect.bottom + window.scrollY };
+        var token = (this.token = this.token + 1);
+        var uniq = [], seen = {};
+        chars.forEach(function (c) { if (!seen[c]) { seen[c] = 1; uniq.push(c); } });
+        this.uniq = uniq;
+        dictState.expanded = {};
+        dictState.ruby = chars.map(function (c) { return { ch: c, p: "" }; });
+        dictState.chars = uniq.map(blankChar);
+        dictState.words = [];
+        dictState.classical = [];
+        dictState.err = "";
+        dictState.clsErr = "";
+        dictState.open = true;
+        dictState.loading = true;
+        var self = this;
+        this.$nextTick(function () { self.reposition(); });
+        var cps = chars.slice();
+        loadDictData().then(function (D) {
+          if (token !== self.token) return;
+          dictState.ruby = chars.map(function (c) { return { ch: c, p: lookupChar(D, c).p }; });
+          dictState.chars = self.uniq.map(function (c) { return lookupChar(D, c); });
+          dictState.words = segmentWords(D, cps);
+          dictState.loading = false;
+        }).catch(function (err) {
+          if (token !== self.token) return;
+          dictState.loading = false;
+          dictState.err = err && err.message ? err.message : String(err);
+        });
+        if (prefs.classical) this.loadClassical();
+      },
+      loadClassical: function () {
+        var token = this.token;
+        dictState.clsLoading = true;
+        dictState.clsErr = "";
+        loadClassicalData().then(function (K) {
+          if (token !== this.token) return;
+          dictState.classical = lookupClassical(K, dictState.chars.map(function (c) { return c.ch; }));
+          dictState.clsLoading = false;
+        }.bind(this)).catch(function (err) {
+          if (token !== this.token) return;
+          dictState.clsLoading = false;
+          dictState.clsErr = err && err.message ? err.message : String(err);
+        }.bind(this));
+      },
+      // 浮层定位在选区下方；下方放不下就放到上方；滚动、缩放时重新定位
+      reposition: function () {
+        if (!dictState.open || !this.anchor) return;
+        var el = this.$el;
+        if (!el || !el.offsetWidth) return;
+        var w = el.offsetWidth, h = el.offsetHeight;
+        var vw = window.innerWidth, vh = window.innerHeight, sx = window.scrollX, sy = window.scrollY;
+        var x = this.anchor.x, y = this.anchor.bottom + 8;
+        if (x + w > sx + vw - 8) x = sx + vw - w - 8;
+        if (x < sx + 8) x = sx + 8;
+        if (y + h > sy + vh - 8) {
+          var above = this.anchor.top - h - 8;
+          y = above >= sy + 8 ? above : Math.max(sy + 8, sy + vh - h - 8);
+        }
+        dictState.x = Math.round(x);
+        dictState.y = Math.round(y);
+      },
+    },
+  };
+
+  // ============================================================
   // 根组件与挂载
   // ============================================================
   var VIEWS = { home: "view-home", catalog: "view-catalog", book: "view-book", read: "view-read", search: "view-search", compare: "view-compare" };
@@ -1523,6 +1741,7 @@
   app.component("view-read", ReadView);
   app.component("view-search", SearchView);
   app.component("view-compare", CompareView);
+  app.component("dict-pop", DictPop);
   app.component("view-notfound", {
     template:
       '<div class="page notfound"><h1>页面不存在</h1>' +

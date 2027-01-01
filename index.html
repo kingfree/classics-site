@@ -24,6 +24,7 @@
         <span v-if="fixture" class="tag-fixture" title="当前使用 data/fixture 下的示例数据（URL 参数 ?data=fixture）">示例数据</span>
         <button class="tool seg" :title="'繁体原文 / 简体显示（OpenCC）'" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
         <button class="tool" type="button" :class="{on: prefs.dark}" title="夜读（阅读器内按 d）" @click="prefs.dark = !prefs.dark">{{ prefs.dark ? '日间' : '夜读' }}</button>
+        <button class="tool" type="button" :class="{on: prefs.dict}" title="在正文里划选文字即显示注音与释义" @click="prefs.dict = !prefs.dict">查词</button>
       </div>
     </header>
     <main class="view">
@@ -33,6 +34,7 @@
       <span>经典文本库<template v-if="catalog && catalog.generated"> · 数据生成于 {{ fmtDate(catalog.generated) }}</template></span>
       <span class="dim">许可类别：公有领域 / 非商业授权 / 相同方式共享 / 许可存疑或保留权利（照录，仅供研究参考）</span>
     </footer>
+    <dict-pop></dict-pop>
   </div>
 </script>
 
@@ -342,6 +344,7 @@
           <span class="r-bar-tools">
             <button class="btn" type="button" :class="{on: lookOpen}" title="外观：字号 / 行距 / 版心 / 字体" @click="lookOpen = !lookOpen; helpOpen = false">外观</button>
             <button class="btn" type="button" :class="{on: prefs.dark}" title="夜读（d）" @click="prefs.dark = !prefs.dark">{{ prefs.dark ? '日间' : '夜读' }}</button>
+            <button class="btn" type="button" :class="{on: prefs.dict}" title="划选正文文字查词（新华字典 / CC-CEDICT）" @click="prefs.dict = !prefs.dict">查词</button>
             <button class="btn" type="button" :class="{on: sOpen}" title="文内检索（/）" @click="sOpen ? closeSearch() : openSearch()">检索</button>
             <button class="btn ico" type="button" :class="{on: helpOpen}" title="快捷键（?）" aria-label="快捷键" @click="helpOpen = !helpOpen; lookOpen = false">?</button>
           </span>
@@ -662,6 +665,56 @@
         </template>
       </template>
     </section>
+  </div>
+</script>
+
+<!-- 划字查词浮层（阅读器与对读页共用） -->
+<script type="text/x-template" id="tpl-dict">
+  <div v-if="st.open" class="dict-pop" :style="{left: st.x + 'px', top: st.y + 'px'}">
+    <div class="dp-head">
+      <div class="dp-ruby">
+        <ruby v-for="(c, i) in st.ruby" :key="i">{{ c.ch }}<rt>{{ c.p || '—' }}</rt></ruby>
+      </div>
+      <button class="dp-x" title="关闭（Esc）" @click="close">×</button>
+    </div>
+    <p v-if="st.note" class="dp-note dim">{{ st.note }}</p>
+    <div class="dp-body">
+      <p v-if="st.loading" class="dim">词典载入中…</p>
+      <p v-else-if="st.err" class="notice err small">{{ st.err }}</p>
+      <template v-else>
+        <section v-if="st.words.length">
+          <h4>词语</h4>
+          <div v-for="(w, i) in st.words" :key="'w' + i" class="dp-item">
+            <div class="dp-w"><b>{{ w.w }}</b><span class="dp-p">{{ w.p }}</span><span v-if="w.x" class="dp-flag" title="该词没有词典注音，拼音由单字读音拼合，仅供参考">拼合</span><span v-if="w.k && w.k !== w.w" class="dp-meta">同「{{ w.k }}」</span></div>
+            <div v-if="w.d" class="dp-d" title="点击展开或收起" :class="{open: st.expanded['w' + i]}" @click="toggle('w' + i)">{{ w.d }}</div>
+            <div v-if="w.e" class="dp-e">{{ w.e }}</div>
+          </div>
+        </section>
+        <section>
+          <h4>单字</h4>
+          <div v-for="(c, i) in st.chars" :key="'c' + i" class="dp-item">
+            <div class="dp-w"><b>{{ c.ch }}</b><span class="dp-p">{{ c.p || '未收' }}</span><span v-if="c.r" class="dp-meta">部首 {{ c.r }}<template v-if="c.s"> · {{ c.s }} 画</template></span><span v-if="c.alt" class="dp-meta">释义同「{{ c.alt }}」</span></div>
+            <div v-if="c.d" class="dp-d" title="点击展开或收起" :class="{open: st.expanded['c' + i]}" @click="toggle('c' + i)">{{ c.d }}</div>
+          </div>
+        </section>
+        <section v-if="prefs.classical">
+          <h4>古汉语字书<span v-if="st.clsLoading" class="dim">　载入中…</span></h4>
+          <p v-if="st.clsErr" class="notice err small">{{ st.clsErr }}</p>
+          <div v-for="(c, i) in st.classical" :key="'k' + i" class="dp-item">
+            <div class="dp-w"><b>{{ c.ch }}</b><span v-if="c.kq" class="dp-p">康熙反切 {{ c.kq }}</span><span v-if="c.sq" class="dp-p">说文反切 {{ c.sq }}</span><span v-if="c.head" class="dp-meta">字头「{{ c.head }}」</span></div>
+            <div v-if="c.sw" class="dp-d" title="点击展开或收起" :class="{open: st.expanded['sw' + i]}" @click="toggle('sw' + i)"><span class="dp-src">说文</span>{{ c.sw }}</div>
+            <div v-if="c.kx" class="dp-d" title="点击展开或收起" :class="{open: st.expanded['kx' + i]}" @click="toggle('kx' + i)"><span class="dp-src">康熙</span>{{ c.kx }}</div>
+            <div v-if="c.sd" class="dp-d" title="点击展开或收起" :class="{open: st.expanded['sd' + i]}" @click="toggle('sd' + i)"><span class="dp-src">段注</span>{{ c.sd }}</div>
+            <div v-if="c.ey" class="dp-d" title="点击展开或收起" :class="{open: st.expanded['ey' + i]}" @click="toggle('ey' + i)"><span class="dp-src">尔雅</span>{{ c.ey }}</div>
+          </div>
+          <p v-if="!st.classical.length && !st.clsLoading" class="dim">未收。</p>
+        </section>
+      </template>
+    </div>
+    <div class="dp-foot">
+      <label><input type="checkbox" v-model="prefs.classical"> 古汉语字书</label>
+      <span>新华字典 · CC-CEDICT · Unihan · 康熙字典 · 说文解字</span>
+    </div>
   </div>
 </script>
 
