@@ -11,8 +11,12 @@
   }
   function msgOf(e) { return e && e.message ? e.message : String(e); }
 
+  // 本地开发禁用缓存；部署到 CDN 后交给 _headers 里的 Cache-Control。
+  var DEV_HOST = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  var FETCH_OPTS = DEV_HOST ? { cache: "no-store" } : undefined;
+
   function fetchJSON(url) {
-    return fetch(url, { cache: "no-store" }).then(function (res) {
+    return fetch(url, FETCH_OPTS).then(function (res) {
       if (!res.ok) {
         var err = new Error("HTTP " + res.status + "（" + url + "）");
         err.status = res.status;

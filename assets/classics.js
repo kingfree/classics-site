@@ -197,6 +197,8 @@
     tocOpen: savedPrefs.tocOpen !== false,
     zhu: savedPrefs.zhu !== false,
     dark: !!savedPrefs.dark,
+    w: clampN(Number(savedPrefs.w) || 780, 560, 1100),
+    serif: savedPrefs.serif !== false,
   });
   var OPENCC = window.OpenCC, toSimp = null;
   if (OPENCC && OPENCC.Converter) {
@@ -205,7 +207,7 @@
   if (prefs.simp && !toSimp) prefs.simp = false;
   var simpOn = computed(function () { return !!(toSimp && prefs.simp); });
   watch(prefs, function () {
-    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark });
+    Data.writeJSON(PREF_KEY, { simp: !!prefs.simp, fs: prefs.fs, lh: prefs.lh, tocOpen: !!prefs.tocOpen, zhu: !!prefs.zhu, dark: !!prefs.dark, w: prefs.w, serif: !!prefs.serif });
   }, { deep: true });
   watch(function () { return prefs.simp; }, function (v) { if (v && !toSimp) prefs.simp = false; });
   watch(function () { return prefs.dark; }, function (v) {
@@ -499,6 +501,11 @@
       var textId = props.route.params.textId || "";
       var qin = ref(null);
       var bodyEl = ref(null);
+      var chromeEl = ref(null);
+      var lookOpen = ref(false);
+      var helpOpen = ref(false);
+      var tocQ = ref("");
+      var narrow = ref(typeof window !== "undefined" && window.innerWidth <= 900);
       var loading = ref(true);
       var err = ref("");
       var meta = ref(null);
@@ -561,6 +568,44 @@
         var m = meta.value;
         return m && Array.isArray(m.sections) ? m.sections : [];
       });
+      var tocList = computed(function () {
+        var q = tocQ.value.trim().toLowerCase();
+        if (!q) return sections.value;
+        var conv = simpOn.value ? toSimp : null;
+        return sections.value.filter(function (s) {
+          var raw = String((s && s.x) || "");
+          var a = raw.toLowerCase();
+          if (a.indexOf(q) >= 0) return true;
+          if (!conv) return false;
+          try { return conv(raw).toLowerCase().indexOf(q) >= 0; } catch (e) { return false; }
+        });
+      });
+      var curSection = computed(function () {
+        var ss = sections.value, cur = curBlock.value, ans = "";
+        for (var k = 0; k < ss.length; k++) {
+          var b = Number(ss[k] && ss[k].block);
+          if (isFinite(b) && b <= cur) ans = String(ss[k].x || "");
+          else if (isFinite(b) && b > cur) break;
+        }
+        return ans;
+      });
+      var progress = computed(function () {
+        var m = meta.value;
+        if (!m || !m.blocks) return 0;
+        var last = Math.max(1, m.blocks - 1);
+        return Math.round(clampN(curBlock.value / last, 0, 1) * 1000) / 10;
+      });
+      var tocLabel = computed(function () {
+        if (narrow.value) return "目录";
+        return prefs.tocOpen ? "收起目录" : "展开目录";
+      });
+      function chromeH() { var el = chromeEl.value; return el ? el.offsetHeight : 46; }
+      function headOff() { return 56 + chromeH() + 12; }
+      function toggleToc() {
+        if (narrow.value) tocDrawer.value = true;
+        else prefs.tocOpen = !prefs.tocOpen;
+      }
+      function onResize() { narrow.value = window.innerWidth <= 900; }
       var loadedCount = computed(function () {
         var n = 0;
         ranges.value.forEach(function (r) { if (partLoaded[r.no]) n += r.count; });
@@ -695,14 +740,15 @@
         var el = document.getElementById("blk-" + i);
         if (!el) return;
         var rect = el.getBoundingClientRect();
+        var head = headOff();
         if (mode === "nearest") {
-          if (rect.top >= 72 && rect.bottom <= window.innerHeight - 24) return;
+          if (rect.top >= head && rect.bottom <= window.innerHeight - 24) return;
           mode = "edge";
         }
         var off;
-        if (mode === "start") off = 104;
-        else if (mode === "center") off = Math.max(90, (window.innerHeight - Math.min(rect.height, window.innerHeight - 160)) / 2);
-        else off = Math.max(72, window.innerHeight * 0.28);
+        if (mode === "start") off = head + 8;
+        else if (mode === "center") off = Math.max(head, (window.innerHeight - Math.min(rect.height, window.innerHeight - head - 60)) / 2);
+        else off = Math.max(head, window.innerHeight * 0.28);
         var y = Math.max(0, rect.top + window.scrollY - off);
         lockUntil = Date.now() + 280;
         window.scrollTo(0, y);
@@ -760,6 +806,20 @@
       }
       function bumpFs(delta) { prefs.fs = clampN(prefs.fs + delta, 13, 30); }
       function bumpLh(delta) { prefs.lh = Math.round(clampN(prefs.lh + delta * 0.1, 1.3, 2.8) * 10) / 10; }
+      function bumpW(delta) { prefs.w = clampN(prefs.w + delta, 560, 1100); }
+      function resetLook() { prefs.fs = 18; prefs.lh = 1.9; prefs.w = 780; prefs.serif = true; }
+
+      watch(curBlock, function () {
+        nextTick(function () {
+          var toc = document.querySelector(".reader .toc");
+          if (!toc) return;
+          var on = toc.querySelector(".toc-item.on");
+          if (!on) return;
+          var t = on.offsetTop, h = on.offsetHeight, st = toc.scrollTop, ch = toc.clientHeight;
+          if (t < st + 48) toc.scrollTop = Math.max(0, t - 48);
+          else if (t + h > st + ch - 48) toc.scrollTop = t + h - ch + 48;
+        });
+      });
 
       function onScroll() {
         if (scrollRaf) return;
@@ -772,9 +832,10 @@
           var els = root.querySelectorAll("[data-block]");
           if (!els.length) return;
           var lo = 0, hi = els.length - 1, ans = 0;
+          var line = headOff() + 30;
           while (lo <= hi) {
             var mid = (lo + hi) >> 1;
-            if (els[mid].getBoundingClientRect().top <= 150) { ans = mid; lo = mid + 1; } else hi = mid - 1;
+            if (els[mid].getBoundingClientRect().top <= line) { ans = mid; lo = mid + 1; } else hi = mid - 1;
           }
           var i = parseInt(els[ans].getAttribute("data-block"), 10);
           if (isFinite(i) && i !== curBlock.value) {
@@ -791,6 +852,7 @@
         if (e.key === "Escape") {
           if (editing) { if (t.blur) t.blur(); }
           else if (sOpen.value) closeSearch();
+          else if (lookOpen.value || helpOpen.value) { lookOpen.value = false; helpOpen.value = false; }
           else if (tocDrawer.value) tocDrawer.value = false;
           return;
         }
@@ -800,6 +862,9 @@
         else if (e.key === "]") { e.preventDefault(); jumpPart(1); }
         else if (e.key === "[") { e.preventDefault(); jumpPart(-1); }
         else if (e.key === "/") { e.preventDefault(); openSearch(); }
+        else if (e.key === "?" || (e.code === "Slash" && e.shiftKey)) { e.preventDefault(); helpOpen.value = !helpOpen.value; lookOpen.value = false; }
+        else if (e.key === "d") { e.preventDefault(); prefs.dark = !prefs.dark; }
+        else if (e.key === "t") { e.preventDefault(); toggleToc(); }
       }
 
       function clearObj(o) { Object.keys(o).forEach(function (k) { delete o[k]; }); }
@@ -855,6 +920,7 @@
       onMounted(function () {
         window.addEventListener("scroll", onScroll, { passive: true });
         window.addEventListener("keydown", onKey);
+        window.addEventListener("resize", onResize, { passive: true });
         ensureCatalog().catch(function () {});
         init();
         if (initialQ) {
@@ -865,6 +931,7 @@
         destroyed = true;
         window.removeEventListener("scroll", onScroll);
         window.removeEventListener("keydown", onKey);
+        window.removeEventListener("resize", onResize);
         clearTimeout(flashTimer); clearTimeout(progTimer); clearTimeout(apiTimer);
         saveProgressNow();
       });
@@ -878,7 +945,10 @@
         prefs: prefs, hasSimp: !!toSimp,
         blockHtml: blockHtml, tagOf: tagOf, clampLv: clampLv, d: d, fmtNum: fmtNum, licenseLabel: licenseLabel,
         hlSnippet: hlSnippet, jumpTo: jumpTo, jumpPart: jumpPart, openSearch: openSearch, closeSearch: closeSearch,
-        openHit: openHit, bumpFs: bumpFs, bumpLh: bumpLh, retryParts: retryParts, reload: reload,
+        openHit: openHit, bumpFs: bumpFs, bumpLh: bumpLh, bumpW: bumpW, resetLook: resetLook,
+        retryParts: retryParts, reload: reload,
+        chromeEl: chromeEl, lookOpen: lookOpen, helpOpen: helpOpen, tocQ: tocQ, tocList: tocList,
+        curSection: curSection, progress: progress, tocLabel: tocLabel, toggleToc: toggleToc,
       };
     },
   };

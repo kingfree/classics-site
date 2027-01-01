@@ -28,8 +28,12 @@
 
   function isFileProtocol() { return location.protocol === "file:"; }
 
+  // 本地开发禁用缓存；部署到 CDN 后交给 _headers 里的 Cache-Control，避免每次访问都回源。
+  var DEV_HOST = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  var FETCH_OPTS = DEV_HOST ? { cache: "no-store" } : undefined;
+
   function fetchJSON(url) {
-    return fetch(url, { cache: "no-store" }).then(function (res) {
+    return fetch(url, FETCH_OPTS).then(function (res) {
       if (!res.ok) {
         var err = new Error("HTTP " + res.status + "（" + url + "）");
         err.status = res.status;
@@ -298,7 +302,7 @@
     var key = textId + "/" + file;
     if (partCache.has(key)) return partCache.get(key);
     var url = ROOT + "texts/" + encodeURIComponent(textId) + "/" + encodeURIComponent(file);
-    var p = fetch(url, { cache: "no-store" }).then(function (res) {
+    var p = fetch(url, FETCH_OPTS).then(function (res) {
       if (!res.ok) {
         var err = new Error("分片 " + file + " 载入失败（HTTP " + res.status + "）");
         err.status = res.status;

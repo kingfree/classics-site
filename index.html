@@ -23,6 +23,7 @@
       <div class="tools">
         <span v-if="fixture" class="tag-fixture" title="当前使用 data/fixture 下的示例数据（URL 参数 ?data=fixture）">示例数据</span>
         <button class="tool seg" :title="'繁体原文 / 简体显示（OpenCC）'" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
+        <button class="tool" type="button" :class="{on: prefs.dark}" title="夜读（阅读器内按 d）" @click="prefs.dark = !prefs.dark">{{ prefs.dark ? '日间' : '夜读' }}</button>
       </div>
     </header>
     <main class="view">
@@ -296,7 +297,7 @@
 
 <!-- 阅读器 -->
 <script type="text/x-template" id="tpl-read">
-  <div class="reader" :class="{'toc-off': !prefs.tocOpen, 'toc-drawer': tocDrawer}" :style="{'--fs': prefs.fs + 'px', '--lh': prefs.lh}">
+  <div class="reader" :class="{'toc-off': !prefs.tocOpen, 'toc-drawer': tocDrawer, 'sans-body': !prefs.serif}" :style="{'--fs': prefs.fs + 'px', '--lh': prefs.lh, '--w': prefs.w + 'px'}">
     <div v-if="tocDrawer" class="scrim" @click="tocDrawer = false"></div>
     <aside class="toc" aria-label="文本目录">
       <div class="toc-h">
@@ -304,9 +305,13 @@
         <button class="rb" type="button" :title="prefs.tocOpen ? '收起目录' : '展开目录'" @click="prefs.tocOpen = !prefs.tocOpen">{{ prefs.tocOpen ? '收起' : '展开' }}</button>
         <button class="rb toc-close" type="button" @click="tocDrawer = false">关闭</button>
       </div>
-      <nav class="toc-list" v-if="sections.length">
-        <button v-for="(s, k) in sections" :key="k" class="toc-item" type="button" :class="['lv-' + (s.lv || 1), {on: s.block === curBlock}]" :style="{paddingLeft: (0.75 + (clampLv(s.lv) - 1) * 0.85) + 'rem'}" :title="'第 ' + s.block + ' 块'" @click="jumpTo(s.block, true, 'start')">{{ d(s.x) || '（无题）' }}</button>
+      <div class="toc-f" v-if="sections.length > 12">
+        <input v-model="tocQ" type="search" placeholder="筛选章节（{{ sections.length }}）" autocomplete="off" spellcheck="false" aria-label="筛选章节">
+      </div>
+      <nav class="toc-list" v-if="tocList.length">
+        <button v-for="s in tocList" :key="s.block" class="toc-item" type="button" :class="['lv-' + (s.lv || 1), {on: s.block === curBlock}]" :style="{paddingLeft: (0.75 + (clampLv(s.lv) - 1) * 0.85) + 'rem'}" :title="'第 ' + s.block + ' 块'" @click="jumpTo(s.block, true, 'start')">{{ d(s.x) || '（无题）' }}</button>
       </nav>
+      <p v-else-if="sections.length" class="toc-empty dim">没有匹配「{{ tocQ }}」的章节。</p>
       <p v-else class="toc-empty dim">此文本无章节目录，可依据正文顺序阅读。</p>
     </aside>
 
@@ -319,20 +324,6 @@
         </nav>
         <div class="r-title-row">
           <h1 class="r-title">{{ d(info.title) || textId }}</h1>
-          <div class="r-tools">
-            <button v-if="!prefs.tocOpen" class="btn toc-open-btn" type="button" @click="prefs.tocOpen = true">目录</button>
-            <button class="btn only-narrow" type="button" @click="tocDrawer = true">目录</button>
-            <span class="r-tool-group" title="字号">
-              <button class="btn ico" type="button" aria-label="缩小字号" @click="bumpFs(-1)">A−</button>
-              <button class="btn ico" type="button" aria-label="放大字号" @click="bumpFs(1)">A+</button>
-            </span>
-            <span class="r-tool-group" title="行距">
-              <button class="btn ico" type="button" aria-label="减小行距" @click="bumpLh(-1)">行−</button>
-              <button class="btn ico" type="button" aria-label="增大行距" @click="bumpLh(1)">行+</button>
-            </span>
-            <button class="btn seg" type="button" :title="'繁体原文 / 简体显示（OpenCC）'" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
-            <button class="btn" type="button" :class="{on: sOpen}" title="文内检索（/）" @click="sOpen ? closeSearch() : openSearch()">检索</button>
-          </div>
         </div>
         <div class="r-meta">
           <span v-if="info.author">{{ d(info.author) }}</span>
@@ -340,6 +331,65 @@
           <span v-if="info.source">来源：{{ d(info.source) }}</span>
           <span class="lc-badge" :class="'lc-' + (info.licenseClass || 'pd')">{{ licenseLabel(info.licenseClass) }}</span>
           <span v-if="meta">共 {{ fmtNum(meta.blocks) }} 块 · {{ partsTotal }} 个分片</span>
+        </div>
+      </div>
+
+      <div class="r-chrome" ref="chromeEl">
+        <div class="r-bar">
+          <button class="rb" type="button" title="目录（窄屏为抽屉）" @click="toggleToc">{{ tocLabel }}</button>
+          <span class="r-sec" :title="d(curSection)" v-if="curSection">{{ d(curSection) }}</span>
+          <span class="r-sec dim" v-else>{{ d(info.title) || textId }}</span>
+          <span class="r-bar-tools">
+            <button class="btn" type="button" :class="{on: lookOpen}" title="外观：字号 / 行距 / 版心 / 字体" @click="lookOpen = !lookOpen; helpOpen = false">外观</button>
+            <button class="btn" type="button" :class="{on: prefs.dark}" title="夜读（d）" @click="prefs.dark = !prefs.dark">{{ prefs.dark ? '日间' : '夜读' }}</button>
+            <button class="btn" type="button" :class="{on: sOpen}" title="文内检索（/）" @click="sOpen ? closeSearch() : openSearch()">检索</button>
+            <button class="btn ico" type="button" :class="{on: helpOpen}" title="快捷键（?）" aria-label="快捷键" @click="helpOpen = !helpOpen; lookOpen = false">?</button>
+          </span>
+        </div>
+        <div class="r-prog" role="progressbar" :aria-valuenow="Math.round(progress)" aria-valuemin="0" aria-valuemax="100" aria-label="阅读进度"><i :style="{width: progress + '%'}"></i></div>
+
+        <div v-if="lookOpen" class="look">
+          <div class="look-row">
+            <span class="lk">字号</span>
+            <button class="btn ico" type="button" aria-label="缩小字号" @click="bumpFs(-1)">A−</button>
+            <span class="look-val">{{ prefs.fs }} px</span>
+            <button class="btn ico" type="button" aria-label="放大字号" @click="bumpFs(1)">A+</button>
+          </div>
+          <div class="look-row">
+            <span class="lk">行距</span>
+            <button class="btn ico" type="button" aria-label="减小行距" @click="bumpLh(-1)">行−</button>
+            <span class="look-val">{{ prefs.lh.toFixed(1) }}</span>
+            <button class="btn ico" type="button" aria-label="增大行距" @click="bumpLh(1)">行+</button>
+          </div>
+          <div class="look-row">
+            <span class="lk">版心</span>
+            <button class="btn ico" type="button" aria-label="收窄版心" @click="bumpW(-60)">窄</button>
+            <span class="look-val">{{ prefs.w }} px</span>
+            <button class="btn ico" type="button" aria-label="加宽版心" @click="bumpW(60)">宽</button>
+          </div>
+          <div class="look-row">
+            <span class="lk">字体</span>
+            <button class="btn" type="button" :class="{on: prefs.serif}" @click="prefs.serif = true">衬线</button>
+            <button class="btn" type="button" :class="{on: !prefs.serif}" @click="prefs.serif = false">无衬线</button>
+            <span class="lk lk2">繁简</span>
+            <button class="btn seg" type="button" :title="'繁体原文 / 简体显示（OpenCC）'" @click="prefs.simp = !prefs.simp"><span :class="{on: !prefs.simp}">繁</span><span :class="{on: prefs.simp}">简</span></button>
+          </div>
+          <div class="look-row look-foot">
+            <button class="btn ghost" type="button" @click="resetLook">恢复默认</button>
+            <button class="btn ghost" type="button" @click="lookOpen = false">收起</button>
+          </div>
+        </div>
+
+        <div v-if="helpOpen" class="help">
+          <dl class="help-list">
+            <dt><span class="kbd">j</span> <span class="kbd">k</span> / <span class="kbd">↓</span> <span class="kbd">↑</span></dt><dd>前后翻块</dd>
+            <dt><span class="kbd">[</span> <span class="kbd">]</span></dt><dd>跳到上一 / 下一分片</dd>
+            <dt><span class="kbd">/</span></dt><dd>文内检索</dd>
+            <dt><span class="kbd">d</span></dt><dd>夜读开关</dd>
+            <dt><span class="kbd">t</span></dt><dd>目录开合（宽屏）</dd>
+            <dt><span class="kbd">Esc</span></dt><dd>关闭面板 / 退出输入</dd>
+            <dt><span class="kbd">?</span></dt><dd>本面板</dd>
+          </dl>
         </div>
       </div>
 
@@ -407,7 +457,7 @@
         </div>
         <nav class="r-foot dim">
           <span>第 {{ curBlock }} / {{ meta ? (meta.blocks - 1) : 0 }} 块 · 分片 {{ curPart }} / {{ partsTotal }}</span>
-          <span class="keys"><span class="kbd">j</span>/<span class="kbd">k</span> 或 <span class="kbd">↑</span>/<span class="kbd">↓</span> 翻块 · <span class="kbd">[</span>/<span class="kbd">]</span> 跳分片 · <span class="kbd">/</span> 文内检索 · <span class="kbd">Esc</span> 关闭</span>
+          <span class="keys"><span class="kbd">j</span>/<span class="kbd">k</span> 或 <span class="kbd">↑</span>/<span class="kbd">↓</span> 翻块 · <span class="kbd">[</span>/<span class="kbd">]</span> 跳分片 · <span class="kbd">/</span> 文内检索 · <span class="kbd">d</span> 夜读 · <span class="kbd">?</span> 全部快捷键</span>
         </nav>
       </template>
     </section>

@@ -1,0 +1,24 @@
+# Cloudflare Pages 响应头（本地 serve.mjs 不读本文件，仅部署时生效）
+# 说明：分片为 .json.gz，前端用 DecompressionStream 手动解压，因此不需要 Content-Encoding。
+
+/assets/*
+  Cache-Control: public, max-age=600, must-revalidate
+
+/vendor/*
+  Cache-Control: public, max-age=604800, immutable
+
+/data/texts/*
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
+
+/data/compare/*
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
+
+/data/*
+  Cache-Control: public, max-age=600, must-revalidate
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
