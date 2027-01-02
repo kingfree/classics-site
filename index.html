@@ -656,6 +656,7 @@
                       <option v-for="v in g.list" :key="v.key" :value="v.key">{{ d(v.name || v.short || v.key) }}</option>
                     </optgroup>
                   </select>
+                  <button class="btn" type="button" :class="{on: ttsOpen && ttsSide === c.side}" :disabled="!canSpeak(c.side) && !(ttsOpen && ttsSide === c.side)" :title="speakTitle(c.side)" @click="toggleSpeak(c.side)">{{ ttsOpen && ttsSide === c.side ? '停止朗读' : '朗读' }}</button>
                 </div>
                 <template v-if="c.ver">
                   <h2 class="cmp-ver-name">{{ d(c.ver.name) || c.ver.key }}</h2>
@@ -691,7 +692,7 @@
                   <p v-if="!c.rawCount" class="cmp-msg dim">此单元内容为空。</p>
                   <p v-else-if="!c.blocks.length" class="cmp-msg dim">此单元仅有注疏内容，已按「注疏」开关隐藏。</p>
                   <div v-else class="cmp-body">
-                    <component v-for="(b, i) in c.blocks" :is="b.tag" :key="i" class="cmp-blk" :class="['cmp-' + b.t, b.t === 'h' ? 'lv-' + b.lv : '', b.k ? 'k-' + b.k : 'k-text']">
+                    <component v-for="(b, i) in c.blocks" :is="b.tag" :key="i" class="cmp-blk" :class="['cmp-' + b.t, b.t === 'h' ? 'lv-' + b.lv : '', b.k ? 'k-' + b.k : 'k-text', ttsOpen && ttsLive && ttsSide === c.side && i === ttsIdx ? 'cmp-speaking' : '']">
                       <span v-if="b.kLabel" class="cmp-klabel">{{ b.kLabel }}</span><span class="cmp-bx" v-html="b.html"></span>
                     </component>
                   </div>
@@ -716,6 +717,18 @@
         </template>
       </template>
     </section>
+
+    <div class="tts-dock" v-if="ttsOpen">
+      <div class="tts-row">
+        <span>朗读 · {{ ttsSideLabel }}<template v-if="ttsTotal"> · 第 {{ ttsIdx + 1 }} / {{ ttsTotal }} 块</template><span v-if="ttsBusy">　朗读中</span></span>
+        <button class="btn ghost" type="button" @click="closeTts">收起</button>
+      </div>
+      <div ref="ttsEl"></div>
+      <p class="tts-note dim" v-if="ttsInfo.notes">按释文括注读通行字 {{ ttsInfo.notes }} 处</p>
+      <p class="tts-note dim" v-if="ttsInfo.subs.length" :title="ttsInfo.subs.slice(0, 20).map(function (x) { return x.ch + '→' + x.to + '×' + x.count; }).join('  ')">按同音字表读 {{ ttsInfo.subs.length }} 个生僻字</p>
+      <p class="tts-note dim" v-if="ttsInfo.skipped && ttsInfo.skipped.total">{{ ttsInfo.skipped.distinct }} 个生僻字仍不朗读（共 {{ ttsInfo.skipped.total }} 处）</p>
+      <p class="tts-note dim" v-if="ttsInfo.msg">{{ ttsInfo.msg }}</p>
+    </div>
   </div>
 </script>
 

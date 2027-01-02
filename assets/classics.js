@@ -1554,6 +1554,161 @@
         else if (e.key === "Escape") { lookOpen.value = false; tocDrawer.value = false; }
       }
 
+      // ----- 朗读：按栏连续朗读本单元（本地离线 TTS，按需懒加载；引擎自绘控制条） -----
+      var ttsEl = ref(null);
+      var ttsOpen = ref(false);
+      var ttsSide = ref(""); // "a" 左栏 | "b" 右栏
+      var ttsIdx = ref(0);
+      var ttsBusy = ref(false);
+      var ttsLive = ref(false); // 引擎正在朗读或暂停中：只有这时才高亮当前块
+      var ttsInfo = reactive({ state: "idle", msg: "", frac: 0, notes: 0, subs: [], skipped: null });
+      var ttsCtl = null;
+      var TTS_CJK_RE = /[\u4E00-\u9FFF]/;
+
+      function sideState(side) { return side === "a" ? sides.a : sides.b; }
+      function sideBlocks(side) { return side === "a" ? visA.value : visB.value; }
+      function sideVer(side) { return side === "a" ? leftVer.value : rightVer.value; }
+      // 朗读文本与显示一致（注疏开关 / 通行字 / 繁简）；出土文献再按释文括注读通行字，生僻字查同音字表
+      function speakTextOf(side, i) {
+        var bl = sideBlocks(side);
+        var b = bl[i];
+        var raw = b && b.x != null ? String(b.x) : "";
+        var v = sideVer(side);
+        var rd = v && v.ancient ? readAncientText(raw) : { text: raw, notes: 0 };
+        var res = applyReadings(rd.text);
+        return { text: res.text, notes: rd.notes, subs: res.subs };
+      }
+      function readTextOf(side, i) {
+        var r = speakTextOf(side, i);
+        ttsInfo.notes = r.notes;
+        ttsInfo.subs = r.subs;
+        return r.text;
+      }
+      function hasReadable(text) { return TTS_CJK_RE.test(String(text || "")); }
+      function nextReadable(side, from) {
+        var bl = sideBlocks(side);
+        for (var i = Math.max(0, from); i < bl.length; i++) {
+          if (hasReadable(speakTextOf(side, i).text)) return i;
+        }
+        return -1;
+      }
+      // 朗读引擎只认汉字：非中文版本或以非汉字为主的内容不提供朗读
+      function sideReadable(side) {
+        var st = sideState(side);
+        if (!st || st.state !== "ok") return { ok: false, why: "本栏内容尚未载入" };
+        var v = sideVer(side);
+        var lang = v && v.lang ? String(v.lang) : "";
+        if (lang && lang !== "zh") return { ok: false, why: "该版本为" + langName(lang) + "，朗读引擎仅支持中文" };
+        var bl = sideBlocks(side);
+        if (!bl.length) return { ok: false, why: "本栏当前没有可朗读的内容" };
+        var cjk = 0, latin = 0;
+        for (var i = 0; i < bl.length; i++) {
+          var s = bl[i] && bl[i].x != null ? String(bl[i].x) : "";
+          for (var j = 0; j < s.length; j++) {
+            var c = s.charCodeAt(j);
+            if (c >= 0x4E00 && c <= 0x9FFF) cjk++;
+            else if ((c >= 65 && c <= 90) || (c >= 97 && c <= 122)) latin++;
+          }
+        }
+        if (!cjk || cjk < latin) return { ok: false, why: "本栏内容以非汉字为主，朗读引擎仅支持中文" };
+        return { ok: true, why: "" };
+      }
+      var speakable = computed(function () {
+        return { a: sideReadable("a"), b: sideReadable("b") };
+      });
+      function canSpeak(side) { return speakable.value[side].ok; }
+      function speakTitle(side) {
+        var r = speakable.value[side];
+        return r.ok ? "从本栏第 1 块开始连续朗读本" + unitLabel.value + "（本地离线合成）" : r.why;
+      }
+      var ttsTotal = computed(function () { return ttsSide.value ? sideBlocks(ttsSide.value).length : 0; });
+      var ttsSideLabel = computed(function () {
+        if (!ttsSide.value) return "";
+        var v = sideVer(ttsSide.value);
+        return (ttsSide.value === "a" ? "左栏" : "右栏") + (v ? " · " + (v.short || v.name || v.key) : "");
+      });
+      function ensureTts() {
+        if (ttsCtl) return Promise.resolve(ttsCtl);
+        return loadTTS().then(function (TTS) {
+          if (!TTS) { ttsInfo.msg = "朗读引擎载入失败"; return null; }
+          var el = ttsEl.value;
+          if (!el) return null;
+          ttsCtl = TTS.mount(el, {
+            getText: function () { return Promise.resolve(readTextOf(ttsSide.value, ttsIdx.value)); },
+            label: "朗读本块",
+            onState: function (s, msg) {
+              ttsInfo.state = s;
+              ttsInfo.msg = msg || "";
+              ttsBusy.value = (s === "speaking" || s === "loading");
+              ttsLive.value = (s === "speaking" || s === "loading" || s === "paused");
+            },
+            onProgress: function (p) { ttsInfo.frac = p.fraction || 0; },
+            onSkip: function (st) { ttsInfo.skipped = st; },
+            onError: function (m) { ttsInfo.msg = m; },
+            onDone: function () { advanceSpeak(); },
+          });
+          return ttsCtl;
+        });
+      }
+      function startSpeak() {
+        if (!ttsCtl) return;
+        try { ttsCtl.stop(); } catch (e) {}
+        window.setTimeout(function () { try { ttsCtl.start(); } catch (e) {} }, 0);
+      }
+      function scrollToSpeaking() {
+        nextTick(function () {
+          var el = document.querySelector(".cmp-blk.cmp-speaking");
+          if (!el || !el.scrollIntoView) return;
+          try { el.scrollIntoView({ block: "center" }); } catch (e) { el.scrollIntoView(); }
+        });
+      }
+      function advanceSpeak() {
+        var i = nextReadable(ttsSide.value, ttsIdx.value + 1);
+        if (i < 0) { ttsBusy.value = false; ttsInfo.msg = "已读完本" + unitLabel.value; return; }
+        ttsIdx.value = i;
+        scrollToSpeaking();
+        startSpeak();
+      }
+      function stopSpeak(msg) {
+        if (ttsCtl) { try { ttsCtl.stop(); } catch (e) {} }
+        ttsBusy.value = false;
+        ttsLive.value = false;
+        ttsIdx.value = 0; // 内容已变：下次从第 1 块重新开始
+        if (msg) ttsInfo.msg = msg;
+      }
+      function speakFrom(side) {
+        if (!canSpeak(side)) return;
+        if (ttsCtl) { try { ttsCtl.stop(); } catch (e) {} }
+        var i = nextReadable(side, 0);
+        if (i < 0) { ttsInfo.msg = "本" + unitLabel.value + "没有可朗读的汉字"; return; }
+        ttsSide.value = side;
+        ttsIdx.value = i;
+        ttsInfo.msg = "";
+        ttsInfo.skipped = null;
+        ttsOpen.value = true;
+        nextTick(function () {
+          ensureTts().then(function (c) { if (c) { scrollToSpeaking(); startSpeak(); } });
+        });
+      }
+      function closeTts() {
+        if (ttsCtl) {
+          try { ttsCtl.stop(); } catch (e) {}
+          try { ttsCtl.destroy(); } catch (e) {}
+          ttsCtl = null;
+        }
+        ttsBusy.value = false;
+        ttsOpen.value = false;
+      }
+      function toggleSpeak(side) {
+        if (ttsOpen.value && ttsSide.value === side) closeTts();
+        else speakFrom(side);
+      }
+      watch([unitN, leftKey, rightKey], function () {
+        if (ttsOpen.value) stopSpeak("内容已切换，朗读已停止");
+      });
+      watch([function () { return prefs.zhu; }, tx, simpOn], function () {
+        if (ttsOpen.value) stopSpeak("显示设置已变更，朗读已停止");
+      });
       watch(bookId, function () { loadBookData(); });
       watch([bookState, leftKey, rightKey, unitN], function () {
         if (bookState.value === "ok") loadUnitsNow();
@@ -1582,6 +1737,7 @@
       onBeforeUnmount(function () {
         bookToken++;
         loadToken++;
+        closeTts();
         window.removeEventListener("keydown", onKey);
         window.removeEventListener("resize", onResize);
       });
@@ -1598,6 +1754,9 @@
         stepUnit: stepUnit, bumpFs: bumpFs, bumpLh: bumpLh, bumpW: bumpW, resetLook: resetLook,
         lookOpen: lookOpen, tocLabel: tocLabel, toggleToc: toggleToc,
         retrySide: retrySide, loadBookData: loadBookData,
+        ttsEl: ttsEl, ttsOpen: ttsOpen, ttsSide: ttsSide, ttsIdx: ttsIdx, ttsBusy: ttsBusy, ttsLive: ttsLive, ttsInfo: ttsInfo,
+        ttsTotal: ttsTotal, ttsSideLabel: ttsSideLabel,
+        canSpeak: canSpeak, speakTitle: speakTitle, toggleSpeak: toggleSpeak, closeTts: closeTts,
         d: d, esc: esc, fmtNum: fmtNum, enc: enc, licenseLabel: licenseLabel,
       };
     },
